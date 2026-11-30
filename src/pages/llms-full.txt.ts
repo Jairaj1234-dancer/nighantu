@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { KINDS, SECTION_META } from '../lib/collections';
 import { abs, TAGLINE } from '../lib/site';
+import { identityRows } from '../lib/identity-rows';
 
 /** Every monograph's answer block and key facts in one file. */
 export const GET: APIRoute = async () => {
@@ -26,7 +27,7 @@ export const GET: APIRoute = async () => {
       if (e.botanical) out.push(`Botanical name: ${e.botanical}`);
       if (e.family) out.push(`Family: ${e.family}`);
       if (e.ayurvedicCategory) out.push(`Ayurvedic category: ${e.ayurvedicCategory}`);
-      if (e.whoStatus) out.push(`Pharmacopoeia status: ${e.whoStatus}`);
+      for (const [label, v] of identityRows(kind, e.slug, e.botanical, e.whoStatus)) out.push(`${label}: ${v}`);
       out.push('', e.answer, '');
     }
   }

@@ -6,6 +6,7 @@ import names from '../../data/names.json';
 import { abs } from '../../lib/site';
 import { formularySentence } from '../../lib/lead';
 import { related } from '../../lib/related';
+import { identityRows } from '../../lib/identity-rows';
 
 /**
  * Plain-Markdown twin of every monograph. Several crawlers and agents prefer a
@@ -40,7 +41,7 @@ export const GET: APIRoute = async ({ props }) => {
     ['Family', d.family],
     ['Sanskrit name', d.sanskrit],
     ['Ayurvedic category', d.ayurvedicCategory],
-    ['Pharmacopoeia status', d.whoStatus],
+    ...identityRows(entry.collection, d.slug, d.botanical, d.whoStatus),
   ].filter(([, v]) => v);
 
   const rec = (safety as any).records?.[d.slug];
