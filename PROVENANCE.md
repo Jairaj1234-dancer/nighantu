@@ -31,6 +31,11 @@ Samhita. These are historical works in the public domain. The site distinguishes
 explicitly between what the Samhitas contain and what is later Kerala practice, rather
 than back-dating the latter.
 
+**Digital Corpus of Sanskrit** (Oliver Hellwig), used under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) where a page cites a classical
+nighantu verse by its corpus numbering. Only the reference (text, chapter, verse and the
+names it lists) is used; no corpus text is reproduced.
+
 **Pharmacopoeial standards**, named where quoted: the Ayurvedic Pharmacopoeia of India,
 the Ayurvedic Formulary of India, the WHO Monographs on Selected Medicinal Plants, and
 national pharmacopoeias where a plant is listed.

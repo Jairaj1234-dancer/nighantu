@@ -22,6 +22,10 @@ under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). CC BY is not a
 one-way door: if you redistribute or adapt this content, that upstream credit travels
 with it, alongside credit to Age Ayurveda.
 
+Verse references to classical nighantus that follow the **Digital Corpus of Sanskrit**
+(Oliver Hellwig) numbering use that corpus under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); carry that credit forward too.
+
 The classical texts quoted and cited (Charaka Samhita, Sushruta Samhita, Ashtanga
 Hridaya, Bhavaprakasha Nighantu, Sharangadhara Samhita) are historical works in the
 public domain.

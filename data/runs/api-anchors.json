@@ -1,0 +1,1283 @@
+{
+ "run": "api-anchors",
+ "anchored": [
+  {
+   "slug": "adhaki",
+   "api": "III: ADHAKI (Root)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "ajwain",
+   "api": "I: YAVANI (Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "ajwain-herb",
+   "api": "VI: PARNAYAVANI (Leaf)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "akarakarabha",
+   "api": "II: AKARAKARABHA (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "akshotaka",
+   "api": "II: AKSODA (Cotyledon)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "alabu",
+   "api": "III: TUMBINI (Fresh Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "aloe-vera",
+   "api": "I: KANYASARA (Leaf)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "amla",
+   "api": "I: AMALAKI (Fresh Fruit pulp)",
+   "also": 1,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "amlaparni",
+   "api": "III: CANGERI (Whole Plant)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "amra",
+   "api": "III: AMRA (Seed)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "amra-beeja",
+   "api": "III: AMRA (Seed)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "amra-haridra",
+   "api": "V: AMRAHARIDRA (Rhizome)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "ananta-mool",
+   "api": "I: SVETASARIVA (Root)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "ankola",
+   "api": "V: ANKOLAH (Leaf)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "apamarga",
+   "api": "II: APAMARGA (Whole Plant)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "aparajita",
+   "api": "IV: APARAJITA (Leaf)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "aragwadha",
+   "api": "I: ARAGVADHA (Fruit pulp)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "arjuna",
+   "api": "II: ARJUNA (Stem Bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "arjuna-twak",
+   "api": "II: ARJUNA (Stem Bark)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "asana",
+   "api": "I: ASANA (Heart wood)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "ashoka",
+   "api": "I: ASOKA (Stem bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "ashwagandha",
+   "api": "I: ASVAGANDHA (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "ashwattha",
+   "api": "I: ASVATTHA (Bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "asthishrinkhala",
+   "api": "VI: ASTHISRNKHALA (Aerial Part)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "atasi",
+   "api": "I: ATASI (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "atibala",
+   "api": "I: ATIBALA (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "babbula",
+   "api": "I: BABBULA (Stem bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "bakuchi",
+   "api": "I: BAKUCI (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "bharangi",
+   "api": "III: BHARANGI (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "bhringraj",
+   "api": "II: BHRNGARAJA (Whole Plant)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "bhurja",
+   "api": "V: BHURJAH (Stem Bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "bijapura",
+   "api": "III: BIJAPURA (Fresh Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "bilva",
+   "api": "I: BILVA (Fruit pulp)",
+   "also": 2,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "bilva-majja",
+   "api": "I: BILVA (Fruit pulp)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "bimbi",
+   "api": "III: BIMBI (Whole plant)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "bitter-gourd",
+   "api": "II: KARAVALLAKA (Fresh Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "black-pepper",
+   "api": "III: MARICA (Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "brihati",
+   "api": "II: BRHATI (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "chakramarda",
+   "api": "III: PRAPUNNADA (Seed)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "chandana",
+   "api": "III: SVETACANDANA (Heart Wood)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "chandrashura",
+   "api": "I: CANDRASURA (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "changeri",
+   "api": "III: CANGERI (Whole Plant)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "chavya",
+   "api": "II: CAVYA (Stem)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "chirabilva",
+   "api": "III: CIRABILVA (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "chirayata",
+   "api": "I: KIRATATIKTA (Whole plant)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "chitrak",
+   "api": "I: CITRAKA (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "chitraka-moola",
+   "api": "I: CITRAKA (Root)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "chopchini",
+   "api": "V: MADHUSNUHI (Tuberous Root)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "coriander",
+   "api": "I: DHANYAKA (Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "cumin",
+   "api": "I: SVETAJIRAKA (Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "dadima",
+   "api": "II: DADIMA (Seed)",
+   "also": 3,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "dadima-twak",
+   "api": "IV: DADIMA (Fruit Rind)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "danti",
+   "api": "III: DANTI (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "daruharidra",
+   "api": "II: DARUHARIDRA (Stem)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "devadaru",
+   "api": "IV: DEVADARU (Heart Wood)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "dhanyaka",
+   "api": "I: DHANYAKA (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "dhataki",
+   "api": "I: DHATAKI (Flower)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "dhava",
+   "api": "VI: DHAVA (Fruit)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "draksha",
+   "api": "III: DRAKSA (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "durva",
+   "api": "III: DURVA (Root)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "eranda",
+   "api": "I: ERANDA (Root)",
+   "also": 2,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "eranda-moola",
+   "api": "I: ERANDA (Root)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "eranda-patra",
+   "api": "III: ERANDA (Fresh Leaf)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "fennel",
+   "api": "I: MISREYA (Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "gajapippali",
+   "api": "II: GAJAPIPPALI (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "gambhari",
+   "api": "I: GAMBHARI (Root bark)",
+   "also": 3,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "gambhari-phala",
+   "api": "II: GAMBHARI (Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "gangeruki",
+   "api": "II: GANGERU (Stem bark)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "ginger",
+   "api": "I: SUNTHI (Rhizome)",
+   "also": 1,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "gojihva",
+   "api": "III: GOJIHVA (Aerial Part)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "gokarna",
+   "api": "IV: APARAJITA (Leaf)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "gokshura",
+   "api": "I: GOKSURA (Root)",
+   "also": 2,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "gorakhmundi",
+   "api": "III: MUNDITIKA (Leaf)",
+   "also": 1,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "gudmar",
+   "api": "V: MESASRNGI (Leaf)",
+   "also": 1,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "gudmar-herb",
+   "api": "V: MESASRNGI (Leaf)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "guduchi",
+   "api": "I: GUDUCI (Stem)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "haridra",
+   "api": "I: HARIDRA (Rhizome)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "haritaki",
+   "api": "I: HARITAKI (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "himsra",
+   "api": "V: HIMSRA (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "holy-basil",
+   "api": "II: TULASI (Whole Plant)",
+   "also": 2,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "ikshu",
+   "api": "II: IKSU (Stem)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "indravaruni",
+   "api": "II: INDRAVARUNI (Root)",
+   "also": 2,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "ishwari",
+   "api": "III: ISVARI (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "jambu",
+   "api": "II: JAMBU (Seed)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "jambu-beeja",
+   "api": "II: JAMBU (Seed)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "jamun",
+   "api": "II: JAMBU (Seed)",
+   "also": 1,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "jatamansi",
+   "api": "I: JATAMAMSI (Rhizome)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "jatiphala",
+   "api": "I: JATIPHALA (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "jayapala",
+   "api": "II: JAYAPALA (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "jeeraka",
+   "api": "I: SVETAJIRAKA (Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "jivaka",
+   "api": "V: JIVAKAH (Pseudo Bulb)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "jivanti",
+   "api": "VI: JIVANTI (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "jyotishmati",
+   "api": "II: JYOTISMATI (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kachura",
+   "api": "IV: KARCURA (Rhizome)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "kadali",
+   "api": "III: KADALI (Rhizome)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kadali-pushpa",
+   "api": "IV: KADALI (Flower)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "kakamachi",
+   "api": "II: KAKAMACI (Whole Plant)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kalajaji",
+   "api": "I: UPAKUNCIKA (Seed)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "kalonji",
+   "api": "I: UPAKUNCIKA (Seed)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "kamala",
+   "api": "II: KAMALA (Flower)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kamalakanda",
+   "api": "III: KAMALA (Rhizome)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "kampillaka",
+   "api": "I: KAMPILLA (Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "kanchanar",
+   "api": "I: KANCANARA (Stem bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kankola",
+   "api": "I: KANKOLA (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kapikachhu",
+   "api": "III: ATMAGUPTA (Seed)",
+   "also": 1,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "karanja",
+   "api": "I: KARANJA (Seed)",
+   "also": 4,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "karela",
+   "api": "II: KARAVALLAKA (Fresh Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "karkatashringi",
+   "api": "I: KARKATASRNGI (Gall)",
+   "also": 0,
+   "tier": "name-only, checked by hand"
+  },
+  {
+   "slug": "karpasa",
+   "api": "I: KARPASA (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "karvellaka",
+   "api": "II: KARAVALLAKA (Fresh Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kataka",
+   "api": "IV: KATAKA (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "katphala",
+   "api": "III: KATPHALA (Fruit)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "khadira",
+   "api": "I: KHADIRA (Heart wood)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kharjura",
+   "api": "IV: KHARJURA (Dried Fruit)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kiratatikta",
+   "api": "I: KIRATATIKTA (Whole plant)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kushmanda",
+   "api": "IV: KUSMANDA (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kusumbha",
+   "api": "VI: KUSUMBHA (Fruit)",
+   "also": 2,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "kutaj",
+   "api": "I: KUTAJA (Stem bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "lajjalu",
+   "api": "II: LAJJALU (Whole Plant)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "lasuna",
+   "api": "III: LASUNA (Bulb)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "lata-kasturi",
+   "api": "IV: KASTURILATIKA (Seed)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "lodhra",
+   "api": "I: LODHRA (Stem bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "madanaphala",
+   "api": "I: MADANA (Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "madhuka",
+   "api": "II: MADHUKA (Flower)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "madhuka-pushpa",
+   "api": "II: MADHUKA (Flower)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "mahabala",
+   "api": "III: MAHABALA (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "mahanimba",
+   "api": "IV: MAHANIMBA (Stem Bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "makoy",
+   "api": "II: KAKAMACI (Whole Plant)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "mandukparni",
+   "api": "IV: MANDUKAPARNI (Whole Plant)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "manjishtha",
+   "api": "III: MANJISTHA (Stem)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "manjistha",
+   "api": "III: MANJISTHA (Stem)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "mashaparni",
+   "api": "III: MASAPARNI (Whole Plant)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "matulunga",
+   "api": "III: BIJAPURA (Fresh Fruit)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "methi",
+   "api": "II: METHI (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "mishreya",
+   "api": "I: MISREYA (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "moringa",
+   "api": "II: SIGRU (Leaf)",
+   "also": 3,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "mudgaparni",
+   "api": "IV: MUDGAPARNI (Whole Plant)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "mulaka",
+   "api": "II: MULAKA (Whole Plant)",
+   "also": 2,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "murva",
+   "api": "II: MURVA (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "nagarmotha",
+   "api": "III: MUSTA (Rhizome)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "narikela",
+   "api": "III: NARIKELA (Endosperm)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "neem",
+   "api": "II: NIMBA (Leaf)",
+   "also": 4,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "nili",
+   "api": "II: NILI (Leaf)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "nimba",
+   "api": "II: NIMBA (Leaf)",
+   "also": 4,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "nimba-patra",
+   "api": "II: NIMBA (Leaf)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "nimbu",
+   "api": "IV: NIMBU (Fresh Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "nirgundi",
+   "api": "III: NIRGUNDI (Leaf)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "nirgundi-herb",
+   "api": "III: NIRGUNDI (Leaf)",
+   "also": 1,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "padmaka",
+   "api": "III: PADMAKA (Heart Wood)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "palasha",
+   "api": "II: PALASA (Stem Bark)",
+   "also": 5,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "panasa",
+   "api": "VI: PANASA (Root Bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "parnayavani",
+   "api": "VI: PARNAYAVANI (Leaf)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "pattanga",
+   "api": "IV: PATTANGA (Heart Wood)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "pippali",
+   "api": "IV: PIPPALI (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "pippali-moola",
+   "api": "II: PIPPALIMULA (Stem)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "plaksha",
+   "api": "II: PLAKSA (Stem Bark)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "prasarini",
+   "api": "II: PRASARINI (Whole Plant)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "prishniparni",
+   "api": "IV: PRSNIPARNI (Whole Plant)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "priyala",
+   "api": "II: PRIYALA (Seed)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "priyangu",
+   "api": "II: PRIYANGU (Inflorescence)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "puga",
+   "api": "I: PUGA (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "pushkarmool",
+   "api": "IV: PUSKARA (Root)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "rakta-chandana",
+   "api": "III: RAKTACANDANA (Heart Wood)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "rasona-garlic",
+   "api": "III: LASUNA (Bulb)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "riddhi",
+   "api": "V: RDDHI (Tuber)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "rudraksha",
+   "api": "IV: RUDRAKSA (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "saffron",
+   "api": "IV: KUNKUMA (Style and Stigma)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "sala",
+   "api": "VI: SALA (Heart Wood)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "saptala",
+   "api": "II: SAPTALA (Whole Plant)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "saptaparna",
+   "api": "I: SAPTAPARNA (Stem bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "sariva",
+   "api": "I: SVETASARIVA (Root)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "sarpagandha",
+   "api": "V: SARPAGANDHA (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "senna",
+   "api": "I: SVARNAPATRI (Leaf)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "shallaki",
+   "api": "IV: KUNDURU (Exudate)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "shalmali",
+   "api": "III: SALMALI (Stem Bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "shalparni",
+   "api": "III: SALAPARNI (Root)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "shati",
+   "api": "I: SATI (Rhizome)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "shigru-patra",
+   "api": "II: SIGRU (Leaf)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "shrigataka",
+   "api": "IV: SRNGATAKA (Dried Seed)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "shyonaka",
+   "api": "III: SYONAKA (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "surana",
+   "api": "III: SURANA (Corm)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "tagara",
+   "api": "I: TAGARA (Rhizome)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "tala",
+   "api": "III: TALA (Inflorescence)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "talamuli",
+   "api": "IV: TALAMULI (Rhizome)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "talisa",
+   "api": "IV: TALISA (Leaves)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "tamalpatra",
+   "api": "I: TVAKPATRA (Leaf)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "tejapatra",
+   "api": "I: TVAKPATRA (Leaf)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "tila",
+   "api": "IV: TILA (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "tinduka",
+   "api": "VI: TINDUKA (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "trivrit",
+   "api": "III: TRIVRT (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "tulsi",
+   "api": "II: TULASI (Leaf)",
+   "also": 2,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "tumburu",
+   "api": "IV: TUMBURU (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "turmeric",
+   "api": "I: HARIDRA (Rhizome)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "udumbara",
+   "api": "I: UDUMBARA (Bark)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "ushira",
+   "api": "III: USIRA (Root)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "utingana",
+   "api": "IV: UTINGANA (Seed)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "vasa",
+   "api": "I: VASA (Leaf)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "vasaka",
+   "api": "I: VASA (Leaf)",
+   "also": 1,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "vidanga",
+   "api": "I: VIDANGA (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "vidarikand",
+   "api": "II: VIDARI (Tuberous Root)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "vijaysar",
+   "api": "I: ASANA (Heart wood)",
+   "also": 1,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "vriddhadaru",
+   "api": "V: BASTANTRI (Root)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "yashtimadhu",
+   "api": "I: YASTI (Stem &Root)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "yava",
+   "api": "II: YAVA (Fruit)",
+   "also": 1,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "yavani",
+   "api": "I: YAVANI (Fruit)",
+   "also": 0,
+   "tier": "confirmed"
+  },
+  {
+   "slug": "yavasa",
+   "api": "II: YAVASAKA (Whole Plant)",
+   "also": 0,
+   "tier": "same-plant, checked by hand"
+  },
+  {
+   "slug": "zingiber",
+   "api": "I: SUNTHI (Rhizome)",
+   "also": 1,
+   "tier": "same-plant, checked by hand"
+  }
+ ],
+ "textsDiffer": [
+  {
+   "slug": "agnimantha",
+   "sources": 1
+  },
+  {
+   "slug": "kakoli",
+   "sources": 1
+  },
+  {
+   "slug": "kulattha",
+   "sources": 1
+  },
+  {
+   "slug": "renuka",
+   "sources": 1
+  },
+  {
+   "slug": "vatsanabha",
+   "sources": 1
+  },
+  {
+   "slug": "ambasthaki",
+   "sources": 2
+  },
+  {
+   "slug": "nikochaka",
+   "sources": 2
+  }
+ ],
+ "refused": [],
+ "summary": {
+  "anchored": 207,
+  "textsDiffer": 7,
+  "refused": 0
+ }
+}
