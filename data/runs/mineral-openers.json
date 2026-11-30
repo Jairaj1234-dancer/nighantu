@@ -2,6 +2,10 @@
   "run": "mineral-openers",
   "records": 48,
   "applied": [
+    "panchamrita-parpati",
+    "swarna-parpati"
+  ],
+  "unchanged": [
     "abhraka-bhasma",
     "kasis-bhasma",
     "godanti-bhasma",
@@ -44,14 +48,11 @@
     "siddha-makardhwaj",
     "makaradhwaj-vati",
     "kshara-parpati",
-    "panchamrita-parpati",
-    "swarna-parpati",
     "pradarantak-lauh",
     "dhatri-loha",
     "saptamrit-lauh",
     "navayasa-loha"
   ],
-  "unchanged": [],
   "refused": [],
   "pubmedChecked": true
 }

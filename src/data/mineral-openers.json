@@ -801,7 +801,7 @@
     },
     "icchabhedi-rasa": {
       "title": "Icchabhedi Rasa: ingredients, including mercury, in the formulary",
-      "answer": "Icchabhedi Rasa contains mercury: its ingredients in the Ayurvedic Formulary of India (Part I, entry 20:5) include purified mercury, sulphur and borax and black pepper, one part each, with three parts of purified jayapala (croton) seed.",
+      "answer": "Icchabhedi Rasa contains mercury: its ingredients in the Ayurvedic Formulary of India (Part I, entry 20:5) are dry ginger (shunthi), black pepper, purified mercury, sulphur and borax, one part each, with three parts of purified jayapala (croton) seed.",
       "basis": [
         {
           "source": "AFI-I",
@@ -816,7 +816,7 @@
           ]
         }
       ],
-      "printCheck": "Row 1 is not legible in the OCR text, which is why the answer says 'include'. Read the printed page before adding row 1."
+      "printCheck": "Printed page read 30 Nov 2026 (AFI Part I scan, archive.org b32232184, book p. 258): row 1 is Sunthi (Rz.) 1 part."
     },
     "tribhuvan-kirti-rasa": {
       "title": "Tribhuvan Kirti Rasa: ingredients, including mercury and aconite",
@@ -1012,7 +1012,7 @@
           ]
         }
       ],
-      "printCheck": "OCR prints row 1 as 'Karputra 8 parts'; read here as karpura (camphor). Confirm on the printed page."
+      "printCheck": "Printed page read 30 Nov 2026 (AFI Part II scan, archive.org b32232172, book p. 238): row 1 is Karpura 8 parts."
     },
     "nityananda-rasa": {
       "title": "Nityananda Rasa: mercury, arsenic and metals in the formula",
@@ -1211,7 +1211,7 @@
     },
     "panchamrita-parpati": {
       "title": "Panchamrita Parpati: its five ingredients, mercury and sulphur based",
-      "answer": "Panchamrita Parpati is a flaked mercury and sulphur preparation: the Ayurvedic Formulary of India (Part I, entry 16:1) builds it on a kajjali of purified mercury and sulphur, as its parpati chapter prescribes, with iron, mica and copper bhasmas in falling proportions, then melts the mass and presses it into flakes.",
+      "answer": "Panchamrita Parpati is a flaked mercury and sulphur preparation: the Ayurvedic Formulary of India (Part I, entry 16:1) lists purified sulphur (sixteen parts) and purified mercury (eight parts), made into a kajjali as its parpati chapter prescribes, with iron bhasma (four parts), mica bhasma (two parts) and copper bhasma (one part), then melts the mass and presses it into flakes.",
       "basis": [
         {
           "source": "AFI-I",
@@ -1234,11 +1234,11 @@
           ]
         }
       ],
-      "printCheck": "Row 1 (expected to be purified sulphur) is not legible in the OCR text; the answer relies on the parpati chapter definition for the sulphur. Confirm on the printed page."
+      "printCheck": "Printed page read 30 Nov 2026 (AFI Part I scan, book p. 218): row 1 is Gandhaka-suddha 96 g; mercury 48 g, lauha 24 g, abhraka 12 g, tamra 6 g."
     },
     "swarna-parpati": {
       "title": "Swarna Parpati: gold and mercury in the formula",
-      "answer": "Swarna Parpati contains gold and mercury: the Ayurvedic Formulary of India (Part I, entry 16:5) lists purified mercury and gold in a four to one ratio, made into a kajjali with sulphur as its parpati chapter prescribes, then melted and set into flakes.",
+      "answer": "Swarna Parpati contains gold and mercury: the Ayurvedic Formulary of India (Part I, entry 16:5) lists purified mercury (four parts), purified gold (one part) and purified sulphur (four parts), made into a kajjali as its parpati chapter prescribes, then melted and set into flakes.",
       "basis": [
         {
           "source": "AFI-I",
@@ -1259,7 +1259,7 @@
           ]
         }
       ],
-      "printCheck": "The sulphur row is not legible in the OCR text; confirm its quantity on the printed page before stating it."
+      "printCheck": "Printed page read 30 Nov 2026 (AFI Part I scan, book p. 219): row 3 is Sugandhaka (gandhaka)-suddha 48 g; mercury 48 g, gold 12 g."
     },
     "pradarantak-lauh": {
       "title": "Pradarantak Lauh: composition, including iron, copper and arsenic",
@@ -1305,7 +1305,7 @@
     },
     "saptamrit-lauh": {
       "title": "Saptamrit Lauh: iron bhasma with yashtimadhu and triphala",
-      "answer": "Saptamrit Lauh is iron bhasma with yashtimadhu and triphala: the Ayurvedic Formulary of India (Part I, entry 21:11) lists yashtimadhu root, the three triphala fruits and iron bhasma (ayoraja).",
+      "answer": "Saptamrit Lauh is iron bhasma with yashtimadhu and triphala: the Ayurvedic Formulary of India (Part I, entry 21:11) lists yashtimadhu root and iron bhasma (ayoraja), one part each, with haritaki, bibhitaka and amalaki, a third of a part each.",
       "basis": [
         {
           "source": "AFI-I",
@@ -1319,7 +1319,7 @@
           ]
         }
       ],
-      "printCheck": "Row 4 (expected to be amalaki) is not legible in the OCR text; confirm on the printed page."
+      "printCheck": "Printed page read 30 Nov 2026 (AFI Part I scan, book p. 287): row 4 is Amalaki (P.) 1/3 part; haritaki and bibhitaka 1/3 part each; madhuka and ayoraja 1 part each."
     },
     "navayasa-loha": {
       "title": "Navayasa Loha: iron bhasma with nine herbs, composition",
