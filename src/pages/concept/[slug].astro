@@ -12,6 +12,7 @@
  * are: a question with answers, marked up as one.
  */
 import Page from '../../layouts/Page.astro';
+import { pageDates } from '../../lib/dates';
 import concepts from '../../data/concepts.json';
 import { abs, rel } from '../../lib/site';
 
@@ -21,6 +22,12 @@ export function getStaticPaths() {
 
 const { r } = Astro.props as { r: any };
 const data = concepts as any;
+/**
+ * dateModified is the later of the dataset export and this page's ledger date. The export date alone
+ * stayed at the day the records were last exported while the page itself was rewritten through its
+ * template, which src/data/page-dates.json records and the sitemap already reports.
+ */
+const updated = [data.updatedAt, pageDates('concept', r.slug).modified].filter(Boolean).sort().at(-1);
 const domain = (data.domains as any[]).find((d) => d.id === r.domainGroup) ?? null;
 
 const title = r.title;
@@ -121,7 +128,7 @@ if ((r.contested ?? []).length) {
   });
 }
 ---
-<Page title={title} description={description} canonical={canonical} updated={data.updatedAt}
+<Page title={title} description={description} canonical={canonical} updated={updated}
   trail={[{ label: 'Concepts', href: '/concept/' }, { label: r.title }]} jsonld={jsonld}>
   {r.evidenceState && (
     <p class="answer">
