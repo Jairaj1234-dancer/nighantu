@@ -1,0 +1,728 @@
+{
+ "note": "WHO monographs on selected medicinal plants (Vols 1-4): monograph name, volume, first page and year for each page the series covers, matched on the binomials WHO lists in its Vol. 4 cumulative index. Written by scripts/apply-who-monographs.mjs; never edit by hand.",
+ "source": "WHO monographs on selected medicinal plants, Vol. 4 (2009), Annex 2 and Annex 4",
+ "records": {
+  "aloe-vera": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Aloe Vera Gel",
+     "volume": 1,
+     "page": 43,
+     "year": 1999,
+     "part": "leaf gel",
+     "basis": "same-drug"
+    },
+    {
+     "name": "Aloe",
+     "volume": 1,
+     "page": 33,
+     "year": 1999,
+     "part": "dried leaf juice",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "ashwagandha": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Radix Withaniae",
+     "volume": 4,
+     "page": 373,
+     "year": 2009,
+     "part": "root",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "bitter-gourd": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Fructus Momordicae",
+     "volume": 4,
+     "page": 192,
+     "year": 2009,
+     "part": "fruit",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "bitter-gourd-herb": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Fructus Momordicae",
+     "volume": 4,
+     "page": 192,
+     "year": 2009,
+     "part": "fruit",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "dadima": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Pericarpium Granati",
+     "volume": 4,
+     "page": 117,
+     "year": 2009,
+     "part": "fruit rind",
+     "basis": "same-plant"
+    },
+    {
+     "name": "Cortex Granati",
+     "volume": 4,
+     "page": 108,
+     "year": 2009,
+     "part": "bark",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "dadima-twak": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Pericarpium Granati",
+     "volume": 4,
+     "page": 117,
+     "year": 2009,
+     "part": "fruit rind",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "ela": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Semen Cardamomi",
+     "volume": 4,
+     "page": 61,
+     "year": 2009,
+     "part": "seed",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "eranda": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Oleum Ricini",
+     "volume": 4,
+     "page": 271,
+     "year": 2009,
+     "part": "seed oil",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "eranda-moola": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Oleum Ricini",
+     "volume": 4,
+     "page": 271,
+     "year": 2009,
+     "part": "seed oil",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "eranda-patra": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Oleum Ricini",
+     "volume": 4,
+     "page": 271,
+     "year": 2009,
+     "part": "seed oil",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "eucalyptus": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Folium Eucalypti",
+     "volume": 2,
+     "page": 106,
+     "year": 2002,
+     "part": "leaf",
+     "basis": "same-plant"
+    },
+    {
+     "name": "Aetheroleum Eucalypti",
+     "volume": 2,
+     "page": 97,
+     "year": 2002,
+     "part": "leaf essential oil",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "eucalyptus-herb": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Folium Eucalypti",
+     "volume": 2,
+     "page": 106,
+     "year": 2002,
+     "part": "leaf",
+     "basis": "same-plant"
+    },
+    {
+     "name": "Aetheroleum Eucalypti",
+     "volume": 2,
+     "page": 97,
+     "year": 2002,
+     "part": "leaf essential oil",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "fennel": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Fructus Foeniculi",
+     "volume": 3,
+     "page": 136,
+     "year": 2007,
+     "part": "fruit",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "fennel-herb": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Fructus Foeniculi",
+     "volume": 3,
+     "page": 136,
+     "year": 2007,
+     "part": "fruit",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "fenugreek-herb": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Semen Trigonellae Foenugraeci",
+     "volume": 3,
+     "page": 338,
+     "year": 2007,
+     "part": "seed",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "ginger": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Rhizoma Zingiberis",
+     "volume": 1,
+     "page": 277,
+     "year": 1999,
+     "part": "rhizome",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "gokshura": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Fructus Tribuli",
+     "volume": 4,
+     "page": 323,
+     "year": 2009,
+     "part": "fruit",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "haridra": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Rhizoma Curcumae Longae",
+     "volume": 1,
+     "page": 115,
+     "year": 1999,
+     "part": "rhizome",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "haritaki": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Fructus Chebulae",
+     "volume": 4,
+     "page": 71,
+     "year": 2009,
+     "part": "fruit",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "holy-basil": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Folium Ocimi Sancti",
+     "volume": 2,
+     "page": 206,
+     "year": 2002,
+     "part": "leaf",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "isabgol": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Semen Plantaginis",
+     "volume": 1,
+     "page": 202,
+     "year": 1999,
+     "part": "seed",
+     "basis": "same-drug"
+    },
+    {
+     "name": "Testa Plantaginis",
+     "volume": 3,
+     "page": 268,
+     "year": 2007,
+     "part": "seed husk",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "ishabgula": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Semen Plantaginis",
+     "volume": 1,
+     "page": 202,
+     "year": 1999,
+     "part": "seed",
+     "basis": "same-drug"
+    },
+    {
+     "name": "Testa Plantaginis",
+     "volume": 3,
+     "page": 268,
+     "year": 2007,
+     "part": "seed husk",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "kalmegh": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Herba Andrographidis",
+     "volume": 2,
+     "page": 12,
+     "year": 2002,
+     "part": "aerial parts",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "karela": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Fructus Momordicae",
+     "volume": 4,
+     "page": 192,
+     "year": 2009,
+     "part": "fruit",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "karvellaka": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Fructus Momordicae",
+     "volume": 4,
+     "page": 192,
+     "year": 2009,
+     "part": "fruit",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "katuki": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Rhizoma Picrorhizae",
+     "volume": 4,
+     "page": 258,
+     "year": 2009,
+     "part": "rhizome",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "kusumbha": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Flos Carthami",
+     "volume": 3,
+     "page": 114,
+     "year": 2007,
+     "part": "flower",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "lasuna": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Bulbus Allii Sativi",
+     "volume": 1,
+     "page": 16,
+     "year": 1999,
+     "part": "bulb",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "laung": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Flos Caryophylli",
+     "volume": 2,
+     "page": 45,
+     "year": 2002,
+     "part": "flower bud",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "lavanga": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Flos Caryophylli",
+     "volume": 2,
+     "page": 45,
+     "year": 2002,
+     "part": "flower bud",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "licorice-herb": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Radix Glycyrrhizae",
+     "volume": 1,
+     "page": 183,
+     "year": 1999,
+     "part": "root",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "mandukparni": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Herba Centellae",
+     "volume": 1,
+     "page": 77,
+     "year": 1999,
+     "part": "aerial parts",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "methi": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Semen Trigonellae Foenugraeci",
+     "volume": 3,
+     "page": 338,
+     "year": 2007,
+     "part": "seed",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "mishreya": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Fructus Foeniculi",
+     "volume": 3,
+     "page": 136,
+     "year": 2007,
+     "part": "fruit",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "neem": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Folium Azadirachti",
+     "volume": 3,
+     "page": 88,
+     "year": 2007,
+     "part": "leaf",
+     "basis": "same-plant"
+    },
+    {
+     "name": "Oleum Azadirachti",
+     "volume": 3,
+     "page": 102,
+     "year": 2007,
+     "part": "seed oil",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "nimba": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Folium Azadirachti",
+     "volume": 3,
+     "page": 88,
+     "year": 2007,
+     "part": "leaf",
+     "basis": "same-plant"
+    },
+    {
+     "name": "Oleum Azadirachti",
+     "volume": 3,
+     "page": 102,
+     "year": 2007,
+     "part": "seed oil",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "nimba-beeja": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Oleum Azadirachti",
+     "volume": 3,
+     "page": 102,
+     "year": 2007,
+     "part": "seed oil",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "nimba-patra": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Folium Azadirachti",
+     "volume": 3,
+     "page": 88,
+     "year": 2007,
+     "part": "leaf",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "palandu": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Bulbus Allii Cepae",
+     "volume": 1,
+     "page": 5,
+     "year": 1999,
+     "part": "bulb",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "rasona-garlic": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Bulbus Allii Sativi",
+     "volume": 1,
+     "page": 16,
+     "year": 1999,
+     "part": "bulb",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "rasona-patra": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Bulbus Allii Sativi",
+     "volume": 1,
+     "page": 16,
+     "year": 1999,
+     "part": "bulb",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "saffron": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Stigma Croci",
+     "volume": 3,
+     "page": 126,
+     "year": 2007,
+     "part": "stigma",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "sarpagandha": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Radix Rauwolfiae",
+     "volume": 1,
+     "page": 221,
+     "year": 1999,
+     "part": "root",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "senna": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Folium Sennae",
+     "volume": 1,
+     "page": 241,
+     "year": 1999,
+     "part": "leaf",
+     "basis": "same-drug"
+    },
+    {
+     "name": "Fructus Sennae",
+     "volume": 1,
+     "page": 250,
+     "year": 1999,
+     "part": "fruit",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "shallaki": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Gummi Boswellii",
+     "volume": 4,
+     "page": 48,
+     "year": 2009,
+     "part": "gum resin",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "tulsi": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Folium Ocimi Sancti",
+     "volume": 2,
+     "page": 206,
+     "year": 2002,
+     "part": "leaf",
+     "basis": "same-plant"
+    }
+   ]
+  },
+  "turmeric": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Rhizoma Curcumae Longae",
+     "volume": 1,
+     "page": 115,
+     "year": 1999,
+     "part": "rhizome",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "twak-cinnamon": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Cortex Cinnamomi",
+     "volume": 1,
+     "page": 95,
+     "year": 1999,
+     "part": "bark",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "yashtimadhu": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Radix Glycyrrhizae",
+     "volume": 1,
+     "page": 183,
+     "year": 1999,
+     "part": "root",
+     "basis": "same-drug"
+    }
+   ]
+  },
+  "zingiber": {
+   "kind": "herb",
+   "monographs": [
+    {
+     "name": "Rhizoma Zingiberis",
+     "volume": 1,
+     "page": 277,
+     "year": 1999,
+     "part": "rhizome",
+     "basis": "same-drug"
+    }
+   ]
+  }
+ }
+}

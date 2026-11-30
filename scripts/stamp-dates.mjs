@@ -87,7 +87,7 @@ if (fs.existsSync('guides')) {
  * whole reason the two cases are separated.
  */
 const DATA = Object.fromEntries(
-  ['names', 'composition', 'citations', 'identity', 'brand-disclosure']
+  ['names', 'composition', 'citations', 'identity', 'brand-disclosure', 'who-monographs']
     .map((n) => [n, path.join('src', 'data', `${n}.json`)])
     .filter(([, p]) => fs.existsSync(p))
     .map(([n, p]) => [n, JSON.parse(fs.readFileSync(p, 'utf8'))]),
@@ -125,6 +125,9 @@ function dataFor(key, slug) {
     key.startsWith('formulation/')
       ? DATA['brand-disclosure']?.preparations?.find((p) => p.slug === slug)
       : undefined,
+    // The WHO monograph row KeyFacts renders on herb pages from src/data/who-monographs.json.
+    // Scoped to herb/ for the same reason as the disclosure table: the slug is not unique.
+    key.startsWith('herb/') ? DATA['who-monographs']?.records?.[slug] : undefined,
   ].filter((x) => x !== undefined);
   return parts.length ? stable(parts) : '';
 }

@@ -13,6 +13,7 @@
  */
 import taxonomy from '../data/taxonomy.json';
 import identity from '../data/identity.json';
+import { identityRows } from '../lib/identity-rows';
 import { rel } from '../lib/site';
 import { familiesWithPages } from '../lib/families';
 
@@ -48,8 +49,10 @@ const CLASS_LABEL: Record<string, string> = {
   uncertain: 'Identity unsettled: the sources disagree on what this drug is, so no botanical name is given',
 };
 const substanceType = ident?.substanceClass ? CLASS_LABEL[ident.substanceClass] ?? '' : '';
-const apiCite = ident?.api && botanical
-  ? `Ayurvedic Pharmacopoeia of India, Part I, Vol. ${ident.api.volume}: ${ident.api.heading}` : '';
+// Identity source, texts-differ, WHO monograph and (non-herb only) pharmacopoeia status rows,
+// shared with the .md and .jsonld twins and llms-full.txt: src/lib/identity-rows.ts.
+const sourceRows = identityRows(kind, slug, botanical, whoStatus);
+const rowOf = (label: string) => sourceRows.find(([k]) => k === label)?.[1] ?? '';
 /**
  * Competing names, each with what kind of competitor it is.
  *
@@ -103,7 +106,8 @@ const supersededBy = trustworthy && taxon.taxonomicStatus && taxon.taxonomicStat
 const rows = [
   ['Substance type', substanceType],
   ['Botanical name', botanical],
-  ['Identity source', apiCite],
+  ['Identity source', rowOf('Identity source')],
+  ['The texts differ', rowOf('The texts differ')],
   ['Also called', otherAttr.length ? 'see below' : ''],
   ['Currently accepted name', supersededBy],
   ['Family', family || (trustworthy ? taxon.family : '')],
@@ -111,7 +115,8 @@ const rows = [
   ['Sanskrit name', sanskrit],
   ['Ayurvedic category', ayurvedicCategory],
   ['Also known as', aliases.length > 1 ? [...new Set(aliases)].slice(0, 6).join(', ') : ''],
-  ['Pharmacopoeia status', whoStatus],
+  ['WHO monograph', rowOf('WHO monograph')],
+  ['Pharmacopoeia status', rowOf('Pharmacopoeia status')],
 ].filter(([, v]) => v && String(v).trim().length > 0) as [string, string][];
 
 const ids = trustworthy ? [

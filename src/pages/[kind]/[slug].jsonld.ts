@@ -31,6 +31,7 @@ import names from '../../data/names.json';
 import safety from '../../data/safety.json';
 import { abs, SITE_NAME, PUBLISHER } from '../../lib/site';
 import { pageDates } from '../../lib/dates';
+import { identityRows } from '../../lib/identity-rows';
 
 export async function getStaticPaths() {
   const out: any[] = [];
@@ -109,7 +110,9 @@ export const GET: APIRoute = ({ props }) => {
       ['botanicalFamily', d.family],
       ['ayurvedicCategory', d.ayurvedicCategory],
       ['partsUsed', Array.isArray(d.partsUsed) ? d.partsUsed.join(', ') : d.partsUsed],
-      ['pharmacopoeialStatus', d.whoStatus],
+      ...identityRows(entry.collection, d.slug, d.botanical, d.whoStatus).map(([label, v]) => [
+        ({ 'Identity source': 'pharmacopoeialIdentity', 'The texts differ': 'identityDisagreement',
+           'WHO monograph': 'whoMonograph', 'Pharmacopoeia status': 'pharmacopoeialStatus' } as Record<string, string>)[label], v]),
       ['taxonomicMatchType', t?.matchType],
       ['hasSafetyRecord', safetyRec ? 'yes' : 'no'],
     ].filter(([, v]) => v).map(([k, v]) => ({ '@type': 'PropertyValue', name: k, value: v })),
