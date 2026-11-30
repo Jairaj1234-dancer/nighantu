@@ -24,6 +24,11 @@
     "published": "2026-09-17",
     "modified": "2026-09-17"
   },
+  "choosing/api-and-afi": {
+    "hash": "458748ea692feb50",
+    "published": "2026-11-30",
+    "modified": "2026-11-30"
+  },
   "choosing/ayurvedic-herbs-and-liver-injury": {
     "hash": "deb27d261467d410",
     "published": "2026-10-26",
@@ -33,6 +38,16 @@
     "hash": "ad9b58f846cd5a3d",
     "published": "2026-10-09",
     "modified": "2026-10-22"
+  },
+  "choosing/first-schedule-drugs-and-cosmetics-act": {
+    "hash": "fec9c3c57250d6df",
+    "published": "2026-11-30",
+    "modified": "2026-11-30"
+  },
+  "choosing/heavy-metal-limits-ayurvedic-medicines": {
+    "hash": "57c9ff0ecc41db5a",
+    "published": "2026-11-30",
+    "modified": "2026-11-30"
   },
   "choosing/label-dose-against-the-formulary": {
     "hash": "babe1a94e00510d6",
@@ -48,6 +63,16 @@
     "hash": "20b5d9edbad45a42",
     "published": "2026-09-17",
     "modified": "2026-09-17"
+  },
+  "choosing/schedule-t-gmp-ayurvedic-manufacturing": {
+    "hash": "8c8bffbdfcb3ed77",
+    "published": "2026-11-30",
+    "modified": "2026-11-30"
+  },
+  "choosing/shelf-life-ayurvedic-medicines": {
+    "hash": "94d85dd1165d9580",
+    "published": "2026-11-30",
+    "modified": "2026-11-30"
   },
   "choosing/who-publishes-the-composition": {
     "hash": "2819f335df57b82b",
