@@ -6668,8 +6668,8 @@
       "practiceName": "APJ True Life Ayurvedic Medical Centre (Chaitanya Ananya)",
       "practitioners": [
         {
-          "name": "Dr Seemantini Jwalaprasad",
-          "qualification": "MS (Ayu) OBG",
+          "name": "Dr Seemantini Jwalaprasad (Yalagudri)",
+          "qualification": "MS (Ayu) OBG, Ayurveda gynaecologist",
           "registration": null
         }
       ],
@@ -6700,17 +6700,25 @@
         "Netra Tarpana",
         "Swarna Prashana",
         "Women's care",
-        "Multispecialty consultations"
+        "Multispecialty consultations",
+        "Uttarbasti",
+        "Lepa",
+        "Garbha Sanskar",
+        "Antenatal care",
+        "Sutika Paricharya (postnatal care)",
+        "Wellness packages (bridal, kids, homemakers, working women, senior citizens)",
+        "Counselling (pre-conception, pregnancy, postnatal)"
       ],
       "sources": {
         "practiceName": "https://www.true-life.co.in/",
-        "practitioners": "https://true-life.co.in/About_Us.php",
+        "practitioners": "https://true-life.co.in/About_Us.php; Practitioner correction by email to Age Ayurveda, 28 Nov 2026",
         "address": "https://true-life.co.in/About_Us.php",
-        "phone": "https://www.true-life.co.in/"
+        "phone": "https://www.true-life.co.in/",
+        "services": "https://www.true-life.co.in/; Practitioner correction by email to Age Ayurveda, 28 Nov 2026"
       },
       "testimonials": [],
       "reviewLinks": [],
-      "checkedOn": "2026-10-26",
+      "checkedOn": "2026-11-30",
       "id": "apj-true-life-ayurvedic-medical-centre-chaitanya-ananya"
     },
     {
