@@ -1,0 +1,4 @@
+{
+  "description": "Hand-written <title> text for individual pages, keyed \"kind/slug\". An entry here wins over the patterns in src/lib/titles.ts and src/lib/lead.ts. Use it only for a title written from a fact the page itself states and sources.",
+  "records": {}
+}

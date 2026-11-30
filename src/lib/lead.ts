@@ -14,6 +14,7 @@ import compositions from '../data/composition.json';
 import names from '../data/names.json';
 import dravyaguna from '../data/dravyaguna.json';
 import mineralOpeners from '../data/mineral-openers.json';
+import { override, herbTitle, formulationTitle, hubTitle, deviceTitle, textTitle } from './titles';
 
 const records = (compositions as any).records ?? {};
 const namePages = (names as any).pages ?? {};
@@ -40,6 +41,8 @@ const list = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1)
 
 /** The page <title>, naming what the page actually holds. */
 export function pageTitle(d: any, body = ''): string {
+  const fixed = override(d.kind, d.slug);
+  if (fixed) return fixed;
   if (d.kind === 'formulation' && records[d.slug]) {
     const r = records[d.slug];
     return `${d.title}: ${r.dose ? 'ingredients, quantities and dose' : 'ingredients and quantities'} (Ayurvedic Formulary of India)`;
@@ -53,6 +56,12 @@ export function pageTitle(d: any, body = ''): string {
     if (/\bdos(e|age)\b/i.test(body)) held.push('dose');
     return `${d.title} (${b}): ${list(held)}`;
   }
+  // Everything without a binomial or a formulary record: see lib/titles.ts.
+  if (d.kind === 'herb') return herbTitle(d, body);
+  if (d.kind === 'formulation') return formulationTitle(d, body);
+  if (d.kind === 'hub') return hubTitle(d);
+  if (d.kind === 'device') return deviceTitle(d, body);
+  if (d.kind === 'text') return textTitle(d, body);
   return d.title;
 }
 
