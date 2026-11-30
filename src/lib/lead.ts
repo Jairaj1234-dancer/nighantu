@@ -13,9 +13,21 @@
 import compositions from '../data/composition.json';
 import names from '../data/names.json';
 import dravyaguna from '../data/dravyaguna.json';
+import mineralOpeners from '../data/mineral-openers.json';
 
 const records = (compositions as any).records ?? {};
 const namePages = (names as any).pages ?? {};
+/**
+ * Titles for the mineral, metal and rasa preparation pages, which have no binomial and so fell through
+ * to the bare name. Each names the composition the page's answer block now states, and the answer is
+ * written by scripts/apply-mineral-openers.mjs from the same records only after every citation in it
+ * has been checked, so a title here never promises more than the page holds.
+ */
+const mineralTitles: Record<string, string> = Object.fromEntries(
+  Object.entries((mineralOpeners as any).records ?? {})
+    .filter(([, r]: [string, any]) => typeof r?.title === 'string' && r.title.trim())
+    .map(([slug, r]: [string, any]) => [slug, r.title.trim()]),
+);
 const properties = new Set(((dravyaguna as any).entries ?? []).map((e: any) => `${e.kind}/${e.slug}`));
 
 /** Genus and species only, for a title. "Malaxis muscifera (Lindl.) Kuntze" reads as "Malaxis muscifera". */
@@ -32,6 +44,7 @@ export function pageTitle(d: any, body = ''): string {
     const r = records[d.slug];
     return `${d.title}: ${r.dose ? 'ingredients, quantities and dose' : 'ingredients and quantities'} (Ayurvedic Formulary of India)`;
   }
+  if (d.kind === 'herb' && mineralTitles[d.slug]) return mineralTitles[d.slug];
   const b = binomial(d.botanical);
   if (d.kind === 'herb' && b) {
     const held = ['botanical identity'];
