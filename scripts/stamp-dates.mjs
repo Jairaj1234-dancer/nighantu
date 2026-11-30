@@ -13,21 +13,88 @@
  * content actually changes. The ledger is committed, so dates survive CI, clean
  * checkouts and rebuilds.
  *
- *   node scripts/stamp-dates.mjs            # update the ledger
- *   node scripts/stamp-dates.mjs --check    # fail if it would change (CI guard)
+ *   node scripts/stamp-dates.mjs                       # update the ledger from the sources
+ *   node scripts/stamp-dates.mjs --check               # fail if it would change (CI guard)
+ *   node scripts/stamp-dates.mjs --rendered            # after a build: also compare the built pages
+ *   node scripts/stamp-dates.mjs --rendered --check    # fail if the built pages are not yet stamped
+ *
+ * TWO HASHES PER PAGE, because the sources are not the whole page.
+ *
+ * `hash` is computed from the page's sources, before the build, and needs nothing but the
+ * checkout, so CI can verify it. `render` is computed from the built page (scripts/lib/
+ * rendered-text.mjs: title, description and the text of <main>, without navigation, the cite card,
+ * bylines and commercial modules). It exists because a change made in a template, a component or a
+ * data file this script does not list reaches the reader without touching any source hashed here.
+ * On 27 November the lexicon template gave all 277 lexicon pages a new title and opening; on
+ * 26 November quick-answers.json added a short-answer block to 68 formulation pages. The source
+ * hash saw neither, so the sitemap kept the October dates.
+ *
+ * The rendered pass runs only with --rendered, after `astro build`. A page whose rendered text
+ * differs from its recorded `render` is dated today; a page with no recorded `render` adopts one
+ * without any date change, because a missing baseline is not evidence of a change. Without
+ * --rendered, `render` is carried forward untouched, so the CI check and the scheduled workflows,
+ * which run before any build, behave exactly as before.
+ *
+ * The rendered text excludes the page's own dates, so stamping a date and rebuilding does not
+ * read as a further change: a second --rendered run after the rebuild reports `revised 0`, and
+ * --rendered --check asserts exactly that.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { walk, parseFrontmatter } from './lib.mjs';
 import { execFileSync } from 'node:child_process';
 import { hash } from './lib/state.mjs';
+import { renderedText, distFileFor } from './lib/rendered-text.mjs';
 
 const LEDGER = path.join('src', 'data', 'page-dates.json');
 const previousLedger = fs.existsSync(LEDGER) ? JSON.parse(fs.readFileSync(LEDGER, 'utf8')) : {};
 const CHECK = process.argv.includes('--check');
 /** Adopt new hashes without advancing any date: only for a change to the hash DEFINITION. */
 const REHASH = process.argv.includes('--rehash');
+/** Also hash the built pages in dist/. Run after `astro build`; see the header. */
+const RENDERED = process.argv.includes('--rendered');
+const DIST = process.env.STAMP_DIST || 'dist';
 const TODAY = (process.env.STAMP_DATE || new Date().toISOString()).slice(0, 10);
+
+/**
+ * A rendered pass against a stale build would date pages by an old reading of them, so refuse it.
+ * The build must be newer than every input it renders. The ledger itself is excluded, because a
+ * ledger write after the build changes only dates, which the rendered text does not contain.
+ */
+if (RENDERED) {
+  const built = path.join(DIST, 'index.html');
+  if (!fs.existsSync(built)) {
+    console.error(`--rendered needs a build: ${built} not found. Run \`npx astro build\` first.`);
+    process.exit(1);
+  }
+  const builtAt = fs.statSync(built).mtimeMs;
+  const newest = (dir) => {
+    let best = { t: 0, f: '' };
+    if (!fs.existsSync(dir)) return best;
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (e.name.startsWith('.')) continue;
+      const p = path.join(dir, e.name);
+      if (p === LEDGER) continue;
+      const cand = e.isDirectory() ? newest(p) : { t: fs.statSync(p).mtimeMs, f: p };
+      if (cand.t > best.t) best = cand;
+    }
+    return best;
+  };
+  const inputs = [newest('src'), newest('content'), newest('guides'),
+    { t: fs.existsSync('astro.config.mjs') ? fs.statSync('astro.config.mjs').mtimeMs : 0, f: 'astro.config.mjs' }];
+  const stale = inputs.sort((a, b) => b.t - a.t)[0];
+  if (stale.t > builtAt) {
+    console.error(`--rendered: ${stale.f} is newer than the build in ${DIST}/. Rebuild before stamping.`);
+    process.exit(1);
+  }
+}
+
+/** The rendered-content hash of a ledger key's built page, or undefined when there is none. */
+function renderHash(key) {
+  if (!RENDERED) return undefined;
+  const f = distFileFor(key, DIST);
+  return f ? hash(renderedText(fs.readFileSync(f, 'utf8'))) : undefined;
+}
 
 const sources = [];
 if (fs.existsSync('content')) {
@@ -87,7 +154,7 @@ if (fs.existsSync('guides')) {
  * whole reason the two cases are separated.
  */
 const DATA = Object.fromEntries(
-  ['names', 'composition', 'citations', 'identity', 'brand-disclosure', 'who-monographs']
+  ['names', 'composition', 'citations', 'identity', 'brand-disclosure']
     .map((n) => [n, path.join('src', 'data', `${n}.json`)])
     .filter(([, p]) => fs.existsSync(p))
     .map(([n, p]) => [n, JSON.parse(fs.readFileSync(p, 'utf8'))]),
@@ -125,9 +192,6 @@ function dataFor(key, slug) {
     key.startsWith('formulation/')
       ? DATA['brand-disclosure']?.preparations?.find((p) => p.slug === slug)
       : undefined,
-    // The WHO monograph row KeyFacts renders on herb pages from src/data/who-monographs.json.
-    // Scoped to herb/ for the same reason as the disclosure table: the slug is not unique.
-    key.startsWith('herb/') ? DATA['who-monographs']?.records?.[slug] : undefined,
   ].filter((x) => x !== undefined);
   return parts.length ? stable(parts) : '';
 }
@@ -312,6 +376,10 @@ const next = {};
 let added = 0;
 let revised = 0;
 let rehashed = 0;
+/** Revised because the built page changed while every hashed source stayed the same. */
+let renderOnly = 0;
+/** Pages that adopted a first rendered baseline, with no date change. */
+let baselined = 0;
 
 for (const { key, file, text, since, astro } of sources) {
   const slug = key.slice(key.indexOf('/') + 1);
@@ -354,21 +422,31 @@ for (const { key, file, text, since, astro } of sources) {
   }
 
   const prev = previous[key];
+  /**
+   * The built page's hash, when this is a --rendered run, else whatever was recorded before.
+   * `renderMoved` is true only when there is a recorded baseline AND the built page differs from
+   * it. A page with no baseline adopts one silently: absence of a record is not a revision.
+   */
+  const r = renderHash(key);
+  const render = r ?? prev?.render;
+  const renderMoved = Boolean(r && prev?.render && prev.render !== r);
+  if (r && !prev?.render && prev) baselined += 1;
+  const withRender = (entry) => (render ? { ...entry, render } : entry);
   if (!prev) {
     // `since` carries a data-backed page's own date so a first run does not claim it is new.
     const first = since ?? TODAY;
-    next[key] = { hash: h, published: first, modified: first };
+    next[key] = withRender({ hash: h, published: first, modified: first });
     added += 1;
   } else if (MIGRATE) {
     // Record the wider hash, but only date the pages that actually gained content today.
     const changed = genuinelyChangedToday.has(key);
-    next[key] = {
+    next[key] = withRender({
       hash: h,
       published: prev.published ?? TODAY,
       modified: changed ? TODAY : prev.modified,
-    };
+    });
     if (changed) revised += 1;
-  } else if (prev.hash !== h && REHASH) {
+  } else if ((prev.hash !== h || renderMoved) && REHASH) {
     /**
      * A CHANGE TO THE HASH DEFINITION IS NOT A CHANGE TO THE PAGES.
      *
@@ -383,13 +461,14 @@ for (const { key, file, text, since, astro } of sources) {
      * real content change, run --rehash to re-baseline against the new definition, re-apply the
      * change, then run normally so only the pages that genuinely moved are stamped.
      */
-    next[key] = { hash: h, published: prev.published ?? TODAY, modified: prev.modified };
+    next[key] = withRender({ hash: h, published: prev.published ?? TODAY, modified: prev.modified });
     rehashed += 1;
-  } else if (prev.hash !== h) {
-    next[key] = { hash: h, published: prev.published ?? TODAY, modified: TODAY };
+  } else if (prev.hash !== h || renderMoved) {
+    next[key] = withRender({ hash: h, published: prev.published ?? TODAY, modified: TODAY });
     revised += 1;
+    if (prev.hash === h) renderOnly += 1;
   } else {
-    next[key] = prev;
+    next[key] = withRender(prev);
   }
 }
 
@@ -455,10 +534,16 @@ const serialised = JSON.stringify(sorted, null, 2) + '\n';
 const current = fs.existsSync(LEDGER) ? fs.readFileSync(LEDGER, 'utf8') : '';
 
 console.log(`pages ${sources.length}  new ${added}  revised ${revised}  removed ${removed.length}${rehashed ? `  rehashed ${rehashed} (dates untouched)` : ''}`);
+if (RENDERED) {
+  const missing = sources.filter(({ key }) => !distFileFor(key, DIST)).length;
+  console.log(`rendered: ${renderOnly} revised by the built page alone, ${baselined} first baselines (dates untouched)${missing ? `, ${missing} with no built page` : ''}`);
+}
 
 if (CHECK) {
   if (serialised !== current) {
-    console.error('The date ledger is stale. Run `node scripts/stamp-dates.mjs` and commit the result.');
+    console.error(RENDERED
+      ? 'The date ledger does not match the built pages. Run `node scripts/stamp-dates.mjs --rendered`, rebuild, and commit the ledger.'
+      : 'The date ledger is stale. Run `node scripts/stamp-dates.mjs` and commit the result.');
     process.exit(1);
   }
   console.log('ledger is current');

@@ -14,6 +14,7 @@
  * citation whose words we may not reproduce.
  */
 import Page from '../../layouts/Page.astro';
+import { pageDates } from '../../lib/dates';
 import lexicon from '../../data/lexicon.json';
 import conceptsData from '../../data/concepts.json';
 import { abs, rel } from '../../lib/site';
@@ -28,6 +29,12 @@ export function getStaticPaths() {
 
 const { r } = Astro.props as { r: any };
 const data = lexicon as any;
+/**
+ * dateModified is the later of the dataset export and this page's ledger date. The export date alone
+ * stayed at the day the records were last exported while the page itself was rewritten through its
+ * template, which src/data/page-dates.json records and the sitemap already reports.
+ */
+const updated = [data.updatedAt, pageDates('lexicon', r.slug).modified].filter(Boolean).sort().at(-1);
 const families = data.families as { id: string; label: string }[];
 const family = families.find((f) => f.id === r.family) ?? null;
 
@@ -120,7 +127,7 @@ const jsonld = [
   },
 ];
 ---
-<Page title={title} description={description} canonical={canonical} updated={data.updatedAt}
+<Page title={title} description={description} canonical={canonical} updated={updated}
   trail={[{ label: 'Lexicon', href: '/lexicon/' }, { label: displayName }]} jsonld={jsonld}>
   {ownText && <p class="answer">{ownText}</p>}
   {who && (
