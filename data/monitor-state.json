@@ -1071,7 +1071,7 @@
       "https://nighantu.ageayurveda.com/herb/hingupatri/": "3a4d056468e80f66",
       "https://nighantu.ageayurveda.com/herb/holy-basil/": "0c44dc1aa1fdbf03",
       "https://nighantu.ageayurveda.com/herb/hrivera/": "2b02a08882cb0dfc",
-      "https://nighantu.ageayurveda.com/herb/icchabhedi-rasa/": "4decf9ddfeff4d98",
+      "https://nighantu.ageayurveda.com/herb/icchabhedi-rasa/": "c35233d60da90b27",
       "https://nighantu.ageayurveda.com/herb/ikshu/": "c1ccf26bdc41a742",
       "https://nighantu.ageayurveda.com/herb/indravaruni/": "d7ffdb98d5b9067c",
       "https://nighantu.ageayurveda.com/herb/indrayava/": "375cdc04cd581d4f",
@@ -1244,7 +1244,7 @@
       "https://nighantu.ageayurveda.com/herb/palankya/": "13c5e9563f5137a7",
       "https://nighantu.ageayurveda.com/herb/palasha/": "ee2250176bef09f4",
       "https://nighantu.ageayurveda.com/herb/panasa/": "9c1d879392d931f1",
-      "https://nighantu.ageayurveda.com/herb/panchamrita-parpati/": "b074864aa2e492e0",
+      "https://nighantu.ageayurveda.com/herb/panchamrita-parpati/": "030d047020cc5747",
       "https://nighantu.ageayurveda.com/herb/panna-pishti/": "7012d6ac54283b91",
       "https://nighantu.ageayurveda.com/herb/paribhadra/": "5d9b94eb7b9eba03",
       "https://nighantu.ageayurveda.com/herb/parijata/": "a59521f3aa686bba",
@@ -1294,7 +1294,7 @@
       "https://nighantu.ageayurveda.com/herb/sameer-pannag-rasa/": "ca267f3d47402167",
       "https://nighantu.ageayurveda.com/herb/samudra-lavana/": "f4cb3612574a1874",
       "https://nighantu.ageayurveda.com/herb/saptala/": "5e1ac53b42d8d6a7",
-      "https://nighantu.ageayurveda.com/herb/saptamrit-lauh/": "7a7f55c759bd1f7a",
+      "https://nighantu.ageayurveda.com/herb/saptamrit-lauh/": "7455d9fd15b8fd08",
       "https://nighantu.ageayurveda.com/herb/saptaparna/": "48ac1f79588ceafc",
       "https://nighantu.ageayurveda.com/herb/sariva/": "8728b4965e34945a",
       "https://nighantu.ageayurveda.com/herb/sarja/": "96b964f6d888f6f1",
@@ -1336,7 +1336,7 @@
       "https://nighantu.ageayurveda.com/herb/suryavarta/": "71118442aee01164",
       "https://nighantu.ageayurveda.com/herb/svetamarica/": "b371f9448c66e89b",
       "https://nighantu.ageayurveda.com/herb/swarna-bhasma/": "2b2840c1f3ee94a5",
-      "https://nighantu.ageayurveda.com/herb/swarna-parpati/": "f7b8d8b96d31378a",
+      "https://nighantu.ageayurveda.com/herb/swarna-parpati/": "2e10bdc5cf928eaf",
       "https://nighantu.ageayurveda.com/herb/swarna-vasant-malti-ras/": "e13f7c48014d344c",
       "https://nighantu.ageayurveda.com/herb/tagara/": "70f6dc6d30c699a9",
       "https://nighantu.ageayurveda.com/herb/tagetes/": "8d8281a949858302",
@@ -4665,8 +4665,8 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "751df7b4356228c4",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "9eb84c9b37830989"
     },
-    "lastSubmittedAt": "2026-11-30T08:44:32.890Z",
-    "lastSubmittedCount": 1186,
+    "lastSubmittedAt": "2026-11-30T09:28:31.902Z",
+    "lastSubmittedCount": 4,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
       "https://nighantu.ageayurveda.com/about/",
@@ -10208,6 +10208,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-11-30T08:44:32.890Z",
+  "updatedAt": "2026-11-30T09:28:31.903Z",
   "version": 1
 }
