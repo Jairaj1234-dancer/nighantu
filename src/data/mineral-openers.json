@@ -1,0 +1,1348 @@
+{
+  "note": "Composition-first answer blocks and page titles for mineral, metal and rasa preparation pages. Each answer states what the preparation is made of in its first sentence and cites the Ayurvedic Formulary of India entry or a named, PubMed-indexed analysis for every statement. Facts are restated in our own words; no formulary or journal text is reproduced. Applied to content/herb/<slug>.md front matter by scripts/apply-mineral-openers.mjs, which checks every basis below against the source before writing. Titles are read by src/lib/lead.ts.",
+  "sources": {
+    "AFI-I": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of ISM&H, 2003). Local text: sources-private/afi-b32232184.txt (archive.org b32232184).",
+    "AFI-II": "The Ayurvedic Formulary of India, Part II, first English edition (Government of India, Ministry of Health and Family Welfare, Department of ISM&H, 2000). Local text: sources-private/afi-b32232172.txt (archive.org b32232172).",
+    "AFI-I-glossary-mineral": "AFI Part I appendix: names of mineral drugs appearing in formulations with equivalent English names.",
+    "AFI-I-glossary-animal": "AFI Part I appendix: names of animal products appearing in formulations with equivalent English names.",
+    "AFI-II-glossary-mineral": "AFI Part II appendix: list of single drugs of mineral origin used in the formulations.",
+    "page": "A source already cited in the page body (checked against the page text).",
+    "AFI-I-text": "A passage of AFI Part I located by a marker phrase (chapter definitions such as Parpati and Kupipakva rasayana)."
+  },
+  "records": {
+    "abhraka-bhasma": {
+      "title": "Abhraka Bhasma: calcined mica, composition and formulary entry",
+      "answer": "Abhraka Bhasma is calcined mica: the Ayurvedic Formulary of India (Part I, entry 18:1) prepares it from purified abhraka, which its mineral glossary names as biotite mica, ground with arka latex, banyan root decoction and plantain juice and heated repeatedly. X-ray diffraction of the finished bhasma found a potassium magnesium aluminosilicate mica phase (Kantak and others 2020, PMID 30826258).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:1",
+          "heading": "ABHRAKA BHASMA",
+          "find": [
+            "dhanyabhra",
+            "Ravi ksira (arka)",
+            "Nyagrodha",
+            "Rambha (kadali)"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "abhraka",
+            "mica (biotite)"
+          ]
+        },
+        {
+          "source": "pmid:30826258",
+          "author": "Kantak",
+          "year": "2020",
+          "find": [
+            "abhraka",
+            "KMg3(Si3Al)O10(OH)2"
+          ]
+        }
+      ]
+    },
+    "kasis-bhasma": {
+      "title": "Kasis Bhasma: green vitriol (iron sulphate) and how it is prepared",
+      "answer": "Kasis Bhasma (Kasisa Bhasma) is calcined kasisa, green vitriol or iron sulphate in the Ayurvedic Formulary of India glossaries. The formulary (Part I, entry 18:3) purifies it in bhringaraja juice, grinds it with lemon juice and calcines it until the powder turns red ochre in colour. A 2011 study prepared it by two methods and compared the batches by atomic absorption spectroscopy and X-ray diffraction (Rajput and others 2011, PMID 23284208).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:3",
+          "heading": "KASISA BHASMA",
+          "find": [
+            "bhrngaraja",
+            "nimbu",
+            "gairika varna"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "kasisa",
+            "green vitreol"
+          ]
+        },
+        {
+          "source": "AFI-II-glossary-mineral",
+          "find": [
+            "Kasisa",
+            "iron sulphate"
+          ]
+        },
+        {
+          "source": "pmid:23284208",
+          "author": "Rajput",
+          "year": "2011",
+          "find": [
+            "Kasisa Bhasma",
+            "X.R.D.",
+            "Atomic Absorption Spectroscopy"
+          ]
+        }
+      ]
+    },
+    "godanti-bhasma": {
+      "title": "Godanti Bhasma: calcined gypsum (calcium sulphate), composition",
+      "answer": "Godanti Bhasma is calcined godanti, which the Ayurvedic Formulary of India glossary names as selenite; the formulary (Part I, entry 18:4) steams the purified mineral in lemon juice and then calcines it. A 2024 spectroscopic study identified the finished bhasma as anhydrous calcium sulphate formed by heating gypsum (Das and others 2024, PMID 39216714).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:4",
+          "heading": "GODANTI BHASMA",
+          "find": [
+            "Godanta (godanti)",
+            "Nimbu"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "godanti",
+            "selenite"
+          ]
+        },
+        {
+          "source": "pmid:39216714",
+          "author": "Das",
+          "year": "2024",
+          "find": [
+            "anhydrous",
+            "gypsum",
+            "calcium sulfate"
+          ]
+        }
+      ]
+    },
+    "tamra-bhasma": {
+      "title": "Tamra Bhasma: calcined copper, composition and formulary method",
+      "answer": "Tamra Bhasma is calcined copper whose formulary method itself brings in mercury and sulphur: the Ayurvedic Formulary of India (Part I, entry 18:5) grinds purified copper sheet with purified mercury and sulphur, lemon juice and surana (elephant foot yam) before calcination.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:5",
+          "heading": "TAMRA BHASMA",
+          "find": [
+            "Tamra patra",
+            "(parada)-suddha",
+            "Gandhaka",
+            "Surana",
+            "nimbi"
+          ]
+        }
+      ]
+    },
+    "trivanga-bhasma": {
+      "title": "Trivanga Bhasma: lead, tin and zinc, and what toxicity studies found",
+      "answer": "Trivanga Bhasma is a calcined mix of three metals, lead (naga), tin (vanga) and zinc (yasada), taken in equal quantities (Ayurvedic Formulary of India, Part I, entry 18:6). A 90-day repeated-dose study in mice reported no major histopathological changes at the doses tested, and its authors called for testing at higher doses and in a second species (Jamadagni and others 2013, PMID 24049417).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:6",
+          "heading": "TRIVANGA BHASMA",
+          "find": [
+            "trivanga (naga, vanga and yasada",
+            "equal quantities"
+          ]
+        },
+        {
+          "source": "pmid:24049417",
+          "author": "Jamadagni",
+          "year": "2013",
+          "find": [
+            "Naga (lead), Vanga",
+            "Yashada (zinc)",
+            "90 consecutive days",
+            "No major alterations",
+            "different species"
+          ]
+        }
+      ]
+    },
+    "naga-bhasma": {
+      "title": "Naga Bhasma: calcined lead, composition and analyses",
+      "answer": "Naga Bhasma is calcined lead: the Ayurvedic Formulary of India (Part I, entry 18:7) grinds purified lead with an equal quantity of manahshila (realgar, an arsenic sulphide) and repeats the heating sixty times. Analyses of the finished bhasma have identified its lead as nanocrystalline lead sulphide (Singh and others 2010, PMID 20582186; Dash and others 2024, PMID 38527393).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:7",
+          "heading": "NAGA BHASMA",
+          "find": [
+            "Jarita naga",
+            "Manahsila",
+            "Equal quantity of manahsila",
+            "repeated 60 times"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "manahsila",
+            "realgar"
+          ]
+        },
+        {
+          "source": "pmid:20582186",
+          "author": "Singh",
+          "year": "2010",
+          "find": [
+            "lead sulfide",
+            "nano-crystalline"
+          ]
+        },
+        {
+          "source": "pmid:38527393",
+          "author": "Dash",
+          "year": "2024",
+          "find": [
+            "lead sulfide",
+            "arsenic sulfide"
+          ]
+        }
+      ]
+    },
+    "mandura-bhasma": {
+      "title": "Mandura Bhasma: calcined iron dross, composition and formulary entry",
+      "answer": "Mandura Bhasma is calcined mandura, the iron dross or iron rust named in the Ayurvedic Formulary of India glossaries. The formulary (Part I, entry 18:9) purifies the dross by heating it and quenching it in cow urine, then grinds it with triphala decoction and calcines it.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:9",
+          "heading": "MANDURA BHASMA",
+          "find": [
+            "Go-mutra",
+            "Triphala-kvatha",
+            "Bibhitakangara"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "mandtra",
+            "dros iron/sludge iron"
+          ]
+        },
+        {
+          "source": "AFI-II-glossary-mineral",
+          "find": [
+            "mandura",
+            "iron rust"
+          ]
+        }
+      ]
+    },
+    "shukti-bhasma": {
+      "title": "Shukti Bhasma: calcined oyster shell, composition and formulary entry",
+      "answer": "Shukti Bhasma is calcined oyster shell, listed in the Ayurvedic Formulary of India as Muktasukti Bhasma (Part I, entry 18:11): the shell of the pearl oyster is purified, burnt, ground with aloe (kumari) juice and calcined. The formulary glossary names sukti as the shell of the oyster.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:11",
+          "heading": "MUKTASUKTI BHASMA",
+          "find": [
+            "Muktasukti",
+            "kumari"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-animal",
+          "find": [
+            "muktasukti",
+            "shell of oyster pearl",
+            "shell of oyster"
+          ]
+        }
+      ]
+    },
+    "yashada-bhasma": {
+      "title": "Yashada Bhasma: calcined zinc, composition and formulary entry",
+      "answer": "Yashada Bhasma is calcined zinc (yasada in the Ayurvedic Formulary of India, Part I, entry 18:12). The purified zinc is first reduced to powder by heating (jarana), then ground with aloe (kumari) juice and calcined seven times until it turns a faint reddish yellow.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:12",
+          "heading": "YASADA BHASMA",
+          "find": [
+            "Jarita yasada",
+            "kumari svarasa",
+            "seven times",
+            "reddish yellow"
+          ],
+          "before": 60
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "yasada",
+            "zinc"
+          ]
+        }
+      ]
+    },
+    "raupya-bhasma": {
+      "title": "Raupya Bhasma: calcined silver, composition and formulary methods",
+      "answer": "Raupya Bhasma is calcined silver (rajata in the Ayurvedic Formulary of India, Part I, entry 18:13). The formulary's methods process purified silver with agastya leaf juice, with sulphur and haritala (orpiment, an arsenic sulphide), or with twice its quantity of purified hingula (cinnabar, a mercury sulphide) before calcination.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:13",
+          "heading": "RAJATA BHASMA",
+          "find": [
+            "Munitaru (agastya)",
+            "Saugandhika",
+            "Nata bhisana",
+            "Hingula (drava)-suddha 2 parts"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "raupya",
+            "silver",
+            "natabhisana",
+            "orpiment",
+            "hingula",
+            "cinnabar"
+          ]
+        }
+      ]
+    },
+    "loha-bhasma": {
+      "title": "Loha Bhasma: calcined iron, composition and formulary entry",
+      "answer": "Loha Bhasma is calcined iron (lauha, which the Ayurvedic Formulary of India glossary glosses as magnetite or hematite). The formulary (Part I, entry 18:14) quenches purified iron powder repeatedly and processes it with triphala decoction and cow urine before calcination.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:14",
+          "heading": "LOHA BHASMA",
+          "find": [
+            "Loha curna",
+            "Vara (triphala)",
+            "Gomutra"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "lauha",
+            "iron (magnatite/hematite)"
+          ]
+        }
+      ]
+    },
+    "vanga-bhasma": {
+      "title": "Vanga Bhasma: calcined tin, composition and formulary methods",
+      "answer": "Vanga Bhasma is calcined tin (Ayurvedic Formulary of India, Part I, entry 18:15). Purified tin is first powdered by heating with tamarind and peepal bark powders; one formulary method then grinds it with an equal quantity of purified haritala (orpiment, an arsenic sulphide) and lemon juice before calcination, and another uses aloe juice.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:15",
+          "heading": "VANGA BHASMA",
+          "find": [
+            "Cinca-tvak",
+            "tvak raja curna",
+            "Tala (haritala) suddha 1 part",
+            "Kumari-svarasa"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "vanga",
+            "tin",
+            "haritala",
+            "orpiment"
+          ]
+        }
+      ]
+    },
+    "vajra-bhasma": {
+      "title": "Vajra Bhasma: calcined diamond, composition and formulary method",
+      "answer": "Vajra Bhasma is calcined diamond (hiraka in the Ayurvedic Formulary of India, Part I, entry 18:16). After purification in horse gram (kulattha) decoction, the formulary grinds the diamond with equal parts of rasa sindura (prepared mercury), manahshila (realgar), sulphur and haritala (orpiment) before calcination, so its method adds mercury and arsenic minerals.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:16",
+          "heading": "VAJRA BHASMA",
+          "find": [
+            "Vajra (hiraka)",
+            "Kulattha",
+            "Rasa sindiira (parada) 1 part",
+            "Sila (manahsila)-suddha 1 part",
+            "Talaka (haritala)-suddha 1 part"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "hiraka",
+            "diamond",
+            "realgar",
+            "orpiment"
+          ]
+        }
+      ]
+    },
+    "vaikranta-bhasma": {
+      "title": "Vaikranta Bhasma: what vaikranta is and how it is prepared",
+      "answer": "Vaikranta Bhasma is the calcined mineral vaikranta, ground with an equal part of sulphur and lemon juice before calcination (Ayurvedic Formulary of India, Part I, entry 18:17). The texts differ on what vaikranta is: the formulary's own mineral glossary gives pyrolusite for one sense of the name and tourmaline for another.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:17",
+          "heading": "VAIKRANTA BHASMA",
+          "find": [
+            "Vaikranta-suddha",
+            "Gandha (gandhaka) 1 part",
+            "Nimbuka"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "vaikranta (dhatu) pyrolusite",
+            "vaikranta (ratna) vaikranta tourmaline"
+          ]
+        }
+      ]
+    },
+    "shankha-bhasma": {
+      "title": "Shankha Bhasma: calcined conch shell, composition and analysis",
+      "answer": "Shankha Bhasma is calcined conch shell (Ayurvedic Formulary of India, Part I, entry 18:18), purified by steaming in kanji (sour gruel) and calcined after grinding with aloe or lemon juice. A 2018 analysis found that the process converts the shell's calcium carbonate from aragonite to calcite (Chavan and others 2018, PMID 30445775).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:18",
+          "heading": "SANKHA BHASMA",
+          "find": [
+            "Kanjika",
+            "Kumari rasa or nimbu rasa"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-animal",
+          "find": [
+            "sankha",
+            "conch"
+          ]
+        },
+        {
+          "source": "pmid:30445775",
+          "author": "Chavan",
+          "year": "2018",
+          "find": [
+            "Shankha Bhasma",
+            "calcium carbonate",
+            "aragonite",
+            "calcite"
+          ]
+        }
+      ]
+    },
+    "mrigashringa-bhasma": {
+      "title": "Mrigashringa Bhasma: calcined stag horn and its formulary entry",
+      "answer": "Mrigashringa Bhasma is calcined stag horn (mrga shringa): the Ayurvedic Formulary of India lists it as Shringa Bhasma (Part I, entry 18:19), washed in hot water and calcined after grinding with arka latex. We have not found a published analysis that measures its calcium content, so none is stated here.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:19",
+          "heading": "SRNGA BHASMA",
+          "find": [
+            "(mrga sriga)",
+            "Usnodaka",
+            "Ravi dugdha (arka)"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-animal",
+          "find": [
+            "mrgasmga",
+            "horn of stag"
+          ]
+        }
+      ]
+    },
+    "swarna-bhasma": {
+      "title": "Swarna Bhasma: calcined gold, composition and analysis",
+      "answer": "Swarna Bhasma is calcined gold (Ayurvedic Formulary of India, Part I, entry 18:20). One of the formulary's two methods grinds purified gold with sveta malla (arsenic oxide) and kanchanara and tulsi juices before each calcination. X-ray diffraction of an analysed batch matched pure gold, with particles from tens of micrometres down to nanometre size (Biswas and others 2020, PMID 31730889).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:20",
+          "heading": "SVARNA BHASMA",
+          "find": [
+            "Sveta malla is added to Sodhita svarna",
+            "kancanara",
+            "tulas"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "vetamalla malla arsenic oxide",
+            "svarna",
+            "gold"
+          ]
+        },
+        {
+          "source": "pmid:31730889",
+          "author": "Biswas",
+          "year": "2020",
+          "find": [
+            "pure gold",
+            "nano-sized spherical particles",
+            "XRD"
+          ]
+        }
+      ]
+    },
+    "haratala-bhasma": {
+      "title": "Haratala Bhasma: calcined orpiment (arsenic sulphide), composition",
+      "answer": "Haratala Bhasma is calcined haritala, orpiment, an arsenic sulphide mineral (Ayurvedic Formulary of India, Part I, entry 18:22, and its mineral glossary). The formulary processes the purified orpiment with punarnava juice and punarnava alkali (kshara) through repeated heating.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:22",
+          "heading": "HARITALA BHASMA",
+          "find": [
+            "Patrakhya tala (haritala)",
+            "Punarnava-rasa",
+            "Punarnava-ksara"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "haritala",
+            "orpiment"
+          ]
+        }
+      ]
+    },
+    "varatika-bhasma": {
+      "title": "Varatika Bhasma: calcined cowrie shell and its formulary entries",
+      "answer": "Varatika Bhasma is calcined cowrie shell, listed twice in the Ayurvedic Formulary of India: as Kapardika Bhasma (Part I, entry 18:2), where shells boiled in kanji are heated on charcoal until each piece swells, and as Varatika Bhasma (Part II, entry 14:5), where purified shells are calcined in a sealed clay dish.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "18:2",
+          "heading": "KAPARDIKA BHASMA",
+          "find": [
+            "boiled in kanji",
+            "charcoal fire",
+            "swells"
+          ]
+        },
+        {
+          "source": "AFI-II",
+          "entry": "14:5",
+          "heading": "VARATIKA BHASMA",
+          "find": [
+            "Varatika (kapardika)",
+            "Sarava",
+            "Gajputa"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-animal",
+          "find": [
+            "varatika",
+            "shell (cowrie)"
+          ]
+        }
+      ]
+    },
+    "kanmad-bhasma": {
+      "title": "Kanmad Bhasma: what it is made from (Kanmada, shilajatu)",
+      "answer": "Kanmad Bhasma is a calcined preparation of shilajatu (mineral pitch): the Ayurvedic Formulary of India (Part I) glosses kanmada as silajatu, both in its mineral glossary and in the Kaccuradi Churna recipe (entry 11:2). Kottakkal Arya Vaidya Sala describes its Kanmadabhasmam as silajatu processed with tanduliya and cow milk (Therapeutic Index 2023).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "11:2",
+          "heading": "KACCURADI CURNA",
+          "find": [
+            "Kanmada (Silajatu )"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "kanmada",
+            "silajatu"
+          ]
+        },
+        {
+          "source": "page",
+          "find": [
+            "Kottakkal Arya Vaidya Sala",
+            "Tanduliya",
+            "Therapeutic Index 2023"
+          ]
+        }
+      ]
+    },
+    "kukkutanda-twak-bhasma": {
+      "title": "Kukkutanda Twak Bhasma: calcined eggshell, composition and analysis",
+      "answer": "Kukkutanda Twak Bhasma is calcined hen eggshell (kukkutanda tvak, the shell of hen's egg in the Ayurvedic Formulary of India glossary). X-ray diffraction shows the raw shell is calcium carbonate (calcite), while two bhasma samples were mainly calcium hydroxide and held 22.75 and 41.16 percent calcium (Singh and others 2017, PMID 30254398).",
+      "basis": [
+        {
+          "source": "AFI-I-glossary-animal",
+          "find": [
+            "kukkutandatvak",
+            "shell of hen"
+          ]
+        },
+        {
+          "source": "pmid:30254398",
+          "author": "Singh",
+          "year": "2017",
+          "find": [
+            "22.75% and 41.16% of Calcium",
+            "Ca(OH)2",
+            "CaCO3 (calcite)"
+          ]
+        }
+      ]
+    },
+    "hajrul-yahood-bhasma": {
+      "title": "Hajrul Yahood Bhasma: what it is made from, formulary entry",
+      "answer": "Hajrul Yahood Bhasma is the calcined stone hajarula yahuda: the Ayurvedic Formulary of India (Part II, entry 14:4) takes the purified stone, triturates it three times with radish (mulaka) juice and then calcines it in a half gaja puta.",
+      "basis": [
+        {
+          "source": "AFI-II",
+          "entry": "14:4",
+          "heading": "HAJARULAYAHUDA BHASMA",
+          "find": [
+            "Hajarula yah",
+            "(mGlaka)",
+            "three times",
+            "ardhagajputa"
+          ]
+        }
+      ]
+    },
+    "sphatika-bhasma": {
+      "title": "Sphatika Bhasma: dehydrated alum, composition and formulary entry",
+      "answer": "Sphatika Bhasma is dehydrated alum: the Ayurvedic Formulary of India (Part II, entry 14:3) heats purified sphatika in a pan until its water is driven off, and the formulary glossaries name sphatika (phitkari) as alum, potassium aluminium sulphate.",
+      "basis": [
+        {
+          "source": "AFI-II",
+          "entry": "14:3",
+          "heading": "SPHATIKA BHASMA",
+          "find": [
+            "Sphatika (Suddha)",
+            "hot pan till dehydrated"
+          ]
+        },
+        {
+          "source": "AFI-II-glossary-mineral",
+          "find": [
+            "phitakari aluminium sulphate",
+            "alum, pottassium"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "saurastri",
+            "alum"
+          ]
+        }
+      ]
+    },
+    "gomeda-bhasma": {
+      "title": "Gomeda Bhasma: calcined garnet and where the formulary lists it",
+      "answer": "Gomeda Bhasma is calcined gomeda, which the Ayurvedic Formulary of India (Part I) mineral glossary names as garnet. The formulary has no separate Gomeda Bhasma entry; it lists gomeda bhasma as one of the gem, metal and mineral ingredients of Navaratna Raja Mriganka Rasa (entry 20:21).",
+      "basis": [
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "gomeda garnet"
+          ]
+        },
+        {
+          "source": "AFI-I",
+          "entry": "20:21",
+          "heading": "NAVARATNARAJAMRGANKA RASA",
+          "find": [
+            "Gomeda-bhasma"
+          ]
+        }
+      ]
+    },
+    "kamsya-bhasma": {
+      "title": "Kamsya Bhasma: calcined bell metal and where the formulary lists it",
+      "answer": "Kamsya Bhasma is calcined kamsya, bell metal, the copper and tin alloy the Ayurvedic Formulary of India glossaries name by that English term. The formulary has no separate Kamsya Bhasma entry; it lists kamsya bhasma as an ingredient of Nityananda Rasa (Part II, entry 16:28).",
+      "basis": [
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "kamsya",
+            "bell metal"
+          ]
+        },
+        {
+          "source": "AFI-II-glossary-mineral",
+          "find": [
+            "Kamsya",
+            "bell metal"
+          ]
+        },
+        {
+          "source": "AFI-II",
+          "entry": "16:28",
+          "heading": "NITYANANDA RASA",
+          "find": [
+            "Kamsya (bhasma)"
+          ]
+        }
+      ]
+    },
+    "tankana-bhasma": {
+      "title": "Tankana Bhasma: calcined borax and where the formulary lists it",
+      "answer": "Tankana Bhasma is calcined tankana, which the Ayurvedic Formulary of India glossaries name as borax. The formulary has no separate Tankana Bhasma entry; purified tankana appears among the ingredients of many of its rasa preparations, among them Icchabhedi Rasa and Tribhuvanakirti Rasa (Part I, entries 20:5 and 20:20).",
+      "basis": [
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "tankana borax (ore)"
+          ]
+        },
+        {
+          "source": "AFI-II-glossary-mineral",
+          "find": [
+            "tankana",
+            "borax"
+          ]
+        },
+        {
+          "source": "AFI-I",
+          "entry": "20:5",
+          "heading": "ICCHABHEDI RASA",
+          "find": [
+            "Tankana-suddha"
+          ]
+        },
+        {
+          "source": "AFI-I",
+          "entry": "20:20",
+          "heading": "TRIBHUVANAKIRTI RASA",
+          "find": [
+            "Tankana-Suddha"
+          ]
+        }
+      ]
+    },
+    "madhu-mandur": {
+      "title": "Madhu Mandur: iron dross with honey, what it is made of",
+      "answer": "Madhu Mandur is mandura, the iron dross or iron rust named in the Ayurvedic Formulary of India glossaries, taken with honey (madhu), as its name records. The formulary has no entry under this name; the calcined dross itself is described under Mandura Bhasma (Part I, entry 18:9).",
+      "basis": [
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "mandtra",
+            "dros iron/sludge iron"
+          ]
+        },
+        {
+          "source": "AFI-II-glossary-mineral",
+          "find": [
+            "mandura",
+            "iron rust"
+          ]
+        },
+        {
+          "source": "AFI-I",
+          "entry": "18:9",
+          "heading": "MANDURA BHASMA",
+          "find": [
+            "Mandtra - suddha"
+          ]
+        }
+      ]
+    },
+    "mahalakshmi-vilas-rasa": {
+      "title": "Mahalakshmi Vilas Rasa: metals, mercury and arsenic in the formula",
+      "answer": "Mahalakshmi Vilas Rasa contains mercury and arsenic: the Ayurvedic Formulary of India (Part I, entry 20:27) lists mica bhasma, sulphur, tin bhasma, purified mercury, purified haritala (orpiment, an arsenic sulphide), copper bhasma and gold bhasma with camphor, nutmeg, mace and vriddhadaru seed. X-ray diffraction of three batches found cinnabar, orpiment, tin oxide and mica (Srikanth and others 2019, PMID 30466809).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "20:27",
+          "heading": "MAHA LAKSMIVILASA RASA",
+          "find": [
+            "Vajrabhra",
+            "Gandhaka-suddha",
+            "Vanga-bhasma",
+            "Parada-suddha",
+            "Haritala-suddha",
+            "Tamra-bhasma",
+            "Karpura",
+            "Jatikosa",
+            "Jatiphala",
+            "Vrddhadaru",
+            "svarna"
+          ]
+        },
+        {
+          "source": "pmid:30466809",
+          "author": "Srikanth",
+          "year": "2019",
+          "find": [
+            "three batches",
+            "cinnabar",
+            "orpiment",
+            "cassiterite",
+            "mica",
+            "AFI, 20:27"
+          ]
+        }
+      ]
+    },
+    "icchabhedi-rasa": {
+      "title": "Icchabhedi Rasa: ingredients, including mercury, in the formulary",
+      "answer": "Icchabhedi Rasa contains mercury: its ingredients in the Ayurvedic Formulary of India (Part I, entry 20:5) include purified mercury, sulphur and borax and black pepper, one part each, with three parts of purified jayapala (croton) seed.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "20:5",
+          "heading": "ICCHABHEDI RASA",
+          "find": [
+            "Marica (Fr. ) 1 part",
+            "Rasa (parada)-suddha 1 part",
+            "Gandhaka-suddha 1 part",
+            "Tankana-suddha 1 part",
+            "Jayapala-suddha (Enm.) 3 parts"
+          ]
+        }
+      ],
+      "printCheck": "Row 1 is not legible in the OCR text, which is why the answer says 'include'. Read the printed page before adding row 1."
+    },
+    "tribhuvan-kirti-rasa": {
+      "title": "Tribhuvan Kirti Rasa: ingredients, including mercury and aconite",
+      "answer": "Tribhuvan Kirti Rasa contains mercury and aconite: the Ayurvedic Formulary of India (Part I, entry 20:20) lists purified hingula (cinnabar, a mercury sulphide), purified vatsanabha (aconite root), dry ginger, black pepper, long pepper and purified borax in equal parts, ground with ginger, dhattura and nirgundi juices among others.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "20:20",
+          "heading": "TRIBHUVANAKIRTI RASA",
+          "find": [
+            "Hingula-suddha 1 part",
+            "(vatsanabha)-suddha",
+            "Sunthi (Rz.) 1 part",
+            "Marica (Fr.) 1 part",
+            "Pippali (Fr.) 1 part",
+            "Tankana-Suddha 1 part",
+            "Ardraka-svarasa",
+            "(dhattiira)-svarasa",
+            "Nirgundi-svarasa"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "hingula",
+            "cinnabar"
+          ]
+        }
+      ]
+    },
+    "navaratna-raja-mriganka-rasa": {
+      "title": "Navaratna Raja Mriganka Rasa: its 27 gems, metals and minerals",
+      "answer": "Navaratna Raja Mriganka Rasa combines purified mercury and sulphur with 25 gem, metal and mineral ingredients in equal parts, among them gold, silver, diamond, ruby, emerald, pearl, coral, lead, tin, orpiment, realgar and cinnabar (Ayurvedic Formulary of India, Part I, entry 20:21). The mass is then processed with 28 plant juices and decoctions, camphor and musk.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "20:21",
+          "heading": "NAVARATNARAJAMRGANKA RASA",
+          "find": [
+            "Sita (parada)-suddha 1 part",
+            "Gandhaka-suddha 1 part",
+            "Hema (svarna)-bhasma",
+            "Tara (rajata)-bhasma",
+            "Pavi (hiraka)-bhasma",
+            "Manikya-bhasma",
+            "(panna)-bhasma",
+            "Mauktika (mukta)-bhasma",
+            "Pravala-bhasma",
+            "Naga-bhasma",
+            "Vanga-bhasma",
+            "Talaka (haritala)-suddha",
+            "Sila (manahsila)-suddha",
+            "Hingula-suddha",
+            "Drugs 3 to 27",
+            "drugs 28 to 55",
+            "karpiira",
+            "Kastirika"
+          ]
+        }
+      ]
+    },
+    "vatagajankush-rasa": {
+      "title": "Vatagajankush Rasa: ingredients, including mercury and arsenic",
+      "answer": "Vatagajankush Rasa contains mercury and arsenic: in the Ayurvedic Formulary of India's Vata Gajankusa Rasa (Part II, entry 16:57) the ingredients include rasa sindura (prepared mercury), iron and makshika bhasmas, sulphur, purified haritala (orpiment), vatsanabha (aconite) and borax with herbs. The Maha Vatagajankusa version (Part I, entry 20:28) also has mica and copper bhasmas.",
+      "basis": [
+        {
+          "source": "AFI-II",
+          "entry": "16:57",
+          "heading": "VATA GAJANKUSA RASA",
+          "find": [
+            "Mrta sdta (rasa sindura)",
+            "Loha (lauha bhasma)",
+            "Tapya (maksika bhasma)",
+            "Gandhaka (suddha)",
+            "Talaka (Suddha haritala)",
+            "visa (vatsanabha)",
+            "Tankana (Suddha)"
+          ]
+        },
+        {
+          "source": "AFI-I",
+          "entry": "20:28",
+          "heading": "MAHA VATAGAJANKUS",
+          "find": [
+            "Mrtabhra (abhraka) bhasma",
+            "Mrta tamra-bhasma",
+            "rasa sindiira (parada)",
+            "talaka (haritala)"
+          ]
+        }
+      ]
+    },
+    "rasamanikya": {
+      "title": "Rasamanikya: heated orpiment (arsenic sulphide), its one ingredient",
+      "answer": "Rasamanikya is heated orpiment: the Ayurvedic Formulary of India (Part I, entry 20:33) has a single ingredient, purified haritala (orpiment, an arsenic sulphide), melted between sheets of mica until it turns ruby red, the colour of manikya (ruby) that gives the preparation its name.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "20:33",
+          "heading": "RASAMANIKYA",
+          "find": [
+            "Tala-Ssuddha (haratala)",
+            "abhraka(mica) sheet",
+            "like manikya (red)"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "haritala",
+            "orpiment",
+            "manikya",
+            "ruby"
+          ]
+        }
+      ]
+    },
+    "swarna-vasant-malti-ras": {
+      "title": "Swarna Vasant Malti Ras: ingredients, including gold and mercury",
+      "answer": "Swarna Vasant Malti Ras contains gold and mercury: the Ayurvedic Formulary of India lists it as Vasanta Malati Rasa (Part I, entry 20:41), made from gold bhasma, pearl bhasma, purified hingula (cinnabar), black pepper and kharpara (calamine, a zinc ore) bhasma in rising proportions of 1, 2, 3, 4 and 8 parts, worked with butter and lemon juice.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "20:41",
+          "heading": "VASANTA MALATI RASA",
+          "find": [
+            "Svarna-bhasma 1 part",
+            "Mukta-bhasma 2 parts",
+            "Darada-suddha (hingula) 3 parts",
+            "Marica (Fr.) 4 parts",
+            "Kharpara-bhasma",
+            "8 parts",
+            "Navanita",
+            "(nimbi)"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "darada hingula cinnabar",
+            "kharpara",
+            "calamine (smithsonite)"
+          ]
+        }
+      ]
+    },
+    "hinguleshwar-ras": {
+      "title": "Hinguleshwar Ras: its three ingredients, including mercury and aconite",
+      "answer": "Hinguleshwar Ras contains mercury and aconite: the Ayurvedic Formulary of India (Part II, entry 16:68) lists three ingredients in equal parts, long pepper, purified hingula (cinnabar, a mercury sulphide) and purified vatsanabha (aconite root), ground together with water.",
+      "basis": [
+        {
+          "source": "AFI-II",
+          "entry": "16:68",
+          "heading": "HINGULESVARA RASA",
+          "find": [
+            "Pippali",
+            "Hingula (Suddha)",
+            "Visa (Suddha vatsanabha)",
+            "Jala",
+            "1 part"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "hingula",
+            "cinnabar"
+          ]
+        }
+      ]
+    },
+    "krimi-kuthar-rasa": {
+      "title": "Krimi Kuthar Rasa: ingredients, including mercury and aconite",
+      "answer": "Krimi Kuthar Rasa contains mercury and aconite: the Ayurvedic Formulary of India (Part II, entry 16:12) lists camphor (eight parts), purified hingula (cinnabar), purified vatsanabha (aconite) and the herbs kutaja seed, trayamana, ajamoda, vidanga and nagakeshara (one part each), and palasha seed (fifteen parts), ground with vijaya, mushakarni and brahmi juices.",
+      "basis": [
+        {
+          "source": "AFI-II",
+          "entry": "16:12",
+          "heading": "KRMI KUTHARA RASA",
+          "find": [
+            "8 parts",
+            "Indrayava (kutaja)",
+            "Trayamana",
+            "Ajamoda",
+            "Vidanga",
+            "Hirigula (Suddha) 1 part",
+            "Vatsanabha (suddha)",
+            "NagakeSara",
+            "Vijaya rasa",
+            "Palasa bija",
+            "15 parts",
+            "Brahmi rasa"
+          ]
+        }
+      ],
+      "printCheck": "OCR prints row 1 as 'Karputra 8 parts'; read here as karpura (camphor). Confirm on the printed page."
+    },
+    "nityananda-rasa": {
+      "title": "Nityananda Rasa: mercury, arsenic and metals in the formula",
+      "answer": "Nityananda Rasa contains mercury and arsenic: the Ayurvedic Formulary of India (Part II, entry 16:28) lists mercury drawn from cinnabar, sulphur, copper, bell metal, tin, iron and conch bhasmas, purified haritala (orpiment) and purified tuttha (copper sulphate) with 25 herbs and salts, ground in haritaki decoction.",
+      "basis": [
+        {
+          "source": "AFI-II",
+          "entry": "16:28",
+          "heading": "NITYANANDA RASA",
+          "find": [
+            "Hingula sambhava",
+            "Gandhaka (Suddha)",
+            "Mrtatamra (tamra bhasma)",
+            "Kamsya (bhasma)",
+            "Vanga (bhasma)",
+            "Haritala (Suddha)",
+            "Tuttha (Suddha)",
+            "Sankha bhasma",
+            "Lauha (bhasma)",
+            "Haritaki rasa (kvatha)"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "tuttha blue vitreol"
+          ]
+        },
+        {
+          "source": "AFI-II-glossary-mineral",
+          "find": [
+            "copper sulphate"
+          ]
+        }
+      ]
+    },
+    "laghu-sutshekhar-ras": {
+      "title": "Laghu Sutshekhar Ras: its two ingredients (red ochre and ginger)",
+      "answer": "Laghu Sutshekhar Ras contains no mercury in its formulary recipe: the Ayurvedic Formulary of India (Part II, entry 16:53) lists purified svarna gairika (red ochre) and dry ginger powder in a two to one ratio, ground with betel leaf juice.",
+      "basis": [
+        {
+          "source": "AFI-II",
+          "entry": "16:53",
+          "heading": "LAGHU SUTASEKHARA RASA",
+          "find": [
+            "Svarna gairika (Suddha gairika) 240 g",
+            "Sunthi ctrna (Rz.) 120 g",
+            "Nagavalli Svarasa"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "gairika",
+            "red ochre"
+          ]
+        }
+      ]
+    },
+    "sameer-pannag-rasa": {
+      "title": "Sameer Pannag Rasa: mercury and three arsenic minerals",
+      "answer": "Sameer Pannag Rasa contains mercury and three arsenic minerals: the Ayurvedic Formulary of India (Part I, entry 15:8) lists purified mercury, sulphur, malla (arsenic oxide), haritala (orpiment) and manahshila (realgar) in equal parts, prepared by sublimation in a glass flask (kupipakva).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "15:8",
+          "heading": "SAMIRAPANNAGA RASA",
+          "find": [
+            "Parada-Suddha 1 part",
+            "Gandhaka-suddha 1 part",
+            "Malla-suddha 1 part",
+            "-suddha 1 part",
+            "Manahsila-suddha 1 part"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "malla arsenic oxide",
+            "orpiment",
+            "realgar"
+          ]
+        },
+        {
+          "source": "AFI-I-text",
+          "near": "Drugs of mineral and matallic origin",
+          "lines": 12,
+          "find": [
+            "glass flask",
+            "(kacakupi)"
+          ]
+        }
+      ]
+    },
+    "siddha-makardhwaj": {
+      "title": "Siddha Makardhwaj: gold, mercury and sulphur, composition",
+      "answer": "Siddha Makardhwaj is a makaradhwaja preparation, which the Ayurvedic Formulary of India (Part I, entry 15:2) makes from purified gold, mercury and sulphur by sublimation in a glass flask (kupipakva). An analysis of a version made with six parts of sulphur found mercuric sulphide carrying a small proportion of gold (Khedekar and others 2016, PMID 29491676).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "15:2",
+          "heading": "MAKARA DHVAJA",
+          "find": [
+            "Svarna-suddha",
+            "Parada-Suddha",
+            "Gandhaka-suddha",
+            "kacakupi"
+          ]
+        },
+        {
+          "source": "pmid:29491676",
+          "author": "Khedekar",
+          "year": "2016",
+          "find": [
+            "Shadguna Balijarita Makaradhwaja",
+            "mercuric sulfide",
+            "gold"
+          ]
+        },
+        {
+          "source": "AFI-I-text",
+          "near": "Drugs of mineral and matallic origin",
+          "lines": 12,
+          "find": [
+            "glass flask",
+            "(kacakupi)"
+          ]
+        }
+      ]
+    },
+    "makaradhwaj-vati": {
+      "title": "Makaradhwaj Vati: what makaradhwaja is made of",
+      "answer": "Makaradhwaj Vati is a tablet made with makaradhwaja, which the Ayurvedic Formulary of India (Part I, entry 15:2) prepares from purified gold, mercury and sulphur by sublimation in a glass flask; the formulary has no entry under the tablet name. Analysis of makaradhwaja has found mercuric sulphide carrying a small proportion of gold (Khedekar and others 2016, PMID 29491676).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "15:2",
+          "heading": "MAKARA DHVAJA",
+          "find": [
+            "Svarna-suddha",
+            "Parada-Suddha",
+            "Gandhaka-suddha",
+            "kacakupi"
+          ]
+        },
+        {
+          "source": "pmid:29491676",
+          "author": "Khedekar",
+          "year": "2016",
+          "find": [
+            "Makaradhwaja",
+            "mercuric sulfide",
+            "gold"
+          ]
+        },
+        {
+          "source": "AFI-I-text",
+          "near": "Drugs of mineral and matallic origin",
+          "lines": 12,
+          "find": [
+            "glass flask",
+            "(kacakupi)"
+          ]
+        }
+      ]
+    },
+    "kshara-parpati": {
+      "title": "Kshara Parpati: saltpetre, alum and sal ammoniac, composition",
+      "answer": "Kshara Parpati contains no mercury in its formulary recipe: the Ayurvedic Formulary of India lists it as Sveta Parpati (Part II, entry 12:2), made from kalami sora (saltpetre, potassium nitrate), phitkari (alum) and navasadara (sal ammoniac, ammonium chloride) in a sixteen, two and one ratio, melted and set into flakes.",
+      "basis": [
+        {
+          "source": "AFI-II",
+          "entry": "12:2",
+          "heading": "SVETA PARPATI",
+          "find": [
+            "Kalami Sora (soraka) 480 g",
+            "Phitakari (sphatika) 60 g",
+            "Nausadara (Narasara) 30 g"
+          ]
+        },
+        {
+          "source": "AFI-I-glossary-mineral",
+          "find": [
+            "soraka salt petre",
+            "navasadara narasara sal ammoniac/ammonium chloride"
+          ]
+        },
+        {
+          "source": "AFI-II-glossary-mineral",
+          "find": [
+            "pottassium",
+            "nitrate"
+          ]
+        }
+      ]
+    },
+    "panchamrita-parpati": {
+      "title": "Panchamrita Parpati: its five ingredients, mercury and sulphur based",
+      "answer": "Panchamrita Parpati is a flaked mercury and sulphur preparation: the Ayurvedic Formulary of India (Part I, entry 16:1) builds it on a kajjali of purified mercury and sulphur, as its parpati chapter prescribes, with iron, mica and copper bhasmas in falling proportions, then melts the mass and presses it into flakes.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "16:1",
+          "heading": "PANCAMRTA PARPATI",
+          "find": [
+            "Rasa (parada)-suddha 48 g",
+            "Lauha-bhasma 24 g",
+            "Abhraka-bhasma 12 g",
+            "Tamra-bhasma 6 g"
+          ]
+        },
+        {
+          "source": "AFI-I-text",
+          "near": "Parpati is a rasa preparation",
+          "lines": 20,
+          "find": [
+            "Kajjali is prepared first with purified mercury",
+            "(parada) and sulphur (gandhaka)"
+          ]
+        }
+      ],
+      "printCheck": "Row 1 (expected to be purified sulphur) is not legible in the OCR text; the answer relies on the parpati chapter definition for the sulphur. Confirm on the printed page."
+    },
+    "swarna-parpati": {
+      "title": "Swarna Parpati: gold and mercury in the formula",
+      "answer": "Swarna Parpati contains gold and mercury: the Ayurvedic Formulary of India (Part I, entry 16:5) lists purified mercury and gold in a four to one ratio, made into a kajjali with sulphur as its parpati chapter prescribes, then melted and set into flakes.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "16:5",
+          "heading": "SVARNA PARPATI",
+          "find": [
+            "Rasottama (parada)-suddha 48 g",
+            "Hema (svarna)-suddha 12g"
+          ]
+        },
+        {
+          "source": "AFI-I-text",
+          "near": "Parpati is a rasa preparation",
+          "lines": 20,
+          "find": [
+            "Kajjali is prepared first with purified mercury",
+            "(parada) and sulphur (gandhaka)"
+          ]
+        }
+      ],
+      "printCheck": "The sulphur row is not legible in the OCR text; confirm its quantity on the printed page before stating it."
+    },
+    "pradarantak-lauh": {
+      "title": "Pradarantak Lauh: composition, including iron, copper and arsenic",
+      "answer": "Pradarantak Lauh contains iron, copper, tin and arsenic: the Ayurvedic Formulary of India (Part I, entry 21:5) lists equal parts of iron, copper, haritala (orpiment), tin, mica, cowrie and conch bhasmas with 23 herbs and salts, among them trikatu, triphala, vidanga and the five salts.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "21:5",
+          "heading": "PRADARANTAKA LAUHA",
+          "find": [
+            "Lauha-bhasma 1 part",
+            "Tamra-bhasma 1 part",
+            "Haritala-bhasma",
+            "Vanga-bhasma 1 part",
+            "(abhraka) bhasma 1 part",
+            "(kapardika)- bhasma 1 part",
+            "Sankha-bhasma 1 part",
+            "Saindhava lavana",
+            "Audbhida lavana",
+            "Vidanga",
+            "Vrddhadaraka"
+          ]
+        }
+      ]
+    },
+    "dhatri-loha": {
+      "title": "Dhatri Loha: amalaki, iron bhasma and yashtimadhu, composition",
+      "answer": "Dhatri Loha is amalaki with iron: the Ayurvedic Formulary of India (Part I, entry 21:2) lists amalaki fruit, iron bhasma and yashtimadhu root in a four, two and one ratio, soaked for seven days in guduchi decoction and dried.",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "21:2",
+          "heading": "DHATRI LAUHA",
+          "find": [
+            "Dhatri (amalaki) (P.) 384 g",
+            "Lauha-cirna-bhasma 192 g",
+            "(yasti) (Rt.) 96 g",
+            "Amrta (guduci) kvatha",
+            "seven days"
+          ]
+        }
+      ]
+    },
+    "saptamrit-lauh": {
+      "title": "Saptamrit Lauh: iron bhasma with yashtimadhu and triphala",
+      "answer": "Saptamrit Lauh is iron bhasma with yashtimadhu and triphala: the Ayurvedic Formulary of India (Part I, entry 21:11) lists yashtimadhu root, the three triphala fruits and iron bhasma (ayoraja).",
+      "basis": [
+        {
+          "source": "AFI-I",
+          "entry": "21:11",
+          "heading": "SAPTAMRTA LAUHA",
+          "find": [
+            "Madhuka (yasti) (Rt.) 1 part",
+            "Haritaki (P.)",
+            "Bibhitaka (P.)",
+            "Ayoraja (lauha)- bhasma 1 part"
+          ]
+        }
+      ],
+      "printCheck": "Row 4 (expected to be amalaki) is not legible in the OCR text; confirm on the printed page."
+    },
+    "navayasa-loha": {
+      "title": "Navayasa Loha: iron bhasma with nine herbs, composition",
+      "answer": "Navayasa Loha is iron bhasma with nine herbs: the Ayurvedic Formulary of India (Part II, entry 17:2) lists dry ginger, black pepper, long pepper, haritaki, bibhitaka, amalaki, musta, vidanga and chitraka with iron bhasma (ayoraja).",
+      "basis": [
+        {
+          "source": "AFI-II",
+          "entry": "17:2",
+          "heading": "NAVAYASA LAUHA",
+          "find": [
+            "Sunthi (Rz.)",
+            "Marica (Fr.)",
+            "Pippali (Fr.)",
+            "Haritaki (Fr.P.)",
+            "Bibhitaka (Fr.P.)",
+            "Amalaki (Fr.P.)",
+            "Musta (musta)",
+            "Vidanga (Fr.)",
+            "Citraka (Rt.)",
+            "Ayoraja (Lauha bhasma)"
+          ]
+        }
+      ]
+    }
+  }
+}
