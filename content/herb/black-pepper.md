@@ -9,7 +9,7 @@ group: "Kitchen-Spices-Culinary"
 answer: "Black Pepper (Maricha in Sanskrit) is the fruit of Piper nigrum, family Piperaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), light, dry and sharp (Laghu, Ruksha, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Piper nigrum"
 family: "Piperaceae"
-sanskrit: ""
+sanskrit: "Maricha, Shyama, Vallija, Ushana"
 ayurvedicCategory: "Deepaniya (Appetizer), Krimighna (Anthelmintic)"
 whoStatus: ""
 aliases: ["Black Pepper", "BlackPepper", "Piper nigrum"]

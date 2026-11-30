@@ -9,7 +9,7 @@ group: "Joint-Musculoskeletal"
 answer: "Devadali is a substance used in the Ayurvedic materia medica. Cucurbitacins are lipophilic triterpenoids that absorb well from the GI tract but undergo hepatic metabolism. Fresh juice (Swarasa) provides highest bioavailability of volatile and labile constituents."
 botanical: ""
 family: ""
-sanskrit: ""
+sanskrit: "Devadali, Vrittakosha, Garagari, Veni"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

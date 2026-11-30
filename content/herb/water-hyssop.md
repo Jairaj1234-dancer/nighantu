@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Water Hyssop (Bacopa monnieri) is a plant drug, also called Brahmi, Matsyaksi and Sarasvati. Bacoside A3, bacopaside I, II, and X are the specific active saponins. Bioavailability is enhanced 1.5-2x by lipid co-administration (ghee, phospholipids). Brahmi Ghrita (traditional ghee-based formulation) provides superior bacoside delivery through lipid solubilization."
 botanical: "Bacopa monnieri"
 family: "Plantaginaceae"
-sanskrit: ""
+sanskrit: "Brahmi, Sarasvati"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: ["Water Hyssop", "WaterHyssop"]

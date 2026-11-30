@@ -9,7 +9,7 @@ group: "Rasayana-Immunity"
 answer: "Amla (Amalaki in Sanskrit) is Phyllanthus emblica (older name Emblica officinalis), family Phyllanthaceae; the Ayurvedic Pharmacopoeia of India has monographs on its fresh fruit pulp (Part I, Vol. I) and dried fruit (Vol. I). The Pharmacopoeia records the fresh fruit pulp as sour, astringent, sweet, bitter and pungent (Amla, Kashaya, Madhura, Tikta, Katu rasa), dry and light (Ruksha, Laghu guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka)."
 botanical: "Phyllanthus emblica (syn. Emblica officinalis)"
 family: "Phyllanthaceae"
-sanskrit: ""
+sanskrit: "Amalaka, Amritaphala, Dhatriphala, Vayahstha"
 ayurvedicCategory: "Rasayana (Rejuvenative), Tridoshahara"
 whoStatus: "No dedicated WHO monograph identified for Phyllanthus emblica specifically. Listed in the Pharmacopoeia of the People's Republic of China (as Phyllanthi Fructus), Ayurvedic Pharmacopoeia of India, and referenced in multiple traditional medicine pharmacopeias. Recognized in Unani (Greco-Arab) and Ayurvedic systems of medicine. Over 180 compounds characterized with extensive pharmacological documentation."
 aliases: ["Amla", "Amalaki", "Dhatri", "Phyllanthus emblica", "Phyllanthus emblica (syn. Emblica officinalis)", "Emblica officinalis", "Indian Gooseberry"]

@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Haridra is the rhizome of Curcuma longa, family Zingiberaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and pungent (Tikta, Katu rasa), dry (Ruksha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). WHO publishes a monograph on it (Rhizoma Curcumae Longae, WHO monographs on selected medicinal plants, Vol. 1). It is also called Dosa."
 botanical: "Curcuma longa L."
 family: "Zingiberaceae"
-sanskrit: ""
+sanskrit: "Haridra, Rajani, Nisha, Ranjini"
 ayurvedicCategory: ""
 whoStatus: "Curcuma longa is included in WHO monographs on selected medicinal plants (Volume 1). WHO acknowledges anti-inflammatory, antimicrobial, and wound healing properties. Listed in pharmacopoeias worldwide including USP, EP, IP, BP, and JP. GRAS status by US FDA."
 aliases: ["Curcuma longa L."]

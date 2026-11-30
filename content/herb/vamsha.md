@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Vamsha (Bambusa bambos) is a plant drug, also called Kantakilah, Vamsah and Bamsa. Choline from bamboo leaves has high oral bioavailability (~70%). Flavonoids (orientin, vitexin, isoorientin) from leaves have moderate bioavailability (~15-25%). Silicon absorption is enhanced in acidic pH; co-administer with citric acid or Amalaki (vitamin C source)."
 botanical: "Bambusa bambos"
 family: "Poaceae"
-sanskrit: ""
+sanskrit: "Vansha"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

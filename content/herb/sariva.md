@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Sariva (Svetasariva in Sanskrit) is the root of Hemidesmus indicus, family Apocynaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet (Madhura rasa), unctuous and heavy (Snigdha, Guru guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka)."
 botanical: "Hemidesmus indicus"
 family: "Apocynaceae"
-sanskrit: ""
+sanskrit: "Sariva, Krishnamuli, Chandanasariva, Bhadra"
 ayurvedicCategory: "Raktashodhaka (Blood purifier), Jwaraghna (Antipyretic)"
 whoStatus: ""
 aliases: ["Hemidesmus indicus"]

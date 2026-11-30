@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Narikela is the endosperm of Cocos nucifera, family Arecaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as sweet (Madhura rasa), heavy and unctuous (Guru, Snigdha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Narikelam."
 botanical: "Cocos nucifera L."
 family: "Arecaceae (Palmae)"
-sanskrit: ""
+sanskrit: "Narikela, Trinaraja"
 ayurvedicCategory: ""
 whoStatus: "Cocos nucifera is globally recognized as a food and medicinal plant. WHO recognizes coconut water for oral rehydration in emergency contexts. Listed in Ayurvedic Pharmacopoeia of India as Narikela. Coconut oil is GRAS by FDA."
 aliases: ["Cocos nucifera L."]

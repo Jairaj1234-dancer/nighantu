@@ -9,7 +9,7 @@ group: "Anti-inflammatory-Pain"
 answer: "Agnimantha is a Sanskrit drug name that the sources apply to different plants. The Ayurvedic Pharmacopoeia of India (Part I, Vol. III) describes it as the root of Clerodendrum phlomidis; this entry follows Premna integrifolia, family Lamiaceae."
 botanical: "Premna integrifolia (Clerodendrum phlomidis is also used under this name)"
 family: "Lamiaceae"
-sanskrit: ""
+sanskrit: "Agnimantha, Vaijayantika, Jaya, Tarkari"
 ayurvedicCategory: "Shothaghna (Anti-inflammatory), Deepaniya (Appetizer)"
 whoStatus: ""
 aliases: ["Premna integrifolia (Clerodendrum phlomidis is also used under this name)"]

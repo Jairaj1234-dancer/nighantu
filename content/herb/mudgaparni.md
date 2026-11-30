@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Mudgaparni is the whole plant of Phaseolus trilobus, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as bitter and sweet (Tikta, Madhura rasa), dry and light (Ruksha, Laghu guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Saha."
 botanical: "Phaseolus trilobus Ait. (syn. Vigna trilobata (L.) Verdc.)"
 family: "Fabaceae (Leguminosae)"
-sanskrit: ""
+sanskrit: "Mudgaparni, Marjaragandhika, Suryaparni, Kshudrasaha"
 ayurvedicCategory: ""
 whoStatus: "Not individually listed in WHO monographs; recognized as an ingredient in Ayurvedic Pharmacopoeia of India; commonly consumed as food legume"
 aliases: ["Phaseolus trilobus Ait. (syn. Vigna trilobata (L.) Verdc.)"]

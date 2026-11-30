@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Eranda Moola is the root of Ricinus communis, family Euphorbiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet (Madhura rasa), heavy and unctuous (Guru, Snigdha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). WHO publishes a monograph on the plant's seed oil (Oleum Ricini, WHO monographs on selected medicinal plants, Vol. 4)."
 botanical: "Ricinus communis"
 family: "Euphorbiaceae"
-sanskrit: ""
+sanskrit: "Eranda"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: ["Eranda Moola", "ErandaMoola"]

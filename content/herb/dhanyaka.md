@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Dhanyaka is the fruit of Coriandrum sativum, family Apiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as pungent, sweet, bitter and astringent (Katu, Madhura, Tikta, Kashaya rasa), light and unctuous (Laghu, Snigdha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Dhanyakam."
 botanical: "Coriandrum sativum L."
 family: "Apiaceae (Umbelliferae)"
-sanskrit: ""
+sanskrit: "Dhanyaka, Dhanya, Vitunnaka"
 ayurvedicCategory: ""
 whoStatus: "Not individually listed in WHO monographs on selected medicinal plants; recognized in European, British, and Indian pharmacopoeias; GRAS status by FDA"
 aliases: ["Coriandrum sativum L."]

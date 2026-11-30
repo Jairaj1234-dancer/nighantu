@@ -9,7 +9,7 @@ group: "Brain-Nervous-System"
 answer: "Jyotishmati is the seed of Celastrus paniculatus, family Celastraceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). It is also called Malakamgani."
 botanical: "Celastrus paniculatus"
 family: "Celastraceae"
-sanskrit: ""
+sanskrit: "Jyotishmati, Kanguni, Katabhi"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

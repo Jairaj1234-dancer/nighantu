@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Dugdhika is the whole plant of Euphorbia prostrata, family Euphorbiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. V). It is also called Goraksadugdhi."
 botanical: "Euphorbia prostrata"
 family: "Euphorbiaceae"
-sanskrit: ""
+sanskrit: "Dugdhika, Kshirini, Nagarjuni"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

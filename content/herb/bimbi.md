@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Bimbi is Coccinia grandis (older name Coccinia indica), family Cucurbitaceae; the Ayurvedic Pharmacopoeia of India has monographs on its whole plant (Part I, Vol. III) and leaf (Vol. VI). The Pharmacopoeia records the whole plant as bitter and sweet (Tikta, Madhura rasa), heavy and dry (Guru, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Bimbaphalam."
 botanical: "Coccinia grandis"
 family: "Cucurbitaceae"
-sanskrit: ""
+sanskrit: "Bimbi, Tundika"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

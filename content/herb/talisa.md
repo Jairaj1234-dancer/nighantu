@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Talisa is the leaf of Abies webbiana, family Pinaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as bitter, pungent and sweet (Tikta, Katu, Madhura rasa), light and sharp (Laghu, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Abies webbiana Lindl. (syn. Abies spectabilis (D. Don) Mirb.)"
 family: "Pinaceae"
-sanskrit: ""
+sanskrit: "Talisapatra, Talisha, Dhatripattra"
 ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs; recognized in Ayurvedic Pharmacopoeia of India; key ingredient in classical formulation Talisadi Churna"
 aliases: ["Abies webbiana Lindl. (syn. Abies spectabilis (D. Don) Mirb.)"]

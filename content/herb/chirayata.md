@@ -9,7 +9,7 @@ group: "Liver-Detox"
 answer: "Chirayata (Kiratatikta in Sanskrit) is the whole plant of Swertia chirayita (older name Swertia chirata), family Gentianaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter (Tikta rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka)."
 botanical: "Swertia chirayita"
 family: "Gentianaceae"
-sanskrit: ""
+sanskrit: "Kiratatikta, Kairata, Bhunimba, Ramasenaka"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

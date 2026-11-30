@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Prapunnada is the seed of Senna tora (older name Cassia tora), family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as pungent (Katu rasa), light and dry (Laghu, Ruksha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Cakramardakah."
 botanical: "Senna tora"
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Chakramarda, Edagaja"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

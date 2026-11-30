@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Dhataki is the flower of Woodfordia fruticosa, family Lythraceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). It is also called Bahupuspi."
 botanical: "Woodfordia fruticosa"
 family: "Lythraceae"
-sanskrit: ""
+sanskrit: "Dhataki, Tamrapushpi, Kunjara, Subhiksha"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Chavya is the stem of Piper retrofractum, family Piperaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as pungent (Katu rasa), light, dry and sharp (Laghu, Ruksha, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Piper retrofractum Vahl (syn. Piper chaba Hunter)"
 family: "Piperaceae"
-sanskrit: ""
+sanskrit: "Chavya, Chavika"
 ayurvedicCategory: ""
 whoStatus: "Recognized in ASEAN traditional medicine systems; Piper species referenced in WHO monographs on medicinal plants commonly used in SEARO region"
 aliases: ["Piper retrofractum Vahl (syn. Piper chaba Hunter)"]

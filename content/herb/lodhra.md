@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Lodhra is the stem bark of Symplocos racemosa, family Symplocaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as astringent (Kashaya rasa), light (Laghu guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka)."
 botanical: "Symplocos racemosa Roxb."
 family: "Symplocaceae"
-sanskrit: ""
+sanskrit: "Lodhra, Tirita, Tilvaka, Rodhra"
 ayurvedicCategory: ""
 whoStatus: "Listed in Ayurvedic Pharmacopoeia of India (2001) as an ingredient in 32 classical formulations. No dedicated WHO monograph. Recognized in Ayurvedic, Unani, and Siddha pharmacopeias of India."
 aliases: ["Symplocos racemosa Roxb."]

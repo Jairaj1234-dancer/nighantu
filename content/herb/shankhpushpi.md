@@ -9,7 +9,7 @@ group: "Brain-Nervous-System"
 answer: "Shankhpushpi is the whole plant of Convolvulus pluricaulis, family Convolvulaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as bitter, pungent and astringent (Tikta, Katu, Kashaya rasa), mobile (Sara guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka)."
 botanical: "Convolvulus pluricaulis"
 family: "Convolvulaceae"
-sanskrit: ""
+sanskrit: "Shankhapushpi, Kambumalini, Kambupushpi, Medhya"
 ayurvedicCategory: ""
 whoStatus: "Monographed in the Ayurvedic Pharmacopoeia of India (API) as Shankhpushpi (whole plant). API recommends the plant for epilepsy. Documented in Indian Pharmacopoeia since the 1996 edition with quality control standards. First referenced in Charaka Samhita (c. 1st-2nd century CE) as a brain tonic for intellect and nervous system. No standalone WHO monograph identified."
 aliases: []

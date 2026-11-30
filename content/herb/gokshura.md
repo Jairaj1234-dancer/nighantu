@@ -9,7 +9,7 @@ group: "Mens-Health-Vitality"
 answer: "Gokshura is Tribulus terrestris, family Zygophyllaceae; the Ayurvedic Pharmacopoeia of India has monographs on its root (Part I, Vol. I), fruit (Vol. I) and whole plant (Vol. VI). The Pharmacopoeia records the root as sweet (Madhura rasa), heavy and unctuous (Guru, Snigdha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). WHO publishes a monograph on it (Fructus Tribuli, WHO monographs on selected medicinal plants, Vol. 4)."
 botanical: "Tribulus terrestris L."
 family: "Zygophyllaceae"
-sanskrit: ""
+sanskrit: "Gokshura, Gokshuraka, Kshuraka, Svadukantaka"
 ayurvedicCategory: ""
 whoStatus: "No dedicated WHO monograph. Fruits have monograph in Japanese Pharmacopoeia (16th Edition). Referenced in Ayurvedic Pharmacopoeia of India. DrugBank listing (DB14358) documents pharmacological interactions."
 aliases: []

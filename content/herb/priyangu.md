@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Priyangu is Callicarpa macrophylla, family Lamiaceae; the Ayurvedic Pharmacopoeia of India has monographs on its inflorescence (Part I, Vol. II) and fruit (Vol. IV). The Pharmacopoeia records the inflorescence as bitter and astringent (Tikta, Kashaya rasa), dry (Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka)."
 botanical: "Callicarpa macrophylla Vahl."
 family: "Lamiaceae"
-sanskrit: ""
+sanskrit: "Priyangu, Phalini, Shyama, Priyavalli"
 ayurvedicCategory: ""
 whoStatus: "Listed in Ayurvedic Pharmacopoeia of India (fruit indicated for emesis and giddiness). No dedicated WHO monograph. Classified in Indian traditional medicine pharmacopeias under Verbenaceae."
 aliases: ["Callicarpa macrophylla Vahl."]

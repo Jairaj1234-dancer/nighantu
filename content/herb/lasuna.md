@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Lasuna is the bulb of Allium sativum, family Amaryllidaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as pungent and sweet (Katu, Madhura rasa), heavy, unctuous, sharp, mobile and slimy (Guru, Snigdha, Tikshna, Sara, Picchila guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). WHO publishes a monograph on it (Bulbus Allii Sativi, WHO monographs on selected medicinal plants, Vol. 1)."
 botanical: "Allium sativum L."
 family: "Amaryllidaceae (formerly Liliaceae/Alliaceae)"
-sanskrit: ""
+sanskrit: "Lashuna, Rasona, Ugragandha, Mahaushadha"
 ayurvedicCategory: ""
 whoStatus: "WHO monograph on Allium sativum exists covering quality, safety, and efficacy; recognized in multiple national pharmacopoeias worldwide; WHO Essential Medicines Library references garlic preparations"
 aliases: ["Allium sativum L."]

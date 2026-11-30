@@ -9,7 +9,7 @@ group: "Heart-Circulation"
 answer: "Arjuna is the stem bark of Terminalia arjuna, family Combretaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as astringent (Kashaya rasa), dry (Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka)."
 botanical: "Terminalia arjuna"
 family: "Combretaceae"
-sanskrit: ""
+sanskrit: "Kakubha, Partha"
 ayurvedicCategory: "Hridya (Cardiotonic)"
 whoStatus: "No dedicated WHO monograph identified. Listed in Ayurvedic Pharmacopoeia of India. Recognized in Indian traditional medicine systems (Ayurveda, Siddha, Unani). Included in Indian Pharmacopoeia for cardiovascular indications."
 aliases: []

@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Chavika is the stem of Piper retrofractum, family Piperaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as pungent (Katu rasa), light, dry and sharp (Laghu, Ruksha, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Piper retrofractum"
 family: "Piperaceae"
-sanskrit: ""
+sanskrit: "Chavya, Chavika"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

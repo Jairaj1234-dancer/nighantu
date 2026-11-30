@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Eranda Patra is the fresh leaf of Ricinus communis, family Euphorbiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as sweet, pungent and astringent (Madhura, Katu, Kashaya rasa), unctuous, sharp and subtle (Snigdha, Tikshna, Sukshma guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). WHO publishes a monograph on the plant's seed oil (Oleum Ricini, WHO monographs on selected medicinal plants, Vol. 4)."
 botanical: "Ricinus communis L. (leaves)"
 family: "Euphorbiaceae"
-sanskrit: ""
+sanskrit: "Eranda"
 ayurvedicCategory: ""
 whoStatus: "Ricinus communis referenced in WHO publications on medicinal plants; leaves not separately monographed; documented in Ayurvedic Formulary of India for external therapeutic use"
 aliases: ["Eranda Patra", "ErandaPatra", "Ricinus communis L. (leaves)"]

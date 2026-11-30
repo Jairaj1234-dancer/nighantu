@@ -1,0 +1,60 @@
+---
+/**
+ * The drug's Sanskrit synonyms (paryaya) as the classical lexicons list them, from
+ * src/data/paryaya.json (built by scripts/paryaya.mjs from the Digital Corpus of Sanskrit).
+ *
+ * Why a table of its own and not more rows in "Names in other languages". That table answers
+ * "what is it called in Hindi or Tamil", from the Pharmacopoeia. This one answers "is A the same
+ * drug as B", which is the question the nighantus were written to settle, and the evidence is the
+ * point: every name carries the texts and verses that give it.
+ *
+ * A name is listed only when two sources give it for the same entry. The one exception is a list
+ * from a single text whose length matches the text's own count, or which runs unbroken into that
+ * entry's properties; it is labelled as one source's list.
+ *
+ * Attribution is on the page, not only in a licence file, because the Sanskrit text is CC BY 4.0
+ * and the verse numbers are the DCS numbering, which a reader with a printed edition needs to know.
+ */
+import { paryayaView, paryayaFor, cite, display, noteText, PARYAYA_SOURCE_URL, PARYAYA_LICENCE_URL } from '../lib/paryaya';
+import { rel } from '../lib/site';
+
+interface Props { kind: string; slug: string; title: string }
+const { kind, slug, title } = Astro.props;
+const v = kind === 'herb' ? paryayaView(slug, title) : null;
+// A single-source list keeps the text's own order; an agreed list comes headword first, then by
+// number of sources (the order scripts/paryaya.mjs writes).
+const ordered = v ? paryayaFor(slug) : [];
+---
+{v && (
+  <section class="paryaya" aria-labelledby="paryaya-heading">
+    <h2 id="paryaya-heading">What is {title} called in Sanskrit?</h2>
+    <p class="py-lead">{v.lead}</p>
+    <table class="facts py-table">
+      <caption>Sanskrit synonyms in the classical lexicons</caption>
+      <thead>
+        <tr><th scope="col">Name</th><th scope="col">Given in</th></tr>
+      </thead>
+      <tbody>
+        {ordered.map((n) => (
+          <tr>
+            <th scope="row"><span lang="sa-Latn">{display(n.name)}</span>{n.plain && n.plain.toLowerCase() !== n.name.toLowerCase() && <span class="py-plain"> ({n.plain})</span>}</th>
+            <td>{n.witnesses.map(cite).join('; ')}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="py-note">
+      {noteText(v)}
+      {' '}Sanskrit text from the <a href={PARYAYA_SOURCE_URL} rel="noopener">Digital Corpus of Sanskrit</a> (Oliver Hellwig), <a href={PARYAYA_LICENCE_URL} rel="noopener license">CC BY 4.0</a>.
+      {' '}<a href={rel('/how-we-source/')}>How we source</a>.
+    </p>
+  </section>
+)}
+
+<style>
+  .paryaya { margin: 0 0 1.75rem; }
+  .py-lead { margin: 0 0 .75rem; }
+  .py-table { margin-bottom: .5rem; }
+  .py-plain { color: var(--ink-soft); font-weight: normal; font-size: .88rem; }
+  .py-note { margin: 0; font-size: .84rem; color: var(--ink-soft); }
+</style>

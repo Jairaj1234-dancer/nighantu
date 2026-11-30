@@ -9,7 +9,7 @@ group: "Digestive-Health"
 answer: "Chitrak is the root of Plumbago zeylanica, family Plumbaginaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as pungent (Katu rasa), light, dry and sharp (Laghu, Ruksha, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Plumbago zeylanica L."
 family: "Plumbaginaceae"
-sanskrit: ""
+sanskrit: "Chitraka, Vyala, Dahana, Daruna"
 ayurvedicCategory: ""
 whoStatus: "Listed in Ayurvedic Pharmacopoeia of India. Traditional Shodhana (purification) process mandated before internal use per Ayurvedic texts. No dedicated WHO monograph available."
 aliases: ["Plumbago zeylanica L."]

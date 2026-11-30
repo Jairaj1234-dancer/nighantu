@@ -9,7 +9,7 @@ group: "Brain-Nervous-System"
 answer: "Tagara is the rhizome of Valeriana jatamansi (older name Valeriana wallichii), family Caprifoliaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter, pungent and astringent (Tikta, Katu, Kashaya rasa), light and unctuous (Laghu, Snigdha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Valeriana jatamansi"
 family: "Caprifoliaceae"
-sanskrit: ""
+sanskrit: "Tagara, Nata, Kutila, Vakra"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

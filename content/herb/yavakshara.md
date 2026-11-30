@@ -9,7 +9,7 @@ group: "Yavakshara"
 answer: "Yavakshara is a salt or alkali preparation used in Ayurveda. It is not a chloride but an alkali: potassium carbonate as its primary component, with sodium carbonate and silica from the barley epidermis it is made from."
 botanical: ""
 family: ""
-sanskrit: ""
+sanskrit: "Yavakshara, Yavashuka, Yavagraja, Pakya"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

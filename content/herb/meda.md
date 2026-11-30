@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Meda (Polygonatum verticillatum (L.) All. / Polygonatum cirrhifolium (Wall.) Royle) is a plant drug, also called Medaa, from the Liliaceae (Asparagaceae) family."
 botanical: "Polygonatum verticillatum (L.) All. / Polygonatum cirrhifolium (Wall.) Royle"
 family: "Liliaceae (Asparagaceae)"
-sanskrit: ""
+sanskrit: "Meda, Manichchhidra, Shalyaparni, Medobhava"
 ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs; classified as endangered/critically endangered in IUCN Red List categories across its Himalayan range; included in Indian medicinal plant conservation priority lists"
 aliases: ["Polygonatum verticillatum (L.) All. / Polygonatum cirrhifolium (Wall.) Royle"]

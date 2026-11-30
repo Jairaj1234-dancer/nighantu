@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Prishniparni is the whole plant of Uraria picta, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as sweet, pungent, sour and bitter (Madhura, Katu, Amla, Tikta rasa), light and mobile (Laghu, Sara guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka)."
 botanical: "Uraria picta (Jacq.) DC."
 family: "Fabaceae (Leguminosae)"
-sanskrit: ""
+sanskrit: "Prishthiparni, Kalashi, Prithakparni"
 ayurvedicCategory: ""
 whoStatus: "Not individually listed in WHO monographs; recognized as a key component of Dashamoola in Ayurvedic Pharmacopoeia of India"
 aliases: ["Uraria picta (Jacq.) DC."]

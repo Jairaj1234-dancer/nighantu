@@ -9,7 +9,7 @@ group: "Liver-Detox"
 answer: "Kutaj is the stem bark of Holarrhena pubescens (older name Holarrhena antidysenterica), family Apocynaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and astringent (Tikta, Kashaya rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Imdrayava."
 botanical: "Holarrhena pubescens"
 family: "Apocynaceae"
-sanskrit: ""
+sanskrit: "Kutaja, Vatsaka, Girimallika, Kalinga"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

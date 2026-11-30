@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Rakta Chandana is the heartwood of Pterocarpus santalinus, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as bitter and sweet (Tikta, Madhura rasa), heavy and dry (Guru, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Ksudracandana."
 botanical: "Pterocarpus santalinus L.f."
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Raktachandana, Raktasara, Kshudrachandana"
 ayurvedicCategory: ""
 whoStatus: "Pterocarpus santalinus is listed in the Indian Pharmacopoeia and Ayurvedic Pharmacopoeia of India. WHO acknowledges traditional use but no specific WHO monograph has been published. The species is listed under CITES Appendix II due to overharvesting concerns."
 aliases: ["Pterocarpus santalinus L.f.", "Rakta Chandana", "RaktaChandana"]

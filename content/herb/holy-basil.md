@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Holy Basil (Tulasi in Sanskrit) is Ocimum tenuiflorum (older name Ocimum sanctum), family Lamiaceae; the Ayurvedic Pharmacopoeia of India has monographs on its whole plant (Part I, Vol. II), leaf (Vol. II) and seed (Vol. IV). The Pharmacopoeia records the whole plant as pungent, bitter and astringent (Katu, Tikta, Kashaya rasa), sharp, dry and light (Tikshna, Ruksha, Laghu guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Ocimum tenuiflorum"
 family: "Lamiaceae"
-sanskrit: ""
+sanskrit: "Tulasi"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: ["Holy Basil", "HolyBasil"]

@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Licorice Herb (Yasti in Sanskrit) is the stem and root of Glycyrrhiza glabra, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet (Madhura rasa), heavy and unctuous (Guru, Snigdha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). WHO publishes a monograph on it (Radix Glycyrrhizae, WHO monographs on selected medicinal plants, Vol. 1)."
 botanical: "Glycyrrhiza glabra"
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Yashtimadhu, Madhuyashti, Madhuka, Yashtimadhuka"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: ["Licorice Herb", "LicoriceHerb"]

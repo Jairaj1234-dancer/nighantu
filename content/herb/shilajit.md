@@ -9,7 +9,7 @@ group: "Mineral-Exudates"
 answer: "Shilajit is a mineral pitch, a resinous exudate from rock, used after purification."
 botanical: ""
 family: ""
-sanskrit: ""
+sanskrit: "Shilajatu, Ashmaja, Shailaniryasa"
 ayurvedicCategory: ""
 whoStatus: "No dedicated WHO monograph. Referenced in Ayurvedic Pharmacopoeia of India as Shilajatu. USP (United States Pharmacopeia) standards referenced for quality testing. Classified as Rasayana (rejuvenative) in classical Ayurvedic texts including Charaka Samhita and Sushruta Samhita."
 aliases: []

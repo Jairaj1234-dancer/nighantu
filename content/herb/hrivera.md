@@ -9,7 +9,7 @@ group: "Heart-Circulation"
 answer: "Hrivera is a substance used in the Ayurvedic materia medica. It is described as Tikta in rasa, Sheeta in virya and Katu in vipaka."
 botanical: ""
 family: ""
-sanskrit: ""
+sanskrit: "Balaka, Keshya, Vajra, Udichya"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

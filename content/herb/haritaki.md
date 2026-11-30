@@ -9,7 +9,7 @@ group: "Liver-Detox"
 answer: "Haritaki is the fruit of Terminalia chebula, family Combretaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as astringent, pungent, bitter, sour and sweet (Kashaya, Katu, Tikta, Amla, Madhura rasa), light and dry (Laghu, Ruksha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). WHO publishes a monograph on it (Fructus Chebulae, WHO monographs on selected medicinal plants, Vol. 4). It is also called Abhaya."
 botanical: "Terminalia chebula"
 family: "Combretaceae"
-sanskrit: ""
+sanskrit: "Haritaki, Abhaya, Shiva, Pathya"
 ayurvedicCategory: ""
 whoStatus: "No dedicated WHO monograph. Listed in Ayurvedic Pharmacopoeia of India (Part-I, Volume-I) with detailed therapeutic use descriptions. Also documented in Siddha Pharmacopoeia of India, Unani Pharmacopoeia of India, and Indian Herbal Pharmacopoeia. Called 'King of Medicine' in Tibetan medicine tradition."
 aliases: []

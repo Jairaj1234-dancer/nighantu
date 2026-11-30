@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Sharapunkha (Tephrosia purpurea) is a plant drug, also called Sarapumkha and Saraphomka."
 botanical: "Tephrosia purpurea"
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Sharapunkha, Punkha"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Shati is the rhizome of Hedychium spicatum, family Zingiberaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as pungent, bitter and astringent (Katu, Tikta, Kashaya rasa), light and sharp (Laghu, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Gandhamulika."
 botanical: "Hedychium spicatum Buch.-Ham. ex Sm."
 family: "Zingiberaceae"
-sanskrit: ""
+sanskrit: "Shati, Shathi, Palasha, Shadgrantha"
 ayurvedicCategory: ""
 whoStatus: "Not in WHO monographs; listed in Ayurvedic Pharmacopoeia of India; recognized in Tibetan and Nepali traditional medicine systems"
 aliases: ["Hedychium spicatum Buch.-Ham. ex Sm."]

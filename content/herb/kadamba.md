@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Kadamba (Neolamarckia cadamba (Roxb.) Bosser) is a plant drug, also called Kadambah, Haripriyah and Nipah, from the Rubiaceae family. Listed in the Ayurvedic Pharmacopoeia of India for treatment of wounds, conjunctivitis, mouth ulcers, diarrhea and urinary tract diseases."
 botanical: "Neolamarckia cadamba (Roxb.) Bosser"
 family: "Rubiaceae"
-sanskrit: ""
+sanskrit: "Kadamba"
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India for treatment of wounds, conjunctivitis, mouth ulcers, diarrhea and urinary tract diseases. No specific WHO monograph as of 2025."
 aliases: ["Neolamarckia cadamba (Roxb.) Bosser"]

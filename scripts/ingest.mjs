@@ -17,6 +17,7 @@ import { composeAnswer } from './answer.mjs';
 import { applyToSection, shortfallNote } from './lib/claims.mjs';
 import { applyRewrites } from './lib/rewrites.mjs';
 import { binomialFor } from './lib/binomials.mjs';
+import { paryayaSanskrit } from './lib/paryaya-sanskrit.mjs';
 
 const DRY = process.argv.includes('--dry-run');
 const LIMIT = (() => {
@@ -351,7 +352,9 @@ function emit(p) {
     `answer: ${yamlValue(t.answer)}`,
     `botanical: ${yamlValue(fact('Botanical Name'))}`,
     `family: ${yamlValue(fact('Family'))}`,
-    `sanskrit: ${yamlValue(fact('Sanskrit Name'))}`,
+    // An empty vault field is filled from the classical lexicons (src/data/paryaya.json): the
+    // headword and up to three synonyms two sources agree on. A name the vault gives is kept.
+    `sanskrit: ${yamlValue(fact('Sanskrit Name') || paryayaSanskrit(p.slug, p.kind))}`,
     `ayurvedicCategory: ${yamlValue(redact(stripMarkup(p.facts['Ayurvedic Category'] ?? p.facts['Category'] ?? '')))}`,
     `whoStatus: ${yamlValue(fact('WHO/Pharmacopeia Status'))}`,
     `aliases: ${yamlValue((Array.isArray(p.data.aliases) ? p.data.aliases : []).map((x) => stripMarkup(x)))}`,

@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Kampillaka is the fruit of Mallotus philippensis (older name Mallotus philippinensis), family Euphorbiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as pungent (Katu rasa), light, dry and sharp (Laghu, Ruksha, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Mallotus philippensis (Lam.) Mull. Arg."
 family: "Euphorbiaceae"
-sanskrit: ""
+sanskrit: "Kampilla, Rochana, Raktachurnaka, Rechin"
 ayurvedicCategory: ""
 whoStatus: "Included in Ayurvedic Pharmacopoeia of India; listed in Indian Pharmacopoeia; WHO recognizes its traditional anthelmintic use in South-East Asian medicine systems"
 aliases: ["Mallotus philippensis (Lam.) Mull. Arg."]

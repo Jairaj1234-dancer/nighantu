@@ -7,6 +7,8 @@ import References from '../components/References.astro';
 import Safety from '../components/Safety.astro';
 import ReviewCredit from '../components/ReviewCredit.astro';
 import NameForms from '../components/NameForms.astro';
+import Paryaya from '../components/Paryaya.astro';
+import { alternateNames } from '../lib/paryaya';
 import EvidenceSummary from '../components/EvidenceSummary.astro';
 import { reviewPageNode } from '../lib/review';
 import Composition from '../components/Composition.astro';
@@ -142,7 +144,10 @@ const jsonld = {
     ...((() => {
       // The spellings a reader searches under, not only the binomial: "Vasant Kusumakar Ras" for
       // Vasant Kusumakar Rasa. Aliases that merely repeat the binomial are not repeated.
-      const alt = [d.botanical, ...(d.aliases ?? [])].filter((x: any) => x && x !== d.title);
+      // Sanskrit synonyms two classical sources agree on and that no other drug shares
+      // (src/lib/paryaya.ts alternateNames): alternateName asserts "this same thing".
+      const paryayaNames = d.kind === 'herb' ? alternateNames(d.slug) : [];
+      const alt = [d.botanical, ...(d.aliases ?? []), ...paryayaNames].filter((x: any) => x && x !== d.title);
       const uniq = [...new Set(alt)];
       return uniq.length ? { alternateName: uniq.length === 1 ? uniq[0] : uniq } : {};
     })()),
@@ -235,6 +240,8 @@ const breadcrumbs = {
     <Composition kind={d.kind} slug={d.slug} />
 
     <NameForms kind={d.kind} slug={d.slug} />
+
+    <Paryaya kind={d.kind} slug={d.slug} title={d.title} />
 
     {bp && (
       <p class="classical-ref">In the Bhavaprakasha Nighantu: <span lang="sa-Latn">{bp.entry}</span>, <a href={rel(`/bhavaprakasha/${bp.vargaSlug}/`)}>{bp.vargaName}</a> (chapter {bp.varga}), verse{bp.verses.includes('-') || bp.verses.includes(',') ? 's' : ''} {bp.verses}, in the <a href={(bhavaprakasha as any).source} rel="noopener">e-Nighantu edition</a>.</p>

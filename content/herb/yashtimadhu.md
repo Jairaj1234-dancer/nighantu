@@ -9,7 +9,7 @@ group: "Digestive-Health"
 answer: "Yashtimadhu is the stem and root of Glycyrrhiza glabra, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet (Madhura rasa), heavy and unctuous (Guru, Snigdha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). WHO publishes a monograph on it (Radix Glycyrrhizae, WHO monographs on selected medicinal plants, Vol. 1)."
 botanical: "Glycyrrhiza glabra"
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Yashtimadhu, Madhuyashti, Madhuka, Yashtimadhuka"
 ayurvedicCategory: ""
 whoStatus: "WHO Monograph on Radix Glycyrrhizae published in WHO Monographs on Selected Medicinal Plants (Volume 1, 1999). European Medicines Agency (EMA) issued a Community Herbal Monograph for Glycyrrhiza glabra/inflata/uralensis radix with well-established and traditional use designations. Listed in European Pharmacopoeia (minimum 4% glycyrrhizic acid), British Pharmacopoeia, and Ayurvedic Pharmacopoeia of India. ESCOP monograph available. NCCIH (US NIH) maintains an active safety information page."
 aliases: []

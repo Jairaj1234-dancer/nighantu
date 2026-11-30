@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Shallaki (Kunduru in Sanskrit) is the gum resin (exudate) of Boswellia serrata, family Burseraceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as sweet, pungent and bitter (Madhura, Katu, Tikta rasa), heavy, sharp and unctuous (Guru, Tikshna, Snigdha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). WHO publishes a monograph on it (Gummi Boswellii, WHO monographs on selected medicinal plants, Vol. 4)."
 botanical: "Boswellia serrata Roxb. ex Colebr."
 family: "Burseraceae"
-sanskrit: ""
+sanskrit: "Sallaka, Surabhi"
 ayurvedicCategory: ""
 whoStatus: "Included in Indian Pharmacopoeia and Ayurvedic Pharmacopoeia of India"
 aliases: ["Boswellia serrata Roxb. ex Colebr."]

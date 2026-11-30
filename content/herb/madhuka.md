@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Madhuka is the flower of Madhuca longifolia (older name Madhuca indica), family Sapotaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). It is also called Gudapuspa."
 botanical: "Madhuca longifolia (J.Koenig ex L.) J.F.Macbr."
 family: "Sapotaceae"
-sanskrit: ""
+sanskrit: "Madhuka, Gudapushpa"
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India. Important ethnomedical plant in tribal medicine systems across India. No WHO monograph. Seeds are a source of edible/industrial oil recognized by Indian Standards."
 aliases: ["Madhuca longifolia (J.Koenig ex L.) J.F.Macbr."]

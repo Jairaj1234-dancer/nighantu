@@ -9,7 +9,7 @@ group: "Kidney-Urinary"
 answer: "Kokilaksha (Hygrophila auriculata) is a plant drug, also called Kokilaksah, Gokulakamta and Talamakhana. Milk-based preparations (Ksheera Paka) significantly enhance phytoecdysteroid absorption due to lipid carrier effect. Piperine co-administration improves ecdysterone bioavailability by inhibiting CYP3A4 metabolism."
 botanical: "Hygrophila auriculata"
 family: "Acanthaceae"
-sanskrit: ""
+sanskrit: "Kokilaksha, Ikshura, Kshuraka"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

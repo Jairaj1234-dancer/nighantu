@@ -9,7 +9,7 @@ group: "Rasayana-Immunity"
 answer: "Jivanti is the root of Leptadenia reticulata, family Asclepiadaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. VI). The Pharmacopoeia records it as sweet and astringent (Madhura, Kashaya rasa), light and unctuous (Laghu, Snigdha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Dodi Shak."
 botanical: "Leptadenia reticulata (Retz.) Wight & Arn."
 family: "Asclepiadaceae (Apocynaceae)"
-sanskrit: ""
+sanskrit: "Jivanti, Jivaniya, Jivani, Shakashreshtha"
 ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs on selected medicinal plants; listed in IUCN Red List as vulnerable species; documented in Ayurvedic Pharmacopoeia of India; key ingredient in marketed formulations (Speman, Chyawanprash)"
 aliases: ["Leptadenia reticulata (Retz.) Wight & Arn."]

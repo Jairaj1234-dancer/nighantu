@@ -9,7 +9,7 @@ group: "Womens-Health"
 answer: "Ashoka is the stem bark of Saraca asoca, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as astringent and bitter (Kashaya, Tikta rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Asokah."
 botanical: "Saraca asoca"
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Ashoka"
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India (API) Part I; bark monograph recommends use in metrorrhagia, menorrhagia, chronic lymphadenitis, and inflammations. Also listed in the Ayurvedic Formulary of India (AFI). Classified as Vulnerable on IUCN Red List due to over-exploitation."
 aliases: []

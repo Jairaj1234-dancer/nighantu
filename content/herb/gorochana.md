@@ -9,7 +9,7 @@ group: "Gorochana"
 answer: "Gorochana is an animal-derived substance used in the Ayurvedic materia medica. It is a bovine biliary concretion, carrying the bile salts cholate, deoxycholate and taurocholate, the bilirubin and biliverdin that colour it, and the amino acid taurine."
 botanical: ""
 family: ""
-sanskrit: ""
+sanskrit: "Gorochana, Gauri, Rochana, Mangalya"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

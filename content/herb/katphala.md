@@ -9,7 +9,7 @@ group: "Fever-Infection"
 answer: "Katphala is Myrica esculenta, family Myricaceae; the Ayurvedic Pharmacopoeia of India has monographs on its fruit (Part I, Vol. III) and stem bark (Vol. III). The Pharmacopoeia records the fruit as pungent, bitter and astringent (Katu, Tikta, Kashaya rasa), light and sharp (Laghu, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Mahavalkala."
 botanical: "Myrica esculenta"
 family: "Myricaceae"
-sanskrit: ""
+sanskrit: "Katphala, Bhadra, Kumuda, Shriparni"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

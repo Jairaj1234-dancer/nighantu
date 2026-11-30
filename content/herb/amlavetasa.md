@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Amlavetasa (Garcinia pedunculata Roxb. ex Buch.-Ham. (primary); Rheum emodi Wall. ex Meissn. (substitute)) is a plant drug, from the Clusiaceae (Garcinia) / Polygonaceae (Rheum) family."
 botanical: "Garcinia pedunculata Roxb. ex Buch.-Ham. (primary); Rheum emodi Wall. ex Meissn. (substitute)"
 family: "Clusiaceae (Garcinia) / Polygonaceae (Rheum)"
-sanskrit: ""
+sanskrit: "Amlavetasa"
 ayurvedicCategory: ""
 whoStatus: "Not in WHO monographs as Amlavetasa; Rheum species have WHO/European Pharmacopoeia monographs as rhubarb (Rhei Radix); Garcinia pedunculata recognized in regional Indian pharmacopeias"
 aliases: ["Garcinia pedunculata Roxb. ex Buch.-Ham. (primary); Rheum emodi Wall. ex Meissn. (substitute)"]

@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Akshotaka (Aksoda in Sanskrit) is the cotyledon of Juglans regia, family Juglandaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as sweet (Madhura rasa), heavy, unctuous and mobile (Guru, Snigdha, Sara guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka)."
 botanical: "Juglans regia L."
 family: "Juglandaceae"
-sanskrit: ""
+sanskrit: "Akshota"
 ayurvedicCategory: ""
 whoStatus: "Not specifically listed in WHO monographs on medicinal plants; recognized by WHO/FAO as an important nutritional food source; European Pharmacopoeia includes monograph for Juglans regia leaf"
 aliases: ["Juglans regia L."]

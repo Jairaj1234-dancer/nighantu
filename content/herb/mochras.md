@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Mochras (Salmalia malabarica (DC.) Schott & Endl. (syn. Bombax ceiba L.) - resin exudate) is a plant drug, from the Malvaceae (formerly Bombacaceae) family."
 botanical: "Salmalia malabarica (DC.) Schott & Endl. (syn. Bombax ceiba L.) - resin exudate"
 family: "Malvaceae (formerly Bombacaceae)"
-sanskrit: ""
+sanskrit: "Mocharasa"
 ayurvedicCategory: ""
 whoStatus: "Not in WHO monographs; recognized in Ayurvedic Pharmacopoeia of India; Bombax ceiba is recognized in traditional medicine systems of India, China (TCM), and Southeast Asia"
 aliases: ["Salmalia malabarica (DC.) Schott & Endl. (syn. Bombax ceiba L.) - resin exudate"]

@@ -9,7 +9,7 @@ group: "Digestive-Health"
 answer: "Bilva is Aegle marmelos, family Rutaceae; the Ayurvedic Pharmacopoeia of India has monographs on its fruit pulp (Part I, Vol. I), root (Vol. III) and stem bark (Vol. IV). The Pharmacopoeia records the fruit pulp as pungent, bitter and astringent (Katu, Tikta, Kashaya rasa), light and dry (Laghu, Ruksha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Bilvah."
 botanical: "Aegle marmelos"
 family: "Rutaceae"
-sanskrit: ""
+sanskrit: "Bilva, Shalatu, Shandilya, Shriphala"
 ayurvedicCategory: ""
 whoStatus: "Monographed in the Ayurvedic Pharmacopoeia of India (API), Indian Pharmacopoeia (IP, 2021), and United States Pharmacopoeia-Herbal Medicines Compendium (USP, 2021). Indian Pharmacopoeia Commission developed a PPI monograph quantifying five phytocompounds: marmelosin, marmesin, psoralen, scopoletin, and umbelliferone, with limits on negative marker aegeline. No dedicated WHO monograph identified. Recognized in Ayurvedic, Siddha, and Unani traditional medicine systems."
 aliases: []

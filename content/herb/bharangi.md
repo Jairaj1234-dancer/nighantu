@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Bharangi is the root of Clerodendrum serratum, family Lamiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III)."
 botanical: "Clerodendrum serratum (L.) Moon"
 family: "Lamiaceae (formerly Verbenaceae)"
-sanskrit: ""
+sanskrit: "Bharngi, Phanji, Padma, Bhringaja"
 ayurvedicCategory: ""
 whoStatus: "Included in Ayurvedic Pharmacopoeia of India; documented in regional WHO SEARO traditional medicine databases"
 aliases: ["Clerodendrum serratum (L.) Moon"]

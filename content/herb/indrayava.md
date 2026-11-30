@@ -9,7 +9,7 @@ group: "Fever-Infection"
 answer: "Indrayava is the seed of Holarrhena pubescens (older name Holarrhena antidysenterica), family Apocynaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Bhadra Yava."
 botanical: "Holarrhena pubescens"
 family: "Apocynaceae"
-sanskrit: ""
+sanskrit: "Indrayava, Bhadrayava, Shakrahva, Vatsakabija"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

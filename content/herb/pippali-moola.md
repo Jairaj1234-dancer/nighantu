@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Pippali Moola is the stem of Piper longum, family Piperaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as pungent (Katu rasa), light and dry (Laghu, Ruksha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Pippali."
 botanical: "Piper longum L. (root)"
 family: "Piperaceae"
-sanskrit: ""
+sanskrit: "Pippalimula, Granthika, Magadha"
 ayurvedicCategory: ""
 whoStatus: "Piper longum referenced in WHO Traditional Medicine Strategy documents; not specifically monographed by WHO; listed in Ayurvedic Pharmacopoeia of India; part of Trikatu (three pungents) classical formulation"
 aliases: ["Piper longum L. (root)", "Pippali Moola", "PippaliMoola"]

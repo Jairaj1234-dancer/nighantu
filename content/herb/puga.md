@@ -9,7 +9,7 @@ group: "Mens-Health-Vitality"
 answer: "Puga is the seed of Areca catechu, family Arecaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as astringent (Kashaya rasa), dry and heavy (Ruksha, Guru guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Ghonta."
 botanical: "Areca catechu"
 family: "Arecaceae"
-sanskrit: ""
+sanskrit: "Puga, Kramuka"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

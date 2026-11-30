@@ -9,7 +9,7 @@ group: "Kasturi"
 answer: "Kasturi is an animal-derived substance used in the Ayurvedic materia medica. Its primary active component is muscone, with muscopyridine and muscopyranol alongside cholesterol and fatty acids."
 botanical: ""
 family: ""
-sanskrit: ""
+sanskrit: "Kasturi, Mriganabhi, Vedhamukhya, Mrigamada"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

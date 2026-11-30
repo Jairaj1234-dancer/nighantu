@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Tala is the inflorescence of Borassus flabellifer, family Arecaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as sweet (Madhura rasa), cold, heavy and unctuous (Shita, Guru, Snigdha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Lekhyapatra."
 botanical: "Borassus flabellifer"
 family: "Arecaceae"
-sanskrit: ""
+sanskrit: "Tala"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

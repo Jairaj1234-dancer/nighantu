@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Devadaru is the heartwood of Cedrus deodara, family Pinaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as bitter (Tikta rasa), light and unctuous (Laghu, Snigdha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Amarataru."
 botanical: "Cedrus deodara (Roxb. ex D.Don) G.Don"
 family: "Pinaceae"
-sanskrit: ""
+sanskrit: "Devadaru, Bhadradaru"
 ayurvedicCategory: ""
 whoStatus: "Described in the Ayurvedic Pharmacopoeia of India and classical texts (Charaka Samhita, Sushruta Samhita, Ashtanga Hridaya). No WHO monograph available. Wood oil is commercially traded internationally."
 aliases: ["Cedrus deodara (Roxb. ex D.Don) G.Don"]

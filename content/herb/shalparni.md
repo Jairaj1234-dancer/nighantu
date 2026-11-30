@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Shalparni is Desmodium gangeticum, family Fabaceae; the Ayurvedic Pharmacopoeia of India has monographs on its root (Part I, Vol. III) and whole plant (Vol. VI). The Pharmacopoeia records the root as bitter and sweet (Tikta, Madhura rasa), heavy (Guru guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Amsumati."
 botanical: "Desmodium gangeticum (L.) DC."
 family: "Fabaceae (Leguminosae)"
-sanskrit: ""
+sanskrit: "Shaliparni, Sthira, Saumya, Vidarigandha"
 ayurvedicCategory: ""
 whoStatus: "Not individually listed in WHO monographs; recognized in Ayurvedic Pharmacopoeia of India as a key Dashamoola ingredient"
 aliases: ["Desmodium gangeticum (L.) DC."]

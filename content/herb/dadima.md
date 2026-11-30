@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Dadima is Punica granatum, family Lythraceae; the Ayurvedic Pharmacopoeia of India has monographs on its seed (Part I, Vol. II), fresh fruit (Vol. IV), fruit rind (Vol. IV) and one other part. WHO publishes a monograph on the plant's fruit rind (Pericarpium Granati, WHO monographs on selected medicinal plants, Vol. 4). It is also called Dantabija."
 botanical: "Punica granatum"
 family: "Lythraceae"
-sanskrit: ""
+sanskrit: "Dadima"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

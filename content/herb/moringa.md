@@ -9,7 +9,7 @@ group: "Liver-Detox"
 answer: "Moringa (Sigru in Sanskrit) is Moringa oleifera, family Moringaceae; the Ayurvedic Pharmacopoeia of India has monographs on its leaf (Part I, Vol. II), root bark (Vol. IV), seed (Vol. IV) and one other part."
 botanical: "Moringa oleifera"
 family: "Moringaceae"
-sanskrit: ""
+sanskrit: "Shobhanjana"
 ayurvedicCategory: "Krimighna (Anthelmintic), Shothahara (Anti-inflammatory)"
 whoStatus: "Not listed in WHO Monographs on Selected Medicinal Plants or EMA-HMPC monographs. Listed in the Ayurvedic Pharmacopoeia of India. FDA (US) and EFSA (EU) recognize Moringa oleifera as a food plant. FAO (Food and Agriculture Organization) has documented its nutritional and medicinal properties. Positive opinions from FDA, EFSA, and CosIng (Cosmetic Ingredients database) for leaves, seed oil, bark, fruits, and flowers."
 aliases: []

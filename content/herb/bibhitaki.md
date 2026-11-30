@@ -9,7 +9,7 @@ group: "Liver-Detox"
 answer: "Bibhitaki (Terminalia bellirica) is classified in Ayurveda as Kasahara (Anti-tussive), Keshya (Hair tonic), from the Combretaceae family. Parts used: fruit. One of three fruits in Triphala."
 botanical: "Terminalia bellirica"
 family: "Combretaceae"
-sanskrit: ""
+sanskrit: "Vibhitaka, Bhutavasa, Kalidruma, Vasanta"
 ayurvedicCategory: "Kasahara (Anti-tussive), Keshya (Hair tonic)"
 whoStatus: ""
 aliases: []

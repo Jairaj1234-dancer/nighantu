@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import { KINDS } from '../../lib/collections';
 import safety from '../../data/safety.json';
 import names from '../../data/names.json';
+import { paryayaView, paryayaFor, cite, display, noteText, PARYAYA_ATTRIBUTION } from '../../lib/paryaya';
 import { abs } from '../../lib/site';
 import { formularySentence } from '../../lib/lead';
 import { related } from '../../lib/related';
@@ -111,6 +112,20 @@ export const GET: APIRoute = async ({ props }) => {
     }
   }
 
+  // The Sanskrit synonyms table from the classical lexicons, as on the page (src/lib/paryaya.ts).
+  const paryayaBlock: string[] = [];
+  const pv = entry.collection === 'herb' ? paryayaView(d.slug, d.title) : null;
+  if (pv) {
+    paryayaBlock.push(
+      `## What is ${d.title} called in Sanskrit?`, '', pv.lead, '',
+      '| Name | Given in |', '| --- | --- |',
+      ...paryayaFor(d.slug).map((n) => `| ${display(n.name)}${n.plain && n.plain.toLowerCase() !== n.name.toLowerCase() ? ` (${n.plain})` : ''} | ${n.witnesses.map(cite).join('; ')} |`),
+      '',
+      `${noteText(pv)} ${PARYAYA_ATTRIBUTION}.`,
+      '',
+    );
+  }
+
   // The same related links as the page, from src/lib/related.ts, so the two cannot disagree.
   const rl = await related();
   const md = (items: { href: string; title: string }[]) => items.map((x) => `[${x.title}](${abs(x.href)})`).join(', ');
@@ -139,6 +154,7 @@ export const GET: APIRoute = async ({ props }) => {
     '',
     ...(facts.length ? ['## Key facts', '', ...facts.map(([k, v]) => `- **${k}:** ${v}`), ''] : []),
     ...nameBlock,
+    ...paryayaBlock,
     entry.body?.trim() ?? '',
     '',
     ...safetyLines,
