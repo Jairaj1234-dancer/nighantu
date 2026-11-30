@@ -1,4 +1,5 @@
 ---
+import { practiceTitle, override } from '../../lib/titles';
 import Base from '../../layouts/Base.astro';
 // Procedure pages are where a reader is closest to needing the thing itself: someone
 // reading about nasya wants the oil, someone reading about tongue scraping wants the
@@ -90,7 +91,7 @@ const jsonld = [
   },
 ];
 ---
-<Base title={`${d.title} · ${SITE_NAME}`} description={d.answer} canonical={canonical} jsonld={jsonld}>
+<Base title={`${override('practice', d.slug) ?? practiceTitle(d)} · ${SITE_NAME}`} description={d.answer} canonical={canonical} jsonld={jsonld}>
   <Crumbs trail={[{ label: 'Practices', href: '/practice/' }, { label: d.title }]} />
   <h1>{d.title}</h1>
 

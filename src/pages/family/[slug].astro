@@ -4,6 +4,7 @@ import Crumbs from '../../components/Crumbs.astro';
 import taxonomy from '../../data/taxonomy.json';
 import { SITE_NAME, abs, rel } from '../../lib/site';
 import { familyGroups, FAMILY_PAGE_MIN } from '../../lib/families';
+import { familyTitle, override } from '../../lib/titles';
 
 export function getStaticPaths() {
   // Three is the floor. A family page with one entry is a stub that says nothing the
@@ -40,7 +41,7 @@ const jsonld = [
   },
 ];
 ---
-<Base title={`${group.family} · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+<Base title={`${override('family', group.slug) ?? familyTitle(group.family)} · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
   <Crumbs trail={[{ label: 'Families', href: '/family/' }, { label: group.family }]} />
   <h1>{group.family}</h1>
 

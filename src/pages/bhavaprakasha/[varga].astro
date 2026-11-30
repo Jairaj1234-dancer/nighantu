@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import bp from '../../data/bhavaprakasha.json';
 import { SITE_NAME, abs, rel } from '../../lib/site';
+import { vargaTitle, override } from '../../lib/titles';
 
 export function getStaticPaths() {
   const { vargas } = bp as any;
@@ -32,7 +33,7 @@ const jsonld = [
   },
 ];
 ---
-<Base title={`${v.name}, Bhavaprakasha Nighantu · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld}>
+<Base title={`${override('bhavaprakasha', v.slug) ?? vargaTitle(v)} · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld}>
   <Crumbs trail={[{ label: 'Bhavaprakasha', href: '/bhavaprakasha/' }, { label: v.name }]} />
   <h1>{v.name}</h1>
 

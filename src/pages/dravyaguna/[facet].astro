@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import dg from '../../data/dravyaguna.json';
 import { SITE_NAME, abs, rel } from '../../lib/site';
+import { facetTitle } from '../../lib/titles';
 
 const FIELD_LABEL: Record<string, string> = {
   rasa: 'taste (rasa)',
@@ -50,7 +51,7 @@ const jsonld = [
   },
 ];
 ---
-<Base title={`${value} ${field} · Dravyaguna · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+<Base title={`${facetTitle(field, value, gloss, matches.length)} · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
   <Crumbs trail={[{ label: 'Dravyaguna', href: '/dravyaguna/' }, { label: `${value} ${field}` }]} />
   <h1>{value} {field}</h1>
 
