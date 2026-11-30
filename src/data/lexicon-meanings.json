@@ -1,0 +1,459 @@
+{
+  "name": "Lexicon meanings",
+  "description": "One-sentence meanings, in this project's own words, for lexicon terms whose page would otherwise open without saying what the term means. Each sentence is grounded in a classical passage already recorded and checked on the term's own record in lexicon.json; `cite` names that passage and scripts/check-lexicon-meanings.mjs refuses any entry whose cite does not match one. WHO and translator wording is not reused.",
+  "license": "CC BY 4.0",
+  "records": {
+    "dosha": {
+      "meaning": "Dosha is the Ayurvedic name for the regulating factors of the body, vata, pitta and kapha, whose balance the classical texts equate with health and whose disturbance they place at the start of disorder; Charaka also names two mental doshas, rajas and tamas.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "ojas": {
+      "meaning": "Ojas is the Ayurvedic term for the refined essence of all seven bodily tissues (dhatus), described as the basis of the body's strength and steadiness, whose depletion weakens the whole person.",
+      "cite": "Sushruta Samhita, Sutrasthana 15"
+    },
+    "panchakarma": {
+      "meaning": "Panchakarma means 'the five actions': the set of five cleansing procedures, in Charaka's scheme therapeutic emesis (vamana), purgation (virechana), decoction enema (niruha), oil enema (anuvasana) and nasal administration (nasya), carried out after preparatory oleation and sudation.",
+      "cite": "Charaka Samhita, Sutrasthana 2"
+    },
+    "adana-kala": {
+      "meaning": "Adana kala is the half of the year during the sun's northward course, from late winter (shishira) to summer (grishma), which Charaka describes as a drying, depleting period in which bodily strength declines.",
+      "cite": "Charaka Samhita, Sutrasthana 6"
+    },
+    "visarga-kala": {
+      "meaning": "Visarga kala is the half of the year during the sun's southward course, from the rains (varsha) to early winter (hemanta), which Charaka describes as a cooling, replenishing period in which bodily strength builds up.",
+      "cite": "Charaka Samhita, Sutrasthana 6"
+    },
+    "agnimandya": {
+      "meaning": "Agnimandya means weakness of the digestive fire (agni): a state in which food is digested slowly or incompletely, which the classical texts link to the formation of ama.",
+      "cite": "Charaka Samhita, Cikitsasthana 15"
+    },
+    "ahara-shakti": {
+      "meaning": "Ahara shakti is a person's capacity for food, which Charaka assesses by two things: how much the person can take in and how well they can digest it.",
+      "cite": "Charaka Samhita, Vimanasthana 8"
+    },
+    "ahara-vidhi-vidhana": {
+      "meaning": "Ahara vidhi vidhana is Charaka's set of rules for how to eat: warm and unctuous food, in proper quantity, after the previous meal is digested, in a calm setting, neither too fast nor too slow.",
+      "cite": "Charaka Samhita, Vimanasthana 1"
+    },
+    "ahitayu": {
+      "meaning": "Ahitayu is 'unwholesome life', defined in Charaka only as the reverse of hitayu, the life of beneficial conduct.",
+      "cite": "Charaka Samhita, Sutrasthana 30"
+    },
+    "hitayu": {
+      "meaning": "Hitayu is 'wholesome life': a life marked by goodwill to others, honesty, self-restraint and considered conduct, as Charaka lists it.",
+      "cite": "Charaka Samhita, Sutrasthana 30"
+    },
+    "sukhayu": {
+      "meaning": "Sukhayu is 'happy life': life free of bodily and mental illness, with youth, strength, knowledge and the means to enjoy what one seeks, as Charaka defines it.",
+      "cite": "Charaka Samhita, Sutrasthana 30"
+    },
+    "duhkhayu": {
+      "meaning": "Duhkhayu is 'unhappy life', defined in Charaka only as the reverse of sukhayu.",
+      "cite": "Charaka Samhita, Sutrasthana 30"
+    },
+    "ayu": {
+      "meaning": "Ayu means life, which Charaka defines as the union of body, senses, mind and self, sustained over time.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "ayurveda": {
+      "meaning": "Ayurveda means 'knowledge of life': in Charaka's definition, the body of knowledge that sets out what makes a life wholesome or unwholesome, happy or unhappy, what supports or harms it, and its measure.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "akriti-pariksha": {
+      "meaning": "Akriti pariksha is examination of a person's build and general appearance, the eighth of the eight sites of examination (ashtavidha pariksha) listed in Yogaratnakara.",
+      "cite": "Yogaratnakara, Purvardha"
+    },
+    "ashtavidha-pariksha": {
+      "meaning": "Ashtavidha pariksha is the eightfold examination of a patient set out in Yogaratnakara: pulse, urine, stool, tongue, voice and body sounds, touch, eyes and general build.",
+      "cite": "Yogaratnakara, Purvardha"
+    },
+    "nadi-pariksha": {
+      "meaning": "Nadi pariksha is examination of the pulse, read at the root of the thumb, whose gait the medieval texts describe differently for vata, pitta and kapha.",
+      "cite": "Sharngadhara Samhita, Purvakhanda 3"
+    },
+    "mutra-pariksha": {
+      "meaning": "Mutra pariksha is examination of the urine, the second of the eight sites of examination in Yogaratnakara, which describes collecting it in the last part of the night and inspecting it in a vessel.",
+      "cite": "Yogaratnakara, Purvardha"
+    },
+    "mala-pariksha": {
+      "meaning": "Mala pariksha is examination of the stool, the third of the eight sites of examination in Yogaratnakara, which describes its appearance for each dosha.",
+      "cite": "Yogaratnakara, Purvardha"
+    },
+    "jihva-pariksha": {
+      "meaning": "Jihva pariksha is examination of the tongue, one of the eight sites of examination in Yogaratnakara, which describes its texture and colour for each dosha.",
+      "cite": "Yogaratnakara, Purvardha"
+    },
+    "drik-pariksha": {
+      "meaning": "Drik pariksha is examination of the eyes, the seventh of the eight sites of examination listed in Yogaratnakara.",
+      "cite": "Yogaratnakara, Purvardha"
+    },
+    "shabda-pariksha": {
+      "meaning": "Shabda pariksha is examination by hearing: listening to the voice and to body sounds such as bowel sounds and joint cracking.",
+      "cite": "Charaka Samhita, Vimanasthana 4"
+    },
+    "sparsha-pariksha": {
+      "meaning": "Sparsha pariksha is examination by touch, in which the physician's hand assesses the body for normal and abnormal findings.",
+      "cite": "Charaka Samhita, Vimanasthana 4"
+    },
+    "sparshana": {
+      "meaning": "Sparshana is examination by touch, the second of the three methods of examining a patient (seeing, touching and questioning) in Ashtanga Hridaya.",
+      "cite": "Ashtanga Hridaya, Sutrasthana 1"
+    },
+    "darshana": {
+      "meaning": "Darshana is examination by observation, the first of the three methods of examining a patient (seeing, touching and questioning) in Ashtanga Hridaya.",
+      "cite": "Ashtanga Hridaya, Sutrasthana 1"
+    },
+    "prashna": {
+      "meaning": "Prashna is examination by questioning: learning from the patient what the physician cannot perceive directly, the third of the three methods of examination.",
+      "cite": "Charaka Samhita, Vimanasthana 4"
+    },
+    "dashavidha-pariksha": {
+      "meaning": "Dashavidha pariksha is Charaka's tenfold examination of the patient, covering constitution, current imbalance, tissue quality, build, body proportion, adaptability, mind, digestive capacity, exercise capacity and age, made to judge the person's strength.",
+      "cite": "Charaka Samhita, Vimanasthana 8"
+    },
+    "samhanana": {
+      "meaning": "Samhanana is compactness of the body, one of the items of Charaka's tenfold examination, judged by how firm, well-knit and well-proportioned the frame is.",
+      "cite": "Charaka Samhita, Vimanasthana 8"
+    },
+    "vyayama-shakti": {
+      "meaning": "Vyayama shakti is capacity for physical exertion, one of the items of Charaka's tenfold examination, judged by how much work a person can do.",
+      "cite": "Charaka Samhita, Vimanasthana 8"
+    },
+    "alochaka-pitta": {
+      "meaning": "Alochaka pitta is the form of pitta seated in the eyes that, in the classical account, enables the perception of visible form.",
+      "cite": "Sushruta Samhita, Sutrasthana 21"
+    },
+    "bhrajaka-pitta": {
+      "meaning": "Bhrajaka pitta is the form of pitta seated in the skin, described as giving the skin its lustre and as processing substances applied to it, such as massage oils.",
+      "cite": "Sushruta Samhita, Sutrasthana 21"
+    },
+    "pachaka-pitta": {
+      "meaning": "Pachaka pitta is the form of pitta seated between the stomach and the intestines that digests food and separates nutrient from waste.",
+      "cite": "Sushruta Samhita, Sutrasthana 21"
+    },
+    "ranjaka-pitta": {
+      "meaning": "Ranjaka pitta is the form of pitta that gives colour to the nutrient fluid (rasa); Sushruta seats it in the liver and spleen, Vagbhata in the stomach.",
+      "cite": "Sushruta Samhita, Sutrasthana 21"
+    },
+    "sadhaka-pitta": {
+      "meaning": "Sadhaka pitta is the form of pitta seated in the heart that, in the classical account, enables a person to accomplish what the mind intends; Vagbhata adds intellect, memory and self-regard to its functions.",
+      "cite": "Sushruta Samhita, Sutrasthana 21"
+    },
+    "avalambaka-kapha": {
+      "meaning": "Avalambaka kapha is the form of kapha seated in the chest, described as supporting the heart and the upper back.",
+      "cite": "Sushruta Samhita, Sutrasthana 21"
+    },
+    "bodhaka-kapha": {
+      "meaning": "Bodhaka kapha is the form of kapha seated at the root of the tongue and the throat that, in the classical account, makes taste perceptible.",
+      "cite": "Sushruta Samhita, Sutrasthana 21"
+    },
+    "kledaka-kapha": {
+      "meaning": "Kledaka kapha is the name later texts give to the kapha seated in the stomach, which Sushruta describes as supporting the other seats of kapha in the body.",
+      "cite": "Sushruta Samhita, Sutrasthana 21"
+    },
+    "shleshaka-kapha": {
+      "meaning": "Shleshaka kapha is the form of kapha seated in the joints that keeps them bound together and moving smoothly.",
+      "cite": "Sushruta Samhita, Sutrasthana 21"
+    },
+    "tarpaka-kapha": {
+      "meaning": "Tarpaka kapha is the form of kapha seated in the head, described as nourishing and sustaining the sense organs.",
+      "cite": "Sushruta Samhita, Sutrasthana 21"
+    },
+    "ama-visha": {
+      "meaning": "Amavisha, literally 'ama-poison', is a condition Charaka names among the effects of incompatible food (viruddha ahara), in which undigested matter (ama) acts on the body like a poison.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "amla": {
+      "meaning": "Amla is the sour taste, one of the six tastes (rasa), described as light, hot and unctuous and as kindling the appetite.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "madhura": {
+      "meaning": "Madhura is the sweet taste, first of the six tastes (rasa), described as unctuous, cold and heavy and as building the body's tissues.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "lavana": {
+      "meaning": "Lavana is the salty taste, one of the six tastes (rasa), described as moderately heavy, unctuous and hot.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "katu": {
+      "meaning": "Katu is the pungent taste, one of the six tastes (rasa), described as light, hot and dry.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "tikta": {
+      "meaning": "Tikta is the bitter taste, one of the six tastes (rasa), described as dry, cold and light and as composed mainly of air and space.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "kashaya": {
+      "meaning": "Kashaya is the astringent taste, the sixth of the six tastes (rasa), described as drying and binding and as composed mainly of air and earth.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "anurasa": {
+      "meaning": "Anurasa is the secondary or faint taste of a substance, the one that is not dominant and is perceived after, or less clearly than, its main taste.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "vipaka": {
+      "meaning": "Vipaka is the taste-like effect a substance has after digestion, known from its later effects in the body; Charaka recognises three, sweet, sour and pungent.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "virya": {
+      "meaning": "Virya is the potency of a substance, the property through which it acts; Charaka records both an eightfold and a twofold (hot or cold) account of it.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "prabhava": {
+      "meaning": "Prabhava is the specific action of a substance that cannot be explained by its taste, potency or post-digestive effect, as when two substances alike in all three act differently.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "karma-dravyaguna": {
+      "meaning": "Karma, in dravyaguna, is the action of a substance: what it does in the body, as distinct from the qualities (guna) it has.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "dravya": {
+      "meaning": "Dravya means substance: in Charaka's definition, that in which qualities and actions reside and which is their underlying cause.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "gurvadi-guna": {
+      "meaning": "Gurvadi guna are the twenty physical qualities, arranged in ten opposing pairs beginning with heavy (guru) and ending with liquid (drava), by which Ayurveda describes substances.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "guru": {
+      "meaning": "Guru means heavy, the first of the twenty physical qualities (gurvadi guna), described as bulk-building and as a quality of kapha.",
+      "cite": "Charaka Samhita, Sutrasthana 22"
+    },
+    "laghu": {
+      "meaning": "Laghu means light, the opposite of heavy (guru) among the twenty physical qualities, and a quality of vata.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "drava": {
+      "meaning": "Drava means liquid or fluid, the last of the twenty physical qualities (gurvadi guna), paired with dense (sandra).",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "kathina": {
+      "meaning": "Kathina means hard, one of the twenty physical qualities, paired with soft (mridu) and associated with earth-dominant substances.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "mridu": {
+      "meaning": "Mridu means soft or mild, one of the twenty physical qualities, paired with hard (kathina) and listed among the qualities of kapha.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "khara": {
+      "meaning": "Khara means rough, one of the twenty physical qualities, paired with smooth (shlakshna) and listed among the qualities of vata.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "manda": {
+      "meaning": "Manda means slow or dull, one of the twenty physical qualities, paired with sharp (tikshna) and associated with earth- and water-dominant substances.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "tikshna": {
+      "meaning": "Tikshna means sharp or penetrating, one of the twenty physical qualities, paired with slow (manda) and listed among the qualities of pitta.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "picchila": {
+      "meaning": "Picchila means slimy or sticky, one of the twenty physical qualities, paired with clear (vishada) and listed among the qualities of kapha.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "vishada": {
+      "meaning": "Vishada means clear or non-slimy, one of the twenty physical qualities, paired with slimy (picchila) and listed among the qualities of vata.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "sthula": {
+      "meaning": "Sthula means gross or bulky, one of the twenty physical qualities, paired with subtle (sukshma) and described as bulk-building.",
+      "cite": "Charaka Samhita, Sutrasthana 22"
+    },
+    "sukshma": {
+      "meaning": "Sukshma means subtle or fine, one of the twenty physical qualities, paired with gross (sthula); a subtle substance is understood to penetrate fine channels.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "ushna": {
+      "meaning": "Ushna means hot, one of the twenty physical qualities and one of the two potencies (virya), paired with cold (shita) and listed among the qualities of pitta.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "rukshana": {
+      "meaning": "Rukshana is drying therapy, one of the six basic therapeutic measures, using means that make the body dry, rough and clear.",
+      "cite": "Charaka Samhita, Sutrasthana 22"
+    },
+    "langhana-pachana": {
+      "meaning": "Langhana pachana is the combination of lightening measures such as fasting with digestive (pachana) preparations, the middle of Charaka's three grades of depleting therapy.",
+      "cite": "Charaka Samhita, Vimanasthana 3"
+    },
+    "anupana": {
+      "meaning": "Anupana is the drink taken with or after food or medicine, chosen to suit what is taken and the person, which Charaka says aids digestion and satisfies.",
+      "cite": "Charaka Samhita, Sutrasthana 27"
+    },
+    "pathya": {
+      "meaning": "Pathya is whatever is wholesome for a person: diet and conduct that do not harm the channels of the body, judged relative to quantity, time, method, place, body and dosha.",
+      "cite": "Charaka Samhita, Sutrasthana 25"
+    },
+    "viruddha-ahara": {
+      "meaning": "Viruddha ahara is incompatible food: food or combinations of foods that disturb the doshas without being eliminated, such as fish taken with milk; Charaka lists eighteen kinds of incompatibility.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "vega-dharana": {
+      "meaning": "Vega dharana is suppression of the body's natural urges, such as urine, stool, sneezing or yawning, which Charaka lists as thirteen urges not to be held back.",
+      "cite": "Charaka Samhita, Sutrasthana 7"
+    },
+    "nidra": {
+      "meaning": "Nidra is sleep, which Charaka describes as arising when the mind and the senses withdraw from their objects, and on which well-being, strength and clarity are said to depend.",
+      "cite": "Charaka Samhita, Sutrasthana 21"
+    },
+    "ritu": {
+      "meaning": "Ritu means season: the classical year has six ritus of two months each, grouped into the depleting (adana) and replenishing (visarga) halves of the year.",
+      "cite": "Charaka Samhita, Sutrasthana 6"
+    },
+    "ritucharya": {
+      "meaning": "Ritucharya is seasonal regimen: the diet and conduct the classical texts adjust for each of the six seasons.",
+      "cite": "Charaka Samhita, Sutrasthana 6"
+    },
+    "ratricharya": {
+      "meaning": "Ratricharya is night regimen, the evening and night counterpart to the daily regimen (dinacharya), to which Yogaratnakara gives a section of its own.",
+      "cite": "Yogaratnakara, Purvardha"
+    },
+    "sadvritta": {
+      "meaning": "Sadvritta is the code of good conduct in Charaka, ethical and personal rules whose two stated aims are health and mastery of the senses.",
+      "cite": "Charaka Samhita, Sutrasthana 8"
+    },
+    "swastha": {
+      "meaning": "Swastha means a healthy person: in Sushruta's definition, one whose doshas, digestive fire, tissues and excretions are balanced and whose self, senses and mind are content.",
+      "cite": "Sushruta Samhita, Sutrasthana XV"
+    },
+    "swasthya": {
+      "meaning": "Swasthya means health, and its protection in the healthy is the first of Ayurveda's two stated aims in Charaka, the second being relief of the ill.",
+      "cite": "Charaka Samhita, Sutrasthana 30"
+    },
+    "swasthavritta": {
+      "meaning": "Swasthavritta is the regimen for staying healthy: the daily, seasonal and personal conduct the classical texts set out for people who are well.",
+      "cite": "Charaka Samhita, Sutrasthana 8"
+    },
+    "bala-vriddhi": {
+      "meaning": "Bala vriddhi means increase of strength, and Charaka lists the factors that build it, such as a favourable place and season, good constitution, wholesome food and a strong mind.",
+      "cite": "Charaka Samhita, Sharirasthana 6"
+    },
+    "dhatu-poshana": {
+      "meaning": "Dhatu poshana is the nourishment of the seven bodily tissues in succession, from nutrient fluid (rasa) through blood, muscle, fat, bone and marrow to reproductive tissue (shukra).",
+      "cite": "Charaka Samhita, Cikitsasthana 15"
+    },
+    "saptadhatu": {
+      "meaning": "Saptadhatu means the seven bodily tissues: rasa (nutrient fluid), rakta (blood), mamsa (muscle), medas (fat), asthi (bone), majja (marrow) and shukra (reproductive tissue).",
+      "cite": "Sushruta Samhita, Sutrasthana 14"
+    },
+    "shukra-dhatu": {
+      "meaning": "Shukra dhatu is the reproductive tissue, the last of the seven tissues, which Sushruta describes as formed from nutrient fluid over about a month and as giving strength and the capacity to conceive.",
+      "cite": "Sushruta Samhita, Sutrasthana 14"
+    },
+    "para-ojas": {
+      "meaning": "Para ojas is the foremost ojas, a small measure seated in the heart, on which, in Charaka's account, life itself depends.",
+      "cite": "Charaka Samhita, Sutrasthana 30"
+    },
+    "apara-ojas": {
+      "meaning": "Apara ojas is the second kind of ojas distinguished by the commentators, the ojas spread through the whole body, as against the foremost ojas seated in the heart; Charaka gives the measure of ojas as half an anjali (a cupped handful).",
+      "cite": "Charaka Samhita, Sharirasthana 7"
+    },
+    "dosha-kshaya": {
+      "meaning": "Dosha kshaya means depletion of a dosha below its normal measure, recognised by the loss of that dosha's own signs.",
+      "cite": "Charaka Samhita, Sutrasthana 17"
+    },
+    "mala-kshaya": {
+      "meaning": "Mala kshaya means depletion of the body's excretions (stool, urine or sweat) below their normal measure, with signs the classical texts list for each.",
+      "cite": "Sushruta Samhita, Sutrasthana 15"
+    },
+    "mala-vriddhi": {
+      "meaning": "Mala vriddhi means increase of the body's excretions (stool, urine or sweat) beyond their normal measure, with signs the classical texts list for each.",
+      "cite": "Sushruta Samhita, Sutrasthana 15"
+    },
+    "dosha-dushya-sammurchana": {
+      "meaning": "Dosha dushya sammurchana is the modern name for the point at which aggravated doshas lodge in and combine with a susceptible tissue (dushya), the stage Sushruta calls sthana samshraya.",
+      "cite": "Sushruta Samhita, Sutrasthana 21"
+    },
+    "hetu": {
+      "meaning": "Hetu means cause: in clinical use a cause of disease, synonymous with nidana, and in Charaka's logic also a ground of knowledge.",
+      "cite": "Charaka Samhita, Nidanasthana 1"
+    },
+    "nidana": {
+      "meaning": "Nidana means the cause of a disease; Charaka gives it eight synonyms, and the word also names the first of the five means of understanding a disease (nidana panchaka).",
+      "cite": "Charaka Samhita, Nidanasthana 1"
+    },
+    "nidana-panchaka": {
+      "meaning": "Nidana panchaka is the five means of understanding a disease: its cause, prodrome, signs, response to trial measures (upashaya) and pathogenesis (samprapti).",
+      "cite": "Charaka Samhita, Nidanasthana 1"
+    },
+    "purvarupa": {
+      "meaning": "Purvarupa is the prodrome: the signs of a disease that appear before it has fully manifested.",
+      "cite": "Charaka Samhita, Nidanasthana 1"
+    },
+    "rupa": {
+      "meaning": "Rupa means the manifest signs and symptoms of a disease, the third of the five means of understanding it; Charaka calls them linga.",
+      "cite": "Charaka Samhita, Nidanasthana 1"
+    },
+    "lakshana": {
+      "meaning": "Lakshana means a characteristic sign: the word the classical texts use for the features by which a disease or state is recognised.",
+      "cite": "Charaka Samhita, Nidanasthana 1"
+    },
+    "upashaya": {
+      "meaning": "Upashaya is the response to a trial of medicine, diet or conduct that brings relief, used diagnostically to confirm the nature of a condition.",
+      "cite": "Charaka Samhita, Nidanasthana 1"
+    },
+    "anupashaya": {
+      "meaning": "Anupashaya is the opposite of upashaya: a medicine, diet or conduct that makes a condition worse, which also helps identify it.",
+      "cite": "Charaka Samhita, Nidanasthana 1"
+    },
+    "samprapti": {
+      "meaning": "Samprapti is the pathogenesis of a disease, the way it comes about from its cause, analysed by Charaka in terms of number, dominance, type, variation, strength and time.",
+      "cite": "Charaka Samhita, Nidanasthana 1"
+    },
+    "sadhya": {
+      "meaning": "Sadhya is the prognostic class of conditions considered amenable to treatment, divided in Charaka into those manageable easily and those manageable with difficulty.",
+      "cite": "Charaka Samhita, Sutrasthana 10"
+    },
+    "krichchhrasadhya": {
+      "meaning": "Krichchhrasadhya is the prognostic class of conditions considered manageable only with difficulty, where the cause, prodrome and signs are of moderate strength.",
+      "cite": "Charaka Samhita, Sutrasthana 10"
+    },
+    "asadhya": {
+      "meaning": "Asadhya is the prognostic class of conditions not considered amenable to treatment, which Charaka divides into those that can only be kept under control (yapya) and those beyond treatment (anupakrama).",
+      "cite": "Charaka Samhita, Sutrasthana 10"
+    },
+    "roga-marga": {
+      "meaning": "Roga marga means the three pathways of disease in Charaka: the outer (the skin and blood), the middle (vital points, bones and joints) and the inner (the alimentary tract).",
+      "cite": "Charaka Samhita, Sutrasthana 11"
+    },
+    "manovaha-srotas": {
+      "meaning": "Manovaha srotas are the channels that carry the mind, which Charaka describes as obstructed by aggravated doshas in disorders of the mind.",
+      "cite": "Charaka Samhita, Nidanasthana 7"
+    },
+    "svedavaha-srotas": {
+      "meaning": "Svedavaha srotas are the channels that carry sweat, rooted, in Charaka's account, in fat and the hair follicles.",
+      "cite": "Charaka Samhita, Vimanasthana 5"
+    },
+    "stanyavaha-srotas": {
+      "meaning": "Stanyavaha srotas are the channels that carry breast milk; Sushruta describes a pair of vessels in the breasts that carry it.",
+      "cite": "Sushruta Samhita, Sharirasthana 9"
+    },
+    "srotamsi": {
+      "meaning": "Srotamsi is the plural of srotas, the channels of the body through which substances, tissues and the mind are carried; Charaka enumerates thirteen.",
+      "cite": "Charaka Samhita, Vimanasthana 5"
+    },
+    "indriya-artha": {
+      "meaning": "Indriyartha means the objects of the senses: sound, touch, form, taste and smell.",
+      "cite": "Charaka Samhita, Sutrasthana 8"
+    },
+    "loka-purusha-samya": {
+      "meaning": "Loka purusha samya is the principle that the person is a small copy of the universe, made of the same elements, so that what is in one is found in the other.",
+      "cite": "Charaka Samhita, Sharirasthana 5"
+    },
+    "purusha": {
+      "meaning": "Purusha means the person, which Charaka defines in three ways: as the union of mind, self and body; as the five elements with consciousness; and as an aggregate of twenty-four principles.",
+      "cite": "Charaka Samhita, Sharirasthana 1"
+    },
+    "trisutra": {
+      "meaning": "Trisutra means the three pillars of Ayurvedic knowledge in Charaka: cause (hetu), sign (linga) and remedy (aushadha).",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "panchakosha-ayurveda": {
+      "meaning": "Panchakosha means the five sheaths of the self, from the food-made body to the sheath of bliss, a doctrine of the Taittiriya Upanishad that some modern writing applies to Ayurveda.",
+      "cite": "Taittiriya Upanishad, Brahmananda Valli 1"
+    },
+    "samprapti-ghataka": {
+      "meaning": "Samprapti ghataka are the components into which modern Ayurvedic teaching breaks down the pathogenesis (samprapti) of a disease: the dosha involved, the affected tissue (dushya), the channel (srotas) and its kind of disturbance, the sites of origin and of manifestation, and the state of the digestive fire (agni).",
+      "cite": null
+    }
+  }
+}

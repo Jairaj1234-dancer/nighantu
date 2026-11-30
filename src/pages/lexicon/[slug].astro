@@ -20,6 +20,7 @@ import { abs, rel } from '../../lib/site';
 import { conceptLinksFor } from '../../lib/concept-links';
 import { termSlug, familyMembers } from '../../lib/lexicon-links';
 import { whoLead } from '../../lib/who-lead';
+import meanings from '../../data/lexicon-meanings.json';
 
 export function getStaticPaths() {
   return ((lexicon as any).records as any[]).map((r) => ({ params: { slug: r.slug }, props: { r } }));
@@ -67,10 +68,25 @@ const whoPlain = who
     + (who.description ? ` and describes as: "${who.description}"${/[.!?]$/.test(who.description) ? '' : '.'}` : '.')
   : null;
 
+/**
+ * Our own one-sentence meaning, where the WHO entry gives no quotable description.
+ *
+ * Without it these pages opened with "the WHO keeps it untranslated as Dosha" or "is an Ayurvedic
+ * technical term", neither of which says what the word means. The sentence is in our own words and
+ * names the classical passage it rests on, which is one of the passages already listed and checked
+ * on this page; scripts/check-lexicon-meanings.mjs refuses any entry whose citation is not.
+ */
+const own = !who?.description ? ((meanings as any).records?.[r.slug] ?? null) : null;
+const ownText = own
+  ? `${String(own.meaning).replace(/\.\s*$/, '')}${own.cite ? ` (${own.cite})` : ''}.`
+  : null;
+
 const title = who
   ? `What is ${displayName} in Ayurveda? Meaning, WHO ${who.description ? 'definition' : 'term'} and translations`
   : `What is ${displayName} in Ayurveda? Meaning and translations`;
-const description = whoPlain && whoPlain.length <= 300
+const description = ownText
+  ? ownText
+  : whoPlain && whoPlain.length <= 300
   ? whoPlain
   : who
   ? `${name}${r.devanagari ? ` (${r.devanagari})` : ''} is the Ayurvedic term the ${WHO_NAME} renders as "${who.term}" (entry ${who.ita}).`
@@ -98,7 +114,7 @@ const jsonld = [
     '@id': `${abs(canonical)}#term`,
     name,
     alternateName: [r.devanagari, ...(r.alternates ?? [])].filter(Boolean),
-    description: first ?? undefined,
+    description: ownText ?? first ?? undefined,
     url: abs(canonical),
     inDefinedTermSet: { '@type': 'DefinedTermSet', '@id': `${abs('/lexicon/')}#termset`, name: 'Age Ayurveda Nighantu Ayurvedic terminology lexicon', url: abs('/lexicon/') },
   },
@@ -106,15 +122,16 @@ const jsonld = [
 ---
 <Page title={title} description={description} canonical={canonical} updated={data.updatedAt}
   trail={[{ label: 'Lexicon', href: '/lexicon/' }, { label: displayName }]} jsonld={jsonld}>
+  {ownText && <p class="answer">{ownText}</p>}
   {who && (
-    <p class="answer">
+    <p class={ownText ? undefined : 'answer'}>
       <strong>{name}</strong>{r.devanagari && <> <span class="deva">{r.devanagari}</span></>} is the
       Ayurvedic term the {WHO_NAME} {sameAsName ? <>keeps untranslated as "{who.term}"</> : <>renders as "{who.term}"</>} (entry {who.ita}){who.description
         ? <> and describes as: "{who.description}"{/[.!?]$/.test(who.description) ? '' : '.'}</>
         : <>.</>}
     </p>
   )}
-  <p class={who ? undefined : 'answer'}>
+  <p class={who || ownText ? undefined : 'answer'}>
     {!who && <><strong>{name}</strong>{r.devanagari && <> <span class="deva">{r.devanagari}</span></>} is an
     Ayurvedic technical term.</>}
     {distinct.length === 1 && <> It is rendered into English as "{r.renderings[0].english}".</>}

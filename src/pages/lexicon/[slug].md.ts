@@ -11,6 +11,8 @@ import conceptsData from '../../data/concepts.json';
 import { abs } from '../../lib/site';
 import { conceptLinksFor } from '../../lib/concept-links';
 import { termSlug, familyMembers } from '../../lib/lexicon-links';
+import { whoLead } from '../../lib/who-lead';
+import meanings from '../../data/lexicon-meanings.json';
 
 export function getStaticPaths() {
   return ((lexicon as any).records as any[]).map((r) => ({ params: { slug: r.slug }, props: { r } }));
@@ -31,6 +33,11 @@ export const GET: APIRoute = ({ props }) => {
     `> Canonical version of this page: ${abs(`/lexicon/${r.slug}/`)}`,
     '',
   ];
+
+  // Same opener as the HTML page: our own one-sentence meaning where WHO gives no quotable
+  // description, with the classical passage it rests on (src/data/lexicon-meanings.json).
+  const own = !whoLead(r)?.description ? ((meanings as any).records?.[r.slug] ?? null) : null;
+  if (own) out.push(`${String(own.meaning).replace(/\.\s*$/, '')}${own.cite ? ` (${own.cite})` : ''}.`, '');
 
   if (distinct.length > 1) {
     const across = r.renderings.length > distinct.length ? ` across ${r.renderings.length} sources` : '';
