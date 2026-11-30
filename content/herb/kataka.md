@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Kataka is the seed of Strychnos potatorum, family Loganiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as sweet, bitter and astringent (Madhura, Tikta, Kashaya rasa), heavy and cold (Guru, Shita guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Nirmali."
 botanical: "Strychnos potatorum L.f."
 family: "Loganiaceae"
-sanskrit: ""
+sanskrit: "Kataka, Kata, Chhedaniya"
 ayurvedicCategory: ""
 whoStatus: "Not in WHO monographs; recognized in Ayurvedic Pharmacopoeia of India as Kataka (Nirmali); WHO acknowledges natural coagulants for water purification in developing countries"
 aliases: ["Strychnos potatorum L.f."]

@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Ushira is the root of Vetiveria zizanioides, family Poaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as bitter and sweet (Tikta, Madhura rasa), light and unctuous (Laghu, Snigdha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Adhaya."
 botanical: "Vetiveria zizanioides (L.) Nash (syn. Chrysopogon zizanioides (L.) Roberty)"
 family: "Poaceae (Gramineae)"
-sanskrit: ""
+sanskrit: "Virana, Vira"
 ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs on selected medicinal plants; FDA GRAS status for flavoring use; recognized in Ayurvedic and Unani pharmacopoeias"
 aliases: ["Vetiveria zizanioides (L.) Nash (syn. Chrysopogon zizanioides (L.) Roberty)"]

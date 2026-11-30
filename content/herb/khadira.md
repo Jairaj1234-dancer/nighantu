@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Khadira is the heartwood of Acacia catechu, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and astringent (Tikta, Kashaya rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka)."
 botanical: "Acacia catechu (L.f.) Willd."
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Khadira, Shvetasara, Karmuka, Kubjakantaka"
 ayurvedicCategory: ""
 whoStatus: "Acacia catechu is listed in the Ayurvedic Pharmacopoeia of India and recognized by Indian traditional medicine regulatory authorities (AYUSH). Referenced in WHO traditional medicine guidelines for South-East Asia region. No dedicated WHO monograph currently published."
 aliases: ["Acacia catechu (L.f.) Willd."]

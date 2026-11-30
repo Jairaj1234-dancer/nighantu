@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Shyonaka is the root of Oroxylum indicum, family Bignoniaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as astringent and bitter (Kashaya, Tikta rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Aralu."
 botanical: "Oroxylum indicum (L.) Kurz"
 family: "Bignoniaceae"
-sanskrit: ""
+sanskrit: "Shyonaka, Katvanga, Prithushimba, Shukanasa"
 ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs; included in the Ayurvedic Pharmacopoeia of India; listed as threatened in many regions due to overexploitation"
 aliases: ["Oroxylum indicum (L.) Kurz"]

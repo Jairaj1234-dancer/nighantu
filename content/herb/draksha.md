@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Draksha is the fruit of Vitis vinifera, family Vitaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as sweet and astringent (Madhura, Kashaya rasa), heavy, mobile and unctuous (Guru, Sara, Snigdha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Gostani."
 botanical: "Vitis vinifera"
 family: "Vitaceae"
-sanskrit: ""
+sanskrit: "Draksha"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

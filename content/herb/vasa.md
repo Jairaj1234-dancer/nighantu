@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Vasa is Adhatoda vasica, family Acanthaceae; the Ayurvedic Pharmacopoeia of India has monographs on its leaf (Part I, Vol. I) and root (Vol. IV). The Pharmacopoeia records the leaf as bitter and astringent (Tikta, Kashaya rasa), light (Laghu guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Atarusa."
 botanical: "Adhatoda vasica Nees (syn. Justicia adhatoda L.)"
 family: "Acanthaceae"
-sanskrit: ""
+sanskrit: "Atarusha, Vasaka, Vrisha, Sinhika"
 ayurvedicCategory: ""
 whoStatus: "Included in WHO manual on Traditional Medicine in Primary Health Care; WHO Special Programme of Research in Human Reproduction investigated vasicine for fertility regulation; Ayurvedic Pharmacopoeia of India listed"
 aliases: ["Adhatoda vasica Nees (syn. Justicia adhatoda L.)"]

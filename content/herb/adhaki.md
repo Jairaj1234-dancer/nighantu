@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Adhaki is Cajanus cajan, family Fabaceae; the Ayurvedic Pharmacopoeia of India has monographs on its root (Part I, Vol. III) and seed (Vol. IV). The Pharmacopoeia records the root as astringent and sweet (Kashaya, Madhura rasa), dry and light (Ruksha, Laghu guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Kaksi."
 botanical: "Cajanus cajan (L.) Millsp."
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Adhaki, Tuvari"
 ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs on selected medicinal plants; recognized as an important food legume by FAO; GRAS (Generally Recognized as Safe) status for food use"
 aliases: ["Cajanus cajan (L.) Millsp."]

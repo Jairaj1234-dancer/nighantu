@@ -9,7 +9,7 @@ group: "Joint-Musculoskeletal"
 answer: "Dhava is Anogeissus latifolia, family Combretaceae; the Ayurvedic Pharmacopoeia of India has monographs on its fruit (Part I, Vol. VI) and stem bark (Vol. VI). The Pharmacopoeia records the fruit as sweet and astringent (Madhura, Kashaya rasa), dry and heavy (Ruksha, Guru guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Dhavala."
 botanical: "Anogeissus latifolia"
 family: "Combretaceae"
-sanskrit: ""
+sanskrit: "Dhava"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

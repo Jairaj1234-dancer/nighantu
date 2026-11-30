@@ -9,7 +9,7 @@ group: "Liver-Detox"
 answer: "Katuki is the rhizome of Picrorhiza kurroa, family Plantaginaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as bitter and pungent (Tikta, Katu rasa), light (Laghu guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). WHO publishes a monograph on it (Rhizoma Picrorhizae, WHO monographs on selected medicinal plants, Vol. 4)."
 botanical: "Picrorhiza kurroa"
 family: "Plantaginaceae"
-sanskrit: ""
+sanskrit: "Katuka, Rohini, Matsyapitta, Kandaruha"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

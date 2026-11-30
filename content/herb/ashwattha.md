@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Ashwattha is the bark of Ficus religiosa, family Moraceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as astringent (Kashaya rasa), heavy and dry (Guru, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Asvatthah."
 botanical: "Ficus religiosa L."
 family: "Moraceae"
-sanskrit: ""
+sanskrit: "Ashvattha, Pippala"
 ayurvedicCategory: ""
 whoStatus: "Listed in WHO Traditional Medicine Strategy as a plant used in traditional medicine systems; included in the Ayurvedic Pharmacopoeia of India. No specific WHO monograph dedicated to F. religiosa as of 2025."
 aliases: ["Ficus religiosa L."]

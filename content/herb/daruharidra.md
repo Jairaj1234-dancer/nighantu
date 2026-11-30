@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Daruharidra is Berberis aristata, family Berberidaceae; the Ayurvedic Pharmacopoeia of India has monographs on its stem (Part I, Vol. II) and fruit (Vol. VI). It is also called Darvi."
 botanical: "Berberis aristata DC."
 family: "Berberidaceae"
-sanskrit: ""
+sanskrit: "Daruharidra, Darvi, Pitadru, Kaleyaka"
 ayurvedicCategory: ""
 whoStatus: "Berberine is listed in WHO traditional medicine references. Berberis aristata is included in the Ayurvedic Pharmacopoeia of India. EFSA is conducting ongoing safety assessments for berberine in food supplements. No dedicated WHO monograph exists for Berberis aristata specifically."
 aliases: ["Berberis aristata DC."]

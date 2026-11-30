@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Gambhari Phala is the fruit of Gmelina arborea, family Lamiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as sweet, sour and astringent (Madhura, Amla, Kashaya rasa), heavy, unctuous and mobile (Guru, Snigdha, Sara guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Sriparni."
 botanical: "Gmelina arborea Roxb."
 family: "Lamiaceae (formerly Verbenaceae)"
-sanskrit: ""
+sanskrit: "Gambhari, Shriparni, Kashmari, Hira"
 ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs on selected medicinal plants; Gmelina arborea documented in Indian Pharmacopoeia; Gambhari is one of the Dashamoola (ten roots) group in Ayurvedic pharmacopoeia"
 aliases: ["Gambhari Phala", "GambhariPhala", "Gmelina arborea Roxb."]

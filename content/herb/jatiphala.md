@@ -9,7 +9,7 @@ group: "Kitchen-Spices-Culinary"
 answer: "Jatiphala is the seed of Myristica fragrans, family Myristicaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). It is also called Jati."
 botanical: "Myristica fragrans"
 family: "Myristicaceae"
-sanskrit: ""
+sanskrit: "Jatiphala"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Mahanimba is the stem bark of Melia azedarach (older name Melia azedarachta), family Meliaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as bitter, astringent and pungent (Tikta, Kashaya, Katu rasa), dry (Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Dreka."
 botanical: "Melia azedarach"
 family: "Meliaceae"
-sanskrit: ""
+sanskrit: "Mahanimba, Ramyaka, Karmuka, Keshamushtika"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

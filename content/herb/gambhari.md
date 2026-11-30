@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Gambhari is Gmelina arborea, family Lamiaceae; the Ayurvedic Pharmacopoeia of India has monographs on its root bark (Part I, Vol. I), fruit (Vol. II), stem (Vol. III) and one other part. It is also called Bhadraparni."
 botanical: "Gmelina arborea Roxb."
 family: "Lamiaceae (formerly Verbenaceae)"
-sanskrit: ""
+sanskrit: "Gambhari, Shriparni, Kashmari, Kashmarya"
 ayurvedicCategory: ""
 whoStatus: "Constituent of Dashamula in Ayurvedic Pharmacopoeia of India; referenced in WHO regional traditional medicine databases for South-East Asia"
 aliases: ["Gmelina arborea Roxb."]

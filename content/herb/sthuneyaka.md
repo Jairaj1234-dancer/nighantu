@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Sthuneyaka is the leaf of Taxus baccata, family Taxaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as pungent, bitter and sweet (Katu, Tikta, Madhura rasa), unctuous and heavy (Snigdha, Guru guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka)."
 botanical: "Taxus baccata"
 family: "Taxaceae"
-sanskrit: ""
+sanskrit: "Sthauneyaka, Shukachchhada, Harita, Shukapushpa"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

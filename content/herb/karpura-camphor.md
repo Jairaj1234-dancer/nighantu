@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Karpura (camphor) is an isolated compound rather than a whole plant drug. It is used in balms, camphorated oil, inhalation preparations and, under supervision, in small internal doses."
 botanical: ""
 family: ""
-sanskrit: ""
+sanskrit: "Karpura, Shitabhra, Tushara, Himavaluka"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: ["Karpura Camphor", "KarpuraCamphor"]

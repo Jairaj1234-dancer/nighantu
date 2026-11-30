@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Eranda is Ricinus communis, family Euphorbiaceae; the Ayurvedic Pharmacopoeia of India has monographs on its root (Part I, Vol. I), fresh leaf (Vol. III) and seed (Vol. III). The Pharmacopoeia records the root as sweet (Madhura rasa), heavy and unctuous (Guru, Snigdha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Citra."
 botanical: "Ricinus communis L."
 family: "Euphorbiaceae"
-sanskrit: ""
+sanskrit: "Eranda, Chitra, Panchangula"
 ayurvedicCategory: ""
 whoStatus: "WHO/FAO Joint Expert Committee established ADI for castor oil; included in multiple national pharmacopoeias; WHO recognizes traditional medicinal use"
 aliases: ["Ricinus communis L."]

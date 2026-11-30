@@ -9,7 +9,7 @@ group: "Rasayana-Immunity"
 answer: "Shatavari (Asparagus racemosus) is classified in Ayurveda as Rasayana, Stanya Janana (Galactogogue), from the Asparagaceae family. Parts used: root. Name means 'she who possesses 100 husbands': referring to female reproductive benefits."
 botanical: "Asparagus racemosus"
 family: "Asparagaceae"
-sanskrit: ""
+sanskrit: "Shatavari, Narayani"
 ayurvedicCategory: "Rasayana, Stanya Janana (Galactogogue)"
 whoStatus: "Acknowledged by WHO in medicinal plant monographs, with encouragement for further phytochemical and pharmacological investigation. Listed in Ayurvedic Pharmacopoeia of India. Referenced in British Herbal Pharmacopoeia."
 aliases: []

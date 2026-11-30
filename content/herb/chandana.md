@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Chandana (Svetachandana in Sanskrit) is the heartwood of Santalum album, family Santalaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as bitter and sweet (Tikta, Madhura rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Candanam."
 botanical: "Santalum album L."
 family: "Santalaceae"
-sanskrit: ""
+sanskrit: "Chandana, Maharha, Shvetachandana, Goshirsha"
 ayurvedicCategory: ""
 whoStatus: "Santalum album is referenced in WHO traditional medicine guidelines. ISO 3518:2002 establishes international quality standards for sandalwood oil (41-55% alpha-santalol, 16-24% beta-santalol). Listed in multiple national pharmacopoeias including Indian Pharmacopoeia."
 aliases: ["Santalum album L."]

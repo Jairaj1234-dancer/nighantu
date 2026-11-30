@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Nirgundi is Vitex negundo, family Lamiaceae; the Ayurvedic Pharmacopoeia of India has monographs on its leaf (Part I, Vol. III) and root (Vol. IV). The Pharmacopoeia records the leaf as bitter, pungent and astringent (Tikta, Katu, Kashaya rasa), light (Laghu guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Nila."
 botanical: "Vitex negundo L."
 family: "Lamiaceae (formerly Verbenaceae)"
-sanskrit: ""
+sanskrit: "Sinduvara, Sinduka, Sinduvaraka"
 ayurvedicCategory: ""
 whoStatus: "Included in Ayurvedic Pharmacopoeia of India; Philippines FDA-approved as traditional herbal medicine; referenced in multiple WHO regional traditional medicine documents"
 aliases: ["Vitex negundo L."]

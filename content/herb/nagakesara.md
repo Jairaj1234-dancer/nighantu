@@ -9,7 +9,7 @@ group: "Womens-Health"
 answer: "Nagakesara is the stamen of Mesua ferrea, family Calophyllaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as bitter, pungent and astringent (Tikta, Katu, Kashaya rasa), light and dry (Laghu, Ruksha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Nagakesarah."
 botanical: "Mesua ferrea"
 family: "Calophyllaceae"
-sanskrit: ""
+sanskrit: "Nagapushpa, Naga, Kesara"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: ["Nagakesara", "Naga Kesara", "Mesua ferrea", "Nagapuspa", "Ceylon Ironwood", "Cobra Saffron"]

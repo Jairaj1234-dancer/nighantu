@@ -9,7 +9,7 @@ group: "Digestive-Health"
 answer: "Grinjana is a substance used in the Ayurvedic materia medica."
 botanical: ""
 family: ""
-sanskrit: ""
+sanskrit: "Grinjana"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

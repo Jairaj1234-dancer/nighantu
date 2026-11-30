@@ -9,7 +9,7 @@ group: "Liver-Detox"
 answer: "Kakamachi is the whole plant of Solanum nigrum, family Solanaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as bitter and pungent (Tikta, Katu rasa), mobile, unctuous and light (Sara, Snigdha, Laghu guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Makoya."
 botanical: "Solanum nigrum"
 family: "Solanaceae"
-sanskrit: ""
+sanskrit: "Kakamachi, Dhvankshamachi"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

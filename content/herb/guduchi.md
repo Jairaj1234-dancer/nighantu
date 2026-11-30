@@ -9,7 +9,7 @@ group: "Rasayana-Immunity"
 answer: "Guduchi is the stem of Tinospora cordifolia, family Menispermaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and astringent (Tikta, Kashaya rasa), light (Laghu guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka)."
 botanical: "Tinospora cordifolia"
 family: "Menispermaceae"
-sanskrit: ""
+sanskrit: "Guduchi, Chhinnodbhava, Amrita, Chhinna"
 ayurvedicCategory: "Rasayana, Jwaraghna"
 whoStatus: ""
 aliases: ["Tinospora cordifolia"]

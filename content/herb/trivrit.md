@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Trivrit is the root of Operculina turpethum, family Convolvulaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as sweet, pungent, bitter and astringent (Madhura, Katu, Tikta, Kashaya rasa), dry, light and sharp (Ruksha, Laghu, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Nisotha."
 botanical: "Operculina turpethum (L.) Silva Manso (syn. Ipomoea turpethum R. Br.)"
 family: "Convolvulaceae"
-sanskrit: ""
+sanskrit: "Trivrit, Malavika, Susheni, Kalameshi"
 ayurvedicCategory: ""
 whoStatus: "Included in Ayurvedic Pharmacopoeia of India; widely used in Panchakarma Virechana therapy; no standalone WHO monograph"
 aliases: ["Operculina turpethum (L.) Silva Manso (syn. Ipomoea turpethum R. Br.)"]

@@ -9,7 +9,7 @@ group: "Kidney-Urinary"
 answer: "Durva is Cynodon dactylon, family Poaceae; the Ayurvedic Pharmacopoeia of India has monographs on its root (Part I, Vol. III) and whole plant (Vol. IV). The Pharmacopoeia records the root as astringent, sweet and bitter (Kashaya, Madhura, Tikta rasa), light (Laghu guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Niladurva."
 botanical: "Cynodon dactylon"
 family: "Poaceae"
-sanskrit: ""
+sanskrit: "Niladurva"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

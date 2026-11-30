@@ -9,7 +9,7 @@ group: "Kitchen-Spices-Culinary"
 answer: "Camphor is an isolated compound rather than a whole plant drug."
 botanical: ""
 family: ""
-sanskrit: ""
+sanskrit: "Karpura, Shitabhra, Tushara, Himavaluka"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

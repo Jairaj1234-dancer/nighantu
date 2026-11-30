@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Rasona Garlic (Lasuna in Sanskrit) is the bulb of Allium sativum, family Amaryllidaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as pungent and sweet (Katu, Madhura rasa), heavy, unctuous, sharp, mobile and slimy (Guru, Snigdha, Tikshna, Sara, Picchila guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). WHO publishes a monograph on it (Bulbus Allii Sativi, WHO monographs on selected medicinal plants, Vol. 1)."
 botanical: "Allium sativum L."
 family: "Amaryllidaceae (Alliaceae)"
-sanskrit: ""
+sanskrit: "Lashuna, Rasona, Ugragandha, Mahaushadha"
 ayurvedicCategory: ""
 whoStatus: "WHO monograph published for Bulbus Allii Sativi (garlic bulb) in WHO Monographs on Selected Medicinal Plants Vol. 1; listed in multiple national pharmacopoeias worldwide including British, European, and Indian Pharmacopoeia"
 aliases: ["Allium sativum L.", "Rasona Garlic", "RasonaGarlic"]

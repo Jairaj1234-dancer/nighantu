@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Bijapura is the fresh fruit of Citrus medica, family Rutaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). It is also called Matulunga."
 botanical: "Citrus medica L."
 family: "Rutaceae"
-sanskrit: ""
+sanskrit: "Bijapura, Matulunga"
 ayurvedicCategory: ""
 whoStatus: "Recognized as a traditional medicine and food plant across Mediterranean and Asian regions. Listed in Ayurvedic Pharmacopoeia as Bijapura/Matulunga. No dedicated WHO monograph for C. medica specifically."
 aliases: ["Citrus medica L."]

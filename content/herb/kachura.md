@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Kachura (Karchura in Sanskrit) is the rhizome of Curcuma zedoaria, family Zingiberaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), light and sharp (Laghu, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Karcurah."
 botanical: "Curcuma zedoaria (Christm.) Roscoe"
 family: "Zingiberaceae"
-sanskrit: ""
+sanskrit: "Karchura, Dravida, Karsha, Durlabha"
 ayurvedicCategory: ""
 whoStatus: "Not in specific WHO monographs; listed in Ayurvedic Pharmacopoeia of India; recognized in Japanese, Chinese, and Thai traditional pharmacopeias"
 aliases: ["Curcuma zedoaria (Christm.) Roscoe"]

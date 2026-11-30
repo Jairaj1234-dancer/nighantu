@@ -9,7 +9,7 @@ group: "Rasayana-Immunity"
 answer: "Ashwagandha is the root of Withania somnifera, family Solanaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and astringent (Tikta, Kashaya rasa), light (Laghu guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). WHO publishes a monograph on it (Radix Withaniae, WHO monographs on selected medicinal plants, Vol. 4)."
 botanical: "Withania somnifera"
 family: "Solanaceae"
-sanskrit: ""
+sanskrit: "Ashvagandha, Vajigandha, Varahakarni, Hayagandha"
 ayurvedicCategory: "Rasayana (Rejuvenative)"
 whoStatus: "WHO Monograph published in 2009 (WHO Monographs on Selected Medicinal Plants). Listed in Ayurvedic Pharmacopoeia of India, Indian Pharmacopoeia, British Pharmacopoeia, European Pharmacopoeia, USP, and American Herbal Pharmacopoeia. However, regulatory landscape is fragmenting in EU: banned in Denmark (2023) and France (2025); under EU Article 8 review since June 2024."
 aliases: []

@@ -9,7 +9,7 @@ group: "Respiratory-Health"
 answer: "Tulsi is Ocimum tenuiflorum (older name Ocimum sanctum), family Lamiaceae; the Ayurvedic Pharmacopoeia of India has monographs on its leaf (Part I, Vol. II), whole plant (Vol. II) and seed (Vol. IV). The Pharmacopoeia records the leaf as pungent, bitter and astringent (Katu, Tikta, Kashaya rasa), light, dry and sharp (Laghu, Ruksha, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Ocimum tenuiflorum (syn. O. sanctum)"
 family: "Lamiaceae"
-sanskrit: ""
+sanskrit: "Tulasi"
 ayurvedicCategory: "Kasa-Shvasahara (Anti-tussive/Anti-asthmatic)"
 whoStatus: "No dedicated WHO monograph identified. Listed in Ayurvedic Pharmacopoeia of India. Tulsi extracts comply with USP requirements for dietary supplement quality (microbial limits, heavy metals, pesticides, aflatoxins, residual solvents). Recognized in multiple traditional medicine systems of Southeast Asia."
 aliases: ["Ocimum tenuiflorum (syn. O. sanctum)"]

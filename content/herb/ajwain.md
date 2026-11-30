@@ -9,7 +9,7 @@ group: "Digestive-Health"
 answer: "Ajwain (Yavani in Sanskrit) is the fruit of Trachyspermum ammi, family Apiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), dry, light and sharp (Ruksha, Laghu, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Trachyspermum ammi"
 family: "Apiaceae"
-sanskrit: ""
+sanskrit: "Yavani, Dipyaka, Dipya"
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India (API) by the Government of India, Ministry of Health and Family Welfare, Department of AYUSH. Thymol (major constituent) recognized by the US EPA as having minimal potential toxicity. Not yet listed in WHO monographs as a standalone entry."
 aliases: ["Trachyspermum ammi"]

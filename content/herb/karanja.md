@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Karanja is Millettia pinnata (older name Pongamia pinnata), family Fabaceae; the Ayurvedic Pharmacopoeia of India has monographs on its seed (Part I, Vol. I), root bark (Vol. II), root (Vol. II) and two other parts. The Pharmacopoeia records the seed as pungent and bitter (Katu, Tikta rasa), sharp (Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Ghrtakaranja."
 botanical: "Millettia pinnata (L.) Panigrahi (syn. Pongamia pinnata (L.) Pierre)"
 family: "Fabaceae (Papilionoideae)"
-sanskrit: ""
+sanskrit: "Karanja, Naktamala"
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India. Karanja oil is an official drug in Ayurvedic external formulations. No WHO monograph. Also used in biodiesel production (Pongamia biodiesel)."
 aliases: ["Millettia pinnata (L.) Panigrahi (syn. Pongamia pinnata (L.) Pierre)"]

@@ -9,7 +9,7 @@ group: "Brain-Nervous-System"
 answer: "Matsyakshi is the whole plant of Alternanthera sessilis, family Amaranthaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as bitter, astringent and sweet (Tikta, Kashaya, Madhura rasa), light (Laghu guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Bahli."
 botanical: "Alternanthera sessilis"
 family: "Amaranthaceae"
-sanskrit: ""
+sanskrit: "Matsyakshi, Matsyagandha, Gandali"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

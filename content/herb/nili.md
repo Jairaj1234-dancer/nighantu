@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Nili is Indigofera tinctoria, family Fabaceae; the Ayurvedic Pharmacopoeia of India has monographs on its leaf (Part I, Vol. II) and whole plant (Vol. III). The Pharmacopoeia records the leaf as bitter and pungent (Tikta, Katu rasa), mobile (Sara guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Kalkesi."
 botanical: "Indigofera tinctoria L."
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Nili, Nilini"
 ayurvedicCategory: ""
 whoStatus: "Indigofera tinctoria is listed in the Ayurvedic Pharmacopoeia of India. EU SCCS safety assessment completed for cosmetic use. WHO recognizes traditional medicine use in multiple regional systems."
 aliases: ["Indigofera tinctoria L."]

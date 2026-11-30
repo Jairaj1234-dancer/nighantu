@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Aragwadha is Cassia fistula, family Fabaceae; the Ayurvedic Pharmacopoeia of India has monographs on its fruit pulp (Part I, Vol. I) and stem bark (Vol. V). The Pharmacopoeia records the fruit pulp as sweet and bitter (Madhura, Tikta rasa), heavy (Guru guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Aragvadhah."
 botanical: "Cassia fistula L."
 family: "Fabaceae (Caesalpinioideae)"
-sanskrit: ""
+sanskrit: "Aragvadha, Dirghaphala, Karnikara, Chaturangula"
 ayurvedicCategory: ""
 whoStatus: "Included in Ayurvedic Pharmacopoeia of India; WHO-related traditional medicine databases reference its widespread use across tropical Asia and Africa"
 aliases: ["Cassia fistula L."]

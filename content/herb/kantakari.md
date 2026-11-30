@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Kantakari (Solanum xanthocarpum Schrad. & Wendl. (syn. S. surattense Burm. f., S. virginianum L.)) is a plant drug, also called Dusparsa, from the Solanaceae family. Included in Ayurvedic Pharmacopoeia of India (API) as a key Dashamula ingredient; listed in Indian Pharmacopoeia."
 botanical: "Solanum xanthocarpum Schrad. & Wendl. (syn. S. surattense Burm. f., S. virginianum L.)"
 family: "Solanaceae"
-sanskrit: ""
+sanskrit: "Kantakari, Kantakini, Duhsparsha, Kshudra"
 ayurvedicCategory: ""
 whoStatus: "Included in Ayurvedic Pharmacopoeia of India (API) as a key Dashamula ingredient; listed in Indian Pharmacopoeia"
 aliases: ["Solanum xanthocarpum Schrad. & Wendl. (syn. S. surattense Burm. f.", "S. virginianum L.)"]

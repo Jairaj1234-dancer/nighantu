@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Yavani is the fruit of Trachyspermum ammi, family Apiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), dry, light and sharp (Ruksha, Laghu, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Dipyakah."
 botanical: "Trachyspermum ammi (L.) Sprague"
 family: "Apiaceae (Umbelliferae)"
-sanskrit: ""
+sanskrit: "Yavani, Dipyaka, Dipya"
 ayurvedicCategory: ""
 whoStatus: "Not in specific WHO monographs for Trachyspermum ammi; thymol (active constituent) is recognized in pharmacopeias globally; included in Ayurvedic Pharmacopoeia of India and Indian Pharmacopoeia"
 aliases: ["Trachyspermum ammi (L.) Sprague"]

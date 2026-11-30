@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Kankola is the fruit of Piper cubeba, family Piperaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). It is also called Cinatiksna."
 botanical: "Piper cubeba L.f."
 family: "Piperaceae"
-sanskrit: ""
+sanskrit: "Kankola"
 ayurvedicCategory: ""
 whoStatus: "Not in current WHO monographs; historically included in many pharmacopeias including European Pharmacopoeia (historical); recognized in Ayurvedic, Unani, and Chinese traditional medicine"
 aliases: ["Piper cubeba L.f."]

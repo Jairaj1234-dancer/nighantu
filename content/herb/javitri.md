@@ -9,7 +9,7 @@ group: "Kitchen-Spices-Culinary"
 answer: "Javitri (Myristica fragrans) is a plant drug, also called Jati and Jatipatri. Mace essential oil contains myristicin and macelignan. Myristicin absorption and metabolism profile similar to nutmeg. Macelignan shows good oral absorption with hepatoprotective activity."
 botanical: "Myristica fragrans"
 family: "Myristicaceae"
-sanskrit: ""
+sanskrit: "Jatipattri, Jatikosha, Sumanahpattrika, Malatipattrika"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

@@ -9,7 +9,7 @@ group: "Brain-Nervous-System"
 answer: "Brahmi (Bacopa monnieri) is classified in Ayurveda as Medhya Rasayana (Nootropic Rejuvenative), from the Plantaginaceae family. Parts used: whole plant, leaf. Named after Brahma (creator god) for its intellect-enhancing properties."
 botanical: "Bacopa monnieri"
 family: "Plantaginaceae"
-sanskrit: ""
+sanskrit: "Brahmi, Sarasvati"
 ayurvedicCategory: "Medhya Rasayana (Nootropic Rejuvenative)"
 whoStatus: "No dedicated WHO monograph currently published. Listed in Ayurvedic Pharmacopoeia of India. Recognized in EU as a non-novel food (pre-1997 dietary supplement use). EMA monograph under development. Health Canada includes Bacopa in its Cognitive Function Products monograph. American Herbal Pharmacopoeia and Alternative Medicine Review have published independent monographs."
 aliases: ["Bacopa monnieri"]

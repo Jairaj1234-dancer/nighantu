@@ -9,7 +9,7 @@ group: "Digestive-Health"
 answer: "Vidanga is the fruit of Embelia ribes, family Primulaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), dry, light and sharp (Ruksha, Laghu, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Amoghah."
 botanical: "Embelia ribes Burm.f."
 family: "Primulaceae"
-sanskrit: ""
+sanskrit: "Vidanga, Tanduli, Mrigagamini"
 ayurvedicCategory: ""
 whoStatus: "Listed in Ayurvedic Pharmacopoeia of India. Phytochemical standardization conducted per WHO guidelines. No dedicated WHO monograph; included in Indian traditional medicine pharmacopeias."
 aliases: []

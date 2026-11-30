@@ -9,7 +9,7 @@ group: "Brain-Nervous-System"
 answer: "Vacha (Acorus calamus) is a plant drug, also called Sadgrantha, Ugragandha and Vaca. Blood-brain barrier penetration: Both alpha- and beta-asarone cross the blood-brain barrier, enabling direct CNS activity."
 botanical: "Acorus calamus"
 family: "Acoraceae"
-sanskrit: ""
+sanskrit: "Vacha, Ugragandha, Golomi, Jatila"
 ayurvedicCategory: ""
 whoStatus: "WHO/JECFA evaluated beta-asarone in Food Additives Series No. 16 (1981), determining carcinogenic risk from chronic exposure. FDA banned calamus as human food additive in 1968 (21 CFR 189.110). Not approved as a drug. Despite bans in Western regulatory frameworks, Acorus calamus (Vacha) remains in the Ayurvedic Pharmacopoeia of India and is widely used in traditional Indian, Chinese, and Unani medicine systems. The regulatory divergence between traditional use and modern safety assessments remains unresolved."
 aliases: []

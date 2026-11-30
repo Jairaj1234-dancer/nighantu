@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Gorakhmundi (Munditika in Sanskrit) is Sphaeranthus indicus, family Asteraceae; the Ayurvedic Pharmacopoeia of India has monographs on its leaf (Part I, Vol. III) and whole plant (Vol. IV). The Pharmacopoeia records the leaf as pungent, sweet, bitter and astringent (Katu, Madhura, Tikta, Kashaya rasa), light (Laghu guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Mundi and Gorakhamumdi."
 botanical: "Sphaeranthus indicus L."
 family: "Asteraceae (Compositae)"
-sanskrit: ""
+sanskrit: "Shravana, Bhikshu, Parivraji, Tapodhana"
 ayurvedicCategory: ""
 whoStatus: "Included in Ayurvedic Pharmacopoeia of India; Meratrim formulation has undergone formal regulatory toxicological evaluation; no standalone WHO monograph"
 aliases: ["Sphaeranthus indicus L."]

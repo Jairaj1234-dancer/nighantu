@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Padmaka is the heartwood of Prunus cerasoides, family Rosaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as astringent and bitter (Kashaya, Tikta rasa), light (Laghu guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Padmagandhi."
 botanical: "Prunus cerasoides D. Don"
 family: "Rosaceae"
-sanskrit: ""
+sanskrit: "Padmaka, Malaya, Pitarakta"
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India as an official drug. Referenced in classical Ayurvedic texts (Charaka Samhita, Sushruta Samhita) as a Varnya (complexion-enhancing) herb. No dedicated WHO monograph published."
 aliases: ["Prunus cerasoides D. Don"]

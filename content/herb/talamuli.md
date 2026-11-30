@@ -9,7 +9,7 @@ group: "Mens-Health-Vitality"
 answer: "Talamuli is the rhizome of Curculigo orchioides, family Hypoxidaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as sweet and bitter (Madhura, Tikta rasa), heavy and slimy (Guru, Picchila guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Bhumitila."
 botanical: "Curculigo orchioides"
 family: "Hypoxidaceae"
-sanskrit: ""
+sanskrit: "Musali, Talamulika"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

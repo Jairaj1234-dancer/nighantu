@@ -9,7 +9,7 @@ group: "Liver-Detox"
 answer: "Patha is the root of Cissampelos pareira, family Menispermaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and pungent (Tikta, Katu rasa), light and sharp (Laghu, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Ambasthaki."
 botanical: "Cissampelos pareira"
 family: "Menispermaceae"
-sanskrit: ""
+sanskrit: "Patha, Ambashthaki, Ambashtha, Prachina"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Bala Mool is a substance used in the Ayurvedic materia medica. Root mucilage forms a gel matrix in the stomach that slows release, useful for sustained-effect formulations. Lipid vehicles (ghee, oil) enhance absorption of sterol components by 30-40%."
 botanical: ""
 family: ""
-sanskrit: ""
+sanskrit: "Bala, Vati"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: ["Bala Mool", "BalaMool"]

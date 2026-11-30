@@ -9,7 +9,7 @@ group: "Digestive-Health"
 answer: "Pippali is the fruit of Piper longum, family Piperaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV)."
 botanical: "Piper longum"
 family: "Piperaceae"
-sanskrit: ""
+sanskrit: "Pippali, Shaundi, Magadhi, Kana"
 ayurvedicCategory: "Deepaniya (Appetizer), Rasayana"
 whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India (API), Part I, Volume I, Monograph No. 4, published by Department of AYUSH, Ministry of Health & Family Welfare, Government of India. Recognized in multiple traditional pharmacopeias across South and Southeast Asia. No dedicated WHO monograph. Widely used in Ayurvedic compound formulations (e.g., Trikatu)."
 aliases: ["Pippali", "Piper longum", "Long Pepper", "Magadhi"]

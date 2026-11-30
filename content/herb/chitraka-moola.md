@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Chitraka Moola is the root of Plumbago zeylanica, family Plumbaginaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as pungent (Katu rasa), light, dry and sharp (Laghu, Ruksha, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Plumbago zeylanica"
 family: "Plumbaginaceae"
-sanskrit: ""
+sanskrit: "Chitraka, Vyala, Dahana, Daruna"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: ["Chitraka Moola", "ChitrakaMoola"]

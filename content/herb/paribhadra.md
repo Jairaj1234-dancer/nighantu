@@ -9,7 +9,7 @@ group: "Joint-Musculoskeletal"
 answer: "Paribhadra is the stem bark of Erythrina variegata, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as bitter and pungent (Tikta, Katu rasa), mobile (Sara guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Kantakimsuka."
 botanical: "Erythrina variegata"
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Paribhadra"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

@@ -9,7 +9,7 @@ group: "Digestive-Health"
 answer: "Hingu (Ferula asafoetida) is a plant drug, from the Apiaceae family. Listed in the Ayurvedic Pharmacopoeia of India (API) and referenced in foundational Ayurvedic texts (Charaka Samhita, Sushruta Samhita)."
 botanical: "Ferula asafoetida"
 family: "Apiaceae"
-sanskrit: ""
+sanskrit: "Hingu, Vahlika, Ramatha, Agudhagandha"
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India (API) and referenced in foundational Ayurvedic texts (Charaka Samhita, Sushruta Samhita). Recognized in Unani medicine pharmacopoeia. Limited WHO-specific monograph coverage. Further rigorous controlled clinical trials have been identified as needed before any therapeutic claims can be made."
 aliases: ["Ferula asafoetida"]

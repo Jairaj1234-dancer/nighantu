@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Lakuca (Artocarpus lacucha) is a plant drug, also called Airavata and Bariahala."
 botanical: "Artocarpus lacucha"
 family: "Moraceae"
-sanskrit: ""
+sanskrit: "Lakucha"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

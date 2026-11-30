@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Neem (Nimba in Sanskrit) is Azadirachta indica, family Meliaceae; the Ayurvedic Pharmacopoeia of India has monographs on its leaf (Part I, Vol. II), stem bark (Vol. II), root bark (Vol. V) and two other parts. The Pharmacopoeia records the leaf as bitter (Tikta rasa), dry and light (Ruksha, Laghu guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka)."
 botanical: "Azadirachta indica"
 family: "Meliaceae"
-sanskrit: ""
+sanskrit: "Nimba, Niyamana, Netri, Pichumanda"
 ayurvedicCategory: "Kushthagna (Anti-dermatosis), Krimighna (Anthelmintic)"
 whoStatus: "Recognized in WHO's monographs on selected medicinal plants. Neem-derived pesticide (azadirachtin) evaluated by WHO/FAO Joint Meeting on Pesticide Residues. Listed in Indian Pharmacopoeia and Ayurvedic Pharmacopoeia of India."
 aliases: []

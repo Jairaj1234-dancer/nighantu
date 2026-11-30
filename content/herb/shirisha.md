@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Shirisha (Albizia lebbeck (L.) Benth.) is a plant drug, also called Bhandi, Mrdupuspa and Sirisa, from the Fabaceae (Mimosoideae) family. Listed in the Ayurvedic Pharmacopoeia of India."
 botanical: "Albizia lebbeck (L.) Benth."
 family: "Fabaceae (Mimosoideae)"
-sanskrit: ""
+sanskrit: "Shirisha, Shitapushpa"
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India. Classified as a Vishaghna (anti-toxic/anti-allergic) drug in Ayurvedic classical texts. No WHO monograph. Used in multiple Ayurvedic anti-allergic formulations."
 aliases: ["Albizia lebbeck (L.) Benth."]

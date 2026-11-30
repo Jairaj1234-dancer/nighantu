@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Tumburu is the fruit of Zanthoxylum armatum, family Rutaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), light, dry and sharp (Laghu, Ruksha, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Tejohva."
 botanical: "Zanthoxylum armatum"
 family: "Rutaceae"
-sanskrit: ""
+sanskrit: "Tumburu, Saurabha, Saura, Vanaja"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

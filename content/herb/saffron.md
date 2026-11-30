@@ -9,7 +9,7 @@ group: "Mens-Health-Vitality"
 answer: "Saffron (Kunkuma in Sanskrit) is the style and stigma of Crocus sativus, family Iridaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), unctuous (Snigdha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). WHO publishes a monograph on it (Stigma Croci, WHO monographs on selected medicinal plants, Vol. 3)."
 botanical: "Crocus sativus"
 family: "Iridaceae"
-sanskrit: ""
+sanskrit: "Kunkuma, Pitaka, Kashmira, Vara"
 ayurvedicCategory: "Varnya (Complexion-enhancing), Vishaghna (Antitoxic)"
 whoStatus: "Listed in WHO Monographs on Selected Medicinal Plants (Volume 3, 2007). Included in the European Pharmacopoeia (Ph. Eur. 9.0) as 'Saffron. Croci stigma.' Listed in the Chinese Pharmacopoeia for use in traditional Chinese medicine. Historical inclusion in European pharmacopoeias from the 16th to 20th centuries. Pharmacopeial standards include identification (TLC for crocin), quantitative determination of crocin, picrocrocin, and safranal, plus impurity and ash limits."
 aliases: ["Crocus sativus"]

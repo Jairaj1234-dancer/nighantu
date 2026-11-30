@@ -9,7 +9,7 @@ group: "Womens-Health"
 answer: "Palasha is Butea monosperma, family Fabaceae; the Ayurvedic Pharmacopoeia of India has monographs on its stem bark (Part I, Vol. II), flower (Vol. IV), gum (Vol. IV) and two other parts. The Pharmacopoeia records the stem bark as astringent, pungent and bitter (Kashaya, Katu, Tikta rasa), mobile and unctuous (Sara, Snigdha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Brahmavriksah."
 botanical: "Butea monosperma"
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Palasha"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

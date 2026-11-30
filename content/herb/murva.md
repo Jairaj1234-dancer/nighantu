@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Murva is the root of Marsdenia tenacissima, family Asclepiadaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as sweet and bitter (Madhura, Tikta rasa), heavy and mobile (Guru, Sara guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Madhurasa."
 botanical: "Marsdenia tenacissima (Roxb.) Moon"
 family: "Asclepiadaceae"
-sanskrit: ""
+sanskrit: "Murva, Madhurasa, Madhusrava, Devi"
 ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs; included in Chinese Pharmacopoeia as Tong-Guan-Teng; recognized in traditional Chinese and Ayurvedic medicine systems"
 aliases: ["Marsdenia tenacissima (Roxb.) Moon"]

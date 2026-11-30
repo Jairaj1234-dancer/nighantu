@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Karpasa is the seed of Gossypium herbaceum, family Malvaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet (Madhura rasa), unctuous and heavy (Snigdha, Guru guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Karpasah."
 botanical: "Gossypium herbaceum"
 family: "Malvaceae"
-sanskrit: ""
+sanskrit: "Karpasi, Pichu, Badara"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

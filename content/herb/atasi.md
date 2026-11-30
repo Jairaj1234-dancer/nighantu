@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Atasi is the seed of Linum usitatissimum, family Linaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet and bitter (Madhura, Tikta rasa), unctuous and heavy (Snigdha, Guru guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Ksuma."
 botanical: "Linum usitatissimum L."
 family: "Linaceae"
-sanskrit: ""
+sanskrit: "Atasi, Uma, Kshuma"
 ayurvedicCategory: ""
 whoStatus: "WHO monograph exists for Semen Lini (flaxseed); European Medicines Agency (EMA) monograph established; German Commission E approved for chronic constipation and irritable bowel"
 aliases: ["Linum usitatissimum L."]

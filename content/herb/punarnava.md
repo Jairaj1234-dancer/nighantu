@@ -9,7 +9,7 @@ group: "Kidney-Urinary"
 answer: "Punarnava is the whole plant of Boerhaavia diffusa, family Nyctaginaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet, bitter and astringent (Madhura, Tikta, Kashaya rasa), dry (Ruksha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka)."
 botanical: "Boerhaavia diffusa"
 family: "Nyctaginaceae"
-sanskrit: ""
+sanskrit: "Punarnava, Vishakha, Dirghapattra"
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India (API) as a rasayana (rejuvenative) category herb. Over 35 Ayurvedic formulations contain Punarnava as a major ingredient. Used across Ayurveda, traditional African, and South American medicine systems. Recognized in Indian Homoeopathic Pharmacopoeia as well. No standalone WHO monograph identified, but referenced in WHO traditional medicine literature for hepatoprotective and diuretic uses."
 aliases: []

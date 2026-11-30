@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Koshamra (Schleichera oleosa) is a plant drug, from the Sapindaceae family."
 botanical: "Schleichera oleosa"
 family: "Sapindaceae"
-sanskrit: ""
+sanskrit: "Koshamra"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

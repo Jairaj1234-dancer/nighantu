@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Brihati is the root of Solanum indicum, family Solanaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), light (Laghu guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Solanum indicum L."
 family: "Solanaceae"
-sanskrit: ""
+sanskrit: "Brihati, Varttaka, Rashtrika, Mahotika"
 ayurvedicCategory: ""
 whoStatus: "Documented in Ayurvedic Pharmacopoeia of India as component of Dashamula; referenced in WHO SEARO traditional medicine inventories"
 aliases: ["Solanum indicum L."]

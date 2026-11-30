@@ -30,6 +30,12 @@ The classical texts quoted and cited (Charaka Samhita, Sushruta Samhita, Ashtang
 Hridaya, Bhavaprakasha Nighantu, Sharangadhara Samhita) are historical works in the
 public domain.
 
+The Sanskrit synonym tables (`src/data/paryaya.json`) are built from the **Digital Corpus of
+Sanskrit** (Oliver Hellwig, https://github.com/OliverHellwig/sanskrit), licensed
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Only single names and verse numbers are
+used, and the verse numbers are the DCS numbering. Credit the DCS alongside Age Ayurveda if you reuse
+them.
+
 ## What is not covered
 
 **Product names, the Age Ayurveda name and marks, and product photography** are not

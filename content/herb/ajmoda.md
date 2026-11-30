@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Ajmoda is the fruit of Apium leptophyllum, family Apiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), light and dry (Laghu, Ruksha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka)."
 botanical: "Apium leptophyllum"
 family: "Apiaceae"
-sanskrit: ""
+sanskrit: "Ajamoda, Mayuri"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

@@ -9,7 +9,7 @@ group: "Trees-Large-Plants"
 answer: "Panasa is the root bark of Artocarpus heterophyllus, family Moraceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. VI). The Pharmacopoeia records it as astringent and bitter (Kashaya, Tikta rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Panasam."
 botanical: "Artocarpus heterophyllus"
 family: "Moraceae"
-sanskrit: ""
+sanskrit: "Panasa"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

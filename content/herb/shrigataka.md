@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Shrigataka (Srngataka in Sanskrit) is the dried seed of Trapa natans, family Trapaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). It is also called Simgharia."
 botanical: "Trapa natans L. (syn. Trapa bispinosa Roxb.)"
 family: "Trapaceae (Lythraceae)"
-sanskrit: ""
+sanskrit: "Shringataka"
 ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs on medicinal plants; recognized as a nutritionally important aquatic crop by FAO; Shrungataka referenced in Charaka Samhita and other classical Ayurvedic texts"
 aliases: ["Trapa natans L. (syn. Trapa bispinosa Roxb.)"]

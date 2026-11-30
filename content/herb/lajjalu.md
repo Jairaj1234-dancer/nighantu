@@ -9,7 +9,7 @@ group: "Womens-Health"
 answer: "Lajjalu is the whole plant of Mimosa pudica, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as bitter and astringent (Tikta, Kashaya rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka)."
 botanical: "Mimosa pudica"
 family: "Fabaceae"
-sanskrit: ""
+sanskrit: "Lajjalu, Samanga"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

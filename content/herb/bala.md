@@ -9,7 +9,7 @@ group: "Rasayana-Immunity"
 answer: "Bala (Sida cordifolia) is classified in Ayurveda as Balya (Strength-promoting), Brimhana (Nourishing), from the Malvaceae family. Parts used: root, seed, whole plant. One of the most important Vatahara (anti-Vata) drugs."
 botanical: "Sida cordifolia"
 family: "Malvaceae"
-sanskrit: ""
+sanskrit: "Bala, Vati"
 ayurvedicCategory: "Balya (Strength-promoting), Brimhana (Nourishing)"
 whoStatus: ""
 aliases: ["Sida cordifolia"]

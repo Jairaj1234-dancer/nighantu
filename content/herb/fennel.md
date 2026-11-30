@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Fennel (Misreya in Sanskrit) is the fruit of Foeniculum vulgare, family Apiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet, pungent and bitter (Madhura, Katu, Tikta rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). WHO publishes a monograph on it (Fructus Foeniculi, WHO monographs on selected medicinal plants, Vol. 3). It is also called Saumpha."
 botanical: "Foeniculum vulgare"
 family: "Apiaceae"
-sanskrit: ""
+sanskrit: "Mishreya, Talaparni, Talapatra, Mishi"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

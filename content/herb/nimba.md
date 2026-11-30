@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Nimba is Azadirachta indica, family Meliaceae; the Ayurvedic Pharmacopoeia of India has monographs on its leaf (Part I, Vol. II), stem bark (Vol. II), root bark (Vol. V) and two other parts. The Pharmacopoeia records the leaf as bitter (Tikta rasa), dry and light (Ruksha, Laghu guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Nimbah."
 botanical: "Azadirachta indica A. Juss."
 family: "Meliaceae"
-sanskrit: ""
+sanskrit: "Nimba, Arishta, Niyamana, Netri"
 ayurvedicCategory: ""
 whoStatus: "Azadirachta indica is recognized by WHO as a traditional medicine plant widely used across developing countries. Listed in Indian Pharmacopoeia and Ayurvedic Pharmacopoeia of India."
 aliases: ["Azadirachta indica A. Juss."]

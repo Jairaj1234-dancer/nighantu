@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Coriander (Dhanyaka in Sanskrit) is the fruit of Coriandrum sativum, family Apiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as pungent, sweet, bitter and astringent (Katu, Madhura, Tikta, Kashaya rasa), light and unctuous (Laghu, Snigdha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Dhanyakam."
 botanical: "Coriandrum sativum"
 family: "Apiaceae"
-sanskrit: ""
+sanskrit: "Dhanyaka"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

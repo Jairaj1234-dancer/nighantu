@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Turmeric (Haridra in Sanskrit) is the rhizome of Curcuma longa, family Zingiberaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and pungent (Tikta, Katu rasa), dry (Ruksha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). WHO publishes a monograph on it (Rhizoma Curcumae Longae, WHO monographs on selected medicinal plants, Vol. 1)."
 botanical: "Curcuma longa"
 family: "Zingiberaceae"
-sanskrit: ""
+sanskrit: "Haridra, Rajani, Ranjini, Nisha"
 ayurvedicCategory: "Kusthaghna (Anti-dermatosis), Vishaghna (Antitoxic)"
 whoStatus: "WHO Monograph published in 1999 (WHO Monographs on Selected Medicinal Plants, Volume 1). Listed in European Pharmacopoeia (monograph #2543), ESCOP monographs (2009), EMA/HMPC monograph for Curcumae longae rhizoma, Pharmacopoeia of the People's Republic of China, Japanese Herbal Medicines Codex, and Ayurvedic Pharmacopoeia of India (as Haridra). Turmeric essential oils and oleoresins have GRAS status in the US, though curcumin itself is not on the FDA GRAS list."
 aliases: []

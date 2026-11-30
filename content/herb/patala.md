@@ -9,7 +9,7 @@ group: "Heart-Circulation"
 answer: "Patala is the stem bark of Stereospermum chelonoides, family Bignoniaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as bitter, pungent, astringent and sweet (Tikta, Katu, Kashaya, Madhura rasa), heavy and clear (Guru, Vishada guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Khrisnavrna."
 botanical: "Stereospermum chelonoides"
 family: "Bignoniaceae"
-sanskrit: ""
+sanskrit: "Patala, Amogha, Tamrapushpi, Kumbhika"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

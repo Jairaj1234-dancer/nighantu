@@ -9,7 +9,7 @@ group: "Hair-Health"
 answer: "Bhringraj is the whole plant of Eclipta prostrata (older name Eclipta alba), family Asteraceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). It is also called Kesarajah."
 botanical: "Eclipta prostrata"
 family: "Asteraceae"
-sanskrit: ""
+sanskrit: "Bhringaraja, Markava, Kesharanjana"
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India (API) Part I as a hepatoprotective herb (monograph name: Bhringaraja). Recognized in Ayurveda, Unani (as Bhangraa), and Siddha (as Karissalaankanni) traditional medicine systems. No standalone WHO monograph identified, but referenced in WHO traditional medicine databases. Important Ayurvedic formulations include Bhringaraja Taila, Nilibhringadi Taila, and Bhringarajasava."
 aliases: []

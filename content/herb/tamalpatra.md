@@ -9,7 +9,7 @@ group: "Kitchen-Spices-Culinary"
 answer: "Tamalpatra (Tvakpatra in Sanskrit) is the leaf of Cinnamomum tamala, family Lauraceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I)."
 botanical: "Cinnamomum tamala"
 family: "Lauraceae"
-sanskrit: ""
+sanskrit: "Tamalapattra"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

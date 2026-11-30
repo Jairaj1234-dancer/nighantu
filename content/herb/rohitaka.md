@@ -9,7 +9,7 @@ group: "Heart-Circulation"
 answer: "Rohitaka is the stem bark of Tecomella undulata, family Bignoniaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. VI). The Pharmacopoeia records it as pungent, astringent and bitter (Katu, Kashaya, Tikta rasa), light, dry and mobile (Laghu, Ruksha, Sara guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Dadimapuspa."
 botanical: "Tecomella undulata"
 family: "Bignoniaceae"
-sanskrit: ""
+sanskrit: "Rohitaka, Rohita"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []

@@ -9,7 +9,7 @@ group: "Skin-Beauty"
 answer: "Manjishtha is the stem of Rubia cordifolia, family Rubiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as astringent, bitter and sweet (Kashaya, Tikta, Madhura rasa), heavy (Guru guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Mamjitha."
 botanical: "Rubia cordifolia"
 family: "Rubiaceae"
-sanskrit: ""
+sanskrit: "Manjishtha, Samanga, Vikasa, Bhandi"
 ayurvedicCategory: ""
 whoStatus: "Monographed in the Ayurvedic Pharmacopoeia of India (API). Classified in Charaka Samhita as varnya (complexion enhancer), jvarahara (antipyretic), visaghna (detoxifier), and rasayana (rejuvenator). European Medicines Agency (EMA) issued a Community Herbal Monograph on Rubia cordifolia L., radix (2022). No standalone WHO monograph identified. Listed in multiple traditional pharmacopeias across Ayurveda, TCM, and Unani systems."
 aliases: []

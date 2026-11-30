@@ -9,7 +9,7 @@ group: "General-Herbs"
 answer: "Mashaparni is the whole plant of Teramnus labialis, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as bitter and sweet (Tikta, Madhura rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka)."
 botanical: "Teramnus labialis (L.f.) Spreng."
 family: "Fabaceae (Leguminosae)"
-sanskrit: ""
+sanskrit: "Mashaparni, Kamboji, Krishnavrinta, Mahasaha"
 ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs; recognized in Ayurvedic Pharmacopoeia of India as a Jivaniya (life-promoting) and Balya (strength-promoting) herb"
 aliases: ["Teramnus labialis (L.f.) Spreng."]

@@ -9,7 +9,7 @@ group: "Fever-Infection"
 answer: "Saptaparna is the stem bark of Alstonia scholaris, family Apocynaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and astringent (Tikta, Kashaya rasa), mobile and unctuous (Sara, Snigdha guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Saptacchada."
 botanical: "Alstonia scholaris"
 family: "Apocynaceae"
-sanskrit: ""
+sanskrit: "Saptaparna, Saptachchhada, Shuktiparna, Suparnaka"
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []
