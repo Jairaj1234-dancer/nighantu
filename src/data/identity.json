@@ -5,6 +5,19 @@
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
   },
+  "adhaki": {
+   "api": {
+    "volume": "III",
+    "heading": "ADHAKI (Root)",
+    "sentence": "Adhaki consists of dried root of Cajanus cajan (Linn.) Millsp. (Fam. Fabaceae); an annual or perennial, erect shrub, 1. 2-3.1 m high, cultivated almost throughout as a pulse crop upto an altitude of 1830 m in the Himalayas. It is mainly grown in Uttar Pradesh, Madhya Pradesh, Bihar, Maharashtra and "
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "ADHAKI (Seed)"
+    }
+   ]
+  },
   "agnijara": {
    "substanceClass": "uncertain",
    "basis": "I tried to refute the proposal and could not break anything load-bearing.\n\n(a) Category. Read /Users/jairajsharma/Projects/ayurveda-atlas/content/herb/agnijara.md in full. It is not a plant and makes no plant claim: frontmatter botanical, family and sanskrit are all empty; the only name row is \"Engl"
@@ -12,6 +25,15 @@
   "agnikumarika": {
    "substanceClass": "uncertain",
    "basis": "Verified independently; the proposal's null identification holds and I could not refute it into a usable binomial.\n\n(a) CATEGORY. Read /Users/jairajsharma/Projects/ayurveda-atlas/content/herb/agnikumarika.md in full. Frontmatter carries botanical: \"\", family: \"\", sanskrit: \"\", aliases: []. The entir"
+  },
+  "agnimantha": {
+   "textsDiffer": [
+    {
+     "source": "Ayurvedic Pharmacopoeia of India",
+     "locator": "Part I, Vol. III: AGNIMANTHA (Root)",
+     "binomial": "Clerodendrum phlomidis"
+    }
+   ]
   },
   "aja-dugdha-goat-milk": {
    "substanceClass": "animal",
@@ -38,13 +60,163 @@
     "key": 5371895
    }
   },
+  "ajwain": {
+   "api": {
+    "volume": "I",
+    "heading": "YAVANI (Fruit)",
+    "sentence": "Yavani consists of dried fruit of Trachyspermum ammi (Linn.) Sprague ex Turril Syn. Carum copticum Benth & Hook. f. Ptychotis ajwan DC. (Fam. Umbelliferae), an annual, erect herb, upto 90 cm tall, cultivated almost throughout India, uprooted and thrashed for collecting the fruits"
+   }
+  },
+  "ajwain-herb": {
+   "api": {
+    "volume": "VI",
+    "heading": "PARNAYAVANI (Leaf)",
+    "sentence": "Parnayavani consists of the leaves of Coleus amboinicus Lour. Syn. C. aromaticus Benth. (Fam. Lamiaceae), an aromatic, succulent perennial herb commonly cultivated in gardens throughout India and found wild in Rajasthan."
+   }
+  },
+  "akarakarabha": {
+   "api": {
+    "volume": "II",
+    "heading": "AKARAKARABHA (Root)",
+    "sentence": "Akarakarabha consists of dried roots of Anacyclus pyrethrum DC. (Fam. Asteraceae); an annual, hairy herb with numerous spreading prostrate or ascending branched stems."
+   }
+  },
   "akika-pishti": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
   },
+  "akshotaka": {
+   "api": {
+    "volume": "II",
+    "heading": "AKSODA (Cotyledon)",
+    "sentence": "Aksoda consists of dried cotyledons of Juglans regia Linn. (Fam. Juglandaceae); a large deciduous, monoecious tree with tomentose shoots, found throughout the Himalayas upto an altitude of 900-3300 m."
+   }
+  },
+  "alabu": {
+   "api": {
+    "volume": "III",
+    "heading": "TUMBINI (Fresh Fruit)",
+    "sentence": "Tumbini consists of fresh fruit (devoid of stalk) of Lagenaria siceraria (Mol.) Standi. Syn. L. leucantha Rusby., L. vulgaris Ser. (Fam. Cucurbitaceae); a large, pubescent, climbing or trailing herb, cultivated throughout the country."
+   }
+  },
+  "aloe-vera": {
+   "api": {
+    "volume": "I",
+    "heading": "KANYASARA (Leaf)",
+    "sentence": "Kanyasara consists of dried juice of leaves of Aloe barbadensis Mill. Syn. Aloe vera Tourn.ex Linn, Aloe indica Royle. (Fam. Liliaceae), shrub planted in many Indian gardens and found growing throughout India."
+   }
+  },
+  "ambasthaki": {
+   "textsDiffer": [
+    {
+     "source": "Ayurvedic Pharmacopoeia of India",
+     "locator": "Part I, Vol. III: AMBASTHAKI (Root)",
+     "binomial": "Hibiscus sabdariffa"
+    },
+    {
+     "source": "Ayurvedic Pharmacopoeia of India",
+     "locator": "Part I, Vol. I: PATHA (Root)",
+     "binomial": "Cissampelos pareira"
+    }
+   ]
+  },
+  "amla": {
+   "api": {
+    "volume": "I",
+    "heading": "AMALAKI (Fresh Fruit pulp)",
+    "sentence": "Amalaki consists of fresh fruit pulp of Emblica officinalis Gaertn. (Fam. Euphorbiaceae); a small or medium sized tree, found in mixed deciduous forests, ascending to 1300 m on hills and cultivated in gardens and homeyards."
+   },
+   "apiAlso": [
+    {
+     "volume": "I",
+     "heading": "AMALAKI (Dried fruit)"
+    }
+   ]
+  },
+  "amlaparni": {
+   "api": {
+    "volume": "III",
+    "heading": "CANGERI (Whole Plant)",
+    "sentence": "Cangeri consists of dried whole plant of Oxalis corniculata Linn. (Fam. Oxalidaceae); a small annual or perennial, more or less erect herb with creeping or subterranean stem, 6-25 cm high, found throughout warmer parts of the country and also in all tropical and temperate climate, growing upto an el"
+   }
+  },
+  "amra": {
+   "api": {
+    "volume": "III",
+    "heading": "AMRA (Seed)",
+    "sentence": "Amra consists of dried seed of Mangifera indica Linn. (Fam. Anacardiaceae), a tree found wild or cultivated throughout the country."
+   },
+   "apiAlso": [
+    {
+     "volume": "III",
+     "heading": "AMRA (Stem Bark)"
+    }
+   ]
+  },
+  "amra-beeja": {
+   "api": {
+    "volume": "III",
+    "heading": "AMRA (Seed)",
+    "sentence": "Amra consists of dried seed of Mangifera indica Linn. (Fam. Anacardiaceae), a tree found wild or cultivated throughout the country."
+   }
+  },
+  "amra-haridra": {
+   "api": {
+    "volume": "V",
+    "heading": "AMRAHARIDRA (Rhizome)",
+    "sentence": "Amra Haridra consists of the rhizome of Curcuma amada Roxb. (Fam. Zingiberaceae), a biennial with ovoid root stock, 60 to 90 cm high, grown in W. Bengal and on the hills of west coast of India."
+   }
+  },
+  "ananta-mool": {
+   "api": {
+    "volume": "I",
+    "heading": "SVETASARIVA (Root)",
+    "sentence": "Sveta Sariva consists of root of Hemidesmus indicus (Linn.) R. Br. (Fam. Asclepiadaceae), a prostrate or semi-erect shrub found throughout India from upper Gangetic plains east- wards to Assam, throughout Central, Western and Southern India upto an elevation of 600 m."
+   }
+  },
   "anjatraya": {
    "substanceClass": "uncertain",
    "basis": "I tried to refute the \"no binomial / uncertain\" call and could not; every load-bearing element checks out independently.\n\n(a) Page read in full (/Users/jairajsharma/Projects/ayurveda-atlas/content/herb/anjatraya.md). It carries NO botanical, family, sanskrit, aliases, or vernacular names: the Names "
+  },
+  "ankola": {
+   "api": {
+    "volume": "V",
+    "heading": "ANKOLAH (Leaf)",
+    "sentence": "Ankolah consist of dried leaf of Alangium salviifolium (Linn. F.) Wang. Syn. A. lamarckii Thw.; (Fam. Alangiaceae), a small tree found over the plains and foothills throughout India."
+   }
+  },
+  "apamarga": {
+   "api": {
+    "volume": "II",
+    "heading": "APAMARGA (Whole Plant)",
+    "sentence": "Apamarga consists of dried whole plant of Achyranthes aspera Linn. (Fam. Amaranthaceae); a stiff, erect, 0.3-0. 9 m high herb, found commonly as a weed throughout India up to 900 m."
+   },
+   "apiAlso": [
+    {
+     "volume": "III",
+     "heading": "APAMARGA (Root)"
+    }
+   ]
+  },
+  "aparajita": {
+   "api": {
+    "volume": "IV",
+    "heading": "APARAJITA (Leaf)",
+    "sentence": "Aparajita consists of dried leaf of Clitoria ternatea Linn. (Fam. Fabaceae), a perennial twining climber common all over the tropical parts of country being cultivated and also found wild, growing over hedges and thickets"
+   }
+  },
+  "aragwadha": {
+   "api": {
+    "volume": "I",
+    "heading": "ARAGVADHA (Fruit pulp)",
+    "sentence": "Aragvadha consists of pulp obtained from fruits (devoid of seeds, septa and pieces of pericarp) of Cassia fistula Linn. (Fam. Leguminosae), a moderate sized deciduous tree, common throughout India as wild or cultivated plant, fruits collected when ripe."
+   },
+   "apiAlso": [
+    {
+     "volume": "V",
+     "heading": "ARAGVADHA (Stem bark)"
+    }
+   ]
   },
   "aranya-jeeraka": {
    "api": {
@@ -77,6 +249,20 @@
    "gbif": {
     "status": "SYNONYM",
     "key": 3087257
+   }
+  },
+  "arjuna": {
+   "api": {
+    "volume": "II",
+    "heading": "ARJUNA (Stem Bark)",
+    "sentence": "Arjuna consists of the stem bark of Terminalia arjuna W.& A. (Fam. Combretaceae); a large deciduous tree, commonly found throughout the greater parts of the country."
+   }
+  },
+  "arjuna-twak": {
+   "api": {
+    "volume": "II",
+    "heading": "ARJUNA (Stem Bark)",
+    "sentence": "Arjuna consists of the stem bark of Terminalia arjuna W.& A. (Fam. Combretaceae); a large deciduous tree, commonly found throughout the greater parts of the country."
    }
   },
   "arka": {
@@ -121,6 +307,61 @@
     "key": 5414566
    }
   },
+  "asana": {
+   "api": {
+    "volume": "I",
+    "heading": "ASANA (Heart wood)",
+    "sentence": "Asana consists of heart-wood of Pterocarpus marsupium Roxb. (Fam. Leguminosae); a moderate to large sized, deciduous tree, upto 30 m high and 2.5 m in girth, with straight clear bole, found mostly throughout Gujarat, Madhya Pradesh, Bihar and Orissa."
+   },
+   "apiAlso": [
+    {
+     "volume": "III",
+     "heading": "ASANA (Stem Bark)"
+    }
+   ]
+  },
+  "ashoka": {
+   "api": {
+    "volume": "I",
+    "heading": "ASOKA (Stem bark)",
+    "sentence": "Asoka consists of dried stem bark of Saraca asoca (Rose.) De. Willd , Syn. Saraca indica Linn. (Fam. Leguminosae), collected in spring from mature, wild or cultivated trees, found in Central and Eastern Himalayas, Western Ghats and Deccan."
+   }
+  },
+  "ashwagandha": {
+   "api": {
+    "volume": "I",
+    "heading": "ASVAGANDHA (Root)",
+    "sentence": "Asvagandha consists of dried mature roots of Withania somnifera Dunal. (Fam. Solanaceae), a perennial shrub, found in waste land, cultivated field and open grounds throughout India, widely cultivated in certain areas of Madhya Pradesh and Rajasthan , roots collected in winter, washed and cut into sh"
+   }
+  },
+  "ashwattha": {
+   "api": {
+    "volume": "I",
+    "heading": "ASVATTHA (Bark)",
+    "sentence": "Asvattha consists of dried bark of Ficus religiosa Linn. (Fam. Moraceae), a large perennial tree, glabrous when young, found throughout the plains of India upto 170 m altitude in the Himalayas, largely planted as an avenue and roadside tree especially near temples."
+   }
+  },
+  "asthishrinkhala": {
+   "api": {
+    "volume": "VI",
+    "heading": "ASTHISRNKHALA (Aerial Part)",
+    "sentence": "Asthisrnkhala consists of dried aerial parts of Cissus quadrangularis L. (Fam. Vitaceae), a fleshy climber with jointed stem and leaf opposed tendrils growing along hedges and distributed throughout the hotter parts of India."
+   }
+  },
+  "atasi": {
+   "api": {
+    "volume": "I",
+    "heading": "ATASI (Seed)",
+    "sentence": "Atasi consists of dried, ripe seeds of Linum usitatissimum Linn. (Fam. Linaceae), an erect annual herb, 0.6- 1.2 m high, extensively cultivated throughout the plains oflndia upto an altitude of 800 m, capsule ripen by end of June, dried seeds separated from capsule by thrashing."
+   }
+  },
+  "atibala": {
+   "api": {
+    "volume": "I",
+    "heading": "ATIBALA (Root)",
+    "sentence": "Atibala consists of root of Abutilon indicum (Linn.) Sweet (Fam. Malvaceae), a hairy herb or under-shrub 1.0- 1.5 m high, annual or more often perennial with golden yellow flowers, flowering mostly throughout the year found abundantly throughout the hotter parts of India, as a common weed on road si"
+   }
+  },
   "avipattikar": {
    "substanceClass": "formulation",
    "basis": "Tried to refute; the proposal holds. (a) Page read independently (/Users/jairajsharma/Projects/ayurveda-atlas/content/herb/avipattikar.md, 63 lines). It self-declares \"This is a COMPOUND FORMULATION (not a single herb)\" and describes a multi-herb churna: Trikatu (Pippali, Maricha, Sunthi), Triphala,"
@@ -128,6 +369,13 @@
   "avipattikar-herbs": {
    "substanceClass": "formulation",
    "basis": "Verified independently; the proposal's core claim survives refutation attempts.\n\n(a) Page read at /Users/jairajsharma/Projects/ayurveda-atlas/content/herb/avipattikar-herbs.md. It is unambiguously a compound preparation, not a plant. Frontmatter subcategory \"Single-Herbs\" is wrong metadata, but the "
+  },
+  "babbula": {
+   "api": {
+    "volume": "I",
+    "heading": "BABBULA (Stem bark)",
+    "sentence": "Babbula consists of dried mature stem bark of Acacia nilotica (Linn.) Willd. ex. Del. sp. indica (Benth.) Brenan, Syn. Acacia arabica Willd. (Fam. Leguminosae) , a moderate sized, spiny, evergreen tree found throughout India."
+   }
   },
   "badara": {
    "api": {
@@ -158,6 +406,27 @@
     "key": 3039424
    }
   },
+  "bakuchi": {
+   "api": {
+    "volume": "I",
+    "heading": "BAKUCI (Fruit)",
+    "sentence": "Bakuci consists of dry ripe fruits of Psoralea corylifolia Linn. (Fam. Leguminosae), an erect, 0.3- 1.8 m high annual herb, distributed throughout India, found commonly in Uttar Pradesh, Bengal and Maharashtra."
+   }
+  },
+  "bharangi": {
+   "api": {
+    "volume": "III",
+    "heading": "BHARANGI (Root)",
+    "sentence": "Bharangi consists of dried roots of Clerodendrum serratum (Linn.) Moon (Fam. Verbenaceae); a shrub distributed throughout the country."
+   }
+  },
+  "bhringraj": {
+   "api": {
+    "volume": "II",
+    "heading": "BHRNGARAJA (Whole Plant)",
+    "sentence": "Bhrngaraja consists of whole plant of Eclipta alba Hassk. (Fam. Asteraceae); a herbaceous annual, 30 - 50 cm high, erect or prostrate, much branched, strigosely hirsute, often rooting at nodes, a common weed of moist places found throughout India ascending upto 1700 m."
+   }
+  },
   "bhumyamalaki": {
    "api": {
     "volume": "I",
@@ -177,6 +446,13 @@
    "gbif": {
     "status": "ACCEPTED",
     "key": 5381498
+   }
+  },
+  "bhurja": {
+   "api": {
+    "volume": "V",
+    "heading": "BHURJAH (Stem Bark)",
+    "sentence": "Bhurjah consists of the stem bark of Betula utilis D.Don syn. B.bhojpattra Wall. (Fam. Betulaceae), a moderate sized tree, usually with a somewhat irregular bole; occasionally a mere shrub, forming the upper limit of forest vegetation, found throughout the main Himalayan range ascending to an altitu"
    }
   },
   "bhutika": {
@@ -216,17 +492,110 @@
     "key": 2705275
    }
   },
+  "bijapura": {
+   "api": {
+    "volume": "III",
+    "heading": "BIJAPURA (Fresh Fruit)",
+    "sentence": "Bijapura consists of fresh fruit of Citrus medica Linn. (Fam. Rutaceae); an evergreen shrub or small tree, about 3.6 m high with short, thick and thorny branches, cultivated sparsely throughout the warm-moist regions of the eountry."
+   }
+  },
+  "bilva": {
+   "api": {
+    "volume": "I",
+    "heading": "BILVA (Fruit pulp)",
+    "sentence": "Bilva consists of pulp of entire, unripe or half ripe fruits of Aegle marmelos Carr. (Fam. Rutaceae), a tree, attaining a height of 12 m growing wild and also cultivated throughout the country, rind of fruit is removed and pulp is bruised and dried."
+   },
+   "apiAlso": [
+    {
+     "volume": "III",
+     "heading": "BILVA (Root)"
+    },
+    {
+     "volume": "IV",
+     "heading": "BILVA (Stem Bark)"
+    }
+   ]
+  },
+  "bilva-majja": {
+   "api": {
+    "volume": "I",
+    "heading": "BILVA (Fruit pulp)",
+    "sentence": "Bilva consists of pulp of entire, unripe or half ripe fruits of Aegle marmelos Carr. (Fam. Rutaceae), a tree, attaining a height of 12 m growing wild and also cultivated throughout the country, rind of fruit is removed and pulp is bruised and dried."
+   }
+  },
+  "bimbi": {
+   "api": {
+    "volume": "III",
+    "heading": "BIMBI (Whole plant)",
+    "sentence": "Bimbi consists of dried whole. plant of Coccinia indica W. & A. = C. cordi folia Cogn. Syn. Cephalandra indica Naud. (Fam. Cucurbitaceae); a climbing or prostrate, much branched, perennial herb, growing wild throughout the country."
+   },
+   "apiAlso": [
+    {
+     "volume": "VI",
+     "heading": "BIMBI (Leaf)"
+    }
+   ]
+  },
+  "bitter-gourd": {
+   "api": {
+    "volume": "II",
+    "heading": "KARAVALLAKA (Fresh Fruit)",
+    "sentence": "Karavallaka consists of fresh fruit of Momordica charantia Linn. (Fam. Cucurbitaceae); a monoecious climber found throughout the country often under cultivation, upto an altitude of 1500 m."
+   }
+  },
+  "black-pepper": {
+   "api": {
+    "volume": "III",
+    "heading": "MARICA (Fruit)",
+    "sentence": "Marica consists of fully mature dried fruit of Piper nigrum Linn. (Fam. Piperaceae); a climber, cultivated from Konkan Southwards, especially in North Konkan Kerala, and also in Assam; fruits ripen from December to March, depending upon climatic conditions; fruits harvested from December to April."
+   }
+  },
+  "brihati": {
+   "api": {
+    "volume": "II",
+    "heading": "BRHATI (Root)",
+    "sentence": "Brhati consists of dried root of Solanum indicum Linn. (Fam. Solanaceae); a very prickly, much branched perennial under shrub, upto 1.8 m high, mostly found throughout warmer parts of the country upto an elevation of 1500 m."
+   }
+  },
   "camphor": {
    "substanceClass": "compound-or-isolate",
    "basis": "VERDICT: accept the category (compound-or-isolate, binomial null), but the proposal's central factual claim is REFUTED and its apiMonograph field is wrong.\n\n1. REFUTED, \"API Part I Vols I-VI has no Karpura or camphor monograph.\" False. api-all.txt line 107457 carries a full monograph, heading OCR'd"
+  },
+  "chakramarda": {
+   "api": {
+    "volume": "III",
+    "heading": "PRAPUNNADA (Seed)",
+    "sentence": "Prapunnada consists of dried seed of Cassia tora Linn. (Fam. Fabaceae); a herbaceous annual occurring as a weed throughout the country in plains, ascending 1500 m in the Central Himalayas."
+   }
   },
   "chakshushya": {
    "substanceClass": "uncertain",
    "basis": "I tried to refute the proposal and could not. Its load-bearing claims hold under independent checking, so the \"no binomial\" outcome stands.\n\n(a) PAGE / CATEGORY. Read /Users/jairajsharma/Projects/ayurveda-atlas/content/herb/chakshushya.md in full. Frontmatter carries botanical: \"\", family: \"\", sansk"
   },
+  "chandana": {
+   "api": {
+    "volume": "III",
+    "heading": "SVETACANDANA (Heart Wood)",
+    "sentence": "Svetacandana consists of dried heart wood of Santalum album Linn. (Fam. Santalaceae), an evergreen, semi parasitic tree, 8 to 18 m in height and 2 to 4 m in girth, widely distributed in the country, commonly found in the dry regions of peninsular India from Vindhya mountains southwards, especially i"
+   }
+  },
   "chandraprabha": {
    "substanceClass": "formulation",
    "basis": "CATEGORY (a): Read /Users/jairajsharma/Projects/ayurveda-atlas/content/herb/chandraprabha.md in full. It is unambiguously a compound formulation, not a plant. Frontmatter: botanical: \"\" (empty), family: \"Multi-herb preparation\", aliases: [\"Compound formulation (37 herbs)\"]. Body \"Names and identific"
+  },
+  "chandrashura": {
+   "api": {
+    "volume": "I",
+    "heading": "CANDRASURA (Seed)",
+    "sentence": "Candrasura consists of dried seeds of Lepidium sativum Linn. (Fam. Cruciferae) a small erect, annual herb, about 15-45 cm high, cultivated throughout India. SYNONYMS"
+   }
+  },
+  "changeri": {
+   "api": {
+    "volume": "III",
+    "heading": "CANGERI (Whole Plant)",
+    "sentence": "Cangeri consists of dried whole plant of Oxalis corniculata Linn. (Fam. Oxalidaceae); a small annual or perennial, more or less erect herb with creeping or subterranean stem, 6-25 cm high, found throughout warmer parts of the country and also in all tropical and temperate climate, growing upto an el"
+   }
   },
   "chavika": {
    "api": {
@@ -253,9 +622,65 @@
     "key": 3086342
    }
   },
+  "chavya": {
+   "api": {
+    "volume": "II",
+    "heading": "CAVYA (Stem)",
+    "sentence": "Cavya consists of dried stem of Piper retrofractum Vahl. Syn. P. chaba Hunter non Blume., P. officinarum DC. (Fam. Piperaceae); a glabrous, fleshy climber, cultivated mainly in Southern India."
+   }
+  },
+  "chirabilva": {
+   "api": {
+    "volume": "III",
+    "heading": "CIRABILVA (Fruit)",
+    "sentence": "Cirabilva consists of dried fruit of Holoptelea integrifolia Planch. (Fam. Ulmaceae); a large, spreading, glabrous, deciduous tree, 15-18 m high, distributed throughout the greater part of India upto an altitude of 600 m and sometimes grown on the road side."
+   }
+  },
+  "chirayata": {
+   "api": {
+    "volume": "I",
+    "heading": "KIRATATIKTA (Whole plant)",
+    "sentence": "Kiratatikta consists of whole plant of Swertia chirata Buch.Ham, (Fam, Gentianaceae), a small, erect, annual, herbaceous plant, 0.6-1. 25 m high, found in temperate Himalayas at an altitude between 1200-3000 m from Kashmir to Bhutan and Khasia Hills in Meghalaya, drug collected when flowering (July-"
+   }
+  },
+  "chitrak": {
+   "api": {
+    "volume": "I",
+    "heading": "CITRAKA (Root)",
+    "sentence": "Citraka consists of dried mature root of Plumbago zeylanica Linn. (Fam. Plumbaginaceae) , a large perennial sub-scandent shrub, found throughout India in wile state and occasionally cultivated in gardens."
+   }
+  },
+  "chitraka-moola": {
+   "api": {
+    "volume": "I",
+    "heading": "CITRAKA (Root)",
+    "sentence": "Citraka consists of dried mature root of Plumbago zeylanica Linn. (Fam. Plumbaginaceae) , a large perennial sub-scandent shrub, found throughout India in wile state and occasionally cultivated in gardens."
+   }
+  },
   "chitrakaharitaki": {
    "substanceClass": "formulation",
    "basis": "I tried to refute the proposal and could not. It survives on every load-bearing point.\n\n(a) CATEGORY, verified directly from /Users/jairajsharma/Projects/ayurveda-atlas/content/herb/chitrakaharitaki.md. The page is unambiguously a compound formulation, not a plant: frontmatter `botanical` is alread"
+  },
+  "chopchini": {
+   "api": {
+    "volume": "V",
+    "heading": "MADHUSNUHI (Tuberous Root)",
+    "sentence": "Madhusnuhi consists of tuberous root of Smilax china Linn. (Fam. Liliaceae), a deciduous climber with sparsely prickled or unarmed stem. It is imported from China and Japan."
+   }
+  },
+  "coriander": {
+   "api": {
+    "volume": "I",
+    "heading": "DHANYAKA (Fruit)",
+    "sentence": "Dhanyaka consists of dried ripe fruits of Coriandrum sativum Linn. (Fam. Umbelliferae) , a slender, glabrous, branched, annual herb, cultivated all over India, 30-90 cm high, giving characteristic aroma when rubbed, crop matures in 2-3 months after sowing, herb is pulled out with roots, after drying"
+   }
+  },
+  "cumin": {
+   "api": {
+    "volume": "I",
+    "heading": "SVETAJIRAKA (Fruit)",
+    "sentence": "Svetajiraka consists of ripe fruits of Cuminum cyminum, Linn. (Fam. Umbelliferae), a glabrous, annual herb, 30-90 cm hight, flowers very small, white, about 38 mm long stalk in compound umbels, mostly cultivated in plains, plants pulled out, dried thrashed for collecting mature fruits."
+   }
   },
   "curcumin": {
    "substanceClass": "compound-or-isolate",
@@ -265,17 +690,106 @@
    "substanceClass": "animal",
    "basis": "filed under Animal-Derived-Products"
   },
+  "dadima": {
+   "api": {
+    "volume": "II",
+    "heading": "DADIMA (Seed)",
+    "sentence": "Dadima consists of dried seed of Punica granatum Linn. (Fam. Punicaceae); a large deciduous shrub or a small tree, found growing wild in the warm valley, outer hills of Himalayas between 900- 1800 m and cultivated in many parts of the country."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "DADIMA (Fresh Fruit)"
+    },
+    {
+     "volume": "IV",
+     "heading": "DADIMA (Fruit Rind)"
+    },
+    {
+     "volume": "IV",
+     "heading": "DADIMA (Leaf)"
+    }
+   ]
+  },
+  "dadima-twak": {
+   "api": {
+    "volume": "IV",
+    "heading": "DADIMA (Fruit Rind)",
+    "sentence": "Dadima consists of dried fruit rind (pericarp) of Punica granatum Linn. (Fam. Punicaceae), a large deciduous shrub or a small tree, found wild in the warm valleys of the outer hills of Himalayas between 900 to 1800 m and also cultivated in many parts of the country."
+   }
+  },
   "dadrughna": {
    "substanceClass": "uncertain",
    "basis": "I attempted to refute the proposal and could not; its load-bearing claims all hold, so I accept its conclusion (category \"uncertain\", binomial null).\n\n(a) CATEGORY. I read /Users/jairajsharma/Projects/ayurveda-atlas/content/herb/dadrughna.md in full. It is not safely classifiable as a plant. Frontma"
+  },
+  "danti": {
+   "api": {
+    "volume": "III",
+    "heading": "DANTI (Root)",
+    "sentence": "Danti consists of dried root of Baliospermum montanum Muell.-Arg. (Fam. Euphorbiaceae); a leafy undershrub, distributed in outer range of Himalayas from Kashmir to Assam and in moist deciduous forests elsewhere in India."
+   }
+  },
+  "daruharidra": {
+   "api": {
+    "volume": "II",
+    "heading": "DARUHARIDRA (Stem)",
+    "sentence": "Daruharidra consists of dried stem of Berberis aristata DC. (Fam. Berberidaceae); an erect, spinous, deciduous shrub, usually 1.8-3. 6 m in height found in the Himalayan ranges at an elevation of 1000-3000 m, and in the Nilgiri hills in South India."
+   },
+   "apiAlso": [
+    {
+     "volume": "VI",
+     "heading": "DARUHARIDRA (Fruit)"
+    }
+   ]
   },
   "dashamoola": {
    "substanceClass": "formulation",
    "basis": "Attempted refutation failed; proposal holds. (a) Page read directly: content/herb/dashamoola.md has botanical:\"\" , family:\"Multiple families\", Latin/Botanical row \"*Compound: 10 roots (5 large trees + 5 small plants)*\", Parts Used \"Roots of 10 plants: Bilva, Agnimantha, Shyonaka, Patala, Gambhari (B"
   },
+  "devadaru": {
+   "api": {
+    "volume": "IV",
+    "heading": "DEVADARU (Heart Wood)",
+    "sentence": "Devadaru consists of dried heart wood of Cedrus deodara (Roxb.) Loud. (Fam. Pinaceae), a very large and tall ever green tree, upto 75m in height and ranging from 2.4 to 3.6 m in girth, occasionally even upto 13.5 m in girth, found in North Western Himalayas from Kashmir to Garhwal, between 1200 to 3"
+   }
+  },
+  "dhanyaka": {
+   "api": {
+    "volume": "I",
+    "heading": "DHANYAKA (Fruit)",
+    "sentence": "Dhanyaka consists of dried ripe fruits of Coriandrum sativum Linn. (Fam. Umbelliferae) , a slender, glabrous, branched, annual herb, cultivated all over India, 30-90 cm high, giving characteristic aroma when rubbed, crop matures in 2-3 months after sowing, herb is pulled out with roots, after drying"
+   }
+  },
+  "dhataki": {
+   "api": {
+    "volume": "I",
+    "heading": "DHATAKI (Flower)",
+    "sentence": "Dhataki consists of flowers of Woodfordia fruticosa (Linn.) Kurz. (Fam. Lythraceae) : much branched, semi deciduous, undershrub or shrub, 1-3 m high, rarely upto 3 m, found throughout India, ascending to 1500 m in Himalayas and also in the Gangetic plains , also cultivated in gardens."
+   }
+  },
   "dhatri-loha": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
+  },
+  "dhava": {
+   "api": {
+    "volume": "VI",
+    "heading": "DHAVA (Fruit)",
+    "sentence": "Dhava consists of dried fruits of Anogeissus latifolia Wall. (Fam. Combretaceae), a large to moderate sized tree common throughout India, in deciduous forests ascending upto 1350 m in the Himalayas and in the South Indian Hills."
+   },
+   "apiAlso": [
+    {
+     "volume": "VI",
+     "heading": "DHAVA (Stem Bark)"
+    }
+   ]
+  },
+  "draksha": {
+   "api": {
+    "volume": "III",
+    "heading": "DRAKSA (Fruit)",
+    "sentence": "Draksa consists of dried mature fruits of Vitis vinifera Linn. (Fam. Vitaceae); a deciduous climber, mostly cultivated in north western India in Punjab, Himachal Pradesh and Kashmir for their use as dessert fruit. However, the dried fruits, known in trade as 'Raisins', are mostly imported into India"
+   }
   },
   "drakshavaleha": {
    "substanceClass": "formulation",
@@ -323,6 +837,50 @@
     "key": 3067891
    }
   },
+  "durva": {
+   "api": {
+    "volume": "III",
+    "heading": "DURVA (Root)",
+    "sentence": "Durva consists of dried fibrous roots of Cynodon dactylon (Linn.) Pers. (Fam. Poaceae); an elegant, hard, perennial, creeping grass growing throughout the country and ascending to 2440 m."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "DURVA (Whole Plant)"
+    }
+   ]
+  },
+  "eranda": {
+   "api": {
+    "volume": "I",
+    "heading": "ERANDA (Root)",
+    "sentence": "Eranda consists of dried, mature roots of Ricinus communis Linn. (Fam. Euphorbiaceae), a tall glabrous shrub or almost small tree 2-4 m high, found throughout India, mostly growing wild on waste land and also cultivated for its oil seeds."
+   },
+   "apiAlso": [
+    {
+     "volume": "III",
+     "heading": "ERANDA (Fresh Leaf)"
+    },
+    {
+     "volume": "III",
+     "heading": "ERANDA (Seed)"
+    }
+   ]
+  },
+  "eranda-moola": {
+   "api": {
+    "volume": "I",
+    "heading": "ERANDA (Root)",
+    "sentence": "Eranda consists of dried, mature roots of Ricinus communis Linn. (Fam. Euphorbiaceae), a tall glabrous shrub or almost small tree 2-4 m high, found throughout India, mostly growing wild on waste land and also cultivated for its oil seeds."
+   }
+  },
+  "eranda-patra": {
+   "api": {
+    "volume": "III",
+    "heading": "ERANDA (Fresh Leaf)",
+    "sentence": "Eranda consists of fresh leaf of Ricinus communis Linn, with entire petiole (Fam. Euphorbiaceae), a tall glabrous shrub or almost small tree, 2-4 m high; found throughout India, mostly growing wild on waste land and also cultivated for its oil seeds."
+   }
+  },
   "eucalyptus": {
    "api": {
     "volume": "V",
@@ -364,9 +922,58 @@
     "key": 3176787
    }
   },
+  "fennel": {
+   "api": {
+    "volume": "I",
+    "heading": "MISREYA (Fruit)",
+    "sentence": "Misreya consists of dried ripe fruits of Foeniculum vulgare Mill (Fam. Umbelliferae) , an erect, glabrous, aromatic herb, 1-2 m high, cultivated extensively throughout India upto 1830 m and also sometimes found wild, fruits ripen in September, stems cut with sickles and put up in loose sheaves to dr"
+   }
+  },
+  "gajapippali": {
+   "api": {
+    "volume": "II",
+    "heading": "GAJAPIPPALI (Fruit)",
+    "sentence": "Gajapippali consists of dried, transversely cut pieces of mature female spadix of Scindapsus officinalis Schoott. (Fam. Araceae); a large epiphytic climber, found all along the sub-Himalayan tract between an altitude of 330-1000 m in West Bengal, Orissa, Andhra Pradesh and the Andaman Islands."
+   }
+  },
+  "gambhari": {
+   "api": {
+    "volume": "I",
+    "heading": "GAMBHARI (Root bark)",
+    "sentence": "Gambhari consists of dried, mature root and root bark of Gmelina arborea Roxb. (Fam. Verbenaceae) , tree about 18 m high, with a clear bole of 6-9 m and a girth of 1.5-2. 1 m, found in the lower Himalayas, the Nilgiris and the East and West Coasts of India."
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "GAMBHARI (Fruit)"
+    },
+    {
+     "volume": "III",
+     "heading": "GAMBHARI (Stem)"
+    },
+    {
+     "volume": "IV",
+     "heading": "GAMBHARI (Stem Bark)"
+    }
+   ]
+  },
+  "gambhari-phala": {
+   "api": {
+    "volume": "II",
+    "heading": "GAMBHARI (Fruit)",
+    "sentence": "Gambhari consists of dried fruit of Gmelina arborea Roxb. (Fam. Verbenaceae), an unarmed tree, found scattered in deciduous forests throughout the greater part of the country upto an altitude of 500 m, planted in gardens and also as an avenue tree."
+   }
+  },
   "gandhak-rasayan": {
    "substanceClass": "formulation",
    "basis": "Verified independently; the proposal's core claim holds, so it survives refutation. (a) Category: the page is a Rasa Shastra herbo-mineral compound preparation, not a plant. Frontmatter has botanical:\"\" and family:\"Rasa Shastra (Ayurvedic mineral/metal preparation - not a plant family)\". The Latin/B"
+  },
+  "gangeruki": {
+   "api": {
+    "volume": "II",
+    "heading": "GANGERU (Stem bark)",
+    "sentence": "Gangeru consists of dried stem bark of Grewia tenax (Forsk.) Aschers & Schwf., Syn. Grewia populifolia Vahl, (Fam. Tiliaceae), a shrub 0.6- 1.0 m high, occurring in North Western and central part of the country and in Deccan Peninsula."
+   }
   },
   "gavedhuka": {
    "api": {
@@ -389,6 +996,19 @@
    "substanceClass": "animal",
    "basis": "filed under Animal-Derived-Products"
   },
+  "ginger": {
+   "api": {
+    "volume": "I",
+    "heading": "SUNTHI (Rhizome)",
+    "sentence": "Sunthi consists of dried rhizome of Zingiber officinale Roxb. (Fam. Zingiberaceae), widely cultivated in India, rhizomes dug in January- February, buds and roots removed, soaked overnight-in water, decorticated, and some times treated with lime and dried."
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "ARDRAKA (Rhizome)"
+    }
+   ]
+  },
   "godanti-bhasma": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
@@ -397,6 +1017,37 @@
    "substanceClass": "animal",
    "basis": "filed under Animal-Derived-Products"
   },
+  "gojihva": {
+   "api": {
+    "volume": "III",
+    "heading": "GOJIHVA (Aerial Part)",
+    "sentence": "Gojihva consists of dried leaf and stem portion of Onosma bracteatum Wall. (Fam. Boraginaceae); a perennial, hirsute or hispid herb, sparsely distributed in North Western Himalayas from Kashmir to Kumaon at altitudes of 3,500-4,500 m."
+   }
+  },
+  "gokarna": {
+   "api": {
+    "volume": "IV",
+    "heading": "APARAJITA (Leaf)",
+    "sentence": "Aparajita consists of dried leaf of Clitoria ternatea Linn. (Fam. Fabaceae), a perennial twining climber common all over the tropical parts of country being cultivated and also found wild, growing over hedges and thickets"
+   }
+  },
+  "gokshura": {
+   "api": {
+    "volume": "I",
+    "heading": "GOKSURA (Root)",
+    "sentence": "Goksura consists of root of Tribulus terrestris Linn. (Fam. Zygophyllaceae): an annual prostrate herb, rarely perennial common weed of the pasture lands, road sides and other waste land, chiefly growing in hot, dry and sandy regions throughout India and upto 3,000 m in Kashmir."
+   },
+   "apiAlso": [
+    {
+     "volume": "I",
+     "heading": "GOKSURA (Fruit)"
+    },
+    {
+     "volume": "VI",
+     "heading": "GOKSURA (Whole Plant)"
+    }
+   ]
+  },
   "gomeda-bhasma": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
@@ -404,6 +1055,19 @@
   "gomutra": {
    "substanceClass": "animal",
    "basis": "filed under Animal-Derived-Products"
+  },
+  "gorakhmundi": {
+   "api": {
+    "volume": "III",
+    "heading": "MUNDITIKA (Leaf)",
+    "sentence": "Munditika consists of dried leaf of Sphaeranthus indicus Linn. (Fam. Asteraceae); an aromatic, much branched herb, 30-60 cm high found abundantly in damp and shady places in plains all over the country, ascending to an altitude of 1,500 m in the hills."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "MUNDITIKA (Whole Plant)"
+    }
+   ]
   },
   "gorochana": {
    "substanceClass": "animal",
@@ -430,6 +1094,33 @@
     "key": 4924659
    }
   },
+  "gudmar": {
+   "api": {
+    "volume": "V",
+    "heading": "MESASRNGI (Leaf)",
+    "sentence": "Mesasrngi consists of dried leaf of Gymnema sylvestre R.Br. (Fam. Asclepiadaceae), a large woody, much branched, climber, with pubescent young parts, found throughout India in dry forests upto 600 m."
+   },
+   "apiAlso": [
+    {
+     "volume": "V",
+     "heading": "MESASRNGI (Root)"
+    }
+   ]
+  },
+  "gudmar-herb": {
+   "api": {
+    "volume": "V",
+    "heading": "MESASRNGI (Leaf)",
+    "sentence": "Mesasrngi consists of dried leaf of Gymnema sylvestre R.Br. (Fam. Asclepiadaceae), a large woody, much branched, climber, with pubescent young parts, found throughout India in dry forests upto 600 m."
+   }
+  },
+  "guduchi": {
+   "api": {
+    "volume": "I",
+    "heading": "GUDUCI (Stem)",
+    "sentence": "Guduci consists of dried, matured pieces of stem of Tinospora cordifolia (Willd.) Miers. (Fam, Menispermaceae), a perennial climber found throughout Tropical India, drug collected during summer preferably in the month of May, drug is used in fresh form also."
+   }
+  },
   "hajrul-yahood-bhasma": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
@@ -450,13 +1141,81 @@
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
   },
+  "haridra": {
+   "api": {
+    "volume": "I",
+    "heading": "HARIDRA (Rhizome)",
+    "sentence": "Haridra consists of the dried and cured rhizomes of Curcuma longa Linn. (Fam. Zingiberaceae), a perennial herb extensively cultivated in all parts of the country, crop is harvested after 9-10 months when lower leaves turn yellow rhizomes carefully dug up with hand-picks between October-April and cur"
+   }
+  },
+  "haritaki": {
+   "api": {
+    "volume": "I",
+    "heading": "HARITAKI (Fruit)",
+    "sentence": "Haritaki consists of the pericarp of mature fruits of Terminalia chebula Retz. (Fam. Combretaceae), a moderate sized or large tree found throughout India, chiefly in deciduous forests and areas of light rainfall, but occasionally also in slightly moist forests, upto about 1500 m elevation, throughou"
+   }
+  },
+  "himsra": {
+   "api": {
+    "volume": "V",
+    "heading": "HIMSRA (Root)",
+    "sentence": "Himsra consists of root of Capparis spinosa Linn. (Fam. Capparidaceae), a thorny shrub distributed in the plains, lower Himalayas, and Western Ghats. SYNONYMS"
+   }
+  },
   "hinguleshwar-ras": {
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
   },
+  "holy-basil": {
+   "api": {
+    "volume": "II",
+    "heading": "TULASI (Whole Plant)",
+    "sentence": "Tulasi consists of dried whole plant of Ocimum sanctum Linn. (Fam. Lamiaceae); an erect, 30 - 60 cm high, much branched, annual herb, found throughout the country."
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "TULASI (Leaf)"
+    },
+    {
+     "volume": "IV",
+     "heading": "TULASI (Seed)"
+    }
+   ]
+  },
   "icchabhedi-rasa": {
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
+  },
+  "ikshu": {
+   "api": {
+    "volume": "II",
+    "heading": "IKSU (Stem)",
+    "sentence": "Iksu consists of the dried stem of Saccharum officinarum Linn. (Fam. Poaceae), a shrub, grown and generally cultivated in all hotter parts and in warm climate throughout India."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "IKSU (Root Stock)"
+    }
+   ]
+  },
+  "indravaruni": {
+   "api": {
+    "volume": "II",
+    "heading": "INDRAVARUNI (Root)",
+    "sentence": "Indravaruni consists of dried root of Citrullus colocynthis Schrad. (Fam. Cucurbitaceae); an annual or perennial, wild herb with prostrate or climbing stem, occurring throughout the country."
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "INDRAVARUNI (Leaf)"
+    },
+    {
+     "volume": "III",
+     "heading": "INDRAVARUNI (Fruit)"
+    }
+   ]
   },
   "indrayava": {
    "api": {
@@ -483,9 +1242,56 @@
     "key": 3169748
    }
   },
+  "ishwari": {
+   "api": {
+    "volume": "III",
+    "heading": "ISVARI (Root)",
+    "sentence": "Isvari consists of dried root of Aristolochia indica Linn, (Fam. Aristolochiaceae); a perennial shrubby, twiner, found throughout the low hills and plains of India,"
+   }
+  },
   "jahar-mohra-pishti": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
+  },
+  "jambu": {
+   "api": {
+    "volume": "II",
+    "heading": "JAMBU (Seed)",
+    "sentence": "Jambu consists of dried seeds of Syzygium cuminii (Linn.) Skeels Syn. Eugenia jambolana Lam.; E. cuminii Druce. (Fam. Myrtaceae); a large evergreen tree, attaining a height of 30 m and a girth of 3.6 m with a bole up to 15 m, found throughout India upto an altitude of 1,800 m."
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "JAMBU (Stem Bark)"
+    }
+   ]
+  },
+  "jambu-beeja": {
+   "api": {
+    "volume": "II",
+    "heading": "JAMBU (Seed)",
+    "sentence": "Jambu consists of dried seeds of Syzygium cuminii (Linn.) Skeels Syn. Eugenia jambolana Lam.; E. cuminii Druce. (Fam. Myrtaceae); a large evergreen tree, attaining a height of 30 m and a girth of 3.6 m with a bole up to 15 m, found throughout India upto an altitude of 1,800 m."
+   }
+  },
+  "jamun": {
+   "api": {
+    "volume": "II",
+    "heading": "JAMBU (Seed)",
+    "sentence": "Jambu consists of dried seeds of Syzygium cuminii (Linn.) Skeels Syn. Eugenia jambolana Lam.; E. cuminii Druce. (Fam. Myrtaceae); a large evergreen tree, attaining a height of 30 m and a girth of 3.6 m with a bole up to 15 m, found throughout India upto an altitude of 1,800 m."
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "JAMBU (Stem Bark)"
+    }
+   ]
+  },
+  "jatamansi": {
+   "api": {
+    "volume": "I",
+    "heading": "JATAMAMSI (Rhizome)",
+    "sentence": "Jatamamsi consists of dried rhizome of Nardostachys jatamansi DC.(Fam. Valerianaceae) , an errect perennial herb, 10-60 cm high growing at an altitude of 3000-5000 m on the sub-alpine Himalayan tracts."
+   }
   },
   "jati": {
    "api": {
@@ -502,6 +1308,48 @@
    "gbif": {
     "status": "ACCEPTED",
     "key": 3172261
+   }
+  },
+  "jatiphala": {
+   "api": {
+    "volume": "I",
+    "heading": "JATIPHALA (Seed)",
+    "sentence": "Jatiphala consists of the endosperm of dried seeds (kernels of fruits) of Myristica fragrans Houtt. (Fam. Myristicaceae), dioecious or occasionally monoecious aromatic tree, about 10-20 m high, found mostly in Tamil Nadu and to some extent in Kerala, Andhra Pradesh and Assam."
+   }
+  },
+  "jayapala": {
+   "api": {
+    "volume": "II",
+    "heading": "JAYAPALA (Seed)",
+    "sentence": "Jayapala consists of dried seed of Croton tiglium Linn. (Fam. Euphorbiaceae); a small evergreen tree, 5-7 m high, found throughout tropical India."
+   }
+  },
+  "jeeraka": {
+   "api": {
+    "volume": "I",
+    "heading": "SVETAJIRAKA (Fruit)",
+    "sentence": "Svetajiraka consists of ripe fruits of Cuminum cyminum, Linn. (Fam. Umbelliferae), a glabrous, annual herb, 30-90 cm hight, flowers very small, white, about 38 mm long stalk in compound umbels, mostly cultivated in plains, plants pulled out, dried thrashed for collecting mature fruits."
+   }
+  },
+  "jivaka": {
+   "api": {
+    "volume": "V",
+    "heading": "JIVAKAH (Pseudo Bulb)",
+    "sentence": "Jivakah consists of dried and fresh pseudo-bulb of Malaxis acuminata D. Don syn. Microstylis wallichii Lindl. (Fam. Orchidaceae), a short stemmed terrestrial herb up to 25 cm in height, distributed throughout India on hills at an altitude of 2000 -3000 m."
+   }
+  },
+  "jivanti": {
+   "api": {
+    "volume": "VI",
+    "heading": "JIVANTI (Root)",
+    "sentence": "Jivanti consists of dried roots of Leptadenia reticulata W. & A. (Fam. Asclepiadaceae), a much branched twining shrub, distributed throughout the plains of India, along hedges."
+   }
+  },
+  "jyotishmati": {
+   "api": {
+    "volume": "II",
+    "heading": "JYOTISMATI (Seed)",
+    "sentence": "Jyotismati consists of dried, brownish-orange, ripe seeds, devoid of capsule wall of Celastrus paniculatus Willd. (Fam. Celastraceae); a large climbing shrub, mostly found all over the hilly parts of the country upto an altitude of 1200 m."
    }
   },
   "kachnar": {
@@ -525,25 +1373,199 @@
     "key": 2953251
    }
   },
+  "kachura": {
+   "api": {
+    "volume": "IV",
+    "heading": "KARCURA (Rhizome)",
+    "sentence": "Karcura consists of dried pieces of rhizome of Curcuma zedoaria Rose, (Fam. Zingiberaceae), a large perennial herb with underground tuberous root-stock, growing wildly in eastern Himalayas and in moist deciduous forests of the central region of Karnataka; also cultivated throughout the country."
+   }
+  },
+  "kadali": {
+   "api": {
+    "volume": "III",
+    "heading": "KADALI (Rhizome)",
+    "sentence": "Kadali consists of fresh rhizome of Musa paradisiaca Linn. (Fam. Musaceae); plant found cultivated throughout India, upto 1200 m."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "KADALI (Flower)"
+    }
+   ]
+  },
+  "kadali-pushpa": {
+   "api": {
+    "volume": "IV",
+    "heading": "KADALI (Flower)",
+    "sentence": "Kadali Kadali consists of dried flower of Musa paradisiaca Linn. (Fam. Musaceae), a monoecious herb, cultivated widely in the country in most of the states."
+   }
+  },
   "kaharuba-pishti": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
+  },
+  "kakamachi": {
+   "api": {
+    "volume": "II",
+    "heading": "KAKAMACI (Whole Plant)",
+    "sentence": "Kakamac i consists of the dried whole plant of Solanum nigrum Linn. (Fam. Solanaceae); a herbaceous annual weed, 30-45 cm high, found throughout the country in dry parts, quite common in cultivated lands, road sides and gardens."
+   }
+  },
+  "kakoli": {
+   "textsDiffer": [
+    {
+     "source": "Ayurvedic Pharmacopoeia of India",
+     "locator": "Part I, Vol. III: KAKOLI (Tuberous Root)",
+     "binomial": "Lilium polyphyllum"
+    }
+   ]
+  },
+  "kalajaji": {
+   "api": {
+    "volume": "I",
+    "heading": "UPAKUNCIKA (Seed)",
+    "sentence": "Upakuncika consists of seeds of Nigella sativa Linn. (Fam. Ranunculaceae), a small herb, 45 -60 cm high, mostly cultivated in Punjab, Himachal Pradesh, Bihar and Assam."
+   }
+  },
+  "kalonji": {
+   "api": {
+    "volume": "I",
+    "heading": "UPAKUNCIKA (Seed)",
+    "sentence": "Upakuncika consists of seeds of Nigella sativa Linn. (Fam. Ranunculaceae), a small herb, 45 -60 cm high, mostly cultivated in Punjab, Himachal Pradesh, Bihar and Assam."
+   }
+  },
+  "kamala": {
+   "api": {
+    "volume": "II",
+    "heading": "KAMALA (Flower)",
+    "sentence": "Kamala consists of dried flowers (devoid of stalk) of Nelumbo nucifera Gaertn. Syn. Nelumbium speciosum Willd. (Fam. Nymphaeaceae); a large, aquatic herb with creeping stem, occurring throughout warmer parts of the country upto an altitude of 1000 m."
+   },
+   "apiAlso": [
+    {
+     "volume": "III",
+     "heading": "KAMALA (Rhizome)"
+    }
+   ]
+  },
+  "kamalakanda": {
+   "api": {
+    "volume": "III",
+    "heading": "KAMALA (Rhizome)",
+    "sentence": "Kamala consists of dried rhizome with roots attached at nodes of Nelumbo nucifera Gaertn. Syn. Nelumbium nelumbo Druce, N. speciosum Willd. (Fam. Nymphaeaceae); an aquatic herb, with stout creeping rhizome found in lakes and ponds throughout the warmer parts of the country, ascending upto 1000 m."
+   }
+  },
+  "kampillaka": {
+   "api": {
+    "volume": "I",
+    "heading": "KAMPILLA (Fruit)",
+    "sentence": "Kampilla consists of glands and hairs of fruit of Mallotus philippinensis Muell . Arg. (Fam. Euphorbiaceae), a very common perennial shrub or small tree found in outer Himalayas ascending to 1500 m, mature fruits collected in February-March, reddish brown powder collected in cloth by shaking and rub"
+   }
   },
   "kamsya-bhasma": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
   },
+  "kanchanar": {
+   "api": {
+    "volume": "I",
+    "heading": "KANCANARA (Stem bark)",
+    "sentence": "Kancanara consists of the dried, stem bark of Bauhinia variegata Blume (Fam. Leguminosae): a medium sized tree occurring in sub-Himalayan tract extending eastwards to Assam, Eastern, Central and South India."
+   }
+  },
   "kankataka": {
    "substanceClass": "uncertain",
    "basis": "Refutation attempt found nothing to refute: the proposal correctly declines to name a plant, and I confirmed each step independently.\n\n(a) Category. I read content/herb/kankataka.md in full. botanical, family, sanskrit and ayurvedicCategory are all empty strings; the only entry in the Names and iden"
+  },
+  "kankola": {
+   "api": {
+    "volume": "I",
+    "heading": "KANKOLA (Fruit)",
+    "sentence": "Kankola consists of mature, dried fruits of Piper cubeba Linn.f. (Fam. Piperaceae), woody, climbing, perennial with dioeceous flowers in spike, cultivated to a small extent in India, specially in the Karnataka state, fruits collected when mature but still unripe and carefully dried."
+   }
   },
   "kanmad-bhasma": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
   },
+  "kapikachhu": {
+   "api": {
+    "volume": "III",
+    "heading": "ATMAGUPTA (Seed)",
+    "sentence": "Atmagupta consists of dried mature seed of Mucuna prurita Hook., Syn. M. pruriens Baker. (Fam. Fabaceae); a slender extensive climbing plant found almost all over the country."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "ATMAGUPTA (Root)"
+    }
+   ]
+  },
+  "karanja": {
+   "api": {
+    "volume": "I",
+    "heading": "KARANJA (Seed)",
+    "sentence": "Karanja consists of seeds of Pongamia pinnata (Linn.) Merr, Syn. Pongamia glabra vent.(Fam. Leguminosae), a medium sized glabrous tree with a short bole and spreading crown and found almost throughout India upto an altitude of 1200 m."
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "KARANJA (Root Bark)"
+    },
+    {
+     "volume": "II",
+     "heading": "KARANJA (Root)"
+    },
+    {
+     "volume": "II",
+     "heading": "KARANJA (Stem Bark)"
+    },
+    {
+     "volume": "II",
+     "heading": "KARANJA (Leaf)"
+    }
+   ]
+  },
+  "karela": {
+   "api": {
+    "volume": "II",
+    "heading": "KARAVALLAKA (Fresh Fruit)",
+    "sentence": "Karavallaka consists of fresh fruit of Momordica charantia Linn. (Fam. Cucurbitaceae); a monoecious climber found throughout the country often under cultivation, upto an altitude of 1500 m."
+   }
+  },
+  "karkatashringi": {
+   "api": {
+    "volume": "I",
+    "heading": "KARKATASRNGI (Gall)",
+    "sentence": "Karkatasrngi consists of gall-like excrescences formed by insects on the leaves, petioles and branches of the plant Pistacia chinensia Burgo, Pistacia integerrima Stew, ex Brandis, Rhus succedanea Linn. (Fam. Anacardiaceae) during autumn season, growing on the steps of Western Himalayas from Indus t"
+   },
+   "otherAttributions": [
+    {
+     "binomial": "Pistacia chinensis Bunge",
+     "source": "API Part I, Vol. I, KARKATASRNGI (Gall), monograph note: named as a source plant of the gall alongside P. integerrima"
+    },
+    {
+     "binomial": "Rhus succedanea L.",
+     "source": "API Part I, Vol. I, KARKATASRNGI (Gall), monograph note: named as a source plant of the gall alongside P. integerrima"
+    }
+   ]
+  },
+  "karpasa": {
+   "api": {
+    "volume": "I",
+    "heading": "KARPASA (Seed)",
+    "sentence": "Karpasa consists of seeds (devoid of lint) of Gossypium herbaceum Linn. (Fam. Malvaceae) , an annual or perennial shrub, 0.6-2. 4m high, extensively cultivated in India."
+   }
+  },
   "karpura-camphor": {
    "substanceClass": "compound-or-isolate",
    "basis": "VERDICT: accept on category only. Category \"compound-or-isolate\" is correct and binomial must stay null. But the proposal's reasoning is substantially wrong and must not be carried forward as the page's citation.\n\nREFUTATION 1 (the load-bearing error). The proposal states: \"The API Part I volumes I-"
+  },
+  "karvellaka": {
+   "api": {
+    "volume": "II",
+    "heading": "KARAVALLAKA (Fresh Fruit)",
+    "sentence": "Karavallaka consists of fresh fruit of Momordica charantia Linn. (Fam. Cucurbitaceae); a monoecious climber found throughout the country often under cultivation, upto an altitude of 1500 m."
+   }
   },
   "kasheruka": {
    "api": {
@@ -573,6 +1595,26 @@
   "kasturi": {
    "substanceClass": "animal",
    "basis": "filed under Animal-Derived-Products"
+  },
+  "kataka": {
+   "api": {
+    "volume": "IV",
+    "heading": "KATAKA (Seed)",
+    "sentence": "Kataka consists of dried seed of Strychnos potatorum Linn. f.(Fam. Loganiaceae), a tall tree occurring plentifully in deciduous forests in most of the parts of the country upto 400m."
+   }
+  },
+  "katphala": {
+   "api": {
+    "volume": "III",
+    "heading": "KATPHALA (Fruit)",
+    "sentence": "Katphala consists of dried fruit of Myrica esculenta Buch.- Ham. Ex D. Don Syn. M. nagi Hook.f. (Fam. Myricaceae); a dioecious, evergreen, small or moderate sized tree, 3-15 m high, found in sub-tropical Himalayas from Ravi eastwards to Assam, and in Khasi, Jaintia, Naga and Lushai hills a elevation"
+   },
+   "apiAlso": [
+    {
+     "volume": "III",
+     "heading": "KATPHALA (Stem Bark)"
+    }
+   ]
   },
   "katuki": {
    "api": {
@@ -616,6 +1658,33 @@
     "key": 2756724
    }
   },
+  "khadira": {
+   "api": {
+    "volume": "I",
+    "heading": "KHADIRA (Heart wood)",
+    "sentence": "Khadira consists of dried pieces of heart- wood of Acacia catechu (Linn, f.) Willd. (Fam. Leguminosae), a moderate sized tree, found mostly in dry parts of India. SYNONYMS"
+   }
+  },
+  "kharjura": {
+   "api": {
+    "volume": "IV",
+    "heading": "KHARJURA (Dried Fruit)",
+    "sentence": "Kharjura consists of dried fruit, with seeds removed, of Phoenix dactylifera Linn. (Fam. Araceae ), a tall tree upto 36 m high, cultivated or occasionally self-sown in arid parts of the country."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "KHARJURA (Fresh Fruit)"
+    }
+   ]
+  },
+  "kiratatikta": {
+   "api": {
+    "volume": "I",
+    "heading": "KIRATATIKTA (Whole plant)",
+    "sentence": "Kiratatikta consists of whole plant of Swertia chirata Buch.Ham, (Fam, Gentianaceae), a small, erect, annual, herbaceous plant, 0.6-1. 25 m high, found in temperate Himalayas at an altitude between 1200-3000 m from Kashmir to Bhutan and Khasia Hills in Meghalaya, drug collected when flowering (July-"
+   }
+  },
   "koshataki": {
    "api": {
     "volume": "III",
@@ -647,6 +1716,16 @@
   "kukkutanda-twak-bhasma": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
+  },
+  "kulattha": {
+   "textsDiffer": [
+    {
+     "source": "Ayurvedic Pharmacopoeia of India",
+     "locator": "Part I, Vol. I: KULATTHA (Seed)",
+     "binomial": "Vigna unguiculata",
+     "note": "The Pharmacopoeia prints Vigna unguiculata with Dolichos biflorus as its synonym; this entry follows Macrotyloma uniflorum, whose synonym is also Dolichos biflorus."
+    }
+   ]
   },
   "kumuda": {
    "api": {
@@ -690,13 +1769,65 @@
     "key": 4142071
    }
   },
+  "kushmanda": {
+   "api": {
+    "volume": "IV",
+    "heading": "KUSMANDA (Fruit)",
+    "sentence": "Kusmanda consists of the dried piece of fruits of Benincasa hispida (Thunb.) Cogn. (Fam. Cucurbitaceae), an extensive trailing or climbing herb cultivated throughout the plains of India and on the hills upto 1200 m altitude, as a vegetable."
+   }
+  },
+  "kusumbha": {
+   "api": {
+    "volume": "VI",
+    "heading": "KUSUMBHA (Fruit)",
+    "sentence": "Kusumbha consists of dried fruits of Carthamus tinctorius L. (Fam. Asteraceae), an erect annual herb, 30 to 90 cm high with spinously serrate leaves, cultivated throughout India for the oil from fruits and a dye from flowers."
+   },
+   "apiAlso": [
+    {
+     "volume": "VI",
+     "heading": "KUSUMBHA (Leaf)"
+    },
+    {
+     "volume": "VI",
+     "heading": "KUSUMBHA (Flower head)"
+    }
+   ]
+  },
+  "kutaj": {
+   "api": {
+    "volume": "I",
+    "heading": "KUTAJA (Stem bark)",
+    "sentence": "Kutaja consists of dried stem bark of Holarrhena antidysenterica (Roth) A. DC. (Fam. Apocynaceae): a small to medium sized tree, found throughout India, drug collected from 8-12 years old tree during the middle of rainy season (July to September) and again at the end of winter season by hewing and p"
+   }
+  },
   "laghu-sutshekhar-ras": {
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
   },
+  "lajjalu": {
+   "api": {
+    "volume": "II",
+    "heading": "LAJJALU (Whole Plant)",
+    "sentence": "Lajjalu consists of dried whole plant of Mimosa pudica Linn. (Fam. Fabaceae); a diffused undershrub, sensitive to touch, 25-50 cm high, found nearly throught hotter and moist regions of the country."
+   }
+  },
+  "lasuna": {
+   "api": {
+    "volume": "III",
+    "heading": "LASUNA (Bulb)",
+    "sentence": "Lasuna consists of bulb of Allium sativum Linn. (Fam. Liliaceae); a perennial bulbous plant, cultivated as an important condiment crop in the country. SYNONYMS"
+   }
+  },
   "lasuna-ksheerapaka": {
    "substanceClass": "formulation",
    "basis": "Attempted refutation on all five checks; the proposal survives.\n\n(a) CATEGORY, confirmed formulation, not a plant. Ksheerapaka is a classical milk-decoction dosage form, not a taxon. The page's own text is decisive: frontmatter answer and body both say \"prepared from 5-10 g garlic in 200 mL milk re"
+  },
+  "lata-kasturi": {
+   "api": {
+    "volume": "IV",
+    "heading": "KASTURILATIKA (Seed)",
+    "sentence": "Kasturi latka consists of seed of Hibiscus abelmoschus Linn. Syn. Abelmoschus moschatus Medik (Fam. Malvaceae), an evergreen shrub about 1.22 m in height cultivated in hotter parts of India."
+   }
   },
   "latakaranja": {
    "api": {
@@ -740,6 +1871,13 @@
     "key": 2965732
    }
   },
+  "lodhra": {
+   "api": {
+    "volume": "I",
+    "heading": "LODHRA (Stem bark)",
+    "sentence": "Lodhra consists of dried stem bark of Symplocos racemosa Roxb. (Fam. Symplocaceae): an evergreen tree, 6-8.5 m tall, found abundantly in plains and lower hills throughout India."
+   }
+  },
   "lodhrasva": {
    "substanceClass": "formulation",
    "basis": "Tried to refute; could not. (a) Page category is WRONG in frontmatter (subcategory \"Single-Herbs\", tags \"single-herb\") but the body is unambiguously a compound fermented preparation, so it must be rejected as a plant and returned as a formulation. Page text: \"Dosage Forms: Asava (fermented liquid - "
@@ -751,6 +1889,13 @@
   "lohasava": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
+  },
+  "madanaphala": {
+   "api": {
+    "volume": "I",
+    "heading": "MADANA (Fruit)",
+    "sentence": "Madana consists of dried fruit of Xeromphis spinosa (Thunb) Keay, Syn Randia dumetorum Lam. (Fam. Rubiaceae), a deciduous thorny shrub or a small, tree, reaching a height upto 9 m and girth about a metre, branches numerous, thick and horizontal, found in sub-Himalayan tracts extending eastwards in S"
+   }
   },
   "madayantika": {
    "api": {
@@ -772,6 +1917,27 @@
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
   },
+  "madhuka": {
+   "api": {
+    "volume": "II",
+    "heading": "MADHUKA (Flower)",
+    "sentence": "Madhuka consists of flower usually without stalk or calyx of Madhuca indica J.F.Gmel. Syn. M. latifolia (Roxb.) Macbride, Bassia latifolia Roxb. (Fam. Sapotaceae) ; a medium sized deciduous tree occurs in mixed deciduous forests throughout India, and also cultivated."
+   }
+  },
+  "madhuka-pushpa": {
+   "api": {
+    "volume": "II",
+    "heading": "MADHUKA (Flower)",
+    "sentence": "Madhuka consists of flower usually without stalk or calyx of Madhuca indica J.F.Gmel. Syn. M. latifolia (Roxb.) Macbride, Bassia latifolia Roxb. (Fam. Sapotaceae) ; a medium sized deciduous tree occurs in mixed deciduous forests throughout India, and also cultivated."
+   }
+  },
+  "mahabala": {
+   "api": {
+    "volume": "III",
+    "heading": "MAHABALA (Root)",
+    "sentence": "Mahabala consists of dried roots of Sida rhombifolia Linn. (Fam. Malvaceae), an erect annual or perennial undershrub, 1.5 m high, distributed throughout the country especially in moist regions, ascending to an altitude of 1800 m in the Himalayas."
+   }
+  },
   "mahalakshmi-vilas-rasa": {
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
@@ -784,9 +1950,30 @@
    "substanceClass": "formulation",
    "basis": "Refutation attempt failed; the proposal holds. (a) Read /Users/jairajsharma/Projects/ayurveda-atlas/content/herb/mahanarayan.md in full. It is unambiguously a compound medicated oil, not a plant: frontmatter `botanical: \"\"`, `family: \"Multi-herb preparation\"`, aliases \"Compound medicated oil (40+ he"
   },
+  "mahanimba": {
+   "api": {
+    "volume": "IV",
+    "heading": "MAHANIMBA (Stem Bark)",
+    "sentence": "Mahanimba consists of dried stem bark of Melia azedarachta Linn. (Fam. Meliaceae), a moderate sized deciduous tree, 9 to 12 m high with a cylindrical bole, naturalized throughout the country and occurring wild in the sub-Himalayan tracts upto 1800 m."
+   }
+  },
   "makaradhwaj-vati": {
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
+  },
+  "makoy": {
+   "api": {
+    "volume": "II",
+    "heading": "KAKAMACI (Whole Plant)",
+    "sentence": "Kakamac i consists of the dried whole plant of Solanum nigrum Linn. (Fam. Solanaceae); a herbaceous annual weed, 30-45 cm high, found throughout the country in dry parts, quite common in cultivated lands, road sides and gardens."
+   }
+  },
+  "mandukparni": {
+   "api": {
+    "volume": "IV",
+    "heading": "MANDUKAPARNI (Whole Plant)",
+    "sentence": "Mandukaparni consists of dried whole plant of Centella asiatica (Linn.) Urban. Syn. Hydrocotyle asiatica Linn. (Fam. Apiaceae), a prostrate, faintly aromatic, stoloniferous perennial herb, commonly found as a weed in crop fields and other waste places throughout India upto an altitude of 600 m."
+   }
   },
   "mandura-bhasma": {
    "substanceClass": "mineral",
@@ -795,6 +1982,27 @@
   "manikya-pishti": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
+  },
+  "manjishtha": {
+   "api": {
+    "volume": "III",
+    "heading": "MANJISTHA (Stem)",
+    "sentence": "Manjistha consists of dried stem of Rubia cordifolia Linn. (Fam. Rubiaceae); a perennial herbaceous prickly creeper or climber upto 10m long, found throughout the country ascending to 3750 m."
+   }
+  },
+  "manjistha": {
+   "api": {
+    "volume": "III",
+    "heading": "MANJISTHA (Stem)",
+    "sentence": "Manjistha consists of dried stem of Rubia cordifolia Linn. (Fam. Rubiaceae); a perennial herbaceous prickly creeper or climber upto 10m long, found throughout the country ascending to 3750 m."
+   }
+  },
+  "mashaparni": {
+   "api": {
+    "volume": "III",
+    "heading": "MASAPARNI (Whole Plant)",
+    "sentence": "Masaparni consists of dried whole plant of Teramnus labialis Spreng. (Fam. Fabaceae), a very variable climbing or spreading hairy herb, found throughout the country."
+   }
   },
   "matsyakshi": {
    "api": {
@@ -825,17 +2033,90 @@
     "key": 3084939
    }
   },
+  "matulunga": {
+   "api": {
+    "volume": "III",
+    "heading": "BIJAPURA (Fresh Fruit)",
+    "sentence": "Bijapura consists of fresh fruit of Citrus medica Linn. (Fam. Rutaceae); an evergreen shrub or small tree, about 3.6 m high with short, thick and thorny branches, cultivated sparsely throughout the warm-moist regions of the eountry."
+   }
+  },
   "menthol": {
    "substanceClass": "compound-or-isolate",
    "basis": "Attempted refutation; nothing load-bearing failed.\n\n(a) CATEGORY CONFIRMED as compound-or-isolate, not plant. The page describes a single isolated monoterpene alcohol, never a plant drug: 'Standardized Extract: Natural L-Menthol crystals (minimum 99.0% purity, BP/USP grade)'; 'Extraction Methods: Fr"
+  },
+  "methi": {
+   "api": {
+    "volume": "II",
+    "heading": "METHI (Seed)",
+    "sentence": "Methi consists of seeds of Trigonella foenum-graecum Linn. (Fam. Fabaceae); an aromatic, 30-60 cm tall, annual herb, cultivated throughout the country."
+   }
+  },
+  "mishreya": {
+   "api": {
+    "volume": "I",
+    "heading": "MISREYA (Fruit)",
+    "sentence": "Misreya consists of dried ripe fruits of Foeniculum vulgare Mill (Fam. Umbelliferae) , an erect, glabrous, aromatic herb, 1-2 m high, cultivated extensively throughout India upto 1830 m and also sometimes found wild, fruits ripen in September, stems cut with sickles and put up in loose sheaves to dr"
+   }
+  },
+  "moringa": {
+   "api": {
+    "volume": "II",
+    "heading": "SIGRU (Leaf)",
+    "sentence": "Sigru consists of dried leaf of Moringa oleifera Lam. Syn. Moringa pterygosperma Gaertn. (Fam. Moringaceae); a small or medium sized tree, found wild in sub Himalayan tract, commonly cultivated throughout the country."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "SIGRU (Root Bark)"
+    },
+    {
+     "volume": "IV",
+     "heading": "SIGRU (Seed)"
+    },
+    {
+     "volume": "IV",
+     "heading": "SIGRU (Stem Bark)"
+    }
+   ]
   },
   "mrigashringa-bhasma": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
   },
+  "mudgaparni": {
+   "api": {
+    "volume": "IV",
+    "heading": "MUDGAPARNI (Whole Plant)",
+    "sentence": "Mudgaparni consists of dried whole plant of Vigil a trilobata (L.) Verde. Syn. Phaseolus trilobus Ait. (Fam. Fabaceae), a prostrate or twining perennial herb, found wild, but also occasionally cultivated throughout the country as a forage crop."
+   }
+  },
   "mukta-pishti": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
+  },
+  "mulaka": {
+   "api": {
+    "volume": "II",
+    "heading": "MULAKA (Whole Plant)",
+    "sentence": "Mulaka consists of fresh whole plant of Raphanus sativus Linn. (Fam. Brassicaceae); an annual or biennial bristly herb, cultivated throughout the country upto an altitude of 3,000 m in the Himalayas and other hilly regions."
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "MULAKA (Root)"
+    },
+    {
+     "volume": "III",
+     "heading": "MULAKA (Seed)"
+    }
+   ]
+  },
+  "murva": {
+   "api": {
+    "volume": "II",
+    "heading": "MURVA (Root)",
+    "sentence": "Murva consists of dried root of Marsdenia tenacissima Wight. & Am. (Fam. Asclepiadaceae); a large stout, twining shrub, growing throughout the country"
+   }
   },
   "nadi-hingu": {
    "api": {
@@ -883,6 +2164,20 @@
     "key": 7330039
    }
   },
+  "nagarmotha": {
+   "api": {
+    "volume": "III",
+    "heading": "MUSTA (Rhizome)",
+    "sentence": "Musta consists of dried rhizome of Cyperus rotundus Linn. (Fam. Cyperaceae); occurring throughout the country, common in waste grounds, gardens and roadsides, upto an elevation of 1800 m."
+   }
+  },
+  "narikela": {
+   "api": {
+    "volume": "III",
+    "heading": "NARIKELA (Endosperm)",
+    "sentence": "Narikela consists of dried endosperm of Cocos nucifera Linn. (Fam. Arecaceae), a tall palm, bearing a crown of large pinnate leaves, cultivated in coastal and deltaic regions of South India."
+   }
+  },
   "navaratna-raja-mriganka-rasa": {
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
@@ -895,9 +2190,169 @@
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
   },
+  "neem": {
+   "api": {
+    "volume": "II",
+    "heading": "NIMBA (Leaf)",
+    "sentence": "Nimba (Leaf) consists of dried leaf of Azadirachta indica A. Juss Syn. Melia azadirachta Linn. (Fam. Meliaceae); a moderate sized to fairly large evergreen tree, attaining a height of 12-15 m with stout trunk and spreading branches, occurring throughout the country up to an elevation of 900 m."
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "NIMBA (Stem Bark)"
+    },
+    {
+     "volume": "V",
+     "heading": "NIMBA (Root Bark)"
+    },
+    {
+     "volume": "V",
+     "heading": "NIMBA (Flower)"
+    },
+    {
+     "volume": "V",
+     "heading": "NIMBA (Fruit)"
+    }
+   ]
+  },
+  "nikochaka": {
+   "textsDiffer": [
+    {
+     "source": "Ayurvedic Pharmacopoeia of India",
+     "locator": "Part I, Vol. VI: NIKOCAKA (Kernel)",
+     "binomial": "Pinus gerardiana"
+    },
+    {
+     "source": "Madanapala Nighantu",
+     "locator": "Abhayadi varga, verse 123 (Digital Corpus of Sanskrit numbering)",
+     "binomial": "Alangium salviifolium"
+    }
+   ]
+  },
+  "nili": {
+   "api": {
+    "volume": "II",
+    "heading": "NILI (Leaf)",
+    "sentence": "Nili (leaf) consists of dried leaf of Indigofera tinctoria Linn. (Fam. Fabaceae); a shrub, 1.2- 1.8 m high, found throughout and widely cultivated in many parts of the country."
+   },
+   "apiAlso": [
+    {
+     "volume": "III",
+     "heading": "NILI (Whole Plant)"
+    }
+   ]
+  },
+  "nimba": {
+   "api": {
+    "volume": "II",
+    "heading": "NIMBA (Leaf)",
+    "sentence": "Nimba (Leaf) consists of dried leaf of Azadirachta indica A. Juss Syn. Melia azadirachta Linn. (Fam. Meliaceae); a moderate sized to fairly large evergreen tree, attaining a height of 12-15 m with stout trunk and spreading branches, occurring throughout the country up to an elevation of 900 m."
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "NIMBA (Stem Bark)"
+    },
+    {
+     "volume": "V",
+     "heading": "NIMBA (Root Bark)"
+    },
+    {
+     "volume": "V",
+     "heading": "NIMBA (Flower)"
+    },
+    {
+     "volume": "V",
+     "heading": "NIMBA (Fruit)"
+    }
+   ]
+  },
+  "nimba-patra": {
+   "api": {
+    "volume": "II",
+    "heading": "NIMBA (Leaf)",
+    "sentence": "Nimba (Leaf) consists of dried leaf of Azadirachta indica A. Juss Syn. Melia azadirachta Linn. (Fam. Meliaceae); a moderate sized to fairly large evergreen tree, attaining a height of 12-15 m with stout trunk and spreading branches, occurring throughout the country up to an elevation of 900 m."
+   }
+  },
+  "nimbu": {
+   "api": {
+    "volume": "IV",
+    "heading": "NIMBU (Fresh Fruit)",
+    "sentence": "Nimbu consists of fresh fruit of Citrus limon (Linn.) Burm. f. Syn. C. medica var. limonum (Fam. Rutaceae); a straggling bush or small tree, 3 to 4 m high with thorny branches, cultivated in many parts of the country in orchards."
+   }
+  },
+  "nirgundi": {
+   "api": {
+    "volume": "III",
+    "heading": "NIRGUNDI (Leaf)",
+    "sentence": "Nirgundi consists of dried leaf of Vitex negundo Linn. (Fam. Verbenaceae); a large aromatic shrub or a small tree, upto 4.5 m in height, common throughout the country ascending to an altitude of 1500 m in the outer Himalayas. It is common in waste places around villages, river banks, moist localitie"
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "NIRGUNDI (Root)"
+    }
+   ]
+  },
+  "nirgundi-herb": {
+   "api": {
+    "volume": "III",
+    "heading": "NIRGUNDI (Leaf)",
+    "sentence": "Nirgundi consists of dried leaf of Vitex negundo Linn. (Fam. Verbenaceae); a large aromatic shrub or a small tree, upto 4.5 m in height, common throughout the country ascending to an altitude of 1500 m in the outer Himalayas. It is common in waste places around villages, river banks, moist localitie"
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "NIRGUNDI (Root)"
+    }
+   ]
+  },
   "nityananda-rasa": {
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
+  },
+  "padmaka": {
+   "api": {
+    "volume": "III",
+    "heading": "PADMAKA (Heart Wood)",
+    "sentence": "Padmaka consists of heart wood of Prunus cerasoides; D. Don (Fam. Rosaceae); a middle or large sized tree, found in temperate Himalayan region from Garhwal to Sikkim upto an elevation of 9 1 0- 1 820 m."
+   }
+  },
+  "palasha": {
+   "api": {
+    "volume": "II",
+    "heading": "PALASA (Stem Bark)",
+    "sentence": "Palasa consists of dried stem bark of Butea monosperma (Lam.) Kuntze (Fam. Fabaceae); a medium sized tree with somewhat crooked trunk, 12 - 15 m high with irregular branches, commonly found throughout the greater part of the country upto about 915 m, except in very arid parts."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "PALASA (Flower)"
+    },
+    {
+     "volume": "IV",
+     "heading": "PALASA (Gum)"
+    },
+    {
+     "volume": "IV",
+     "heading": "PALASA (Seed)"
+    },
+    {
+     "volume": "V",
+     "heading": "PALASAH (Seed)"
+    },
+    {
+     "volume": "V",
+     "heading": "PALASAH (Dried Flower)"
+    }
+   ]
+  },
+  "panasa": {
+   "api": {
+    "volume": "VI",
+    "heading": "PANASA (Root Bark)",
+    "sentence": "Panasa consists of dried root bark of Artocarpus heterophyllus Lamk. Syn. A. integrifolia L.f.(Fam. Moraceae), a medium to large evergreen tree common in Western Ghats and cultivated throughout India for its fruits."
+   }
   },
   "panchamrita-parpati": {
    "substanceClass": "rasa-preparation",
@@ -926,6 +2381,13 @@
    "gbif": {
     "status": "ACCEPTED",
     "key": 5349581
+   }
+  },
+  "parnayavani": {
+   "api": {
+    "volume": "VI",
+    "heading": "PARNAYAVANI (Leaf)",
+    "sentence": "Parnayavani consists of the leaves of Coleus amboinicus Lour. Syn. C. aromaticus Benth. (Fam. Lamiaceae), an aromatic, succulent perennial herb commonly cultivated in gardens throughout India and found wild in Rajasthan."
    }
   },
   "parpataka": {
@@ -1020,6 +2482,13 @@
     "key": 3033937
    }
   },
+  "pattanga": {
+   "api": {
+    "volume": "IV",
+    "heading": "PATTANGA (Heart Wood)",
+    "sentence": "Pattanga consists of dried heart wood of Caesalpinia sappan Linn. (Fam. Caesalpiniaceae), a shrub or small tree, about 6 to 9 m in height, found in South India and Bengal; usually cultivated as a hedge plant."
+   }
+  },
   "pilu": {
    "api": {
     "volume": "V",
@@ -1040,6 +2509,33 @@
     "status": "ACCEPTED",
     "key": 5580727
    }
+  },
+  "pippali": {
+   "api": {
+    "volume": "IV",
+    "heading": "PIPPALI (Fruit)",
+    "sentence": "Pippali consists of the dried, immature, catkin-like fruits with bracts of Piper longum Linn. (Fam. Piperaceae), a slender, aromatic climber with perennial woody roots, occurring in hotter parts of India from central Himalayas to Assam upto lower hills of West Bengal and ever green forests of Wester"
+   }
+  },
+  "pippali-moola": {
+   "api": {
+    "volume": "II",
+    "heading": "PIPPALIMULA (Stem)",
+    "sentence": "Pippalimula consists of dried, cut, stem pieces of Piper longum Linn. (Fam. Piperaceae); a slender, aromatic, creeping and perennial herb; native of the hotter parts of the counrty and found wild as well as cultivated extensively in Bengal and southern states."
+   }
+  },
+  "plaksha": {
+   "api": {
+    "volume": "II",
+    "heading": "PLAKSA (Stem Bark)",
+    "sentence": "Plaksa consists of dried stem bark of Ficus lacor Buch. - Ham. = F. lucescens Blume., Syn. F. infectoria Roxb. (Fam. Moraceae); a large spreading tree, with occasional aerial roots, found nearly throughout the country and commonly planted as an avenue and ornamental tree."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "PLAKSA (Fruit)"
+    }
+   ]
   },
   "pradarantak-lauh": {
    "substanceClass": "mineral",
@@ -1066,9 +2562,56 @@
     "key": 2957728
    }
   },
+  "prasarini": {
+   "api": {
+    "volume": "II",
+    "heading": "PRASARINI (Whole Plant)",
+    "sentence": "Prasarini consists of dried whole plant of Paederia foetida Linn. (Fam. Rubiaceae); an extensive foetid smelling perennial climber, found in most of the parts of country. SYNONYMS"
+   }
+  },
   "pravala-pishti": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
+  },
+  "prishniparni": {
+   "api": {
+    "volume": "IV",
+    "heading": "PRSNIPARNI (Whole Plant)",
+    "sentence": "Prsniparni consists of dried whole plant of Uraria picta Desv. (Fam. Fabaceae), an erect, under shrub upto 90 cm high, distributed throughout the country. SYNONYMS"
+   }
+  },
+  "priyala": {
+   "api": {
+    "volume": "II",
+    "heading": "PRIYALA (Seed)",
+    "sentence": "Priyala consists of seed of Buchanania lanzan Spreng. Syn. B. latifolia Roxb. (Fam, Anacardiaceae); an evergreen tree upto 15 m high, found throughout the country in dry deciduous forests."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "PRIYALA (Stem Bark)"
+    }
+   ]
+  },
+  "priyangu": {
+   "api": {
+    "volume": "II",
+    "heading": "PRIYANGU (Inflorescence)",
+    "sentence": "Priyangu consists of dried inflorescence of Callicarpa macrophylla Yahl. (Fam. Verbenaceae); an erect, 1.2- 2.4 m high shrub, found throughout North and East India ascending to 1800 m in the West Himalayas from Kashmir to Assam, and abundant in Bengal plains."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "PRIYANGU (Fruit)"
+    }
+   ]
+  },
+  "puga": {
+   "api": {
+    "volume": "I",
+    "heading": "PUGA (Seed)",
+    "sentence": "Puga consists of dried ripe seed of Areca catechu Linn. (Fam. Palmae), a graceful, slender, stemmed, perennial palm, trunk reaching a height of about 25 m cultivated in the coastal regions of Southern India, Bengal and Assam upto an altitude of 1000 m."
+   }
   },
   "punarnava": {
    "api": {
@@ -1099,13 +2642,50 @@
     "key": 7469489
    }
   },
+  "pushkarmool": {
+   "api": {
+    "volume": "IV",
+    "heading": "PUSKARA (Root)",
+    "sentence": "Puskara consists of dried root of Inula racemosa Hook. f. (Fam. Asteraceae), a stout herb, 0.5 to 1.5 m high, mostly found in Western Himalayas upto 2600 m. SYNONYMS"
+   }
+  },
+  "rakta-chandana": {
+   "api": {
+    "volume": "III",
+    "heading": "RAKTACANDANA (Heart Wood)",
+    "sentence": "Raktacandana consists of heart wood of Pterocarpus santalinus Linn. f. (Fam. Fabaceae); a medium sized, deciduous tree upto 10-11 m high and 1.5 m in girth, mostly found in Andhra Pradesh and neighbouring area of Chennai and Karnataka at an altitude of 150-900 m."
+   }
+  },
   "rasamanikya": {
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
   },
+  "rasona-garlic": {
+   "api": {
+    "volume": "III",
+    "heading": "LASUNA (Bulb)",
+    "sentence": "Lasuna consists of bulb of Allium sativum Linn. (Fam. Liliaceae); a perennial bulbous plant, cultivated as an important condiment crop in the country. SYNONYMS"
+   }
+  },
   "raupya-bhasma": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
+  },
+  "renuka": {
+   "textsDiffer": [
+    {
+     "source": "Ayurvedic Pharmacopoeia of India",
+     "locator": "Part I, Vol. V: RENUKA (Seed)",
+     "binomial": "Vitex negundo"
+    }
+   ]
+  },
+  "riddhi": {
+   "api": {
+    "volume": "V",
+    "heading": "RDDHI (Tuber)",
+    "sentence": "Rddhi consists of dried tuber of Habenaria intermedia D.Don (Fam. Orchidaceae); a glabrous, small, erect, herbaceous plant found in temperate Himalayas, upto 2000 m commercial samples are usually processed in steam or boiling water and dried before marketing."
+   }
   },
   "rohisha": {
    "api": {
@@ -1149,6 +2729,20 @@
     "key": 4093643
    }
   },
+  "rudraksha": {
+   "api": {
+    "volume": "IV",
+    "heading": "RUDRAKSA (Seed)",
+    "sentence": "Rudraksa consists of seeds of Elaeocarpus sphaericus Gaertn. K. Schum (Fam. Elaeocarpaceae), a medium sized, ornamental tree, found in the lower Himalayas and in the Western ghats at higher elevation."
+   }
+  },
+  "saffron": {
+   "api": {
+    "volume": "IV",
+    "heading": "KUNKUMA (Style and Stigma)",
+    "sentence": "Kunkuma consists of dried style and stigma from the flowers of Crocus sativus Linn. (Fam. Iridaceae), a small bulbous perennial, 15 to 25 cm high and cultivated by corms in the Kashmir valley, specially in the Pampor plateau, at about 1600 m."
+   }
+  },
   "saindhava-lavana": {
    "substanceClass": "salt",
    "basis": "filed under Salts-Minerals-Metals"
@@ -1174,6 +2768,13 @@
     "key": 3770457
    }
   },
+  "sala": {
+   "api": {
+    "volume": "VI",
+    "heading": "SALA (Heart Wood)",
+    "sentence": "Sala consists of dried heartwood of Shorea robusta Gaertn. (Fam. Dipterocarpaceae), a large sub-deciduous tree, found extensively in parts of North-East and Central India. SYNONYMS : Sala"
+   }
+  },
   "sameer-pannag-rasa": {
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
@@ -1182,9 +2783,30 @@
    "substanceClass": "salt",
    "basis": "filed under Salts-Minerals-Metals"
   },
+  "saptala": {
+   "api": {
+    "volume": "II",
+    "heading": "SAPTALA (Whole Plant)",
+    "sentence": "Saptala consists of dried whole plant of Euphorbia dracunculoides Lam. (Fam. Euphorbiaceae); a much branched, 20-40 cm high, annual herb, found throughout India in the plains and low hills."
+   }
+  },
   "saptamrit-lauh": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
+  },
+  "saptaparna": {
+   "api": {
+    "volume": "I",
+    "heading": "SAPTAPARNA (Stem bark)",
+    "sentence": "Saptapama consists of stem bark of Alstonia scholaris (Linn.) R. Br. (Fam. Apocynaceae), a tall evergreen tree, found in the Sub-Himalayan tracts ascending to 900 m from Jammu eastwards and western peninsula mostly in deciduous forests."
+   }
+  },
+  "sariva": {
+   "api": {
+    "volume": "I",
+    "heading": "SVETASARIVA (Root)",
+    "sentence": "Sveta Sariva consists of root of Hemidesmus indicus (Linn.) R. Br. (Fam. Asclepiadaceae), a prostrate or semi-erect shrub found throughout India from upper Gangetic plains east- wards to Assam, throughout Central, Western and Southern India upto an elevation of 600 m."
+   }
   },
   "sarja": {
    "api": {
@@ -1202,6 +2824,47 @@
     "status": "ACCEPTED",
     "key": 3189688
    }
+  },
+  "sarpagandha": {
+   "api": {
+    "volume": "V",
+    "heading": "SARPAGANDHA (Root)",
+    "sentence": "Sarpagandha consists of air dried root of Rauwolfia serpentina (Linn.) Benth. ex Kurz (Fam. Apocynaceae); a perennial undershrub widely distributed in India in the sub-Himalayan tracts upto 1,000 m as well as, in the lower ranges of the Eastern and Western Ghats and in the Andamans."
+   }
+  },
+  "senna": {
+   "api": {
+    "volume": "I",
+    "heading": "SVARNAPATRI (Leaf)",
+    "sentence": "Svarnapatri consists of dried leaves of Cassia angustifolia Vahl (Fam. Leguminosae), a small shrub, 60-75 cm high, found throughout the year, cultivated largely in Southern India, especially in districts of Tinnevelly, Madurai and Tiruchirapally and has also been introduced in Mysore, fully grown, t"
+   }
+  },
+  "shallaki": {
+   "api": {
+    "volume": "IV",
+    "heading": "KUNDURU (Exudate)",
+    "sentence": "Kunduru consists of exudate of Boswellia serrata Roxb. (Fam. Burseraceae), a moderate sized, deciduous tree, upto 18 m in height and upto 2.4 m in girth, commonly found in the dry forests from Punjab to West Bengal and in peninsular India."
+   }
+  },
+  "shalmali": {
+   "api": {
+    "volume": "III",
+    "heading": "SALMALI (Stem Bark)",
+    "sentence": "Salmali consists of the mature stem bark of Bombax ceiba Linn. Syn. B. malabaricum DC., Salmalia malabarica Schott. & Endl. (Fam. Bombacaceae), a deciduous tree attaining a height upto 40 m and a girth upto 6 m or more and distributed throughout the hotter parts of the country upto 1500 m or more."
+   }
+  },
+  "shalparni": {
+   "api": {
+    "volume": "III",
+    "heading": "SALAPARNI (Root)",
+    "sentence": "Salaparni consists of dried root of Desmodium gangeticum DC. (Fam. Fabaceae), a nearly erect under shrub, 0.6 -1.2 m high, growing wild almost throughout India in the plains and Western Ghats, and upto 1500 m in the north upto Sikkim."
+   },
+   "apiAlso": [
+    {
+     "volume": "VI",
+     "heading": "SALAPARNI (Whole Plant)"
+    }
+   ]
   },
   "shana": {
    "api": {
@@ -1278,6 +2941,20 @@
     "key": 2703927
    }
   },
+  "shati": {
+   "api": {
+    "volume": "I",
+    "heading": "SATI (Rhizome)",
+    "sentence": "Sati consists of sliced, dried rhizomes of Hedychium spicatum Ham.ex Smith (Fam. Zingiberaceae), a perennial rhizomatous herb, measuring upto 1 m occurs in parts of western and central regions of sub-tropical Himalayas at an altitude of 1500-2000 m, grows abundantly in Kumaon and Punjab."
+   }
+  },
+  "shigru-patra": {
+   "api": {
+    "volume": "II",
+    "heading": "SIGRU (Leaf)",
+    "sentence": "Sigru consists of dried leaf of Moringa oleifera Lam. Syn. Moringa pterygosperma Gaertn. (Fam. Moringaceae); a small or medium sized tree, found wild in sub Himalayan tract, commonly cultivated throughout the country."
+   }
+  },
   "shilajit": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
@@ -1286,9 +2963,23 @@
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
   },
+  "shrigataka": {
+   "api": {
+    "volume": "IV",
+    "heading": "SRNGATAKA (Dried Seed)",
+    "sentence": "Srngataka consists of dried seeds of Trapa natans Linn. var. bispinosa (Roxb.) Makino. Syn. T. bispinosa Roxb. T. quadrispinosa Wall. (Fam. Trapaceae), a very variable, rooted, aquatic herb occurring throughout the greater part of the country in lakes, tanks and ponds arid also extensively grown"
+   }
+  },
   "shukti-bhasma": {
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
+  },
+  "shyonaka": {
+   "api": {
+    "volume": "III",
+    "heading": "SYONAKA (Root)",
+    "sentence": "Syonaka consists of dried root of Oroxylum indicum Vent. (Fam. Bignoniaceae); a small tree, distributed throughout the country, chiefly in evergreen forest upto 600 m."
+   }
   },
   "siddha-makardhwaj": {
    "substanceClass": "rasa-preparation",
@@ -1352,6 +3043,13 @@
     "key": 5284517
    }
   },
+  "surana": {
+   "api": {
+    "volume": "III",
+    "heading": "SURANA (Corm)",
+    "sentence": "Surana consists of dried corm of Amorphophallus campanulatus (Roxb.) Blume. (Fam. Araceae); a stout, herbaceous plant, cultivated throughout the plains of the country."
+   }
+  },
   "suryavarta": {
    "substanceClass": "uncertain",
    "basis": "Independent verification confirms the proposal's load-bearing claims; the refutation attempt failed to overturn them, and the safe outcome (no binomial published) is correct.\n\na. PAGE / CATEGORY. Read /Users/jairajsharma/Projects/ayurveda-atlas/content/herb/suryavarta.md in full. Frontmatter has bot"
@@ -1368,9 +3066,37 @@
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
   },
+  "tagara": {
+   "api": {
+    "volume": "I",
+    "heading": "TAGARA (Rhizome)",
+    "sentence": "Tagara consists of predominantly dried rhizome, stolon and small portion of root of Valeriana wallichii DC, (Fam.Valerianaceae): a hairy perennial herb, growing in temperate Himalayas from Kashmir to Bhutan and Khasia hiils upto an altitude of 3,000 m, rhizomes dug in autumn, well washed with water "
+   }
+  },
   "takra": {
    "substanceClass": "animal",
    "basis": "filed under Animal-Derived-Products"
+  },
+  "tala": {
+   "api": {
+    "volume": "III",
+    "heading": "TALA (Inflorescence)",
+    "sentence": "Tala consists of dried male inflorescence of Borassus flabellifer Linn. (Fam. Araceae); a tall, stout, dioecious palm tree having a height of 1 1.8-30 m and girth 1-2 m, bearing a terminal crown of 30-40 large fan like leaves, 90 cm - 1.6 m in width, cultivated and also found wild throughout India i"
+   }
+  },
+  "talamuli": {
+   "api": {
+    "volume": "IV",
+    "heading": "TALAMULI (Rhizome)",
+    "sentence": "Talamuli consists of dried rhizome of Curculigo orchioides Gaertn. (Fam. Amaryllidaceae), a small herb, upto 30 cm high with tuberous root stock, occurring wild in sub-tropical Himalayas from Kumaon eastwards, ascending upto 1830 m in Khasi hills, Manipur and the Eastern Ghats, also from Konkan sout"
+   }
+  },
+  "talisa": {
+   "api": {
+    "volume": "IV",
+    "heading": "TALISA (Leaves)",
+    "sentence": "Talisa consist of dried needle like leaves of Abies webbiana Lindl (Fam. Pinaceae), plant is a tall, evergreen tree with thick, spreading, horizontal branches attaining a height of 60 m found in Himalayas at an altitude of 2800-10000 m."
+   }
   },
   "talisapatra": {
    "api": {
@@ -1395,6 +3121,13 @@
    "gbif": {
     "status": "SYNONYM",
     "key": 2685620
+   }
+  },
+  "tamalpatra": {
+   "api": {
+    "volume": "I",
+    "heading": "TVAKPATRA (Leaf)",
+    "sentence": "Tvakpatra consists of dried mature leaves of Cinnamomum tamala (Buch. Ham.) Nees & Eberm. (Fam. Lauraceae): a small evergreen tree upto 7.5 m high and occurs in tropical, sub- tropical Himalayas between 900-2300 m, often raised from seeds, sown in nursery, leaves collected in dry weather from about "
    }
   },
   "tamra-bhasma": {
@@ -1424,6 +3157,27 @@
    "gbif": {
     "status": "ACCEPTED",
     "key": 3002410
+   }
+  },
+  "tejapatra": {
+   "api": {
+    "volume": "I",
+    "heading": "TVAKPATRA (Leaf)",
+    "sentence": "Tvakpatra consists of dried mature leaves of Cinnamomum tamala (Buch. Ham.) Nees & Eberm. (Fam. Lauraceae): a small evergreen tree upto 7.5 m high and occurs in tropical, sub- tropical Himalayas between 900-2300 m, often raised from seeds, sown in nursery, leaves collected in dry weather from about "
+   }
+  },
+  "tila": {
+   "api": {
+    "volume": "IV",
+    "heading": "TILA (Seed)",
+    "sentence": "Tila consists of dried seeds of Sesamum indicum Linn. (Fam, Pedaliaceae), a herb extensively cultivated throughout the plains of India upto 1200 m for its seeds."
+   }
+  },
+  "tinduka": {
+   "api": {
+    "volume": "VI",
+    "heading": "TINDUKA (Fruit)",
+    "sentence": "Tinduka consists of unripe and ripe fruits of Diospyros peregrina Gurke Syn. Diospyros embryopteris L. (Fam. Ebenaceae), a medium sized tree having alternate leaves and ellipsoid or sub-globose, green or light brown fruits possessing prominent, persistent, woody calyx. The tree is distributed throug"
    }
   },
   "tintidika": {
@@ -1467,9 +3221,68 @@
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
   },
+  "trivrit": {
+   "api": {
+    "volume": "III",
+    "heading": "TRIVRT (Root)",
+    "sentence": "Trivrt consists of dried root of Operculina turpethum (Linn.) Silva Manso Syn. Ipomoea turpethum R. Br. (Fam. Convolvulaceae); a large perennial twiner with milky juice and fleshy roots, found growing wild nearly throughout the country, ascending to 900 m, also occasionally grown in gardens; the roo"
+   }
+  },
+  "tulsi": {
+   "api": {
+    "volume": "II",
+    "heading": "TULASI (Leaf)",
+    "sentence": "Tulasi consists of dried leaf of Ocimum sanctum Linn. (Fam. Lamiaceae), an erect, 30-60 cm high, much branched annual herb, found throughout the country. SYNONYMS"
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "TULASI (Whole Plant)"
+    },
+    {
+     "volume": "IV",
+     "heading": "TULASI (Seed)"
+    }
+   ]
+  },
+  "tumburu": {
+   "api": {
+    "volume": "IV",
+    "heading": "TUMBURU (Fruit)",
+    "sentence": "Tumburu consists of dried fruit of Zanthoxylum armatum DC. Syn. Z. alatum Roxb. (Fam. Rutaceae), an armed or erect shrub or small tree, found in the valleys of the Himalayas at an altitude of 1000 to 2100 m, in Khasi hills at 600 to 1800 m, and in the Ghats in peninsular India."
+   }
+  },
+  "turmeric": {
+   "api": {
+    "volume": "I",
+    "heading": "HARIDRA (Rhizome)",
+    "sentence": "Haridra consists of the dried and cured rhizomes of Curcuma longa Linn. (Fam. Zingiberaceae), a perennial herb extensively cultivated in all parts of the country, crop is harvested after 9-10 months when lower leaves turn yellow rhizomes carefully dug up with hand-picks between October-April and cur"
+   }
+  },
+  "udumbara": {
+   "api": {
+    "volume": "I",
+    "heading": "UDUMBARA (Bark)",
+    "sentence": "Udumbara consists of dried bark of Ficus racemosa Linn. Syn. Ficus glomerata Roxb. (Fam. Moraceae), a large deciduous tree distributed all over india, found throughout the year, grows in evergreen forests, moist localities and bank of streams to the elevation of 1800 m, often cultivated in villages "
+   }
+  },
+  "ushira": {
+   "api": {
+    "volume": "III",
+    "heading": "USIRA (Root)",
+    "sentence": "Usira consists of dried fragrant fibrous roots of Vetiveria zizanioides (Linn.) Nash (Fam. Poaceae); a densely tufted grass, found throughout the plains and lower hills of the country, especially on the banks of rivers and rich marshy soil, ascending to an altitude of 1200 m."
+   }
+  },
   "ushirasva": {
    "substanceClass": "formulation",
    "basis": "Tried to refute; could not. (a) Category is correct: the page is Ushirasava, a Sandhana Kalpana fermented liquid, not a plant. Page text: \"Dosage Forms: Asava (self-generated fermented liquid), Syrup (modern adaptation)\"; \"Standardized Extract: Ushirasava as per Ayurvedic Formulary of India: alcohol"
+  },
+  "utingana": {
+   "api": {
+    "volume": "IV",
+    "heading": "UTINGANA (Seed)",
+    "sentence": "Utingana consists of dried mature seeds of Blepharis persica (Burm. f.) 0. Kuntze. Syn. B. edulis Pers. (Fam. Acanthaceae), a shrub, occurring in Punjab."
+   }
   },
   "vaikranta-bhasma": {
    "substanceClass": "mineral",
@@ -1524,6 +3337,32 @@
     "key": 3871453
    }
   },
+  "vasa": {
+   "api": {
+    "volume": "I",
+    "heading": "VASA (Leaf)",
+    "sentence": "Vasa consists of fresh, dried, mature leaves of Adhatoda vasica Nees (Fam. Acanthaceae), a sub-herbaceous bush, found throughout the year in plains and sub- Himalayan tracts in India, ascending upto 1200m, flowers during February- March and also at the end of rainy season, leaves stripped off from o"
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "VASA (Root)"
+    }
+   ]
+  },
+  "vasaka": {
+   "api": {
+    "volume": "I",
+    "heading": "VASA (Leaf)",
+    "sentence": "Vasa consists of fresh, dried, mature leaves of Adhatoda vasica Nees (Fam. Acanthaceae), a sub-herbaceous bush, found throughout the year in plains and sub- Himalayan tracts in India, ascending upto 1200m, flowers during February- March and also at the end of rainy season, leaves stripped off from o"
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "VASA (Root)"
+    }
+   ]
+  },
   "vasant-kusumakar-rasa": {
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
@@ -1532,9 +3371,25 @@
    "substanceClass": "rasa-preparation",
    "basis": "filed under Rasa-Shastra-Alchemical-Preparations"
   },
+  "vatsanabha": {
+   "textsDiffer": [
+    {
+     "source": "Ayurvedic Pharmacopoeia of India",
+     "locator": "Part I, Vol. II: VATSANABHA (Root)",
+     "binomial": "Aconitum chasmanthum"
+    }
+   ]
+  },
   "vida-lavana": {
    "substanceClass": "salt",
    "basis": "filed under Salts-Minerals-Metals"
+  },
+  "vidanga": {
+   "api": {
+    "volume": "I",
+    "heading": "VIDANGA (Fruit)",
+    "sentence": "Vidanga consists of dried mature fruits of Embelia ribes Burm. F. (Fam. Myrsinaceae), large scandent shrub with long slender, flexible branches, distributed throughout hilly parts of India upto 1600 m,"
+   }
   },
   "vidari": {
    "api": {
@@ -1553,6 +3408,33 @@
     "key": 2977609
    }
   },
+  "vidarikand": {
+   "api": {
+    "volume": "II",
+    "heading": "VIDARI (Tuberous Root)",
+    "sentence": "Vidari consists of sliced and dried pieces of tuberous root of Pueraria tuberosa DC. (Fam. Fabaceae); a perennial climber with very large tuberous root, distributed nearly throughout the country except in very humid or very arid regions and ascending upto 1200 m."
+   }
+  },
+  "vijaysar": {
+   "api": {
+    "volume": "I",
+    "heading": "ASANA (Heart wood)",
+    "sentence": "Asana consists of heart-wood of Pterocarpus marsupium Roxb. (Fam. Leguminosae); a moderate to large sized, deciduous tree, upto 30 m high and 2.5 m in girth, with straight clear bole, found mostly throughout Gujarat, Madhya Pradesh, Bihar and Orissa."
+   },
+   "apiAlso": [
+    {
+     "volume": "III",
+     "heading": "ASANA (Stem Bark)"
+    }
+   ]
+  },
+  "vriddhadaru": {
+   "api": {
+    "volume": "V",
+    "heading": "BASTANTRI (Root)",
+    "sentence": "Bastantri consist of dried root of Argyreia nervosa (Burm.f.) Boj. syn. A. speciosa SWeet. (Fam. Convolvulaceae), a woody climber with stout stems, extensively planted in garden along trellises and walls and also found wild as an escape."
+   }
+  },
   "vyaghri-haritaki": {
    "substanceClass": "formulation",
    "basis": "I tried to refute the proposal and could not. Findings, each checked independently:\n\n(a) Category. The page is a compound preparation, not a single drug. Frontmatter carries botanical: \"\" and family: \"Polyherbal Avaleha (confection) - classical Ayurvedic compound formulation\"; the Latin/Botanical ro"
@@ -1561,9 +3443,56 @@
    "substanceClass": "mineral",
    "basis": "filed under Mineral-Metal-Preparations"
   },
+  "yashtimadhu": {
+   "api": {
+    "volume": "I",
+    "heading": "YASTI (Stem &Root)",
+    "sentence": "Yasti consists of dried, unpeeled, stolon and root of Glycyrrhiza glabra Linn, (Fam. Leguminosae) , a tall perennial herb, upto 2 m high found cultivated in Europe. Persia, Afghanistan and to little extent in some parts of India."
+   }
+  },
+  "yava": {
+   "api": {
+    "volume": "II",
+    "heading": "YAVA (Fruit)",
+    "sentence": "Yava consists of dried fruit of Hordeum vulgare Linn. Syn. H. sativum Pers. (Fam. Poaceae); an annual, erect herb, 50-100 cm high, cultivated chiefly in North India."
+   },
+   "apiAlso": [
+    {
+     "volume": "IV",
+     "heading": "YAVA (Whole Plant)"
+    }
+   ]
+  },
   "yavakshara": {
    "substanceClass": "salt",
    "basis": "filed under Salts-Minerals-Metals"
+  },
+  "yavani": {
+   "api": {
+    "volume": "I",
+    "heading": "YAVANI (Fruit)",
+    "sentence": "Yavani consists of dried fruit of Trachyspermum ammi (Linn.) Sprague ex Turril Syn. Carum copticum Benth & Hook. f. Ptychotis ajwan DC. (Fam. Umbelliferae), an annual, erect herb, upto 90 cm tall, cultivated almost throughout India, uprooted and thrashed for collecting the fruits"
+   }
+  },
+  "yavasa": {
+   "api": {
+    "volume": "II",
+    "heading": "YAVASAKA (Whole Plant)",
+    "sentence": "Yavasaka consists of dried whole plant of Alhagi pseudalhagi (Bieb). Desv. (Fam. Fabaceae); a small thorny shrub, mostly found in arid and dry regions of Gujarat, Punjab, Utter Pradesh and Rajasthan."
+   }
+  },
+  "zingiber": {
+   "api": {
+    "volume": "I",
+    "heading": "SUNTHI (Rhizome)",
+    "sentence": "Sunthi consists of dried rhizome of Zingiber officinale Roxb. (Fam. Zingiberaceae), widely cultivated in India, rhizomes dug in January- February, buds and roots removed, soaked overnight-in water, decorticated, and some times treated with lime and dried."
+   },
+   "apiAlso": [
+    {
+     "volume": "II",
+     "heading": "ARDRAKA (Rhizome)"
+    }
+   ]
   }
  }
 }
