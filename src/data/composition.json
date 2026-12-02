@@ -5127,6 +5127,285 @@
       "doseSource": "Ayurvedic Formulary of India, Part I, entry 7:10",
       "anupana": "honey, ghee, water"
     },
+    "chandanasava": {
+      "afiPart": "I",
+      "entryNumber": "1:15",
+      "entryHeading": "CANDANASAVA",
+      "classicalSource": "Bhaisajyaratnavali, Sukramehadhikara ; 34-37",
+      "sourceUrl": "https://archive.org/details/b32232184",
+      "rows": [
+        {
+          "n": 1,
+          "name": "Candana",
+          "gloss": "sveta candana",
+          "part": "Ht. Wd.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 2,
+          "name": "Balaka",
+          "gloss": "hrivera",
+          "part": "Rt.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 3,
+          "name": "Musta",
+          "gloss": "musta",
+          "part": "Rz.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 4,
+          "name": "Gambhari",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 5,
+          "name": "Nilotpala",
+          "gloss": "utpala",
+          "part": "Fl.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 6,
+          "name": "Priyangu",
+          "gloss": null,
+          "part": "Fl.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 7,
+          "name": "Padmaka",
+          "gloss": null,
+          "part": "St.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 8,
+          "name": "Lodhra",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 9,
+          "name": "Manjistha",
+          "gloss": null,
+          "part": "Rt.",
+          "quantity": "48 g.",
+          "ocrCorrected": "Name illegible in the OCR text; read as Manjistha from the printed page (AFI Part I p.12), matching 'मंजिष्ठां' in the entry's verse",
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 10,
+          "name": "Rakta candana",
+          "gloss": null,
+          "part": "Ht. Wd.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 11,
+          "name": "Patha",
+          "gloss": null,
+          "part": "Rt./Pl.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 12,
+          "name": "Kiratatikta",
+          "gloss": null,
+          "part": "Pl.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 13,
+          "name": "Nyagrodha",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 14,
+          "name": "Pippali",
+          "gloss": null,
+          "part": "Fr.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 15,
+          "name": "Sati",
+          "gloss": null,
+          "part": "Rz.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 16,
+          "name": "Parpata",
+          "gloss": null,
+          "part": "Pl.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 17,
+          "name": "Madhuka",
+          "gloss": null,
+          "part": "Fl.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 18,
+          "name": "Rasna",
+          "gloss": null,
+          "part": "Rt./Pl.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 19,
+          "name": "Patola",
+          "gloss": null,
+          "part": "Lf.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 20,
+          "name": "Kancanaraka",
+          "gloss": "kancanara",
+          "part": "St. Bk.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 21,
+          "name": "Amratvak",
+          "gloss": "amra",
+          "part": "St. Bk.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 22,
+          "name": "Mocarasa",
+          "gloss": "salmali",
+          "part": "Exd.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 23,
+          "name": "Dhataki",
+          "gloss": null,
+          "part": "Fl.",
+          "quantity": "768 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 24,
+          "name": "Draksa",
+          "gloss": null,
+          "part": "Dr. Fr.",
+          "quantity": "960 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 25,
+          "name": "Water",
+          "gloss": null,
+          "part": null,
+          "quantity": "24.576 l.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 26,
+          "name": "Sarkara",
+          "gloss": null,
+          "part": null,
+          "quantity": "4.800 kg.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 27,
+          "name": "Guda",
+          "gloss": null,
+          "part": null,
+          "quantity": "2.400 kg.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        }
+      ]
+    },
     "chandraprabha-vati": {
       "afiPart": "I",
       "entryNumber": "12:10",
@@ -16668,6 +16947,256 @@
         }
       ]
     },
+    "mishraka-sneha": {
+      "afiPart": "I",
+      "entryNumber": "6:37",
+      "entryHeading": "MISRAKA SNEHA",
+      "classicalSource": "Astangahrdaya, Cikitsasthana, Adhyaya 14; 89-89½",
+      "sourceUrl": "https://archive.org/details/b32232184",
+      "rows": [
+        {
+          "n": 1,
+          "name": "Pippali",
+          "gloss": null,
+          "part": "Fr.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 2,
+          "name": "Amalaki",
+          "gloss": null,
+          "part": "P.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 3,
+          "name": "Draksa",
+          "gloss": null,
+          "part": "Dr. Fr.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 4,
+          "name": "Syama",
+          "gloss": "trivrt",
+          "part": "Rt.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 5,
+          "name": "Danti",
+          "gloss": null,
+          "part": "Rt.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 6,
+          "name": "Dravanti",
+          "gloss": null,
+          "part": "Sd.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 7,
+          "name": "Kramuka",
+          "gloss": "puga",
+          "part": "Sd.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 8,
+          "name": "Kutarana",
+          "gloss": "trivrt",
+          "part": "Rt.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 9,
+          "name": "Sankhini",
+          "gloss": null,
+          "part": "Rt.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 10,
+          "name": "Carmasahva",
+          "gloss": "saptala",
+          "part": "Pl.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 11,
+          "name": "Svarna ksiri",
+          "gloss": null,
+          "part": "Pl.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 12,
+          "name": "Gavaksi",
+          "gloss": "indra varuni",
+          "part": "Fr./Rt.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 13,
+          "name": "Sikhari",
+          "gloss": "apamarga",
+          "part": "Rt.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 14,
+          "name": "Rajanaka",
+          "gloss": "kampillaka",
+          "part": "GHF",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 15,
+          "name": "Chinnaroha",
+          "gloss": "guduci",
+          "part": "St.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 16,
+          "name": "Karanja",
+          "gloss": null,
+          "part": "Sd.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 17,
+          "name": "Bastantri",
+          "gloss": null,
+          "part": "Rt.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 18,
+          "name": "Vyadhighata",
+          "gloss": "aragvadha",
+          "part": "Fr. P.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 19,
+          "name": "Bahala",
+          "gloss": "sigru",
+          "part": "St. Bk.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 20,
+          "name": "Bahurasa",
+          "gloss": null,
+          "part": null,
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 21,
+          "name": "Tiksna vrksa",
+          "gloss": "pilu",
+          "part": "Fr.",
+          "quantity": "48 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 22,
+          "name": "Eranda taila",
+          "gloss": "eranda",
+          "part": "Sd.",
+          "quantity": "768 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 23,
+          "name": "Havisa",
+          "gloss": "goghrta",
+          "part": null,
+          "quantity": "768 g.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 24,
+          "name": "Paya",
+          "gloss": "go dugdha",
+          "part": null,
+          "quantity": "9.216 l.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        }
+      ],
+      "anupana": "warm milk, warm water"
+    },
     "mustakarishta": {
       "afiPart": "I",
       "entryNumber": "1:26",
@@ -17267,6 +17796,516 @@
           "structural": false
         }
       ]
+    },
+    "nyagrodhadi-churna": {
+      "afiPart": "I",
+      "entryNumber": "7:21",
+      "entryHeading": "NYAGRODHADI CURNA",
+      "classicalSource": "Yogaratnakara, Pramehacikitsa ; page 567",
+      "sourceUrl": "https://archive.org/details/b32232184",
+      "rows": [
+        {
+          "n": 1,
+          "name": "Nyagrodha",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 2,
+          "name": "Udumbara",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 3,
+          "name": "Asvattha",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 4,
+          "name": "Syonaka",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 5,
+          "name": "Aragvadha-phalamajja",
+          "gloss": null,
+          "part": "Fr. P.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 6,
+          "name": "Asana",
+          "gloss": null,
+          "part": "Ht. Wd.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 7,
+          "name": "Amra",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 8,
+          "name": "Kapittha",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 9,
+          "name": "Jambu",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": "OCR prints 'Jambi'; read as Jambu from the printed page (AFI Part I p.112), matching 'जम्बू' in the entry's verse",
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 10,
+          "name": "Priyala",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 11,
+          "name": "Kakubha",
+          "gloss": "arjuna",
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 12,
+          "name": "Dhava",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 13,
+          "name": "Madhuka",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 14,
+          "name": "Madhuka",
+          "gloss": "yasti",
+          "part": "Rt.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 15,
+          "name": "Lodhra",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 16,
+          "name": "Varuna",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 17,
+          "name": "Paribhadra",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 18,
+          "name": "Patola",
+          "gloss": null,
+          "part": "Pl.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 19,
+          "name": "Mesasrngi",
+          "gloss": null,
+          "part": "Pl.",
+          "quantity": "1 part",
+          "ocrCorrected": "OCR prints 'Mesasmgi'; read as Mesasrngi from the printed page (AFI Part I p.112), matching 'मेषशृंगीं' in the entry's verse",
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 20,
+          "name": "Danti",
+          "gloss": null,
+          "part": "Rt.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 21,
+          "name": "Citraka",
+          "gloss": null,
+          "part": "Rt.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 22,
+          "name": "Patali",
+          "gloss": "patala",
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 23,
+          "name": "Karanja",
+          "gloss": null,
+          "part": "Sd.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 24,
+          "name": "Haritaki",
+          "gloss": null,
+          "part": "P.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 25,
+          "name": "Bibhitaka",
+          "gloss": null,
+          "part": "P.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 26,
+          "name": "Amalaki",
+          "gloss": null,
+          "part": "P.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 27,
+          "name": "Sakra",
+          "gloss": "kutaja",
+          "part": "Sd.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 28,
+          "name": "Bhallataka-suddha",
+          "gloss": null,
+          "part": "Fr.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        }
+      ]
+    },
+    "nyagrodhadi-kvatha-churna": {
+      "afiPart": "I",
+      "entryNumber": "4:16",
+      "entryHeading": "NYAGRODHADI KVATHA CURNA",
+      "classicalSource": "Astangahrdaya, Sutrasthana, Adhyaya 15; 41",
+      "sourceUrl": "https://archive.org/details/b32232184",
+      "rows": [
+        {
+          "n": 1,
+          "name": "Nyagrodha",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 2,
+          "name": "Pippala",
+          "gloss": "asvattha",
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 3,
+          "name": "Sadaphala",
+          "gloss": "udumbara",
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 4,
+          "name": "Sabara lodhra",
+          "gloss": "lodhra",
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 5,
+          "name": "Pattika lodhra",
+          "gloss": "lodhra",
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 6,
+          "name": "Maha jambu",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 7,
+          "name": "Ksudra jambu",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 8,
+          "name": "Arjuna",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 9,
+          "name": "Kapitana",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 10,
+          "name": "Somavalk",
+          "gloss": "katphala",
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 11,
+          "name": "Plaksa",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 12,
+          "name": "Amra",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 13,
+          "name": "Vanjula",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 14,
+          "name": "Piyala",
+          "gloss": "priyala",
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 15,
+          "name": "Palasa",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 16,
+          "name": "Nandi",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 17,
+          "name": "Koli",
+          "gloss": "kola",
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 18,
+          "name": "Kadamba",
+          "gloss": null,
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 19,
+          "name": "Virala",
+          "gloss": "tinduka",
+          "part": "St. Bk.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 20,
+          "name": "Madhuka",
+          "gloss": "yasti",
+          "part": "Rt.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 21,
+          "name": "Madhuka",
+          "gloss": null,
+          "part": "Fl.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        }
+      ],
+      "dose": "48 g",
+      "doseSource": "Ayurvedic Formulary of India, Part I, entry 4:16"
     },
     "panchagavya-ghrita": {
       "afiPart": "I",
@@ -19828,6 +20867,85 @@
       ],
       "dose": "12 to 24 ml",
       "doseSource": "Ayurvedic Formulary of India, Part I, entry 1:37"
+    },
+    "sarshapadi-pralepa": {
+      "afiPart": "I",
+      "entryNumber": "11:11",
+      "entryHeading": "SARSAPADI PRALEPA",
+      "classicalSource": "Bhaisajyaratnavali, Galagandadirogadhikara ; 7",
+      "sourceUrl": "https://archive.org/details/b32232184",
+      "rows": [
+        {
+          "n": 1,
+          "name": "Sarsapa",
+          "gloss": null,
+          "part": "Sd.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 2,
+          "name": "Sigru",
+          "gloss": null,
+          "part": "Sd.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 3,
+          "name": "Sana",
+          "gloss": null,
+          "part": "Sd.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 4,
+          "name": "Atasi",
+          "gloss": null,
+          "part": "Sd.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 5,
+          "name": "Yava",
+          "gloss": null,
+          "part": "Sd.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 6,
+          "name": "Mulaka",
+          "gloss": null,
+          "part": "Sd.",
+          "quantity": "1 part",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        },
+        {
+          "n": 7,
+          "name": "Amla takra",
+          "gloss": "go dadhi",
+          "part": null,
+          "quantity": "Q.S.",
+          "ocrCorrected": null,
+          "illegible": false,
+          "structural": false
+        }
+      ]
     },
     "shadbindu-taila": {
       "afiPart": "I",

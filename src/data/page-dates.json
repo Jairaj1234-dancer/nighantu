@@ -565,9 +565,9 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "0629a348e754ae15",
+    "hash": "0f2b5a7cccfadb63",
     "published": "2026-09-09",
-    "modified": "2026-11-30"
+    "modified": "2026-12-02"
   },
   "formulation/abhayarishta": {
     "hash": "9f698e7b3d7e9fe4",
@@ -784,6 +784,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-26",
     "render": "541bee2c9bda52b9"
+  },
+  "formulation/chandanasava": {
+    "hash": "381000c3b6627410",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
   },
   "formulation/chandraprabha-vati": {
     "hash": "d5cc2ae8fda471e1",
@@ -1175,6 +1180,11 @@
     "modified": "2026-11-26",
     "render": "eb771828bedb775e"
   },
+  "formulation/mishraka-sneha": {
+    "hash": "0d8609cb261acfa5",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
   "formulation/murivenna": {
     "hash": "5a7f2e3222e96382",
     "published": "2026-09-09",
@@ -1198,6 +1208,16 @@
     "published": "2026-09-09",
     "modified": "2026-11-04",
     "render": "5ea106cab6e81921"
+  },
+  "formulation/nyagrodhadi-churna": {
+    "hash": "626bb67a521fb7b5",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "formulation/nyagrodhadi-kvatha-churna": {
+    "hash": "b1d1b195ed7e6d98",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
   },
   "formulation/panchagavya-ghrita": {
     "hash": "2beccdda199de8a4",
@@ -1306,6 +1326,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-04",
     "render": "de9d4e3405c80c3c"
+  },
+  "formulation/sarshapadi-pralepa": {
+    "hash": "2e395a2c60e539b7",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
   },
   "formulation/shadbindu-taila": {
     "hash": "9bff67a8f1ea8a5c",
