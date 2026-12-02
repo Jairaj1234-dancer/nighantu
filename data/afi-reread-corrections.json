@@ -1,0 +1,1495 @@
+{
+ "note": "Composition rows checked against a re-read of the printed Ayurvedic Formulary of India, Part I (Wellcome Collection scan b32232184, page images). Each entry gives the row, the field, the value the page showed and the value printed in the book. Applied by scripts/apply-reread-corrections.mjs, which refuses any entry whose old value no longer matches.",
+ "on": "2026-12-02",
+ "source": "https://archive.org/details/b32232184",
+ "corrections": [
+  {
+   "slug": "triphaladi-thailam",
+   "n": 3,
+   "field": "part",
+   "old": null,
+   "new": "P.",
+   "source": "AFI Part I, entry 8:21, item 3, printed p.136 (Wellcome b32232184 image 188)"
+  },
+  {
+   "slug": "triphaladi-thailam",
+   "n": 7,
+   "field": "part",
+   "old": null,
+   "new": "Rt.",
+   "source": "AFI Part I, entry 8:21, item 7, printed p.136 (Wellcome b32232184 image 188)"
+  },
+  {
+   "slug": "triphaladi-thailam",
+   "n": 8,
+   "field": "part",
+   "old": null,
+   "new": "Rt.",
+   "source": "AFI Part I, entry 8:21, item 8, printed p.136 (Wellcome b32232184 image 188)"
+  },
+  {
+   "slug": "triphaladi-thailam",
+   "n": 10,
+   "field": "quantity",
+   "old": "12.288 l., reduced to [illegible]",
+   "new": "12.288 l. reduced to 3.072 l.",
+   "source": "AFI Part I, entry 8:21, item 10, printed p.136 (Wellcome b32232184 image 188)"
+  },
+  {
+   "slug": "triphaladi-thailam",
+   "n": 11,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:21, item 11, printed p.136 (Wellcome b32232184 image 188)"
+  },
+  {
+   "slug": "triphaladi-thailam",
+   "n": 23,
+   "field": "part",
+   "old": null,
+   "new": "Rt. / Rz.",
+   "source": "AFI Part I, entry 8:21, item 23, printed p.136 (Wellcome b32232184 image 188)"
+  },
+  {
+   "slug": "triphaladi-thailam",
+   "n": 23,
+   "field": "quantity",
+   "old": null,
+   "new": "8 g.",
+   "source": "AFI Part I, entry 8:21, item 23, printed p.136 (Wellcome b32232184 image 188)"
+  },
+  {
+   "slug": "triphaladi-thailam",
+   "n": 32,
+   "field": "part",
+   "old": null,
+   "new": "Fl.",
+   "source": "AFI Part I, entry 8:21, item 32, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "triphaladi-thailam",
+   "n": 35,
+   "field": "part",
+   "old": null,
+   "new": "Fl.",
+   "source": "AFI Part I, entry 8:21, item 35, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "dhanwantaram-thailam",
+   "n": 3,
+   "field": "gloss",
+   "old": null,
+   "new": "godugdha",
+   "source": "AFI Part I, entry 8:22, item 3, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "dhanwantaram-thailam",
+   "n": 12,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:22, item 12, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "dhanwantaram-thailam",
+   "n": 13,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:22, item 13, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "dhanwantaram-thailam",
+   "n": 15,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:22, item 15, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "dhanwantaram-thailam",
+   "n": 32,
+   "field": "gloss",
+   "old": null,
+   "new": "tagara",
+   "source": "AFI Part I, entry 8:22, item 32, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "dhanwantaram-thailam",
+   "n": 33,
+   "field": "quantity",
+   "old": "6",
+   "new": "6 g.",
+   "source": "AFI Part I, entry 8:22, item 33, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "dhanwantaram-thailam",
+   "n": 35,
+   "field": "part",
+   "old": null,
+   "new": "Ht. Wd.",
+   "source": "AFI Part I, entry 8:22, item 35, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "dhanwantaram-thailam",
+   "n": 38,
+   "field": "part",
+   "old": null,
+   "new": "Rt. Tr.",
+   "source": "AFI Part I, entry 8:22, item 38, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "dhanwantaram-thailam",
+   "n": 46,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:22, item 46, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "dhanwantaram-thailam",
+   "n": 47,
+   "field": "gloss",
+   "old": "siksmaila",
+   "new": "suksmaila",
+   "source": "AFI Part I, entry 8:22, item 47, printed p.137 (Wellcome b32232184 image 189)"
+  },
+  {
+   "slug": "neelibringadi-thailam",
+   "n": 2,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:26, item 2, printed p.139 (Wellcome b32232184 image 191)"
+  },
+  {
+   "slug": "neelibringadi-thailam",
+   "n": 10,
+   "field": "quantity",
+   "old": null,
+   "new": "32 g.",
+   "source": "AFI Part I, entry 8:26, item 10, printed p.139 (Wellcome b32232184 image 191)"
+  },
+  {
+   "slug": "neelibringadi-thailam",
+   "n": 12,
+   "field": "quantity",
+   "old": null,
+   "new": "32 g.",
+   "source": "AFI Part I, entry 8:26, item 12, printed p.139 (Wellcome b32232184 image 191)"
+  },
+  {
+   "slug": "pinda-thailam",
+   "n": 1,
+   "field": "quantity",
+   "old": null,
+   "new": "280 g.",
+   "source": "AFI Part I, entry 8:28, item 1, printed p.140 (Wellcome b32232184 image 192)"
+  },
+  {
+   "slug": "pinda-thailam",
+   "n": 4,
+   "field": "gloss",
+   "old": null,
+   "new": "sveta sariva",
+   "source": "AFI Part I, entry 8:28, item 4, printed p.140 (Wellcome b32232184 image 192)"
+  },
+  {
+   "slug": "pinda-thailam",
+   "n": 4,
+   "field": "part",
+   "old": null,
+   "new": "Rt.",
+   "source": "AFI Part I, entry 8:28, item 4, printed p.140 (Wellcome b32232184 image 192)"
+  },
+  {
+   "slug": "pinda-thailam",
+   "n": 5,
+   "field": "quantity",
+   "old": null,
+   "new": "6 l.",
+   "source": "AFI Part I, entry 8:28, item 5, printed p.140 (Wellcome b32232184 image 192)"
+  },
+  {
+   "slug": "balaswagandhadi-thailam",
+   "n": 2,
+   "field": "part",
+   "old": "[illegible: the row is blank in the scan between lines 21023 and 21029]",
+   "new": "Rt.",
+   "source": "AFI Part I, entry 8:36, item 2, printed p.144 (Wellcome b32232184 image 196)"
+  },
+  {
+   "slug": "balaswagandhadi-thailam",
+   "n": 3,
+   "field": "part",
+   "old": "[illegible: part prints '((1.)' at line 21082]",
+   "new": "Gl.",
+   "source": "AFI Part I, entry 8:36, item 3, printed p.145 (Wellcome b32232184 image 197)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 3,
+   "field": "part",
+   "old": "P1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 3, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 4,
+   "field": "name",
+   "old": "Svadamistra",
+   "new": "Svadamstra",
+   "source": "AFI Part I, entry 8:45, item 4, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 4,
+   "field": "part",
+   "old": "?1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 4, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 5,
+   "field": "quantity",
+   "old": "960 2.",
+   "new": "960 g.",
+   "source": "AFI Part I, entry 8:45, item 5, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 6,
+   "field": "part",
+   "old": "P1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 6, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 8,
+   "field": "part",
+   "old": "P1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 8, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 9,
+   "field": "part",
+   "old": "?1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 9, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 12,
+   "field": "part",
+   "old": "?1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 12, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 13,
+   "field": "quantity",
+   "old": "960 2.",
+   "new": "960 g.",
+   "source": "AFI Part I, entry 8:45, item 13, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 14,
+   "field": "quantity",
+   "old": "98.304 I. / reduced to 24.576 I.",
+   "new": "98.304 l. reduced to 24.576 l.",
+   "source": "AFI Part I, entry 8:45, item 14, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 20,
+   "field": "part",
+   "old": "Fr, ",
+   "new": "Fr.",
+   "source": "AFI Part I, entry 8:45, item 20, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 23,
+   "field": "part",
+   "old": "?1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 23, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 24,
+   "field": "part",
+   "old": "PC",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 24, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 25,
+   "field": "part",
+   "old": "?1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 25, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 26,
+   "field": "part",
+   "old": "?1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 26, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 28,
+   "field": "quantity",
+   "old": "96 £.",
+   "new": "96 g.",
+   "source": "AFI Part I, entry 8:45, item 28, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 30,
+   "field": "gloss",
+   "old": "jafamamsi",
+   "new": "jatamamsi",
+   "source": "AFI Part I, entry 8:45, item 30, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 33,
+   "field": "part",
+   "old": "?].",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 33, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 35,
+   "field": "quantity",
+   "old": "96 £.",
+   "new": "96 g.",
+   "source": "AFI Part I, entry 8:45, item 35, printed p.149 (Wellcome b32232184 image 201)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 44,
+   "field": "quantity",
+   "old": "96 £.",
+   "new": "96 g.",
+   "source": "AFI Part I, entry 8:45, item 44, printed p.150 (Wellcome b32232184 image 202)"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 55,
+   "field": "part",
+   "old": "?1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 8:45, item 55, printed p.150 (Wellcome b32232184 image 202)"
+  },
+  {
+   "slug": "lakshadi-thailam",
+   "n": 3,
+   "field": "quantity",
+   "old": "2.",
+   "new": "32 g.",
+   "source": "AFI Part I, entry 8:49, item 3, printed p.152 (Wellcome b32232184 image 204)"
+  },
+  {
+   "slug": "lakshadi-thailam",
+   "n": 4,
+   "field": "part",
+   "old": null,
+   "new": "Rz.",
+   "source": "AFI Part I, entry 8:49, item 4, printed p.152 (Wellcome b32232184 image 204)"
+  },
+  {
+   "slug": "lakshadi-thailam",
+   "n": 5,
+   "field": "quantity",
+   "old": "So: = ;",
+   "new": "32 g.",
+   "source": "AFI Part I, entry 8:49, item 5, printed p.152 (Wellcome b32232184 image 204)"
+  },
+  {
+   "slug": "shadbindu-taila",
+   "n": 3,
+   "field": "quantity",
+   "old": "R072: 1",
+   "new": "3.072 l.",
+   "source": "AFI Part I, entry 8:58, item 3, printed p.154 (Wellcome b32232184 image 206)"
+  },
+  {
+   "slug": "shadbindu-taila",
+   "n": 9,
+   "field": "quantity",
+   "old": "LO ge",
+   "new": "19 g.",
+   "source": "AFI Part I, entry 8:58, item 9, printed p.154 (Wellcome b32232184 image 206)"
+  },
+  {
+   "slug": "sahacharadi-thailam",
+   "n": 32,
+   "field": "quantity",
+   "old": null,
+   "new": "3.072 l.",
+   "source": "AFI Part I, entry 8:59, item 32, printed p.155 (Wellcome b32232184 image 207)"
+  },
+  {
+   "slug": "sahacharadi-thailam",
+   "n": 33,
+   "field": "quantity",
+   "old": null,
+   "new": "3.072 kg.",
+   "source": "AFI Part I, entry 8:59, item 33, printed p.155 (Wellcome b32232184 image 207)"
+  },
+  {
+   "slug": "aragvadhadi-kwath",
+   "n": 1,
+   "field": "part",
+   "old": null,
+   "new": "Fr. P.",
+   "source": "AFI Part I, entry 4:4, item 1, printed p.54 (Wellcome b32232184 image 106)"
+  },
+  {
+   "slug": "aragvadhadi-kwath",
+   "n": 6,
+   "field": "gloss",
+   "old": "gudiict",
+   "new": "guduci",
+   "source": "AFI Part I, entry 4:4, item 6, printed p.54 (Wellcome b32232184 image 106)"
+  },
+  {
+   "slug": "aragvadhadi-kwath",
+   "n": 7,
+   "field": "gloss",
+   "old": "mirva",
+   "new": "murva",
+   "source": "AFI Part I, entry 4:4, item 7, printed p.54 (Wellcome b32232184 image 106)"
+  },
+  {
+   "slug": "aragvadhadi-kwath",
+   "n": 10,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 4:4, item 10, printed p.54 (Wellcome b32232184 image 106)"
+  },
+  {
+   "slug": "aragvadhadi-kwath",
+   "n": 11,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 4:4, item 11, printed p.54 (Wellcome b32232184 image 106)"
+  },
+  {
+   "slug": "aragvadhadi-kwath",
+   "n": 12,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 4:4, item 12, printed p.54 (Wellcome b32232184 image 106)"
+  },
+  {
+   "slug": "aragvadhadi-kwath",
+   "n": 19,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 4:4, item 19, printed p.54 (Wellcome b32232184 image 106)"
+  },
+  {
+   "slug": "amritarishta",
+   "n": 1,
+   "field": "gloss",
+   "old": "gudiici",
+   "new": "guduci",
+   "source": "AFI Part I, entry 1:2, item 1, printed p.6 (Wellcome b32232184 image 58)"
+  },
+  {
+   "slug": "amritarishta",
+   "n": 7,
+   "field": "part",
+   "old": "P1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:2, item 7, printed p.6 (Wellcome b32232184 image 58)"
+  },
+  {
+   "slug": "amritarishta",
+   "n": 8,
+   "field": "part",
+   "old": "?1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:2, item 8, printed p.6 (Wellcome b32232184 image 58)"
+  },
+  {
+   "slug": "amritarishta",
+   "n": 9,
+   "field": "part",
+   "old": "?1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:2, item 9, printed p.6 (Wellcome b32232184 image 58)"
+  },
+  {
+   "slug": "amritarishta",
+   "n": 10,
+   "field": "part",
+   "old": "P1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:2, item 10, printed p.6 (Wellcome b32232184 image 58)"
+  },
+  {
+   "slug": "amritarishta",
+   "n": 11,
+   "field": "part",
+   "old": "P1.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:2, item 11, printed p.6 (Wellcome b32232184 image 58)"
+  },
+  {
+   "slug": "amritarishta",
+   "n": 15,
+   "field": "part",
+   "old": "PI.",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:2, item 15, printed p.6 (Wellcome b32232184 image 58)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 1,
+   "field": "name",
+   "old": "",
+   "new": "Bilva",
+   "source": "AFI Part I, entry 1:18, item 1, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 1,
+   "field": "part",
+   "old": null,
+   "new": "Rt./St. Bk.",
+   "source": "AFI Part I, entry 1:18, item 1, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 2,
+   "field": "name",
+   "old": "",
+   "new": "Syonaka",
+   "source": "AFI Part I, entry 1:18, item 2, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 2,
+   "field": "part",
+   "old": null,
+   "new": "Rt./St. Bk.",
+   "source": "AFI Part I, entry 1:18, item 2, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 6,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:18, item 6, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 7,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:18, item 7, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 8,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:18, item 8, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 9,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:18, item 9, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 11,
+   "field": "part",
+   "old": null,
+   "new": "Rt.",
+   "source": "AFI Part I, entry 1:18, item 11, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 16,
+   "field": "gloss",
+   "old": null,
+   "new": "dhanvayasa",
+   "source": "AFI Part I, entry 1:18, item 16, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 28,
+   "field": "gloss",
+   "old": "rakta-",
+   "new": "rakta-punarnava",
+   "source": "AFI Part I, entry 1:18, item 28, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 29,
+   "field": "part",
+   "old": null,
+   "new": "St.",
+   "source": "AFI Part I, entry 1:18, item 29, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 38,
+   "field": "gloss",
+   "old": null,
+   "new": "puga",
+   "source": "AFI Part I, entry 1:18, item 38, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 39,
+   "field": "part",
+   "old": null,
+   "new": "Rz.",
+   "source": "AFI Part I, entry 1:18, item 39, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 46,
+   "field": "gloss",
+   "old": "karkata",
+   "new": "karkata srngi",
+   "source": "AFI Part I, entry 1:18, item 46, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 49,
+   "field": "part",
+   "old": null,
+   "new": "Rt.Tr.",
+   "source": "AFI Part I, entry 1:18, item 49, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 52,
+   "field": "part",
+   "old": null,
+   "new": "Sub. Rt.",
+   "source": "AFI Part I, entry 1:18, item 52, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashamularishta",
+   "n": 60,
+   "field": "part",
+   "old": null,
+   "new": "Fl.",
+   "source": "AFI Part I, entry 1:18, item 60, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 1,
+   "field": "name",
+   "old": "",
+   "new": "Bilva",
+   "source": "AFI Part I, entry 1:18, item 1, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 1,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "Rt./St. Bk.",
+   "source": "AFI Part I, entry 1:18, item 1, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 2,
+   "field": "name",
+   "old": "",
+   "new": "Syonaka",
+   "source": "AFI Part I, entry 1:18, item 2, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 2,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "Rt./St. Bk.",
+   "source": "AFI Part I, entry 1:18, item 2, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 6,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:18, item 6, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 7,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:18, item 7, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 8,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:18, item 8, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 9,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:18, item 9, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 11,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "Rt.",
+   "source": "AFI Part I, entry 1:18, item 11, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 16,
+   "field": "gloss",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "dhanvayasa",
+   "source": "AFI Part I, entry 1:18, item 16, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 28,
+   "field": "gloss",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "rakta-punarnava",
+   "source": "AFI Part I, entry 1:18, item 28, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 29,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "St.",
+   "source": "AFI Part I, entry 1:18, item 29, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 38,
+   "field": "gloss",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "puga",
+   "source": "AFI Part I, entry 1:18, item 38, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 39,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "Rz.",
+   "source": "AFI Part I, entry 1:18, item 39, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 46,
+   "field": "gloss",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "karkata srngi",
+   "source": "AFI Part I, entry 1:18, item 46, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 49,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "Rt.Tr.",
+   "source": "AFI Part I, entry 1:18, item 49, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 52,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "Sub. Rt.",
+   "source": "AFI Part I, entry 1:18, item 52, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "dashmool-dashmoolarishta",
+   "n": 60,
+   "field": "part",
+   "old": "[illegible: damaged in the scan; see this row's note]",
+   "new": "Fl.",
+   "source": "AFI Part I, entry 1:18, item 60, printed p.14 (Wellcome b32232184 image 66)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 8,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 8, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 9,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 9, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 10,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 10, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 11,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 11, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 12,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 12, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 13,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 13, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 14,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 14, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 15,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 15, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 16,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 16, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 17,
+   "field": "name",
+   "old": "Gudici",
+   "new": "Guduci",
+   "source": "AFI Part I, entry 1:23, item 17, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 17,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 17, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 18,
+   "field": "name",
+   "old": "Suska milaka",
+   "new": "Suska mulaka",
+   "source": "AFI Part I, entry 1:23, item 18, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 18,
+   "field": "gloss",
+   "old": "milaka",
+   "new": "mulaka",
+   "source": "AFI Part I, entry 1:23, item 18, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 18,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 18, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 19,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 19, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 20,
+   "field": "quantity",
+   "old": null,
+   "new": "48 g.",
+   "source": "AFI Part I, entry 1:23, item 20, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 21,
+   "field": "quantity",
+   "old": null,
+   "new": "768 g.",
+   "source": "AFI Part I, entry 1:23, item 21, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 22,
+   "field": "quantity",
+   "old": null,
+   "new": "960 g.",
+   "source": "AFI Part I, entry 1:23, item 22, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 23,
+   "field": "quantity",
+   "old": null,
+   "new": "4.800 kg.",
+   "source": "AFI Part I, entry 1:23, item 23, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 24,
+   "field": "quantity",
+   "old": null,
+   "new": "2.400 kg.",
+   "source": "AFI Part I, entry 1:23, item 24, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "punarnavasava",
+   "n": 25,
+   "field": "quantity",
+   "old": null,
+   "new": "24.576 l.",
+   "source": "AFI Part I, entry 1:23, item 25, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "balarishta",
+   "n": 10,
+   "field": "part",
+   "old": "(?1.)",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 1:24, item 10, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "balarishta",
+   "n": 11,
+   "field": "part",
+   "old": "(Fl. ८0.)",
+   "new": "Fl. Bd.",
+   "source": "AFI Part I, entry 1:24, item 11, printed p.17 (Wellcome b32232184 image 69)"
+  },
+  {
+   "slug": "vidangarishta",
+   "n": 11,
+   "field": "part",
+   "old": null,
+   "new": "Fl.",
+   "source": "AFI Part I, entry 1:34, item 11, printed p.21 (Wellcome b32232184 image 73)"
+  },
+  {
+   "slug": "vidangarishta",
+   "n": 12,
+   "field": "part",
+   "old": null,
+   "new": "St.Bk.",
+   "source": "AFI Part I, entry 1:34, item 12, printed p.21 (Wellcome b32232184 image 73)"
+  },
+  {
+   "slug": "srikhandasava",
+   "n": 3,
+   "field": "part",
+   "old": "Rz.",
+   "new": "Rt./Rz.",
+   "source": "AFI Part I, entry 1:35, item 3, printed p.21 (Wellcome b32232184 image 73)"
+  },
+  {
+   "slug": "sarivadyasava",
+   "n": 1,
+   "field": "gloss",
+   "old": "[illegible]",
+   "new": "svetasariva",
+   "source": "AFI Part I, entry 1:37, item 1, printed p.22 (Wellcome b32232184 image 74)"
+  },
+  {
+   "slug": "sarivadyasava",
+   "n": 4,
+   "field": "quantity",
+   "old": "192",
+   "new": "192 g.",
+   "source": "AFI Part I, entry 1:37, item 4, printed p.22 (Wellcome b32232184 image 74)"
+  },
+  {
+   "slug": "sarivadyasava",
+   "n": 16,
+   "field": "gloss",
+   "old": "yayani",
+   "new": "yavani",
+   "source": "AFI Part I, entry 1:37, item 16, printed p.23 (Wellcome b32232184 image 75)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 3,
+   "field": "name",
+   "old": "[illegible]",
+   "new": "Ksirakakoli",
+   "source": "AFI Part I, entry 6:2, item 3, printed p.79 (Wellcome b32232184 image 131)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 4,
+   "field": "name",
+   "old": "[illegible]",
+   "new": "Meda",
+   "source": "AFI Part I, entry 6:2, item 4, printed p.79 (Wellcome b32232184 image 131)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 5,
+   "field": "name",
+   "old": "[illegible]",
+   "new": "Mahameda",
+   "source": "AFI Part I, entry 6:2, item 5, printed p.79 (Wellcome b32232184 image 131)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 6,
+   "field": "name",
+   "old": "[illegible]",
+   "new": "Mudgaparni",
+   "source": "AFI Part I, entry 6:2, item 6, printed p.79 (Wellcome b32232184 image 131)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 25,
+   "field": "gloss",
+   "old": "[illegible]",
+   "new": "ksira vidari",
+   "source": "AFI Part I, entry 6:2, item 25, printed p.79 (Wellcome b32232184 image 131)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 29,
+   "field": "part",
+   "old": "[illegible]",
+   "new": "Pl.",
+   "source": "AFI Part I, entry 6:2, item 29, printed p.79 (Wellcome b32232184 image 131)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 42,
+   "field": "part",
+   "old": "[illegible]",
+   "new": "St. Bk.",
+   "source": "AFI Part I, entry 6:2, item 42, printed p.80 (Wellcome b32232184 image 132)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 43,
+   "field": "part",
+   "old": "[illegible]",
+   "new": "Sd.",
+   "source": "AFI Part I, entry 6:2, item 43, printed p.80 (Wellcome b32232184 image 132)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 44,
+   "field": "gloss",
+   "old": "[illegible]",
+   "new": "tejapatra",
+   "source": "AFI Part I, entry 6:2, item 44, printed p.80 (Wellcome b32232184 image 132)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 44,
+   "field": "part",
+   "old": "[illegible]",
+   "new": "Lf.",
+   "source": "AFI Part I, entry 6:2, item 44, printed p.80 (Wellcome b32232184 image 132)"
+  },
+  {
+   "slug": "indukantham-ghritam",
+   "n": 4,
+   "field": "quantity",
+   "old": "25.6",
+   "new": "25.6 g.",
+   "source": "AFI Part I, entry 6:5, item 4, printed p.81 (Wellcome b32232184 image 133)"
+  },
+  {
+   "slug": "indukantham-ghritam",
+   "n": 5,
+   "field": "quantity",
+   "old": "25.6",
+   "new": "25.6 g.",
+   "source": "AFI Part I, entry 6:5, item 5, printed p.81 (Wellcome b32232184 image 133)"
+  },
+  {
+   "slug": "indukantham-ghritam",
+   "n": 6,
+   "field": "quantity",
+   "old": "25.6",
+   "new": "25.6 g.",
+   "source": "AFI Part I, entry 6:5, item 6, printed p.81 (Wellcome b32232184 image 133)"
+  },
+  {
+   "slug": "indukantham-ghritam",
+   "n": 7,
+   "field": "quantity",
+   "old": "25.6",
+   "new": "25.6 g.",
+   "source": "AFI Part I, entry 6:5, item 7, printed p.81 (Wellcome b32232184 image 133)"
+  },
+  {
+   "slug": "indukantham-ghritam",
+   "n": 8,
+   "field": "quantity",
+   "old": "25.6",
+   "new": "25.6 g.",
+   "source": "AFI Part I, entry 6:5, item 8, printed p.81 (Wellcome b32232184 image 133)"
+  },
+  {
+   "slug": "indukantham-ghritam",
+   "n": 9,
+   "field": "quantity",
+   "old": "25.6",
+   "new": "25.6 g.",
+   "source": "AFI Part I, entry 6:5, item 9, printed p.81 (Wellcome b32232184 image 133)"
+  },
+  {
+   "slug": "indukantham-ghritam",
+   "n": 10,
+   "field": "quantity",
+   "old": "25.6",
+   "new": "25.6 g.",
+   "source": "AFI Part I, entry 6:5, item 10, printed p.81 (Wellcome b32232184 image 133)"
+  },
+  {
+   "slug": "indukantham-ghritam",
+   "n": 11,
+   "field": "quantity",
+   "old": "25.6",
+   "new": "25.6 g.",
+   "source": "AFI Part I, entry 6:5, item 11, printed p.81 (Wellcome b32232184 image 133)"
+  },
+  {
+   "slug": "indukantham-ghritam",
+   "n": 13,
+   "field": "quantity",
+   "old": "12.288 l. reduced to 3,072 l (printed; the decimal point is OCR-rendered as a comma, i.e. 3.072 l, one quarter of 12.288 l)",
+   "new": "12.288 l. reduced to 3.072 l.",
+   "source": "AFI Part I, entry 6:5, item 13, printed p.81 (Wellcome b32232184 image 133)"
+  },
+  {
+   "slug": "panchagavya-ghrita",
+   "n": 1,
+   "field": "quantity",
+   "old": null,
+   "new": "3.072 l.",
+   "source": "AFI Part I, entry 6:25, item 1, printed p.90 (Wellcome b32232184 image 142)"
+  },
+  {
+   "slug": "panchagavya-ghrita",
+   "n": 2,
+   "field": "gloss",
+   "old": null,
+   "new": "godugdha",
+   "source": "AFI Part I, entry 6:25, item 2, printed p.90 (Wellcome b32232184 image 142)"
+  },
+  {
+   "slug": "panchagavya-ghrita",
+   "n": 2,
+   "field": "quantity",
+   "old": null,
+   "new": "3.072 l.",
+   "source": "AFI Part I, entry 6:25, item 2, printed p.90 (Wellcome b32232184 image 142)"
+  },
+  {
+   "slug": "panchagavya-ghrita",
+   "n": 4,
+   "field": "quantity",
+   "old": "3.072",
+   "new": "3.072 l.",
+   "source": "AFI Part I, entry 6:25, item 4, printed p.90 (Wellcome b32232184 image 142)"
+  },
+  {
+   "slug": "pushyanuga-churna",
+   "n": 23,
+   "field": "gloss",
+   "old": "sveta [illegible]",
+   "new": "sveta sariva",
+   "source": "AFI Part I, entry 7:23, item 23, printed p.113 (Wellcome b32232184 image 165)"
+  },
+  {
+   "slug": "pushyanuga-churna",
+   "n": 24,
+   "field": "part",
+   "old": "[illegible]",
+   "new": "Fl.",
+   "source": "AFI Part I, entry 7:23, item 24, printed p.113 (Wellcome b32232184 image 165)"
+  },
+  {
+   "slug": "mahasudarshan-churna",
+   "n": 1,
+   "field": "part",
+   "old": null,
+   "new": "Ht. Wd.",
+   "source": "AFI Part I, entry 7:35, item 1, printed p.116 (Wellcome b32232184 image 168)"
+  },
+  {
+   "slug": "mahasudarshan-churna",
+   "n": 18,
+   "field": "gloss",
+   "old": null,
+   "new": "pippali",
+   "source": "AFI Part I, entry 7:35, item 18, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "mahasudarshan-churna",
+   "n": 38,
+   "field": "part",
+   "old": "P.",
+   "new": "Fr. P.",
+   "source": "AFI Part I, entry 7:35, item 38, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "mahasudarshan-churna",
+   "n": 42,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 7:35, item 42, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 1,
+   "field": "part",
+   "old": null,
+   "new": "Ht. Wd.",
+   "source": "AFI Part I, entry 7:35, item 1, printed p.116 (Wellcome b32232184 image 168)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 8,
+   "field": "gloss",
+   "old": "karkatasrgi",
+   "new": "karkatasrngi",
+   "source": "AFI Part I, entry 7:35, item 8, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 8,
+   "field": "part",
+   "old": null,
+   "new": "Gl.",
+   "source": "AFI Part I, entry 7:35, item 8, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 9,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 7:35, item 9, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 11,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 7:35, item 11, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 12,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 7:35, item 12, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 18,
+   "field": "gloss",
+   "old": null,
+   "new": "pippali",
+   "source": "AFI Part I, entry 7:35, item 18, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 33,
+   "field": "gloss",
+   "old": "yavant",
+   "new": "yavani",
+   "source": "AFI Part I, entry 7:35, item 33, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 38,
+   "field": "part",
+   "old": null,
+   "new": "Fr. P.",
+   "source": "AFI Part I, entry 7:35, item 38, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 42,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 7:35, item 42, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 43,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 7:35, item 43, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "sudarshan-churna",
+   "n": 44,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 7:35, item 44, printed p.117 (Wellcome b32232184 image 169)"
+  },
+  {
+   "slug": "hingvashtak-churna",
+   "n": 5,
+   "field": "quantity",
+   "old": null,
+   "new": "3 g.",
+   "source": "AFI Part I, entry 7:37, item 5, printed p.118 (Wellcome b32232184 image 170)"
+  },
+  {
+   "slug": "chitrakadi-vati",
+   "n": 3,
+   "field": "part",
+   "old": null,
+   "new": "Pl.",
+   "source": "AFI Part I, entry 12:11, item 3, printed p.186 (Wellcome b32232184 image 238)"
+  },
+  {
+   "slug": "lavangadi-vati",
+   "n": 1,
+   "field": "part",
+   "old": null,
+   "new": "Fl.Bd.",
+   "source": "AFI Part I, entry 12:26, item 1, printed p.192 (Wellcome b32232184 image 244)"
+  },
+  {
+   "slug": "lavangadi-vati",
+   "n": 5,
+   "field": "quantity",
+   "old": null,
+   "new": "Q. S. for madana",
+   "source": "AFI Part I, entry 12:26, item 5, printed p.192 (Wellcome b32232184 image 244)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 3,
+   "field": "gloss",
+   "old": "[illegible]",
+   "new": null,
+   "source": "AFI Part I, entry 6:2, item 3, printed p.79 (Wellcome b32232184 image 131)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 4,
+   "field": "gloss",
+   "old": "[illegible]",
+   "new": null,
+   "source": "AFI Part I, entry 6:2, item 4, printed p.79 (Wellcome b32232184 image 131)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 5,
+   "field": "gloss",
+   "old": "[illegible]",
+   "new": null,
+   "source": "AFI Part I, entry 6:2, item 5, printed p.79 (Wellcome b32232184 image 131)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 6,
+   "field": "gloss",
+   "old": "[illegible]",
+   "new": null,
+   "source": "AFI Part I, entry 6:2, item 6, printed p.79 (Wellcome b32232184 image 131)"
+  },
+  {
+   "slug": "amritaprasha-ghrita",
+   "n": 42,
+   "field": "gloss",
+   "old": "[illegible]",
+   "new": null,
+   "source": "AFI Part I, entry 6:2, item 42, printed p.80 (Wellcome b32232184 image 132)"
+  },
+  {
+   "slug": "ashoka-ghrita",
+   "n": 14,
+   "field": "quantity",
+   "old": "24 £. (as OCR'd; probably 24 g.)",
+   "new": "24 g.",
+   "source": "AFI Part I, entry 6:4, item 14, OCR line 12234, where the scan renders g. as a pound sign (24 £.); read as 24 g. under the pound-to-gram reading of the Part I text"
+  }
+ ]
+}

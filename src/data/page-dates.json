@@ -75,9 +75,9 @@
     "render": "7281b7b6756ee6fc"
   },
   "choosing/label-dose-against-the-formulary": {
-    "hash": "babe1a94e00510d6",
+    "hash": "b61822e2767c827d",
     "published": "2026-10-09",
-    "modified": "2026-10-26",
+    "modified": "2026-12-02",
     "render": "c86a0d5dad655e92"
   },
   "choosing/one-herb-several-names": {
@@ -308,15 +308,15 @@
     "render": "867ac51aa835c69c"
   },
   "crosswalk": {
-    "hash": "d0bdea671b0f7c50",
+    "hash": "80d31c47d7bdf8cd",
     "published": "2026-10-10",
-    "modified": "2026-11-02",
+    "modified": "2026-12-02",
     "render": "12166a16fc1af463"
   },
   "datasets": {
-    "hash": "f4bad407884c36ff",
+    "hash": "d6910fac3f330f18",
     "published": "2026-10-10",
-    "modified": "2026-11-27",
+    "modified": "2026-12-02",
     "render": "9af7f12c0ba53aec"
   },
   "device": {
@@ -565,7 +565,7 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "0f2b5a7cccfadb63",
+    "hash": "ebfaeea5902cb1de",
     "published": "2026-09-09",
     "modified": "2026-12-02"
   },
@@ -618,15 +618,15 @@
     "render": "d7e68beafb91f439"
   },
   "formulation/amritaprasha-ghrita": {
-    "hash": "d7a30b816c2ced81",
+    "hash": "cc60d7f9267951d6",
     "published": "2026-09-09",
-    "modified": "2026-10-30",
+    "modified": "2026-12-02",
     "render": "4a43547c90352cb8"
   },
   "formulation/amritarishta": {
-    "hash": "2780fe38f15b7fb6",
+    "hash": "006e1d15e80a0dd5",
     "published": "2026-09-09",
-    "modified": "2026-10-30",
+    "modified": "2026-12-02",
     "render": "d8b1025e3012b139"
   },
   "formulation/amritottaram-kashayam": {
@@ -642,9 +642,9 @@
     "render": "dde512c051a69ecd"
   },
   "formulation/aragvadhadi-kwath": {
-    "hash": "6b53ce01a6b8e7f0",
+    "hash": "9b737117b254c159",
     "published": "2026-09-09",
-    "modified": "2026-10-26",
+    "modified": "2026-12-02",
     "render": "057d259a0742048d"
   },
   "formulation/aravindasava": {
@@ -684,9 +684,9 @@
     "render": "996ed7a151450246"
   },
   "formulation/ashoka-ghrita": {
-    "hash": "ee37db0245c32c01",
+    "hash": "4372c0cd80bd4107",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "8c81bf07281cbd5d"
   },
   "formulation/ashokarishta": {
@@ -726,15 +726,15 @@
     "render": "cf2db40e3285b7ad"
   },
   "formulation/balarishta": {
-    "hash": "8b9fefbc96673270",
+    "hash": "996e009290f06518",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "2e7fee09edc498af"
   },
   "formulation/balaswagandhadi-thailam": {
-    "hash": "9bd62ea7214d5585",
+    "hash": "af6b86d33cfecd67",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-02",
     "render": "4220de8f9290df1c"
   },
   "formulation/bhallataka-taila": {
@@ -803,9 +803,9 @@
     "render": "d97a08fc53ab2690"
   },
   "formulation/chitrakadi-vati": {
-    "hash": "e7626a0092264eff",
+    "hash": "aa4122a0ddcc7ebd",
     "published": "2026-09-09",
-    "modified": "2026-11-04",
+    "modified": "2026-12-02",
     "render": "3e90017ceee8f282"
   },
   "formulation/chyawanprash": {
@@ -845,15 +845,15 @@
     "render": "24b14d88da8c30cd"
   },
   "formulation/dashamularishta": {
-    "hash": "f711b617158978e7",
+    "hash": "972f86b6ae6c7be1",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-02",
     "render": "77eebb7815598eb2"
   },
   "formulation/dashmool-dashmoolarishta": {
-    "hash": "bde8fee1b0298294",
+    "hash": "9e58a31a9ca3af56",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-02",
     "render": "b055c01f13cdbe17"
   },
   "formulation/dhanwantaram-gutika": {
@@ -869,9 +869,9 @@
     "render": "bd5a16168b0f4848"
   },
   "formulation/dhanwantaram-thailam": {
-    "hash": "e7743f986b9e4afd",
+    "hash": "9f610000815f0952",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "faa1d3ed9c235dcc"
   },
   "formulation/dhatupaushtik-churna": {
@@ -983,9 +983,9 @@
     "render": "6ce3422121cdfbe8"
   },
   "formulation/hingvashtak-churna": {
-    "hash": "9d1ccf1fc96ac19b",
+    "hash": "fac5e6c6078de26a",
     "published": "2026-09-09",
-    "modified": "2026-11-04",
+    "modified": "2026-12-02",
     "render": "1b30b576a66666ee"
   },
   "formulation/hingwashtak-churna": {
@@ -995,9 +995,9 @@
     "render": "298d59aacf326bbe"
   },
   "formulation/indukantham-ghritam": {
-    "hash": "7a34792d1cb2b9a7",
+    "hash": "41f392e280f81549",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "199388e544f7f42c"
   },
   "formulation/irimedadi-taila": {
@@ -1145,15 +1145,15 @@
     "render": "390c1d6f3d826d7e"
   },
   "formulation/lakshadi-thailam": {
-    "hash": "5692f37f388a0f29",
+    "hash": "06482c782f82d8b3",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "399a1e976a3c5564"
   },
   "formulation/lavangadi-vati": {
-    "hash": "3c909a75507dd209",
+    "hash": "d3cca4fffe85dee2",
     "published": "2026-09-09",
-    "modified": "2026-11-04",
+    "modified": "2026-12-02",
     "render": "f0360522f12b4ff2"
   },
   "formulation/madhusnuhi-rasayana": {
@@ -1163,15 +1163,15 @@
     "render": "a42ac912eb373572"
   },
   "formulation/maha-narayana-thailam": {
-    "hash": "6ff6051e5135ed76",
+    "hash": "fbb315a4e26a6437",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "c3d6a08885a7b2c2"
   },
   "formulation/mahasudarshan-churna": {
-    "hash": "631c95d4cf3c35cd",
+    "hash": "64c3951211fc2eb0",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "8ea32ca314b262c7"
   },
   "formulation/mahayograj-guggul": {
@@ -1204,9 +1204,9 @@
     "render": "ebd0d86ad2b3fb53"
   },
   "formulation/neelibringadi-thailam": {
-    "hash": "5fb57fafa3831fcf",
+    "hash": "2b5e3ac91571b0c6",
     "published": "2026-09-09",
-    "modified": "2026-11-04",
+    "modified": "2026-12-02",
     "render": "5ea106cab6e81921"
   },
   "formulation/nyagrodhadi-churna": {
@@ -1220,9 +1220,9 @@
     "modified": "2026-12-02"
   },
   "formulation/panchagavya-ghrita": {
-    "hash": "2beccdda199de8a4",
+    "hash": "847b948b99d2cb2f",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "3cf6efd13db920a3"
   },
   "formulation/panchakola-churna": {
@@ -1250,9 +1250,9 @@
     "render": "b0d4b4ce9d49b26f"
   },
   "formulation/pinda-thailam": {
-    "hash": "eadf3a65b36c9529",
+    "hash": "d1d0dd6348f2ce49",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "ac8d2adee1512645"
   },
   "formulation/pippali-khanda": {
@@ -1280,15 +1280,15 @@
     "render": "9dd4d5521a652972"
   },
   "formulation/punarnavasava": {
-    "hash": "ca7e5bc69eb6d429",
+    "hash": "7d5cd66e14687b54",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-02",
     "render": "ff3aac919c1ed4ef"
   },
   "formulation/pushyanuga-churna": {
-    "hash": "e5f5e8668d5e39d8",
+    "hash": "1be081591c43a8bd",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "effb7eb1e35457ed"
   },
   "formulation/rasnasaptakam-kashayam": {
@@ -1304,9 +1304,9 @@
     "render": "189ff7138024761c"
   },
   "formulation/sahacharadi-thailam": {
-    "hash": "3800670a11d72409",
+    "hash": "26e05e04c19dbfe4",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "f1b03433a7821d57"
   },
   "formulation/sanjivani-vati": {
@@ -1322,9 +1322,9 @@
     "render": "490743c1eebe6fb4"
   },
   "formulation/sarivadyasava": {
-    "hash": "f2512167b6a209e0",
+    "hash": "c52dc365cfb4aa12",
     "published": "2026-09-09",
-    "modified": "2026-11-04",
+    "modified": "2026-12-02",
     "render": "de9d4e3405c80c3c"
   },
   "formulation/sarshapadi-pralepa": {
@@ -1333,9 +1333,9 @@
     "modified": "2026-12-02"
   },
   "formulation/shadbindu-taila": {
-    "hash": "9bff67a8f1ea8a5c",
+    "hash": "93138b47caf5d6c7",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "600b9409f03562a6"
   },
   "formulation/simhanada-guggulu": {
@@ -1351,15 +1351,15 @@
     "render": "f5d05d59ab0abcc7"
   },
   "formulation/srikhandasava": {
-    "hash": "7164c2d53b0f2d18",
+    "hash": "363f00444da54611",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "ff81023466c5d5e2"
   },
   "formulation/sudarshan-churna": {
-    "hash": "f7ee48f008a5c2da",
+    "hash": "ae8f7bc7068b070d",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "c66c9782b2d0938f"
   },
   "formulation/sukumara-kashayam": {
@@ -1399,9 +1399,9 @@
     "render": "9b767b2c7a33b915"
   },
   "formulation/triphaladi-thailam": {
-    "hash": "cb3f2001d55cc496",
+    "hash": "68e61ef94faf66de",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "6a60fe349745d828"
   },
   "formulation/varanadi-ghritam": {
@@ -1429,9 +1429,9 @@
     "render": "fd2c72753138c572"
   },
   "formulation/vidangarishta": {
-    "hash": "9af29742b2754bf4",
+    "hash": "aa6a37b56f600a23",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-02",
     "render": "6bc596a7f399ca5e"
   },
   "formulation/vidaryadi-ghrita": {

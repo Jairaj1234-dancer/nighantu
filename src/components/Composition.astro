@@ -13,6 +13,7 @@
  */
 import compositions from '../data/composition.json';
 import apiLinks from '../data/api-links.json';
+import crosswalkFixes from '../data/afi-crosswalk-fixes.json';
 import manifest from '../data/manifest.json';
 import { rel } from '../lib/site';
 
@@ -58,7 +59,65 @@ const partLabel = (p: string | null) => {
 // would link Patola to Patala, which are different plants.
 const herbSlugs = new Set(((manifest as any).pages ?? []).filter((p: any) => p.kind === 'herb').map((p: any) => p.slug));
 const slugOf = (s: string) => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const linkFor = (r: any) => [r.gloss, r.name].map((x) => x && slugOf(x)).find((s) => s && herbSlugs.has(s));
+const byName = (r: any) => [r.gloss, r.name].map((x) => x && slugOf(x)).find((s) => s && herbSlugs.has(s));
+
+/*
+ * Rows checked by hand against the botanical identity the formulary or the pharmacopoeia
+ * prints (src/data/afi-crosswalk-fixes.json). A name can point at the wrong plant: Madhuka
+ * glossed yasti is liquorice, not the mahua tree the bare name matches. A fix names the right
+ * page, or none where this site has no page for that drug, and then the name is shown unlinked.
+ */
+const fixFor = new Map(((crosswalkFixes as any).rows ?? [])
+  .filter((f: any) => f.formulation === slug)
+  .map((f: any) => [f.n, f]));
+const linkFor = (r: any) => {
+  const f: any = fixFor.get(r.n);
+  const fixSlug = f?.monograph ? String(f.monograph).replace(/^\/herb\/|\/$/g, '') : null;
+  if (f && slugOf(f.name) === slugOf(r.name ?? '')) {
+    if (fixSlug && herbSlugs.has(fixSlug)) return fixSlug;
+    if (!f.monograph) {
+      const found = byName(r);
+      return found && f.wrong.includes(`/herb/${found}/`) ? undefined : found;
+    }
+  }
+  return byName(r);
+};
+
+/*
+ * The classical unit behind a printed metric figure.
+ *
+ * Part I of the formulary prints every quantity in metric units, converted from the classical
+ * measures of the source text with its own table (Appendix V: 1 pala = 48 g, 1 prastha = 768 g,
+ * 1 tula = 4.8 kg; liquids take the corresponding litre and millilitre). Working a figure back
+ * through the same table recovers the classical measure: 480 g is 10 pala, 12.288 l is 16
+ * prastha. The classical unit is shown first and the printed metric figure beside it. A figure
+ * that does not come out as a whole number of one of these units is shown as printed, with no
+ * classical unit, rather than as a fraction nobody would have measured. Adhaka and drona are
+ * not used, because the Part I and Part II printings give different metric values for them.
+ */
+const UNITS: [string, number, number][] = [
+  ['tula', 4800, 20], ['prastha', 768, 64], ['pala', 48, 100], ['karsha', 12, 3], ['masha', 1, 11], ['ratti', 0.125, 7],
+];
+const classicalOf = (grams: number) => {
+  for (const [name, g, cap] of UNITS) {
+    const k = grams / g;
+    if (Math.abs(k - Math.round(k)) < 1e-9 && Math.round(k) >= 1 && Math.round(k) <= cap) return `${Math.round(k)} ${name}`;
+  }
+  return null;
+};
+const FACTOR: Record<string, number> = { kg: 1000, g: 1, mg: 0.001, l: 1000, ml: 1 };
+const METRIC = /(\d+(?:\.\d+)?)\s*(kg|mg|ml|g|l)\.?(?=[\s,)]|$)/g;
+const withClassical = (q: string) => {
+  if (/illegible|OCR|garbled|\?/i.test(q)) return null;
+  let any = false;
+  const out = q.replace(METRIC, (m, num, unit) => {
+    const c = classicalOf(Number(num) * FACTOR[unit]);
+    if (!c) return `${num} ${unit}`;
+    any = true;
+    return `${c} (${num} ${unit})`;
+  });
+  return any ? out : null;
+};
 
 /**
  * Mark the cell that is actually unreadable, not the whole row.
@@ -154,7 +213,9 @@ const quantityCell = (v: any) => (marked(v) || v == null || String(v).trim() ===
                 </td>
                 <td>{partCell(r.part).damaged ? <em class="illegible">illegible</em> : partCell(r.part).text}</td>
                 <td>
-                  {quantityCell(r.quantity).damaged ? <em class="illegible">illegible</em> : quantityCell(r.quantity).text}
+                  {quantityCell(r.quantity).damaged
+                    ? <em class="illegible">illegible</em>
+                    : (withClassical(quantityCell(r.quantity).text) ?? quantityCell(r.quantity).text)}
                   {/*
                     * The decoction's reduction, printed by the book on its own line. Without
                     * it the row states only the volume the water starts at, not the volume
@@ -175,6 +236,17 @@ const quantityCell = (v: any) => (marked(v) || v == null || String(v).trim() ===
       <p class="composition-note">
         Cells marked illegible are damaged in the source scan. The ingredient name is shown
         where it was readable, and nothing is inferred to fill a gap.
+      </p>
+    )}
+    {rec.rows.some((r: any) => !r.structural && !quantityCell(r.quantity).damaged && withClassical(String(r.quantity))) && (
+      <p class="composition-note">
+        Quantities are given in the classical measure first, with the metric figure the
+        formulary prints beside it in brackets. The classical measure is worked back from that
+        figure with the formulary's own table of equivalents (Appendix V, set out on
+        <a href={rel('/choosing/ayurvedic-weights-and-measures/')}>classical weights and measures</a>),
+        which calls its metric figures approximate equivalents. A figure that is not a whole
+        number of one classical unit is shown as printed, and quantities given in parts have no
+        weight to convert.
       </p>
     )}
     {hasApi && (
