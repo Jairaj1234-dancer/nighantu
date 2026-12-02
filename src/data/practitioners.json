@@ -1,6 +1,6 @@
 {
   "note": "Ayurvedic practices admitted to the directory: each has a named practitioner, a practice name, a full address and a business phone published by the practice itself or an official list, with the source URL of each field. Built from measurement/practitioners/ by scripts/build-practitioners.mjs.",
-  "updatedAt": "2026-10-30",
+  "updatedAt": "2026-12-02",
   "practices": [
     {
       "practiceName": "Government Ayurveda Dispensary, Mampuram (Abdu Rahiman Nagar Grama Panchayat)",
@@ -3101,6 +3101,106 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "ashvin-rural-ayurved-college-and-hospital-manchi-hill"
+    },
+    {
+      "practiceName": "Maria Ayurveda Medical College and Hospital",
+      "practitioners": [
+        {
+          "name": "Dr Syamala Devi V S",
+          "qualification": "BAMS, MD",
+          "registration": {
+            "number": "Council Reg. No. 4718",
+            "source": "https://mariaayurvedacollege.org/"
+          }
+        },
+        {
+          "name": "Dr Linjusha S",
+          "qualification": "BAMS, MD",
+          "registration": {
+            "number": "Council Reg. No. 9083",
+            "source": "https://mariaayurvedacollege.org/"
+          }
+        },
+        {
+          "name": "Dr Anjitha V S",
+          "qualification": "BAMS, MD",
+          "registration": {
+            "number": "Council Reg. No. 20974",
+            "source": "https://mariaayurvedacollege.org/"
+          }
+        }
+      ],
+      "address": {
+        "line": "Thottavaram, Muvattumugam",
+        "locality": "Attoor",
+        "city": "Attoor",
+        "pin": "629177",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 94431 50352"
+      ],
+      "website": "https://mariaayurvedacollege.org/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Kayachikitsa",
+        "Panchakarma",
+        "Kaumarabhritya",
+        "Prasuti Tantra and Stri Roga",
+        "Shalya Tantra (Kshara Sutra, leech therapy)",
+        "Shalakya Tantra",
+        "Swasthavritta and Yoga",
+        "Inpatient care (100 beds)"
+      ],
+      "sources": {
+        "practiceName": "https://mariaayurvedacollege.org/ayurveda-hospital/",
+        "practitioners": "https://mariaayurvedacollege.org/",
+        "address": "https://mariaayurvedacollege.org/ayurveda-hospital/",
+        "phone": "https://mariaayurvedacollege.org/ayurveda-hospital/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "maria-ayurveda-medical-college-and-hospital"
+    },
+    {
+      "practiceName": "Santé (Auroville Institute for Integral Health), Ayurveda",
+      "practitioners": [
+        {
+          "name": "Dr Sonia Malik",
+          "qualification": "Doctor of Ayurveda",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Crown Road",
+        "locality": "Auroville",
+        "city": "Auroville",
+        "pin": "605101",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 413 262 2803"
+      ],
+      "website": "https://sante.auroville.org.in/",
+      "email": "sante@auroville.org.in",
+      "hours": "Mon to Sat 9:00 AM to 12:30 PM; Mon to Fri 2:00 PM to 4:30 PM",
+      "services": [
+        "Ayurveda consultation",
+        "Women's well-being",
+        "Plant-based remedies"
+      ],
+      "sources": {
+        "practiceName": "https://sante.auroville.org.in/?p=3234",
+        "practitioners": "https://sante.auroville.org.in/?p=3234",
+        "address": "https://sante.auroville.org.in/?p=3234",
+        "phone": "https://sante.auroville.org.in/?p=3234"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "sante-auroville-institute-for-integral-health-ayurveda"
     },
     {
       "practiceName": "Kottathil Ayurvedic Hospital",
@@ -19256,6 +19356,123 @@
       "id": "government-ayurveda-hospital-pathirichal"
     },
     {
+      "practiceName": "Nandha Ayurveda Medical College and Hospital",
+      "practitioners": [
+        {
+          "name": "Dr M Krithiga",
+          "qualification": "MD (Ayu)",
+          "registration": null
+        },
+        {
+          "name": "Dr Indubala Valsan",
+          "qualification": "MD (Ayu)",
+          "registration": null
+        },
+        {
+          "name": "Dr Vishnu Prasad V",
+          "qualification": "MD (Ayu)",
+          "registration": null
+        },
+        {
+          "name": "Dr Reshma Raghunath",
+          "qualification": "MD (Ayu)",
+          "registration": null
+        },
+        {
+          "name": "Dr Sreejith K P",
+          "qualification": "MS (Ayu)",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Erode-Perundurai Main Road, Pitchandampalayam Post",
+        "locality": "Pitchandampalayam",
+        "city": "Erode",
+        "pin": "638052",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 73737 11224",
+        "+91 4294 222009"
+      ],
+      "website": "https://www.nandhaayurveda.org/",
+      "email": "nandhaayurveda@gmail.com",
+      "hours": "OPD daily 9:00 AM to 5:00 PM",
+      "services": [
+        "Kayachikitsa",
+        "Panchakarma",
+        "Shalya Tantra",
+        "Shalakya Tantra (eye and ENT)",
+        "Prasuti Tantra and Stri Roga",
+        "Kaumarabhritya",
+        "Swasthavritta and Yoga",
+        "Casualty",
+        "Inpatient care"
+      ],
+      "sources": {
+        "practiceName": "https://www.nandhaayurveda.org/",
+        "practitioners": "https://www.nandhaayurveda.org/index.php/hospital-home/doctors",
+        "address": "https://www.nandhaayurveda.org/index.php/contact-us",
+        "phone": "https://www.nandhaayurveda.org/index.php/contact-us"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "nandha-ayurveda-medical-college-and-hospital"
+    },
+    {
+      "practiceName": "SKM Chikitchaalaya (Siddha Ayurvedha clinic and hospital)",
+      "practitioners": [
+        {
+          "name": "Dr E K Rejunath",
+          "qualification": "BAMS",
+          "registration": null
+        },
+        {
+          "name": "Dr M Subhashree",
+          "qualification": "BAMS, PGDC",
+          "registration": null
+        },
+        {
+          "name": "Dr Kesavanadh T M",
+          "qualification": "BAMS",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "No. 14-15, Veerabathra Street, V.O.C. Park Road, Veerappanchatram",
+        "locality": "VOC Park",
+        "city": "Erode",
+        "pin": "638003",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 99949 10538",
+        "+91 96003 51515",
+        "+91 424 226 8391"
+      ],
+      "website": "https://skmchikitchaalaya.com/",
+      "email": "consult@skmchikitchaalaya.com",
+      "hours": "Doctors 9:30 AM to 7:00 PM (per doctor listing)",
+      "services": [
+        "Panchakarma",
+        "Kerala therapies (Pizhichil, Navarakizhi, Podikizhi, Shirodhara)",
+        "Kshara and ano-rectal care",
+        "Leech therapy",
+        "Inpatient care"
+      ],
+      "sources": {
+        "practiceName": "https://skmchikitchaalaya.com/about",
+        "practitioners": "https://skmchikitchaalaya.com/about",
+        "address": "https://skmchikitchaalaya.com/contact",
+        "phone": "https://skmchikitchaalaya.com/contact"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "skm-chikitchaalaya-siddha-ayurvedha-clinic-and-hospital"
+    },
+    {
       "practiceName": "Prakriti Ayurveda Hospital",
       "practitioners": [
         {
@@ -33590,6 +33807,53 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "government-ayurveda-dispensary-karulai"
+    },
+    {
+      "practiceName": "Sri Venkataramana Vaidyasalai (Sri Venkataramana Ayurveda Hospital)",
+      "practitioners": [
+        {
+          "name": "Dr S N Suresh",
+          "qualification": "MD (Ayu)",
+          "registration": null
+        },
+        {
+          "name": "Dr Niranjan S",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "35, South Madavalagam Street",
+        "locality": "South Madavalagam",
+        "city": "Karur",
+        "pin": "639001",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 85264 26267",
+        "+91 4324 260425"
+      ],
+      "website": "https://venkataramana-ayurveda.com/",
+      "email": "venkataramana.vaidyasalai@gmail.com",
+      "hours": "Mon to Sat 11:30 AM to 3:30 PM and 6:00 PM to 10:00 PM; Sun 11:30 AM to 3:30 PM",
+      "services": [
+        "Panchakarma",
+        "Marma Chikitsa",
+        "Inpatient rooms",
+        "Pharmacy",
+        "Yoga and lifestyle workshops",
+        "Physiotherapy and rehab"
+      ],
+      "sources": {
+        "practiceName": "https://venkataramana-ayurveda.com/about/",
+        "practitioners": "https://venkataramana-ayurveda.com/about/",
+        "address": "https://venkataramana-ayurveda.com/contact/",
+        "phone": "https://venkataramana-ayurveda.com/contact/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "sri-venkataramana-vaidyasalai-sri-venkataramana-ayurveda"
     },
     {
       "practiceName": "Sanjivani Ayurved Hospital (Dr Sarvepalli Radhakrishnan Rajasthan Ayurved University teaching hospital)",
@@ -53216,6 +53480,47 @@
       "id": "advance-ayurved-centre"
     },
     {
+      "practiceName": "Keralaa Ayurveda",
+      "practitioners": [
+        {
+          "name": "Dr S. Madhavi",
+          "qualification": "BAMS (Government Ayurvedic Medical College, Bangalore, 2006)",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "#27, Muthu Mariamman Kovil Street",
+        "locality": "Heritage Town",
+        "city": "Puducherry",
+        "pin": "605001",
+        "state": "Puducherry"
+      },
+      "phone": [
+        "+91 413 222 3232",
+        "+91 99764 53434"
+      ],
+      "website": "https://keralaaayurveda.com/",
+      "email": "keralaaayurveda@gmail.com",
+      "hours": "Mon to Sun 8:00 AM to 8:00 PM",
+      "services": [
+        "Pain relieving treatment",
+        "Stress management",
+        "Weight management",
+        "Beauty care",
+        "Spine and joint care"
+      ],
+      "sources": {
+        "practiceName": "https://keralaaayurveda.com/about-us/",
+        "practitioners": "https://keralaaayurveda.com/about-us/",
+        "address": "https://keralaaayurveda.com/about-us/",
+        "phone": "https://keralaaayurveda.com/about-us/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "keralaa-ayurveda"
+    },
+    {
       "practiceName": "Madhavbaug Ayurvedic Clinic, Ambegaon Budruk",
       "practitioners": [
         {
@@ -58620,6 +58925,92 @@
       "id": "chaitanya-ayurved-mahavidyalaya-hospital"
     },
     {
+      "practiceName": "Kottakkal Arya Vaidya Sala Authorised Dealer Clinic, Salem",
+      "practitioners": [
+        {
+          "name": "Dr R. Ramakumar",
+          "qualification": "BAMS, MD (Ayu)",
+          "registration": null
+        },
+        {
+          "name": "Dr Padmasree B. Varier",
+          "qualification": "BAMS (Ayurveda Gynecology)",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Shop No. 13, Blossom Plaza Complex, LFHS Campus, Four Road",
+        "locality": "Four Roads",
+        "city": "Salem",
+        "pin": "636007",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 94431 77046"
+      ],
+      "website": "https://salem.kottakkalaryavaidyasala.in/",
+      "email": null,
+      "hours": "Mon to Sat 9:00 AM to 1:00 PM and 4:00 PM to 8:00 PM",
+      "services": [
+        "Ayurvedic consultation",
+        "Kottakkal AVS medicines"
+      ],
+      "sources": {
+        "practiceName": "https://salem.kottakkalaryavaidyasala.in/",
+        "practitioners": "https://salem.kottakkalaryavaidyasala.in/doctor/dr-r-ramakumar-b-a-m-s-m-d-ayu",
+        "address": "https://salem.kottakkalaryavaidyasala.in/doctor/dr-r-ramakumar-b-a-m-s-m-d-ayu",
+        "phone": "https://salem.kottakkalaryavaidyasala.in/doctor/dr-r-ramakumar-b-a-m-s-m-d-ayu"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "kottakkal-arya-vaidya-sala-authorised-dealer-clinic-salem"
+    },
+    {
+      "practiceName": "Advaita Ayur Care",
+      "practitioners": [
+        {
+          "name": "Dr Ganesh Shankar",
+          "qualification": "BAMS; Chief Medical Consultant",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "No. 15, Shankar Nagar",
+        "locality": "Shankar Nagar",
+        "city": "Salem",
+        "pin": "636007",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 90807 04141",
+        "+91 427 404 1144"
+      ],
+      "website": "https://aayurcare.in/",
+      "email": "aayurcare@zohomail.in",
+      "hours": null,
+      "services": [
+        "Panchakarma",
+        "Herbal medicine",
+        "Wellness and detox",
+        "Leech therapy (Jalaukavacharana)",
+        "Cupping (Ghati Yantra)",
+        "Agnikarma",
+        "Viddha Karma",
+        "Hair care"
+      ],
+      "sources": {
+        "practiceName": "https://aayurcare.in/",
+        "practitioners": "https://aayurcare.in/our-doctors/",
+        "address": "https://aayurcare.in/our-doctors/",
+        "phone": "https://aayurcare.in/our-doctors/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "advaita-ayur-care"
+    },
+    {
       "practiceName": "Saigram Ayurveda Hospital and Research Institute",
       "practitioners": [
         {
@@ -61783,6 +62174,53 @@
       "id": "vishwashree-ayurved-and-panchkarma-clinic-pokhran-road"
     },
     {
+      "practiceName": "Santhosh Ayurveda Hospital",
+      "practitioners": [
+        {
+          "name": "Dr S. Akash Santhosh Raj",
+          "qualification": "BAMS, MD (AM), MSc (Psy), MSc (Y), FNR, PGDVTS",
+          "registration": null
+        },
+        {
+          "name": "Dr M. F. Angel",
+          "qualification": "BAMS, CFS",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "168, Santhosh Complex, Kennedy Square, Medical College Road",
+        "locality": "Medical College Road",
+        "city": "Thanjavur",
+        "pin": "613004",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 81100 99995"
+      ],
+      "website": "https://santhoshayurveda.com/",
+      "email": "santhoshherbals@gmail.com",
+      "hours": null,
+      "services": [
+        "Panchakarma",
+        "Spine and joint therapies",
+        "Neurological treatments",
+        "Metabolic and lifestyle disorders",
+        "Skin and hair treatment",
+        "Respiratory and ENT care",
+        "Treatment packages and stay"
+      ],
+      "sources": {
+        "practiceName": "https://santhoshayurveda.com/",
+        "practitioners": "https://santhoshayurveda.com/",
+        "address": "https://santhoshayurveda.com/",
+        "phone": "https://santhoshayurveda.com/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "santhosh-ayurveda-hospital"
+    },
+    {
       "practiceName": "Government Ayurveda Dispensary, Thalapuzha",
       "practitioners": [
         {
@@ -64280,6 +64718,194 @@
       "id": "vaidyamadham-vaidyasala-and-nursing-home"
     },
     {
+      "practiceName": "Kerala Ayurveda Hospital (KAH), Tennur OP Unit",
+      "practitioners": [
+        {
+          "name": "Dr S. Aswani Dev",
+          "qualification": "BAMS; Senior Medical Officer",
+          "registration": null
+        },
+        {
+          "name": "Dr T. N. Arathy",
+          "qualification": "BAMS; Medical Officer",
+          "registration": null
+        },
+        {
+          "name": "Dr N. Shalini",
+          "qualification": "BAMS; Medical Officer",
+          "registration": null
+        },
+        {
+          "name": "Dr B. Sivaraj",
+          "qualification": "BAMS, MD (ACU); Medical Officer",
+          "registration": null
+        },
+        {
+          "name": "Dr Titymol James",
+          "qualification": "BAMS; Medical Officer",
+          "registration": null
+        },
+        {
+          "name": "Dr J. Thamizharasan",
+          "qualification": "BAMS; Medical Officer",
+          "registration": null
+        },
+        {
+          "name": "Dr V. C. Sruthi Valsaraj",
+          "qualification": "BAMS; Medical Officer",
+          "registration": null
+        },
+        {
+          "name": "Dr U. Shankar Kumar",
+          "qualification": "BAMS; Medical Officer",
+          "registration": null
+        },
+        {
+          "name": "Dr P. Aiswarya",
+          "qualification": "BAMS; Medical Officer",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "10, Viswanathapuram, near Tennur Over Bridge",
+        "locality": "Tennur",
+        "city": "Tiruchirappalli",
+        "pin": "620017",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 96262 22837",
+        "+91 431 274 0818"
+      ],
+      "website": "https://www.kah.life/",
+      "email": "kaharoggya@gmail.com",
+      "hours": "OP Unit: Mon to Sun 9:00 AM to 9:00 PM",
+      "services": [
+        "Panchakarma",
+        "Vamanam",
+        "Virechanam",
+        "Vasthi",
+        "Nasyam",
+        "Pizhichil",
+        "Njavarakizhi",
+        "Podikizhi",
+        "Kati Vasthi",
+        "Shirodhara",
+        "Raktamokshana (leech therapy)",
+        "Netrakarma",
+        "Physiotherapy",
+        "Yoga",
+        "Inpatient care (60 beds)"
+      ],
+      "sources": {
+        "practiceName": "https://www.kah.life/",
+        "practitioners": "https://www.kah.life/about",
+        "address": "https://www.kah.life/",
+        "phone": "https://www.kah.life/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "kerala-ayurveda-hospital-kah-tennur-op-unit"
+    },
+    {
+      "practiceName": "Trichy Ayurvedic Union (P) Ltd",
+      "practitioners": [
+        {
+          "name": "Dr V. N. Srinivasan",
+          "qualification": "BAMS",
+          "registration": null
+        },
+        {
+          "name": "Dr S. Madhumithaa",
+          "qualification": "MD (Ayurveda)",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "No. 1 Kairasi Nagar, Vayalur Main Road, near Indian Bank",
+        "locality": "Vayalur Road",
+        "city": "Tiruchirappalli",
+        "pin": "620102",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 70100 85483",
+        "+91 98424 26321"
+      ],
+      "website": "https://www.trichyayurvedic.com/",
+      "email": "info@trichyayurvedic.com",
+      "hours": "Mon to Sat 9:00 AM to 7:00 PM (header); retail outlet Mon to Sat 9:30 AM to 6:00 PM, Sun 9:00 AM to 2:00 PM",
+      "services": [
+        "Ayurvedic consultation",
+        "Ayurvedic medicines (in-house manufacture)",
+        "Pharmacy outlet"
+      ],
+      "sources": {
+        "practiceName": "https://www.trichyayurvedic.com/",
+        "practitioners": "https://www.trichyayurvedic.com/",
+        "address": "https://www.trichyayurvedic.com/",
+        "phone": "https://www.trichyayurvedic.com/consultant.php"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "trichy-ayurvedic-union-p-ltd"
+    },
+    {
+      "practiceName": "Sri Dhanvanthri Ayurveda Hospital (Sri Dhanvanthri Ayurveda Vaithiyasala)",
+      "practitioners": [
+        {
+          "name": "Dr Thayammal S",
+          "qualification": "BAMS",
+          "registration": {
+            "number": "1399/A",
+            "source": "https://sridhanvanthriayurveda.com/about-us"
+          }
+        },
+        {
+          "name": "Dr Lakshmi Meera",
+          "qualification": "BAMS",
+          "registration": {
+            "number": "1026/A",
+            "source": "https://sridhanvanthriayurveda.com/about-us"
+          }
+        }
+      ],
+      "address": {
+        "line": "L 153, Stage 3, TNHB Colony, V.M. Chatram",
+        "locality": "Vannarpettai",
+        "city": "Tirunelveli",
+        "pin": "627011",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 90037 77757",
+        "+91 88837 77757",
+        "+91 80127 77757"
+      ],
+      "website": "https://sridhanvanthriayurveda.com/",
+      "email": "dhanvanthriayurvedamedicals@gmail.com",
+      "hours": null,
+      "services": [
+        "Panchakarma",
+        "Varma",
+        "Ortho and yoga care",
+        "Women's and child care",
+        "Pharmacy"
+      ],
+      "sources": {
+        "practiceName": "https://sridhanvanthriayurveda.com/contact-us",
+        "practitioners": "https://sridhanvanthriayurveda.com/about-us",
+        "address": "https://sridhanvanthriayurveda.com/contact-us",
+        "phone": "https://sridhanvanthriayurveda.com/contact-us"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "sri-dhanvanthri-ayurveda-hospital-sri-dhanvanthri-ayurveda"
+    },
+    {
       "practiceName": "Sri Venkateswara Ayurvedic Hospital (TTD's Sri Venkateswara Ayurvedic College)",
       "practitioners": [
         {
@@ -64340,6 +64966,58 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "sri-venkateswara-ayurvedic-hospital-ttd-s-sri-venkateswara"
+    },
+    {
+      "practiceName": "Subash Clinic (Ayurveda and Siddha)",
+      "practitioners": [
+        {
+          "name": "Dr Sanjay Tikader",
+          "qualification": "BAMS, MS (Ayu)",
+          "registration": {
+            "number": "TNBIM 1936",
+            "source": "https://www.subashclinic.com/about"
+          }
+        },
+        {
+          "name": "Dr Sayani Datta",
+          "qualification": "BAMS, MD (Ayu)",
+          "registration": {
+            "number": "TNBIM 3169",
+            "source": "https://www.subashclinic.com/about"
+          }
+        }
+      ],
+      "address": {
+        "line": "No. 5(1)/4, Venkatachalapuram 1st Street, Mangalam Road, near KVB ATM",
+        "locality": "Karuvampalayam",
+        "city": "Tiruppur",
+        "pin": "641604",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 97894 48003",
+        "+91 81440 11888",
+        "+91 421 426 0674"
+      ],
+      "website": "https://www.subashclinic.com/",
+      "email": null,
+      "hours": "Mon to Sat 8:00 AM to 2:00 PM and 4:00 PM to 9:30 PM; Sun 8:00 AM to 2:00 PM",
+      "services": [
+        "Kshara Sutra and Kshara Karma",
+        "Ano-rectal care",
+        "Skin care",
+        "Ayurveda and Siddha pharmacy"
+      ],
+      "sources": {
+        "practiceName": "https://www.subashclinic.com/about",
+        "practitioners": "https://www.subashclinic.com/about",
+        "address": "https://www.subashclinic.com/about",
+        "phone": "https://www.subashclinic.com/about"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-02",
+      "id": "subash-clinic-ayurveda-and-siddha"
     },
     {
       "practiceName": "Global Ayurveda Hospital (Global Institute of Ayurveda)",

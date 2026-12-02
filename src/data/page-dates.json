@@ -7487,6 +7487,36 @@
     "modified": "2026-10-28",
     "render": "c0a33a438880dbb0"
   },
+  "practitioners/attoor": {
+    "hash": "f670a301c2b89f83",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/attoor/attoor": {
+    "hash": "f670a301c2b89f83",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/attoor/attoor/maria-ayurveda-medical-college-and-hospital": {
+    "hash": "f670a301c2b89f83",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/auroville": {
+    "hash": "d589fc33a2e1fade",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/auroville/auroville": {
+    "hash": "d589fc33a2e1fade",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/auroville/auroville/sante-auroville-institute-for-integral-health-ayurveda": {
+    "hash": "d589fc33a2e1fade",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
   "practitioners/ayarkunnam": {
     "hash": "298c1c2ba9060793",
     "published": "2026-10-28",
@@ -11147,6 +11177,31 @@
     "modified": "2026-10-28",
     "render": "dbfd5ad60b41e179"
   },
+  "practitioners/erode": {
+    "hash": "f87fcd8a1fe2d258",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/erode/pitchandampalayam": {
+    "hash": "8d8c7c3dd5a65b1e",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/erode/pitchandampalayam/nandha-ayurveda-medical-college-and-hospital": {
+    "hash": "8d8c7c3dd5a65b1e",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/erode/voc-park": {
+    "hash": "2c51532f525c437d",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/erode/voc-park/skm-chikitchaalaya-siddha-ayurvedha-clinic-and-hospital": {
+    "hash": "2c51532f525c437d",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
   "practitioners/ettumanoor": {
     "hash": "85917028e80ec74f",
     "published": "2026-10-28",
@@ -14726,6 +14781,21 @@
     "published": "2026-10-28",
     "modified": "2026-10-28",
     "render": "75744f42c3340784"
+  },
+  "practitioners/karur": {
+    "hash": "e49119263e80d56f",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/karur/south-madavalagam": {
+    "hash": "e49119263e80d56f",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/karur/south-madavalagam/sri-venkataramana-vaidyasalai-sri-venkataramana-ayurveda": {
+    "hash": "e49119263e80d56f",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
   },
   "practitioners/karwar": {
     "hash": "2cf440b5751b8b64",
@@ -19635,6 +19705,21 @@
     "modified": "2026-10-28",
     "render": "005aa69270bd9c66"
   },
+  "practitioners/puducherry": {
+    "hash": "b8527419291621f7",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/puducherry/heritage-town": {
+    "hash": "b8527419291621f7",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/puducherry/heritage-town/keralaa-ayurveda": {
+    "hash": "b8527419291621f7",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
   "practitioners/pune": {
     "hash": "7e2354b133985eab",
     "published": "2026-10-26",
@@ -20919,6 +21004,31 @@
     "modified": "2026-10-28",
     "render": "c2e1669052e04827"
   },
+  "practitioners/salem": {
+    "hash": "d038542257f33e53",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/salem/four-roads": {
+    "hash": "22149568e10b71b9",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/salem/four-roads/kottakkal-arya-vaidya-sala-authorised-dealer-clinic-salem": {
+    "hash": "22149568e10b71b9",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/salem/shankar-nagar": {
+    "hash": "2b5633d6bc8f3084",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/salem/shankar-nagar/advaita-ayur-care": {
+    "hash": "2b5633d6bc8f3084",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
   "practitioners/samichettipalayam": {
     "hash": "3667291d5fb27a55",
     "published": "2026-10-27",
@@ -21551,6 +21661,11 @@
     "published": "2026-10-27",
     "modified": "2026-10-27"
   },
+  "practitioners/state/puducherry": {
+    "hash": "6beed79dcc4129be",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
   "practitioners/state/punjab": {
     "hash": "408a388e914c6428",
     "published": "2026-10-27",
@@ -21562,9 +21677,9 @@
     "modified": "2026-12-02"
   },
   "practitioners/state/tamil-nadu": {
-    "hash": "9fb565688a42c94d",
+    "hash": "5872f6711f1bf084",
     "published": "2026-10-27",
-    "modified": "2026-11-10"
+    "modified": "2026-12-02"
   },
   "practitioners/state/telangana": {
     "hash": "7da5124f66002a3f",
@@ -21927,6 +22042,21 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "376979f2fa81c3f4"
+  },
+  "practitioners/thanjavur": {
+    "hash": "05882b302e870b37",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/thanjavur/medical-college-road": {
+    "hash": "05882b302e870b37",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/thanjavur/medical-college-road/santhosh-ayurveda-hospital": {
+    "hash": "05882b302e870b37",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
   },
   "practitioners/thavinhal": {
     "hash": "dc2d68878b22cec7",
@@ -22486,6 +22616,46 @@
     "modified": "2026-10-28",
     "render": "969053734311cf58"
   },
+  "practitioners/tiruchirappalli": {
+    "hash": "4ee6ebf91a81bc2e",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/tiruchirappalli/tennur": {
+    "hash": "a98d436a86c0348a",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/tiruchirappalli/tennur/kerala-ayurveda-hospital-kah-tennur-op-unit": {
+    "hash": "a98d436a86c0348a",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/tiruchirappalli/vayalur-road": {
+    "hash": "c16854f43a177e13",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/tiruchirappalli/vayalur-road/trichy-ayurvedic-union-p-ltd": {
+    "hash": "c16854f43a177e13",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/tirunelveli": {
+    "hash": "c9934bebbbfc2e59",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/tirunelveli/vannarpettai": {
+    "hash": "c9934bebbbfc2e59",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/tirunelveli/vannarpettai/sri-dhanvanthri-ayurveda-hospital-sri-dhanvanthri-ayurveda": {
+    "hash": "c9934bebbbfc2e59",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
   "practitioners/tirupati": {
     "hash": "9558e5f810f7de2c",
     "published": "2026-10-28",
@@ -22503,6 +22673,21 @@
     "published": "2026-10-28",
     "modified": "2026-10-28",
     "render": "293b608d55ad39e7"
+  },
+  "practitioners/tiruppur": {
+    "hash": "4e89b97217bd45cd",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/tiruppur/karuvampalayam": {
+    "hash": "4e89b97217bd45cd",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
+  },
+  "practitioners/tiruppur/karuvampalayam/subash-clinic-ayurveda-and-siddha": {
+    "hash": "4e89b97217bd45cd",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
   },
   "practitioners/tramba": {
     "hash": "24aaea484480c017",

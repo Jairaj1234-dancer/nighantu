@@ -62,7 +62,7 @@ const slug = (s) => String(s).normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerC
 
 /** STD codes that are two digits long (the metros); any other landline code is three digits unless listed in STD4. */
 const STD2 = new Set(['11', '20', '22', '33', '40', '44', '79', '80']);
-const STD4 = new Set(['4885']);
+const STD4 = new Set(['4885', '4294', '4324']);
 /**
  * Landline codes that begin with 6 to 9, the digits mobile numbers begin with. Ten digits alone cannot
  * tell "80 2345 6789" (Bengaluru) from a mobile, so these are recognised only when the source writes the
