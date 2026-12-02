@@ -15272,21 +15272,21 @@
     "render": "b100a93036b91d83"
   },
   "practitioners/kodumbu": {
-    "hash": "8352558c1723185e",
+    "hash": "97d09591a5807d9c",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-02",
     "render": "afde6a1c9be67520"
   },
   "practitioners/kodumbu/olassery": {
-    "hash": "8352558c1723185e",
+    "hash": "97d09591a5807d9c",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-02",
     "render": "f155865214c84123"
   },
   "practitioners/kodumbu/olassery/kairali-the-ayurvedic-healing-village": {
-    "hash": "ba8604f5356732e9",
+    "hash": "4593ac5fea49281a",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-02",
     "render": "db8d9b78529feb75"
   },
   "practitioners/kodumbu/olassery/santhigiri-ayurveda-medical-college-hospital": {
@@ -19705,21 +19705,6 @@
     "modified": "2026-10-28",
     "render": "005aa69270bd9c66"
   },
-  "practitioners/puducherry": {
-    "hash": "b8527419291621f7",
-    "published": "2026-12-02",
-    "modified": "2026-12-02"
-  },
-  "practitioners/puducherry/heritage-town": {
-    "hash": "b8527419291621f7",
-    "published": "2026-12-02",
-    "modified": "2026-12-02"
-  },
-  "practitioners/puducherry/heritage-town/keralaa-ayurveda": {
-    "hash": "b8527419291621f7",
-    "published": "2026-12-02",
-    "modified": "2026-12-02"
-  },
   "practitioners/pune": {
     "hash": "7e2354b133985eab",
     "published": "2026-10-26",
@@ -21642,9 +21627,9 @@
     "modified": "2026-11-30"
   },
   "practitioners/state/kerala": {
-    "hash": "3e0d32ee10f10249",
+    "hash": "781f5d58889ee818",
     "published": "2026-10-26",
-    "modified": "2026-11-10"
+    "modified": "2026-12-02"
   },
   "practitioners/state/madhya-pradesh": {
     "hash": "cb4ca9bc322e7868",
@@ -21660,11 +21645,6 @@
     "hash": "e213a7193f504348",
     "published": "2026-10-27",
     "modified": "2026-10-27"
-  },
-  "practitioners/state/puducherry": {
-    "hash": "6beed79dcc4129be",
-    "published": "2026-12-02",
-    "modified": "2026-12-02"
   },
   "practitioners/state/punjab": {
     "hash": "408a388e914c6428",

@@ -31,7 +31,7 @@ const count = (c: any) => c.localities.reduce((a: number, l: any) => a + l.pract
   {s.cities.map((c: any) => (
     <section>
       <h2><a href={rel(`/practitioners/${c.slug}/`)}>{c.name}</a> ({count(c)})</h2>
-      <ul>{c.localities.flatMap((l: any) => l.practices).map((p: any) => <li><a href={rel(urlOf(p))}>{p.practiceName}</a>, {p.practitioners[0].name}{p.practitioners.length > 1 && ` and ${p.practitioners.length - 1} more`}, {p.address.locality}</li>)}</ul>
+      <ul>{c.localities.flatMap((l: any) => l.practices).map((p: any) => <li><a href={rel(urlOf(p))}>{p.practiceName}</a>{p.practitioners.length > 0 && `, ${p.practitioners[0].name}`}{p.practitioners.length > 1 && ` and ${p.practitioners.length - 1} more`}, {p.address.locality}</li>)}</ul>
     </section>
   ))}
   <p><a class="practitioner-cta" href={rel('/practitioners/submit/')}>Are you an Ayurvedic practitioner in {s.name}? List your practice for free</a></p>

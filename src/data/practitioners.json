@@ -35688,23 +35688,7 @@
     },
     {
       "practiceName": "Kairali - The Ayurvedic Healing Village",
-      "practitioners": [
-        {
-          "name": "Dr Deepu John",
-          "qualification": "BAMS",
-          "registration": null
-        },
-        {
-          "name": "Dr Akhila Oommen",
-          "qualification": "BAMS",
-          "registration": null
-        },
-        {
-          "name": "Dr Rahul R",
-          "qualification": "BAMS",
-          "registration": null
-        }
-      ],
+      "practitioners": [],
       "address": {
         "line": "III/73 Palayamkadu, P.O. Olassery",
         "locality": "Olassery",
@@ -35725,13 +35709,12 @@
       ],
       "sources": {
         "practiceName": "https://www.ayurvedichealingvillage.com/contact-us/",
-        "practitioners": "https://www.ayurvedichealingvillage.com/online-consultation/",
         "address": "https://www.ayurvedichealingvillage.com/contact-us/",
         "phone": "https://www.ayurvedichealingvillage.com/contact-us/"
       },
       "testimonials": [],
       "reviewLinks": [],
-      "checkedOn": "2026-10-28",
+      "checkedOn": "2026-12-02",
       "id": "kairali-the-ayurvedic-healing-village"
     },
     {
@@ -53478,47 +53461,6 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "advance-ayurved-centre"
-    },
-    {
-      "practiceName": "Keralaa Ayurveda",
-      "practitioners": [
-        {
-          "name": "Dr S. Madhavi",
-          "qualification": "BAMS (Government Ayurvedic Medical College, Bangalore, 2006)",
-          "registration": null
-        }
-      ],
-      "address": {
-        "line": "#27, Muthu Mariamman Kovil Street",
-        "locality": "Heritage Town",
-        "city": "Puducherry",
-        "pin": "605001",
-        "state": "Puducherry"
-      },
-      "phone": [
-        "+91 413 222 3232",
-        "+91 99764 53434"
-      ],
-      "website": "https://keralaaayurveda.com/",
-      "email": "keralaaayurveda@gmail.com",
-      "hours": "Mon to Sun 8:00 AM to 8:00 PM",
-      "services": [
-        "Pain relieving treatment",
-        "Stress management",
-        "Weight management",
-        "Beauty care",
-        "Spine and joint care"
-      ],
-      "sources": {
-        "practiceName": "https://keralaaayurveda.com/about-us/",
-        "practitioners": "https://keralaaayurveda.com/about-us/",
-        "address": "https://keralaaayurveda.com/about-us/",
-        "phone": "https://keralaaayurveda.com/about-us/"
-      },
-      "testimonials": [],
-      "reviewLinks": [],
-      "checkedOn": "2026-12-02",
-      "id": "keralaa-ayurveda"
     },
     {
       "practiceName": "Madhavbaug Ayurvedic Clinic, Ambegaon Budruk",

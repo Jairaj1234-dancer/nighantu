@@ -20,7 +20,7 @@ export const GET: APIRoute = ({ props }) => {
     ...c.localities.flatMap((l: any) => [
       `## ${l.name}`,
       '',
-      ...l.practices.map((p: any) => `- [${p.practiceName}](${abs(urlOf(p))}): ${p.practitioners.map((d: any) => d.name).join(', ')}. ${p.address.line}, ${p.address.locality}, ${p.address.city} ${p.address.pin}. Phone ${p.phone.join(', ')}.`),
+      ...l.practices.map((p: any) => `- [${p.practiceName}](${abs(urlOf(p))}): ${p.practitioners.length ? `${p.practitioners.map((d: any) => d.name).join(', ')}. ` : ''}${p.address.line}, ${p.address.locality}, ${p.address.city} ${p.address.pin}. Phone ${p.phone.join(', ')}.`),
       '',
     ]),
     '---',

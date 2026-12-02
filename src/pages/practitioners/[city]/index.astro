@@ -25,7 +25,7 @@ const list = {
   {c.localities.map((l: any) => (
     <section>
       <h2><a href={rel(`/practitioners/${c.slug}/${l.slug}/`)}>{l.name}</a> ({l.practices.length})</h2>
-      <ul>{l.practices.map((p: any) => <li><a href={rel(urlOf(p))}>{p.practiceName}</a>, {p.practitioners[0].name}</li>)}</ul>
+      <ul>{l.practices.map((p: any) => <li><a href={rel(urlOf(p))}>{p.practiceName}</a>{p.practitioners.length > 0 && `, ${p.practitioners[0].name}`}</li>)}</ul>
     </section>
   ))}
 </Page>
