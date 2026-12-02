@@ -53,7 +53,10 @@ const pages = [];
     if (e.isDirectory()) walk(p);
     else if (e.name === 'index.html') {
       const rel = `/${path.relative(DIST, path.dirname(p)).split(path.sep).join('/')}/`.replace('//', '/');
-      pages.push({ rel, file: p, html: fs.readFileSync(p, 'utf8') });
+      const html = fs.readFileSync(p, 'utf8');
+      // Redirect stubs (astro.config.mjs `redirects`) are not pages: noindex, canonical to their target.
+      if (/^<!doctype html><title>Redirecting to: [^<]*<\/title><meta http-equiv="refresh"/i.test(html)) continue;
+      pages.push({ rel, file: p, html });
     }
   }
 })(DIST);
