@@ -12,6 +12,7 @@
  * book's. A row the verifier could not read is shown as illegible rather than guessed.
  */
 import compositions from '../data/composition.json';
+import apiLinks from '../data/api-links.json';
 import manifest from '../data/manifest.json';
 import { rel } from '../lib/site';
 
@@ -19,6 +20,15 @@ interface Props { kind: string; slug: string }
 const { kind, slug } = Astro.props;
 
 const rec = kind === 'formulation' ? (compositions as any).records?.[slug] : null;
+
+/*
+ * The Ayurvedic Pharmacopoeia of India monograph for each ingredient row, where one exists.
+ * Written by scripts/apply-api-links.mjs, which links a row only when the printed name and
+ * the printed plant part both match a single monograph. A blank cell is "no single match",
+ * not "no monograph": the doubtful cases are left blank rather than guessed.
+ */
+const apiFor: Record<string, any> = (kind === 'formulation' ? (apiLinks as any).records?.[slug] : null) ?? {};
+const hasApi = Object.keys(apiFor).length > 0;
 
 // Expansions as listed in the AFI's "Abbreviations for parts of plants". Only the ones
 // that could be read unambiguously from the scan; anything else is shown as printed.
@@ -114,7 +124,7 @@ const quantityCell = (v: any) => (marked(v) || v == null || String(v).trim() ===
     )}
     <div class="table-scroll">
       <table>
-        <thead><tr><th scope="col">#</th><th scope="col">Ingredient</th><th scope="col">Part</th><th scope="col">Quantity</th></tr></thead>
+        <thead><tr><th scope="col">#</th><th scope="col">Ingredient</th><th scope="col">Part</th><th scope="col">Quantity</th>{hasApi && <th scope="col">API monograph</th>}</tr></thead>
         <tbody>
           {rec.rows.map((r: any) => {
             const link = linkFor(r);
@@ -130,6 +140,7 @@ const quantityCell = (v: any) => (marked(v) || v == null || String(v).trim() ===
                   <td />
                   <td colspan="2"><em>{r.name}</em></td>
                   <td>{quantityCell(r.quantity).damaged ? '' : quantityCell(r.quantity).text}</td>
+                  {hasApi && <td />}
                 </tr>
               );
             }
@@ -151,6 +162,9 @@ const quantityCell = (v: any) => (marked(v) || v == null || String(v).trim() ===
                     */}
                   {r.reduction && <><br /><span class="composition-note">{r.reduction}</span></>}
                 </td>
+                {hasApi && (
+                  <td>{apiFor[r.n] ? <>Vol. {apiFor[r.n].volume}: {apiFor[r.n].title}</> : ''}</td>
+                )}
               </tr>
             );
           })}
@@ -163,8 +177,15 @@ const quantityCell = (v: any) => (marked(v) || v == null || String(v).trim() ===
         where it was readable, and nothing is inferred to fill a gap.
       </p>
     )}
+    {hasApi && (
+      <p class="composition-note">
+        The API monograph column names the monograph in the <cite>Ayurvedic Pharmacopoeia of India</cite>,
+        Part I, that covers the ingredient, by volume, drug and plant part. A row is linked only where
+        the printed name and the printed part both match one monograph. A blank cell means no single monograph matched, not that none exists.
+      </p>
+    )}
     {rec.rows.some((r: any) => r.ocrCorrected) && (
-      <p class="composition-note">* The scanned text was damaged at this row and the name was read from the entry's own Sanskrit verse.</p>
+      <p class="composition-note">* The scanned text was damaged at this row. The mark's note says how the row was read, from the entry's own Sanskrit verse or from the printed page.</p>
     )}
 
     {/*

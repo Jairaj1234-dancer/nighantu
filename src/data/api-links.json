@@ -1,0 +1,4045 @@
+{
+ "note": "Formulary ingredient rows linked to their Ayurvedic Pharmacopoeia of India monographs. Written by scripts/apply-api-links.mjs; never edit by hand.",
+ "source": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I-VI (Government of India)",
+ "sourceUrl": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume",
+ "records": {
+  "abhayarishta": {
+   "1": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "2": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Goksura (fruit)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "11": {
+    "volume": "II",
+    "title": "Indravaruni (root)"
+   },
+   "12": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Misreya (fruit)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "15": {
+    "volume": "III",
+    "title": "Danti (root)"
+   }
+  },
+  "agastya-haritaki-rasayana": {
+   "13": {
+    "volume": "I",
+    "title": "Sati (rhizome)"
+   },
+   "16": {
+    "volume": "III",
+    "title": "Apamarga (root)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   }
+  },
+  "agnitundi-vati": {
+   "4": {
+    "volume": "I",
+    "title": "Ajamoda (fruit)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   }
+  },
+  "ajamoda-arka": {
+   "1": {
+    "volume": "I",
+    "title": "Ajamoda (fruit)"
+   }
+  },
+  "ajamodadi-churna": {
+   "1": {
+    "volume": "I",
+    "title": "Ajamoda (fruit)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "4": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "8": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "9": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   }
+  },
+  "amrita-ghrita": {
+   "1": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   }
+  },
+  "amritaprasha-ghrita": {
+   "1": {
+    "volume": "VI",
+    "title": "Jivanti (root)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Masaparni (whole plant)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Sati (rhizome)"
+   },
+   "23": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "26": {
+    "volume": "VI",
+    "title": "Salaparni (whole plant)"
+   },
+   "27": {
+    "volume": "IV",
+    "title": "Prsniparni (whole plant)"
+   },
+   "30": {
+    "volume": "VI",
+    "title": "Goksura (whole plant)"
+   },
+   "31": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "35": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "41": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "45": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   }
+  },
+  "amritarishta": {
+   "14": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Saptaparna (stem bark)"
+   },
+   "17": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "18": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "19": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "20": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "21": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "22": {
+    "volume": "II",
+    "title": "Katuka (rhizome)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Ativisa (root)"
+   }
+  },
+  "amritottaram-kashayam": {
+   "1": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   }
+  },
+  "anu-taila": {
+   "1": {
+    "volume": "VI",
+    "title": "Jivanti (root)"
+   },
+   "3": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "4": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "8": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "16": {
+    "volume": "III",
+    "title": "Utpala (flower)"
+   },
+   "22": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   }
+  },
+  "aragvadhadi-kwath": {
+   "8": {
+    "volume": "IV",
+    "title": "Sruvavrksa (stem bark)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Patha (root)"
+   }
+  },
+  "aravindasava": {
+   "1": {
+    "volume": "II",
+    "title": "Kamala (flower)"
+   },
+   "2": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Jatamamsi (rhizome)"
+   },
+   "9": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "13": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "16": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "20": {
+    "volume": "II",
+    "title": "Arjuna (stem bark)"
+   },
+   "23": {
+    "volume": "II",
+    "title": "Mura (root)"
+   },
+   "24": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "25": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   }
+  },
+  "arjunarishta": {
+   "1": {
+    "volume": "II",
+    "title": "Arjuna (stem bark)"
+   },
+   "2": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   }
+  },
+  "arogyavardhini-vati": {
+   "6": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Eranda (root)"
+   }
+  },
+  "ashoka-ghrita": {
+   "8": {
+    "volume": "VI",
+    "title": "Jivanti (root)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "25": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   }
+  },
+  "ashokarishta": {
+   "1": {
+    "volume": "I",
+    "title": "Asoka (stem bark)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   },
+   "6": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "8": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "9": {
+    "volume": "III",
+    "title": "Utpala (flower)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   },
+   "16": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   }
+  },
+  "ashwagandharishta": {
+   "1": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "6": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "9": {
+    "volume": "II",
+    "title": "Vidari (tuberous root)"
+   },
+   "10": {
+    "volume": "II",
+    "title": "Arjuna (stem bark)"
+   },
+   "11": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "12": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   },
+   "15": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "16": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "17": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "22": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "23": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "24": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "29": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   }
+  },
+  "avipattikar-churna": {
+   "1": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "2": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "3": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "13": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   }
+  },
+  "balarishta": {
+   "2": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Eranda (root)"
+   },
+   "12": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Goksura (fruit)"
+   }
+  },
+  "balaswagandhadi-thailam": {
+   "8": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "10": {
+    "volume": "IV",
+    "title": "Durva (whole plant)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   },
+   "14": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "15": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "18": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "22": {
+    "volume": "II",
+    "title": "Satahva (fruit)"
+   }
+  },
+  "bilwadi-leha": {
+   "4": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   },
+   "9": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "11": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "12": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   }
+  },
+  "brahma-rasayana": {
+   "1": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Goksura (root)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Eranda (root)"
+   },
+   "27": {
+    "volume": "IV",
+    "title": "Iksu (root stock)"
+   },
+   "31": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "32": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "33": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "35": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "37": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "39": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "41": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "42": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   }
+  },
+  "brahmi-ghritam": {
+   "3": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "4": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "5": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "8": {
+    "volume": "III",
+    "title": "Danti (root)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Aragvadha (fruit pulp)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   }
+  },
+  "brahmi-vati": {
+   "14": {
+    "volume": "I",
+    "title": "Krsnajiraka (fruit)"
+   },
+   "15": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   },
+   "19": {
+    "volume": "II",
+    "title": "Akarakarabha (root)"
+   },
+   "20": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   },
+   "24": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "25": {
+    "volume": "I",
+    "title": "Misreya (fruit)"
+   },
+   "26": {
+    "volume": "I",
+    "title": "Tvakpatra (leaf)"
+   },
+   "30": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "35": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   }
+  },
+  "caturjata-churna": {
+   "4": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   }
+  },
+  "chandanasava": {
+   "1": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "3": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "4": {
+    "volume": "IV",
+    "title": "Gambhari (stem bark)"
+   },
+   "5": {
+    "volume": "III",
+    "title": "Utpala (flower)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "10": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Kiratatikta (whole plant)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Nyagrodha (stem bark)"
+   },
+   "14": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Sati (rhizome)"
+   },
+   "16": {
+    "volume": "IV",
+    "title": "Parpata (whole plant)"
+   },
+   "17": {
+    "volume": "II",
+    "title": "Madhuka (flower)"
+   },
+   "20": {
+    "volume": "I",
+    "title": "Kancanara (stem bark)"
+   },
+   "21": {
+    "volume": "III",
+    "title": "Amra (stem bark)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "24": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   }
+  },
+  "chandraprabha-vati": {
+   "2": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "3": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Kiratatikta (whole plant)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "6": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "9": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "16": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "17": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "18": {
+    "volume": "II",
+    "title": "Gajapippali (fruit)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "20": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "21": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "28": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "29": {
+    "volume": "III",
+    "title": "Danti (root)"
+   },
+   "37": {
+    "volume": "I",
+    "title": "Guggulu (exudate)"
+   }
+  },
+  "changeri-ghrita": {
+   "1": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "4": {
+    "volume": "II",
+    "title": "Gajapippali (fruit)"
+   },
+   "6": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Patha (root)"
+   }
+  },
+  "chitrakadi-vati": {
+   "1": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "11": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "12": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Hingu (oleo-gum-resin)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Ajamoda (fruit)"
+   },
+   "15": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   }
+  },
+  "chyawanprash": {
+   "7": {
+    "volume": "VI",
+    "title": "Salaparni (whole plant)"
+   },
+   "8": {
+    "volume": "IV",
+    "title": "Prsniparni (whole plant)"
+   },
+   "10": {
+    "volume": "III",
+    "title": "Masaparni (whole plant)"
+   },
+   "11": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "17": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "18": {
+    "volume": "VI",
+    "title": "Jivanti (root)"
+   },
+   "19": {
+    "volume": "IV",
+    "title": "Puskara (root)"
+   },
+   "26": {
+    "volume": "I",
+    "title": "Sati (rhizome)"
+   },
+   "27": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "33": {
+    "volume": "II",
+    "title": "Vidari (tuberous root)"
+   },
+   "44": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   }
+  },
+  "dadimadi-ghrita": {
+   "1": {
+    "volume": "II",
+    "title": "Dadima (seed)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "5": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   }
+  },
+  "dadimashtaka-churna": {
+   "6": {
+    "volume": "I",
+    "title": "Yavani (fruit)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "11": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "12": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "13": {
+    "volume": "II",
+    "title": "Dadima (seed)"
+   }
+  },
+  "dashamoola-katutraya-kashayam": {
+   "11": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "12": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "13": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   }
+  },
+  "dashamula": {
+   "1": {
+    "volume": "VI",
+    "title": "Salaparni (whole plant)"
+   }
+  },
+  "dashamularishta": {
+   "10": {
+    "volume": "VI",
+    "title": "Goksura (whole plant)"
+   },
+   "12": {
+    "volume": "IV",
+    "title": "Puskara (root)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "20": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "22": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "27": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "32": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   },
+   "34": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "37": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "40": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "43": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "44": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "56": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "61": {
+    "volume": "I",
+    "title": "Kankola (fruit)"
+   },
+   "63": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "64": {
+    "volume": "I",
+    "title": "Jatiphala (seed)"
+   },
+   "69": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "70": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "72": {
+    "volume": "IV",
+    "title": "Kataka (seed)"
+   }
+  },
+  "dashmool-dashmoolarishta": {
+   "10": {
+    "volume": "VI",
+    "title": "Goksura (whole plant)"
+   },
+   "12": {
+    "volume": "IV",
+    "title": "Puskara (root)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "20": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "22": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "27": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "32": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   },
+   "34": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "37": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "40": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "43": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "44": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "56": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "61": {
+    "volume": "I",
+    "title": "Kankola (fruit)"
+   },
+   "63": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "64": {
+    "volume": "I",
+    "title": "Jatiphala (seed)"
+   },
+   "69": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "70": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "72": {
+    "volume": "IV",
+    "title": "Kataka (seed)"
+   }
+  },
+  "dhanwantaram-gutika": {
+   "2": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Kiratatikta (whole plant)"
+   },
+   "11": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   }
+  },
+  "dhanwantaram-thailam": {
+   "16": {
+    "volume": "VI",
+    "title": "Goksura (whole plant)"
+   },
+   "21": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "25": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "26": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   },
+   "27": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "34": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "37": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   },
+   "40": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "41": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "42": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "43": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "44": {
+    "volume": "II",
+    "title": "Satahva (fruit)"
+   },
+   "45": {
+    "volume": "III",
+    "title": "Masaparni (whole plant)"
+   }
+  },
+  "drakshadi-kashayam": {
+   "1": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "11": {
+    "volume": "III",
+    "title": "Padmaka (heart wood)"
+   },
+   "13": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "14": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "15": {
+    "volume": "III",
+    "title": "Utpala (flower)"
+   }
+  },
+  "draksharishta": {
+   "1": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "7": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "9": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "10": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   }
+  },
+  "eladi-vati": {
+   "4": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "8": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   }
+  },
+  "gandharvahastadi-kashayam": {
+   "1": {
+    "volume": "I",
+    "title": "Eranda (root)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   }
+  },
+  "gokshuradi-guggulu": {
+   "1": {
+    "volume": "I",
+    "title": "Goksura (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Guggulu (exudate)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "5": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "6": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "10": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   }
+  },
+  "guggulutiktakam-ghritam": {
+   "2": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Patha (root)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "10": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "11": {
+    "volume": "II",
+    "title": "Gajapippali (fruit)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Misreya (fruit)"
+   },
+   "17": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "20": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "22": {
+    "volume": "I",
+    "title": "Yavani (fruit)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "25": {
+    "volume": "II",
+    "title": "Bhallataka (fruit)"
+   },
+   "26": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "30": {
+    "volume": "I",
+    "title": "Ativisa (root)"
+   },
+   "32": {
+    "volume": "I",
+    "title": "Yavani (fruit)"
+   }
+  },
+  "guloochyadi-kashayam": {
+   "2": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   }
+  },
+  "haridra-khanda": {
+   "1": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "6": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "7": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "12": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "16": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   }
+  },
+  "hinguvachadi-churna": {
+   "1": {
+    "volume": "I",
+    "title": "Hingu (oleo-gum-resin)"
+   },
+   "2": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "5": {
+    "volume": "II",
+    "title": "Dadima (seed)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Yavani (fruit)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Patha (root)"
+   },
+   "9": {
+    "volume": "IV",
+    "title": "Puskara (root)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Sati (rhizome)"
+   },
+   "11": {
+    "volume": "III",
+    "title": "Hapusa (fruit)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "19": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "20": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   },
+   "22": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   }
+  },
+  "hingvashtak-churna": {
+   "1": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "2": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "3": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Ajamoda (fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   }
+  },
+  "hingwashtak-churna": {
+   "1": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "2": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "3": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Ajamoda (fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   }
+  },
+  "indukantham-ghritam": {
+   "8": {
+    "volume": "VI",
+    "title": "Salaparni (whole plant)"
+   },
+   "9": {
+    "volume": "IV",
+    "title": "Prsniparni (whole plant)"
+   },
+   "12": {
+    "volume": "VI",
+    "title": "Goksura (whole plant)"
+   },
+   "16": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "18": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "20": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   }
+  },
+  "irimedadi-taila": {
+   "7": {
+    "volume": "IV",
+    "title": "Pattanga (heart wood)"
+   },
+   "9": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "17": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "18": {
+    "volume": "III",
+    "title": "Katphala (stem bark)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "20": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "27": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "29": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "34": {
+    "volume": "III",
+    "title": "Padmaka (heart wood)"
+   },
+   "38": {
+    "volume": "I",
+    "title": "Jatiphala (seed)"
+   },
+   "40": {
+    "volume": "I",
+    "title": "Kankola (fruit)"
+   }
+  },
+  "jatyadi-ghrita": {
+   "1": {
+    "volume": "III",
+    "title": "Jati (leaf)"
+   },
+   "5": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   },
+   "9": {
+    "volume": "III",
+    "title": "Usira (root)"
+   }
+  },
+  "jatyadi-taila": {
+   "1": {
+    "volume": "III",
+    "title": "Jati (leaf)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "9": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "10": {
+    "volume": "II",
+    "title": "Katuka (rhizome)"
+   },
+   "11": {
+    "volume": "III",
+    "title": "Manjistha (stem)"
+   },
+   "12": {
+    "volume": "III",
+    "title": "Padmaka (heart wood)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "15": {
+    "volume": "III",
+    "title": "Utpala (flower)"
+   },
+   "17": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   }
+  },
+  "jeerakarishtam": {
+   "1": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Jatiphala (seed)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "11": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Yavani (fruit)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Kankola (fruit)"
+   }
+  },
+  "kaishore-guggul": {
+   "2": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "11": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "12": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "14": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "15": {
+    "volume": "III",
+    "title": "Danti (root)"
+   }
+  },
+  "kalyanaka-ghrita": {
+   "1": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "6": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "11": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "12": {
+    "volume": "VI",
+    "title": "Salaparni (whole plant)"
+   },
+   "13": {
+    "volume": "IV",
+    "title": "Prsniparni (whole plant)"
+   },
+   "17": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "18": {
+    "volume": "III",
+    "title": "Manjistha (stem)"
+   },
+   "19": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "25": {
+    "volume": "III",
+    "title": "Utpala (flower)"
+   },
+   "26": {
+    "volume": "III",
+    "title": "Danti (root)"
+   },
+   "27": {
+    "volume": "III",
+    "title": "Padmaka (heart wood)"
+   },
+   "28": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   }
+  },
+  "kalyanaka-ghritam": {
+   "2": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "11": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "12": {
+    "volume": "VI",
+    "title": "Salaparni (whole plant)"
+   },
+   "13": {
+    "volume": "IV",
+    "title": "Prsniparni (whole plant)"
+   },
+   "17": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "18": {
+    "volume": "III",
+    "title": "Manjistha (stem)"
+   },
+   "19": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "25": {
+    "volume": "III",
+    "title": "Utpala (flower)"
+   },
+   "26": {
+    "volume": "III",
+    "title": "Danti (root)"
+   }
+  },
+  "kanchanara-guggulu": {
+   "2": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "6": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "7": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Varuna (stem bark)"
+   }
+  },
+  "karpas-asthyadi-thailam": {
+   "6": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "10": {
+    "volume": "III",
+    "title": "Sarsapa (seed)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "12": {
+    "volume": "II",
+    "title": "Satahva (fruit)"
+   },
+   "14": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "15": {
+    "volume": "IV",
+    "title": "Sigru (stem bark)"
+   }
+  },
+  "karpasasthyadi-thailam": {
+   "6": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "10": {
+    "volume": "III",
+    "title": "Sarsapa (seed)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "12": {
+    "volume": "II",
+    "title": "Satahva (fruit)"
+   },
+   "14": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "15": {
+    "volume": "IV",
+    "title": "Sigru (stem bark)"
+   }
+  },
+  "khadiradi-vati": {
+   "2": {
+    "volume": "II",
+    "title": "Arimeda (stem bark)"
+   },
+   "4": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "5": {
+    "volume": "III",
+    "title": "Padmaka (heart wood)"
+   },
+   "6": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Manjistha (stem)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "9": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "14": {
+    "volume": "II",
+    "title": "Kamala (flower)"
+   },
+   "15": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "20": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "22": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "24": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "25": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "29": {
+    "volume": "III",
+    "title": "Katphala (stem bark)"
+   },
+   "31": {
+    "volume": "II",
+    "title": "Yavasaka (whole plant)"
+   },
+   "37": {
+    "volume": "V",
+    "title": "Vyaghranakha (fruit)"
+   },
+   "38": {
+    "volume": "I",
+    "title": "Kankola (fruit)"
+   }
+  },
+  "kottamchukkadi-thailam": {
+   "3": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "4": {
+    "volume": "IV",
+    "title": "Sigru (stem bark)"
+   },
+   "5": {
+    "volume": "III",
+    "title": "Lasuna (bulb)"
+   },
+   "6": {
+    "volume": "V",
+    "title": "Himsra (root)"
+   },
+   "7": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "8": {
+    "volume": "III",
+    "title": "Sarsapa (seed)"
+   }
+  },
+  "kumaryasava": {
+   "5": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "6": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "7": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "12": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "16": {
+    "volume": "II",
+    "title": "Gajapippali (fruit)"
+   },
+   "18": {
+    "volume": "III",
+    "title": "Hapusa (fruit)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   },
+   "21": {
+    "volume": "II",
+    "title": "Katuka (rhizome)"
+   },
+   "22": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "24": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "25": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "29": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "32": {
+    "volume": "III",
+    "title": "Danti (root)"
+   },
+   "33": {
+    "volume": "IV",
+    "title": "Puskara (root)"
+   },
+   "35": {
+    "volume": "I",
+    "title": "Atibala (root)"
+   },
+   "37": {
+    "volume": "I",
+    "title": "Goksura (fruit)"
+   },
+   "39": {
+    "volume": "V",
+    "title": "Hingupatri (leaf)"
+   },
+   "41": {
+    "volume": "IV",
+    "title": "Utingana (seed)"
+   },
+   "44": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "46": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   }
+  },
+  "kumkumadi-tailam": {
+   "2": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "4": {
+    "volume": "IV",
+    "title": "Pattanga (heart wood)"
+   },
+   "5": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "17": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "19": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "25": {
+    "volume": "III",
+    "title": "Sarsapa (seed)"
+   },
+   "27": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   }
+  },
+  "kumkumadi-thailam": {
+   "2": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "4": {
+    "volume": "IV",
+    "title": "Pattanga (heart wood)"
+   },
+   "5": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "17": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "19": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "25": {
+    "volume": "III",
+    "title": "Sarsapa (seed)"
+   },
+   "27": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   }
+  },
+  "kutajarishta": {
+   "2": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "4": {
+    "volume": "IV",
+    "title": "Gambhari (stem bark)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   }
+  },
+  "lavangadi-vati": {
+   "2": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Babbula (stem bark)"
+   }
+  },
+  "madhusnuhi-rasayana": {
+   "1": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "2": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "3": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Jatiphala (seed)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "19": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "20": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "21": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   },
+   "26": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   }
+  },
+  "maha-narayana-thailam": {
+   "2": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Atibala (root)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   },
+   "21": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "22": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "28": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "31": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "32": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "34": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "35": {
+    "volume": "IV",
+    "title": "Puskara (root)"
+   },
+   "38": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "40": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "52": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "53": {
+    "volume": "II",
+    "title": "Palasa (stem bark)"
+   }
+  },
+  "mahasudarshan-churna": {
+   "2": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "3": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "4": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "5": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "12": {
+    "volume": "IV",
+    "title": "Parpata (whole plant)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Sati (rhizome)"
+   },
+   "17": {
+    "volume": "IV",
+    "title": "Puskara (root)"
+   },
+   "19": {
+    "volume": "II",
+    "title": "Murva (root)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "22": {
+    "volume": "IV",
+    "title": "Sigru (seed)"
+   },
+   "25": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "26": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "27": {
+    "volume": "III",
+    "title": "Padmaka (heart wood)"
+   },
+   "28": {
+    "volume": "III",
+    "title": "Sarala (heart wood)"
+   },
+   "29": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "32": {
+    "volume": "VI",
+    "title": "Salaparni (whole plant)"
+   },
+   "33": {
+    "volume": "I",
+    "title": "Yavani (fruit)"
+   },
+   "34": {
+    "volume": "I",
+    "title": "Ativisa (root)"
+   },
+   "36": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "38": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "39": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "41": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "43": {
+    "volume": "IV",
+    "title": "Prsniparni (whole plant)"
+   },
+   "44": {
+    "volume": "I",
+    "title": "Kiratatikta (whole plant)"
+   }
+  },
+  "mahayograj-guggul": {
+   "1": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "2": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "3": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Ajamoda (fruit)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Patha (root)"
+   },
+   "15": {
+    "volume": "II",
+    "title": "Gajapippali (fruit)"
+   },
+   "17": {
+    "volume": "I",
+    "title": "Ativisa (root)"
+   },
+   "19": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "20": {
+    "volume": "II",
+    "title": "Murva (root)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "22": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   }
+  },
+  "mishraka-sneha": {
+   "1": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "3": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "4": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "5": {
+    "volume": "III",
+    "title": "Danti (root)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Puga (seed)"
+   },
+   "8": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "10": {
+    "volume": "II",
+    "title": "Saptala (whole plant)"
+   },
+   "13": {
+    "volume": "III",
+    "title": "Apamarga (root)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Karanja (seed)"
+   },
+   "17": {
+    "volume": "V",
+    "title": "Bastantri (root)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Aragvadha (fruit pulp)"
+   },
+   "19": {
+    "volume": "IV",
+    "title": "Sigru (stem bark)"
+   }
+  },
+  "mustakarishta": {
+   "1": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Yavani (fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "9": {
+    "volume": "II",
+    "title": "Methi (seed)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   }
+  },
+  "narayana-thailam": {
+   "7": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Atibala (root)"
+   },
+   "17": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "20": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "21": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "30": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   }
+  },
+  "neelibringadi-thailam": {
+   "10": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   }
+  },
+  "nyagrodhadi-churna": {
+   "1": {
+    "volume": "I",
+    "title": "Nyagrodha (stem bark)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Udumbara (bark)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Asvattha (bark)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Asana (heart wood)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Amra (stem bark)"
+   },
+   "9": {
+    "volume": "II",
+    "title": "Jambu (stem bark)"
+   },
+   "10": {
+    "volume": "IV",
+    "title": "Priyala (stem bark)"
+   },
+   "11": {
+    "volume": "II",
+    "title": "Arjuna (stem bark)"
+   },
+   "12": {
+    "volume": "VI",
+    "title": "Dhava (stem bark)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Varuna (stem bark)"
+   },
+   "17": {
+    "volume": "II",
+    "title": "Paribhadra (stem bark)"
+   },
+   "20": {
+    "volume": "III",
+    "title": "Danti (root)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "22": {
+    "volume": "IV",
+    "title": "Patala (stem bark)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Karanja (seed)"
+   },
+   "24": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "25": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "26": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   }
+  },
+  "nyagrodhadi-kvatha-churna": {
+   "1": {
+    "volume": "I",
+    "title": "Nyagrodha (stem bark)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Asvattha (bark)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Udumbara (bark)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "8": {
+    "volume": "II",
+    "title": "Arjuna (stem bark)"
+   },
+   "9": {
+    "volume": "V",
+    "title": "Kapitana (stem bark)"
+   },
+   "10": {
+    "volume": "III",
+    "title": "Katphala (stem bark)"
+   },
+   "11": {
+    "volume": "II",
+    "title": "Plaksa (stem bark)"
+   },
+   "12": {
+    "volume": "III",
+    "title": "Amra (stem bark)"
+   },
+   "14": {
+    "volume": "IV",
+    "title": "Priyala (stem bark)"
+   },
+   "15": {
+    "volume": "II",
+    "title": "Palasa (stem bark)"
+   },
+   "17": {
+    "volume": "III",
+    "title": "Kola (stem bark)"
+   },
+   "18": {
+    "volume": "II",
+    "title": "Kadamba (stem bark)"
+   },
+   "19": {
+    "volume": "V",
+    "title": "Virala (stem bark)"
+   },
+   "21": {
+    "volume": "II",
+    "title": "Madhuka (flower)"
+   }
+  },
+  "panchakola-churna": {
+   "1": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "2": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   }
+  },
+  "panchatikta-ghrita": {
+   "4": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   }
+  },
+  "phala-ghrita": {
+   "2": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "8": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "10": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Yavani (fruit)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Hingu (oleo-gum-resin)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   }
+  },
+  "pippalyasava": {
+   "1": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "2": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "3": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "6": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "13": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Jatamamsi (rhizome)"
+   },
+   "23": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "26": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "27": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   }
+  },
+  "punarnavasava": {
+   "1": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "2": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "3": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "7": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Goksura (fruit)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Eranda (root)"
+   },
+   "14": {
+    "volume": "II",
+    "title": "Gajapippali (fruit)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "22": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   }
+  },
+  "pushyanuga-churna": {
+   "1": {
+    "volume": "I",
+    "title": "Patha (root)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Pasanabheda (rhizome)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Ativisa (root)"
+   },
+   "12": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "13": {
+    "volume": "IV",
+    "title": "Bilva (stem bark)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "16": {
+    "volume": "III",
+    "title": "Katphala (stem bark)"
+   },
+   "17": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "19": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "20": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "26": {
+    "volume": "II",
+    "title": "Arjuna (stem bark)"
+   }
+  },
+  "rasnasaptakam-kashayam": {
+   "3": {
+    "volume": "I",
+    "title": "Aragvadha (fruit pulp)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Goksura (fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Eranda (root)"
+   }
+  },
+  "rohitakarishta": {
+   "1": {
+    "volume": "VI",
+    "title": "Rohitaka (stem bark)"
+   },
+   "5": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "7": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   }
+  },
+  "sahacharadi-thailam": {
+   "1": {
+    "volume": "III",
+    "title": "Sahacara (whole plant)"
+   },
+   "7": {
+    "volume": "VI",
+    "title": "Salaparni (whole plant)"
+   },
+   "8": {
+    "volume": "IV",
+    "title": "Prsniparni (whole plant)"
+   },
+   "11": {
+    "volume": "VI",
+    "title": "Goksura (whole plant)"
+   },
+   "14": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "15": {
+    "volume": "V",
+    "title": "Vyaghranakha (fruit)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "17": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "19": {
+    "volume": "VI",
+    "title": "Sprkka (whole plant)"
+   },
+   "27": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "29": {
+    "volume": "I",
+    "title": "Misreya (fruit)"
+   }
+  },
+  "sanjivani-vati": {
+   "1": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "3": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "7": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   }
+  },
+  "saraswatarishta": {
+   "3": {
+    "volume": "II",
+    "title": "Vidari (tuberous root)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "5": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "6": {
+    "volume": "II",
+    "title": "Ardraka (rhizome)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Misreya (fruit)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "13": {
+    "volume": "III",
+    "title": "Trivrt (root)"
+   },
+   "14": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "16": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "17": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   },
+   "20": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "22": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   }
+  },
+  "sarivadyasava": {
+   "2": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Nyagrodha (stem bark)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Sati (rhizome)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Patha (root)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "13": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "15": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "19": {
+    "volume": "II",
+    "title": "Sthulaila (seed)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "26": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   },
+   "27": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   }
+  },
+  "sarshapadi-pralepa": {
+   "1": {
+    "volume": "III",
+    "title": "Sarsapa (seed)"
+   },
+   "2": {
+    "volume": "IV",
+    "title": "Sigru (seed)"
+   },
+   "3": {
+    "volume": "III",
+    "title": "Sana (seed)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Atasi (seed)"
+   },
+   "6": {
+    "volume": "III",
+    "title": "Mulaka (seed)"
+   }
+  },
+  "shadbindu-taila": {
+   "4": {
+    "volume": "I",
+    "title": "Eranda (root)"
+   },
+   "6": {
+    "volume": "II",
+    "title": "Satahva (fruit)"
+   },
+   "7": {
+    "volume": "VI",
+    "title": "Jivanti (root)"
+   },
+   "11": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "12": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   }
+  },
+  "simhanada-guggulu": {
+   "1": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Guggulu (exudate)"
+   }
+  },
+  "sitopaladi-churna": {
+   "3": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   }
+  },
+  "srikhandasava": {
+   "1": {
+    "volume": "III",
+    "title": "Svetacandana (heart wood)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Jatamamsi (rhizome)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "5": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "8": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "10": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "11": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "12": {
+    "volume": "II",
+    "title": "Nagakesara (stamen)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Patha (root)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "15": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "16": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "21": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "23": {
+    "volume": "I",
+    "title": "Dhataki (flower)"
+   }
+  },
+  "sudarshan-churna": {
+   "2": {
+    "volume": "I",
+    "title": "Haridra (rhizome)"
+   },
+   "3": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "4": {
+    "volume": "II",
+    "title": "Vaca (rhizome)"
+   },
+   "5": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "10": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Sati (rhizome)"
+   },
+   "17": {
+    "volume": "IV",
+    "title": "Puskara (root)"
+   },
+   "19": {
+    "volume": "II",
+    "title": "Murva (root)"
+   },
+   "21": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "22": {
+    "volume": "IV",
+    "title": "Sigru (seed)"
+   },
+   "25": {
+    "volume": "II",
+    "title": "Daruharidra (stem)"
+   },
+   "26": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "27": {
+    "volume": "III",
+    "title": "Padmaka (heart wood)"
+   },
+   "28": {
+    "volume": "III",
+    "title": "Sarala (heart wood)"
+   },
+   "29": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "32": {
+    "volume": "VI",
+    "title": "Salaparni (whole plant)"
+   },
+   "34": {
+    "volume": "I",
+    "title": "Ativisa (root)"
+   },
+   "36": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "39": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "41": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   }
+  },
+  "sukumaram-ghritam": {
+   "1": {
+    "volume": "I",
+    "title": "Punarnava (whole plant)"
+   },
+   "8": {
+    "volume": "IV",
+    "title": "Prsniparni (whole plant)"
+   },
+   "11": {
+    "volume": "VI",
+    "title": "Goksura (whole plant)"
+   },
+   "13": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Eranda (root)"
+   },
+   "30": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "32": {
+    "volume": "III",
+    "title": "Draksa (fruit)"
+   },
+   "33": {
+    "volume": "I",
+    "title": "Yavani (fruit)"
+   },
+   "34": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   }
+  },
+  "talisadi-churna": {
+   "2": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "4": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   }
+  },
+  "trikatu-churna": {
+   "1": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "2": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   }
+  },
+  "triphala-churna": {
+   "1": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   }
+  },
+  "triphala-guggulu": {
+   "1": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "3": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   }
+  },
+  "triphaladi-thailam": {
+   "1": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Asana (heart wood)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Kustha (root)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Yasti (stem and root)"
+   },
+   "17": {
+    "volume": "III",
+    "title": "Padmaka (heart wood)"
+   },
+   "18": {
+    "volume": "III",
+    "title": "Usira (root)"
+   },
+   "19": {
+    "volume": "III",
+    "title": "Raktacandana (heart wood)"
+   },
+   "20": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "24": {
+    "volume": "I",
+    "title": "Asvagandha (root)"
+   },
+   "26": {
+    "volume": "I",
+    "title": "Guduci (stem)"
+   },
+   "27": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   },
+   "28": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "33": {
+    "volume": "II",
+    "title": "Kamala (flower)"
+   },
+   "34": {
+    "volume": "III",
+    "title": "Kumuda (flower)"
+   }
+  },
+  "varunadi-kashayam": {
+   "3": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Goksura (fruit)"
+   }
+  },
+  "vasa-avaleha": {
+   "4": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   }
+  },
+  "vidangarishta": {
+   "1": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Patha (root)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Kancanara (stem bark)"
+   },
+   "17": {
+    "volume": "I",
+    "title": "Lodhra (stem bark)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "19": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "20": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   }
+  },
+  "vidaryadi-ghrita": {
+   "1": {
+    "volume": "II",
+    "title": "Vidari (tuberous root)"
+   },
+   "2": {
+    "volume": "I",
+    "title": "Eranda (root)"
+   },
+   "7": {
+    "volume": "III",
+    "title": "Masaparni (whole plant)"
+   },
+   "13": {
+    "volume": "VI",
+    "title": "Goksura (whole plant)"
+   },
+   "16": {
+    "volume": "VI",
+    "title": "Jivanti (root)"
+   },
+   "19": {
+    "volume": "I",
+    "title": "Sveta Sariva (root)"
+   }
+  },
+  "vyoshadi-guggulu": {
+   "1": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "2": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "3": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "4": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "5": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Bibhitaka (fruit)"
+   },
+   "8": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "9": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   }
+  },
+  "yogaraja-guggulu": {
+   "1": {
+    "volume": "I",
+    "title": "Citraka (root)"
+   },
+   "5": {
+    "volume": "I",
+    "title": "Vidanga (fruit)"
+   },
+   "6": {
+    "volume": "I",
+    "title": "Ajamoda (fruit)"
+   },
+   "7": {
+    "volume": "I",
+    "title": "Svetajiraka (fruit)"
+   },
+   "8": {
+    "volume": "IV",
+    "title": "Devadaru (heart wood)"
+   },
+   "9": {
+    "volume": "II",
+    "title": "Cavya (stem)"
+   },
+   "14": {
+    "volume": "I",
+    "title": "Goksura (fruit)"
+   },
+   "15": {
+    "volume": "I",
+    "title": "Dhanyaka (fruit)"
+   },
+   "16": {
+    "volume": "I",
+    "title": "Haritaki (fruit)"
+   },
+   "18": {
+    "volume": "I",
+    "title": "Amalaki (dried fruit)"
+   },
+   "19": {
+    "volume": "III",
+    "title": "Musta (rhizome)"
+   },
+   "20": {
+    "volume": "I",
+    "title": "Sunthi (rhizome)"
+   },
+   "21": {
+    "volume": "III",
+    "title": "Marica (fruit)"
+   },
+   "22": {
+    "volume": "IV",
+    "title": "Pippali (fruit)"
+   },
+   "24": {
+    "volume": "III",
+    "title": "Usira (root)"
+   }
+  }
+ }
+}
