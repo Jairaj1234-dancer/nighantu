@@ -6593,7 +6593,7 @@
   "practitioners": {
     "hash": "f5703f7eb53ebe82",
     "published": "2026-10-26",
-    "modified": "2026-11-30",
+    "modified": "2026-12-02",
     "render": "14935a81d1095875"
   },
   "practitioners/abdu-rahiman-nagar": {
@@ -14115,22 +14115,20 @@
     "render": "dab5e9e9238a84ea"
   },
   "practitioners/jodhpur": {
-    "hash": "cbc00ae6c9429b87",
+    "hash": "9e3a3f7f2cefaa76",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-02",
     "render": "99b6121073f7415b"
   },
-  "practitioners/jodhpur/air-force-area": {
-    "hash": "b574af300586224a",
-    "published": "2026-10-27",
-    "modified": "2026-10-27",
-    "render": "e15f0a674ecf79b1"
+  "practitioners/jodhpur/basani": {
+    "hash": "e5045a4ccf3da661",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
   },
-  "practitioners/jodhpur/air-force-area/l-n-ayurveda-and-kshar-sutra-clinic": {
-    "hash": "b574af300586224a",
-    "published": "2026-10-27",
-    "modified": "2026-10-28",
-    "render": "78cd33377fc90a24"
+  "practitioners/jodhpur/basani/l-n-ayurveda-and-kshar-sutra-clinic": {
+    "hash": "e5045a4ccf3da661",
+    "published": "2026-12-02",
+    "modified": "2026-12-02"
   },
   "practitioners/jodhpur/bhagat-ki-kothi": {
     "hash": "422224ceb78a47bf",
@@ -21514,9 +21512,9 @@
     "modified": "2026-11-12"
   },
   "practitioners/state/rajasthan": {
-    "hash": "9d32ffc96ac5cd11",
+    "hash": "d421724cd91ee386",
     "published": "2026-10-27",
-    "modified": "2026-10-28"
+    "modified": "2026-12-02"
   },
   "practitioners/state/tamil-nadu": {
     "hash": "9fb565688a42c94d",

@@ -41,7 +41,7 @@ const clinic = {
     streetAddress: p.address.line,
     addressLocality: p.address.locality,
     ...(stateOf(p) ? { addressRegion: stateOf(p) } : {}),
-    postalCode: p.address.pin,
+    postalCode: p.address.pin || undefined,
     addressCountry: 'IN',
   },
   ...(p.geo ? { geo: { '@type': 'GeoCoordinates', latitude: p.geo.lat, longitude: p.geo.lon } } : {}),

@@ -111,9 +111,9 @@ export function summaryOf(p: Practice) {
   const who = p.practitioners.map((d) => (d.qualification ? `${d.name} (${d.qualification})` : d.name)).join(', ');
   const services = (p.services ?? []).slice(0, 6);
   return [
-    `${p.practiceName} is an Ayurvedic practice in ${placeOf(p)} ${p.address.pin}.`,
+    `${p.practiceName} is an Ayurvedic practice in ${[placeOf(p), p.address.pin].filter(Boolean).join(' ')}.`,
     `${p.practitioners.length === 1 ? 'Practitioner' : 'Practitioners'}: ${who}.`,
-    `Address: ${p.address.line}, ${p.address.locality}, ${p.address.city} ${p.address.pin}. Phone: ${p.phone.join(', ')}.`,
+    `Address: ${p.address.line}, ${p.address.locality}, ${[p.address.city, p.address.pin].filter(Boolean).join(' ')}. Phone: ${p.phone.join(', ')}.`,
     services.length ? `Services it lists: ${services.join(', ')}.` : '',
     `Details as published by the practice${p.website ? '' : ' or an official list'}, checked ${longDate(p.checkedOn)}.`,
   ].filter(Boolean).join(' ');
