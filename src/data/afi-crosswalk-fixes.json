@@ -1,0 +1,1326 @@
+{
+ "note": "Formulary ingredient rows whose name-based link pointed at a different plant or substance. Each row was checked against the botanical identity the Ayurvedic Formulary of India (Part I list of plant drugs) or the Ayurvedic Pharmacopoeia of India gives for the printed name or gloss. monograph is the corrected page, or null where no page for that drug exists here, in which case the name is shown unlinked. Read by scripts/afi-crosswalk.mjs and src/components/Composition.astro; a fix applies only while the row still resolves to the page listed under wrong.",
+ "on": "2026-12-02",
+ "rows": [
+  {
+   "formulation": "abhayarishta",
+   "n": 4,
+   "name": "Madhuka kusuma",
+   "wrong": [
+    "/herb/kusumbha/"
+   ],
+   "monograph": "/herb/madhuka-pushpa/",
+   "evidence": "Madhuka kusuma is the madhuka flower: API Vol. II Madhuka (flower) = Madhuca indica. The link went to kusumbha (Carthamus tinctorius) on an approximate name match; the madhuka-pushpa page is the Madhuca flower."
+  },
+  {
+   "formulation": "agastya-haritaki-rasayana",
+   "n": 12,
+   "name": "Sankhapuspi",
+   "wrong": [
+    "/herb/aparajita/"
+   ],
+   "monograph": "/herb/shankhpushpi/",
+   "evidence": "AFI Part I list of plant drugs and API: sankhapuspi = Convolvulus pluricaulis. The link went to aparajita (Clitoria ternatea) on an approximate name match; the shankhpushpi page is Convolvulus pluricaulis."
+  },
+  {
+   "formulation": "agastya-haritaki-rasayana",
+   "n": 27,
+   "name": "Pippali curna",
+   "wrong": [
+    "/herb/ashwattha/"
+   ],
+   "monograph": "/herb/pippali/",
+   "evidence": "AFI Part I list of plant drugs and API: pippali = Piper longum. The link went to ashwattha (Ficus religiosa, pippala) on an approximate name match; the pippali page is Piper longum."
+  },
+  {
+   "formulation": "ajamoda-arka",
+   "n": 2,
+   "name": "Water for soaking and for preparation of arka",
+   "wrong": [
+    "/herb/arka/"
+   ],
+   "monograph": null,
+   "evidence": "A vehicle or the distillate (arka, the dosage form), not the arka plant. The link went to arka (Calotropis procera) on the word arka."
+  },
+  {
+   "formulation": "ajamoda-arka",
+   "n": 3,
+   "name": "Distillate recovered as Arka",
+   "wrong": [
+    "/herb/arka/"
+   ],
+   "monograph": null,
+   "evidence": "A vehicle or the distillate (arka, the dosage form), not the arka plant. The link went to arka (Calotropis procera) on the word arka."
+  },
+  {
+   "formulation": "ajamodadi-churna",
+   "n": 7,
+   "name": "Satapuspa",
+   "wrong": [
+    "/herb/shirisha/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss satahva; API Vol. II Satahva = Anethum sowa. The link went to shirisha (Albizia lebbeck) on an approximate name match. No Anethum sowa page exists here."
+  },
+  {
+   "formulation": "amritaprasha-ghrita",
+   "n": 5,
+   "name": "Mahameda",
+   "wrong": [
+    "/herb/madayantika/"
+   ],
+   "monograph": null,
+   "evidence": "API Vol. V Mahameda = Polygonatum cirrhifolium. The link went to madayantika (Lawsonia inermis) on an approximate name match. No Mahameda page exists here (the meda page is Meda, a separate drug of the astavarga)."
+  },
+  {
+   "formulation": "amritaprasha-ghrita",
+   "n": 12,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "amritaprasha-ghrita",
+   "n": 25,
+   "name": "Payasya",
+   "wrong": [
+    "/herb/vidari/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss ksira vidari; AFI Part I list of plant drugs: ksiravidari = Ipomoea digitata (OCR list A, line 39882). The vidari page is Pueraria tuberosa, a different plant. No Ipomoea digitata page exists here."
+  },
+  {
+   "formulation": "anu-taila",
+   "n": 2,
+   "name": "Jala",
+   "wrong": [
+    "/herb/koshataki/"
+   ],
+   "monograph": "/herb/hrivera/",
+   "evidence": "Printed gloss hrivera; AFI Part I list of plant drugs: hrivera = Coleus vettiveroides. The link went to koshataki (Luffa acutangula) on an approximate name match; the hrivera page is this drug."
+  },
+  {
+   "formulation": "anu-taila",
+   "n": 10,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "anu-taila",
+   "n": 12,
+   "name": "Agaru",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "aragvadhadi-kwath",
+   "n": 13,
+   "name": "Karanja",
+   "wrong": [
+    "/herb/latakaranja/"
+   ],
+   "monograph": "/herb/karanja/",
+   "evidence": "AFI Part I list of plant drugs and API: karanja = Pongamia pinnata. The link went to latakaranja (Caesalpinia bonduc) on an approximate name match; the karanja page is Millettia pinnata (syn. Pongamia pinnata)."
+  },
+  {
+   "formulation": "aragvadhadi-kwath",
+   "n": 18,
+   "name": "Phala",
+   "wrong": [
+    "/herb/panasa/"
+   ],
+   "monograph": "/herb/madanaphala/",
+   "evidence": "Printed gloss madana; AFI Part I list of plant drugs: madana = Randia dumetorum. The link went to panasa (Artocarpus heterophyllus) on an approximate name match; the madanaphala page is Randia dumetorum."
+  },
+  {
+   "formulation": "aragvadhadi-kwath",
+   "n": 19,
+   "name": "Bana",
+   "wrong": [
+    "/herb/arka/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss sahacara bheda (a kind of Barleria). The link went to arka (Calotropis procera) on an approximate name match."
+  },
+  {
+   "formulation": "aragvadhadi-kwath",
+   "n": 20,
+   "name": "Ghonta",
+   "wrong": [
+    "/herb/puga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: ghonta = Zizyphus xylopyrus. The link went to puga (Areca catechu) on an approximate name match. No Zizyphus xylopyrus page exists here."
+  },
+  {
+   "formulation": "aravindasava",
+   "n": 15,
+   "name": "Sathi",
+   "wrong": [
+    "/herb/saptaparna/"
+   ],
+   "monograph": "/herb/shati/",
+   "evidence": "The formulary prints Sathi with the gloss sati in other entries (agastya-haritaki-rasayana row 13, dashamularishta row 39); API Vol. I Sati = Hedychium spicatum. The link went to saptaparna (Alstonia scholaris); the shati page is Hedychium spicatum."
+  },
+  {
+   "formulation": "aravindasava",
+   "n": 22,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "ashoka-ghrita",
+   "n": 5,
+   "name": "Tandulambu",
+   "wrong": [
+    "/herb/sala/"
+   ],
+   "monograph": null,
+   "evidence": "Tandulambu is rice water, a vehicle (printed gloss sali, rice). The link went to sala (Shorea robusta) on an approximate name match."
+  },
+  {
+   "formulation": "ashoka-ghrita",
+   "n": 12,
+   "name": "Mahameda",
+   "wrong": [
+    "/herb/madayantika/"
+   ],
+   "monograph": null,
+   "evidence": "API Vol. V Mahameda = Polygonatum cirrhifolium. The link went to madayantika (Lawsonia inermis) on an approximate name match. No Mahameda page exists here (the meda page is Meda, a separate drug of the astavarga)."
+  },
+  {
+   "formulation": "ashokarishta",
+   "n": 13,
+   "name": "Amrasthi",
+   "wrong": [
+    "/herb/vatsanabha/"
+   ],
+   "monograph": "/herb/amra/",
+   "evidence": "AFI Part I list of plant drugs and API: amra = Mangifera indica. The link went to vatsanabha (Aconitum ferox) on an approximate name match; the amra page is Mangifera indica."
+  },
+  {
+   "formulation": "ashwagandharishta",
+   "n": 7,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "ashwagandharishta",
+   "n": 14,
+   "name": "Syama",
+   "wrong": [
+    "/herb/ananta-mool/"
+   ],
+   "monograph": null,
+   "evidence": "API Vol. IV Krsnasariva = Cryptolepis buchanani. The link went to ananta-mool (Hemidesmus indicus, which is sveta sariva). No Cryptolepis page exists here."
+  },
+  {
+   "formulation": "balarishta",
+   "n": 6,
+   "name": "Payasa",
+   "wrong": [
+    "/herb/vidari/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss ksira vidari; AFI Part I list of plant drugs: ksiravidari = Ipomoea digitata (OCR list A, line 39882). The vidari page is Pueraria tuberosa, a different plant. No Ipomoea digitata page exists here."
+  },
+  {
+   "formulation": "balaswagandhadi-thailam",
+   "n": 6,
+   "name": "Dadhi mastu",
+   "wrong": [
+    "/herb/dadima/"
+   ],
+   "monograph": null,
+   "evidence": "A curd product (printed gloss go dadhi), not pomegranate. The link went to dadima (Punica granatum) on an approximate name match."
+  },
+  {
+   "formulation": "balaswagandhadi-thailam",
+   "n": 11,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "balaswagandhadi-thailam",
+   "n": 17,
+   "name": "Agaru",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "brahma-rasayana",
+   "n": 23,
+   "name": "Sali",
+   "wrong": [
+    "/herb/sala/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: sali = Oryza sativa (rice). The link went to sala (Shorea robusta) on an approximate name match. No rice page exists here."
+  },
+  {
+   "formulation": "brahma-rasayana",
+   "n": 24,
+   "name": "Kasa",
+   "wrong": [
+    "/herb/gavedhuka/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs and API Vol. III: kasa = Saccharum spontaneum. The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match. No Saccharum spontaneum page exists here."
+  },
+  {
+   "formulation": "brahma-rasayana",
+   "n": 25,
+   "name": "Sara",
+   "wrong": [
+    "/herb/priyala/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: sara = Saccharum bengalense (a grass of the trnapancamula). The link went to priyala (Buchanania lanzan) on an approximate name match. No Saccharum bengalense page exists here."
+  },
+  {
+   "formulation": "brahma-rasayana",
+   "n": 26,
+   "name": "Darbha",
+   "wrong": [
+    "/herb/kusha/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: darbha = Imperata cylindrica. The kusha page is Desmostachya bipinnata, a different grass. No Imperata page exists here."
+  },
+  {
+   "formulation": "brahma-rasayana",
+   "n": 34,
+   "name": "Agaru",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "brahma-rasayana",
+   "n": 36,
+   "name": "Mandukaparni",
+   "wrong": [
+    "/herb/brahmi/"
+   ],
+   "monograph": "/herb/mandukparni/",
+   "evidence": "AFI Part I list of plant drugs and API: mandukaparni = Centella asiatica. The link went to brahmi (Bacopa monnieri) on an approximate name match; the mandukparni page is Centella asiatica."
+  },
+  {
+   "formulation": "brahma-rasayana",
+   "n": 38,
+   "name": "Sankhapuspi",
+   "wrong": [
+    "/herb/aparajita/"
+   ],
+   "monograph": "/herb/shankhpushpi/",
+   "evidence": "AFI Part I list of plant drugs and API: sankhapuspi = Convolvulus pluricaulis. The link went to aparajita (Clitoria ternatea) on an approximate name match; the shankhpushpi page is Convolvulus pluricaulis."
+  },
+  {
+   "formulation": "brahma-rasayana",
+   "n": 43,
+   "name": "Sitopala",
+   "wrong": [
+    "/herb/kamala/"
+   ],
+   "monograph": null,
+   "evidence": "Sitopala is sugar candy (a sweetener), not lotus. The link went to kamala (Nelumbo nucifera) on an approximate name match."
+  },
+  {
+   "formulation": "brahmi-ghritam",
+   "n": 9,
+   "name": "Sankhapuspi",
+   "wrong": [
+    "/herb/aparajita/"
+   ],
+   "monograph": "/herb/shankhpushpi/",
+   "evidence": "AFI Part I list of plant drugs and API: sankhapuspi = Convolvulus pluricaulis. The link went to aparajita (Clitoria ternatea) on an approximate name match; the shankhpushpi page is Convolvulus pluricaulis."
+  },
+  {
+   "formulation": "brahmi-vati",
+   "n": 12,
+   "name": "Katha",
+   "wrong": [
+    "/herb/ambasthaki/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss kustha; AFI Part I list of plant drugs and API: kustha = Saussurea lappa. The link went to ambasthaki on an approximate name match. No Saussurea page exists here."
+  },
+  {
+   "formulation": "brahmi-vati",
+   "n": 23,
+   "name": "Sankhapuspi",
+   "wrong": [
+    "/herb/aparajita/"
+   ],
+   "monograph": "/herb/shankhpushpi/",
+   "evidence": "AFI Part I list of plant drugs and API: sankhapuspi = Convolvulus pluricaulis. The link went to aparajita (Clitoria ternatea) on an approximate name match; the shankhpushpi page is Convolvulus pluricaulis."
+  },
+  {
+   "formulation": "brahmi-vati",
+   "n": 33,
+   "name": "Ambar",
+   "wrong": [
+    "/herb/amra/"
+   ],
+   "monograph": null,
+   "evidence": "Ambar is ambergris: AFI Part I list of drugs of animal origin, ambara (OCR line 36987). The link went to amra (Mangifera indica) on an approximate name match."
+  },
+  {
+   "formulation": "brahmi-vati",
+   "n": 36,
+   "name": "Agara",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "chandanasava",
+   "n": 21,
+   "name": "Amratvak",
+   "wrong": [
+    "/herb/vatsanabha/"
+   ],
+   "monograph": "/herb/amra/",
+   "evidence": "AFI Part I list of plant drugs and API: amra = Mangifera indica. The link went to vatsanabha (Aconitum ferox) on an approximate name match; the amra page is Mangifera indica."
+  },
+  {
+   "formulation": "chandraprabha-vati",
+   "n": 22,
+   "name": "Maksika dhatu bhasma",
+   "wrong": [
+    "/herb/kharjura/"
+   ],
+   "monograph": null,
+   "evidence": "Maksika dhatu bhasma is a calcined mineral (pyrite), not date palm. The link went to kharjura (Phoenix dactylifera) on an approximate name match."
+  },
+  {
+   "formulation": "chandraprabha-vati",
+   "n": 24,
+   "name": "Sarji ksara",
+   "wrong": [
+    "/herb/sarja/"
+   ],
+   "monograph": null,
+   "evidence": "Sarji ksara is an alkali (printed gloss svarji ksara), not sarja resin (Vateria indica). The link went to sarja on an approximate name match."
+  },
+  {
+   "formulation": "chandraprabha-vati",
+   "n": 34,
+   "name": "Hata loha bhasma",
+   "wrong": [
+    "/herb/karpasa/"
+   ],
+   "monograph": null,
+   "evidence": "A calcined iron preparation (printed gloss lauha), not cotton. The link went to karpasa (Gossypium herbaceum) on an approximate name match."
+  },
+  {
+   "formulation": "changeri-ghrita",
+   "n": 13,
+   "name": "Dadhi",
+   "wrong": [
+    "/herb/dadima/"
+   ],
+   "monograph": "/herb/dadhi/",
+   "evidence": "Printed gloss go dadhi (curd of cow milk). The link went to dadima (Punica granatum) on an approximate name match; the dadhi page is curd."
+  },
+  {
+   "formulation": "chitrakadi-vati",
+   "n": 4,
+   "name": "Sarji ksara",
+   "wrong": [
+    "/herb/sarja/"
+   ],
+   "monograph": null,
+   "evidence": "Sarji ksara is an alkali (printed gloss svarji ksara), not sarja resin (Vateria indica). The link went to sarja on an approximate name match."
+  },
+  {
+   "formulation": "chyawanprash",
+   "n": 20,
+   "name": "Agaru",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "chyawanprash",
+   "n": 40,
+   "name": "Taila (tila)",
+   "wrong": [
+    "/herb/tila-patra/"
+   ],
+   "monograph": "/herb/tila/",
+   "evidence": "Taila (tila) is sesame oil (printed gloss tila, part Ol.). The link went to tila-patra (sesame leaf); the tila page is the sesame plant."
+  },
+  {
+   "formulation": "dashamularishta",
+   "n": 24,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "dashamularishta",
+   "n": 33,
+   "name": "Krsna jiraka",
+   "wrong": [
+    "/herb/cumin-herb/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: krsna jiraka = Carum carvi (OCR list A). The link went to cumin-herb (Cuminum cyminum, which is jiraka). No Carum carvi page exists here."
+  },
+  {
+   "formulation": "dashamularishta",
+   "n": 41,
+   "name": "Satapuspa",
+   "wrong": [
+    "/herb/shirisha/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss satahva; API Vol. II Satahva = Anethum sowa. The link went to shirisha (Albizia lebbeck) on an approximate name match. No Anethum sowa page exists here."
+  },
+  {
+   "formulation": "dashamularishta",
+   "n": 50,
+   "name": "Mahameda",
+   "wrong": [
+    "/herb/madayantika/"
+   ],
+   "monograph": null,
+   "evidence": "API Vol. V Mahameda = Polygonatum cirrhifolium. The link went to madayantika (Lawsonia inermis) on an approximate name match. No Mahameda page exists here (the meda page is Meda, a separate drug of the astavarga)."
+  },
+  {
+   "formulation": "dashamularishta",
+   "n": 62,
+   "name": "Jala",
+   "wrong": [
+    "/herb/koshataki/"
+   ],
+   "monograph": "/herb/hrivera/",
+   "evidence": "Printed gloss hrivera; AFI Part I list of plant drugs: hrivera = Coleus vettiveroides. The link went to koshataki (Luffa acutangula) on an approximate name match; the hrivera page is this drug."
+  },
+  {
+   "formulation": "dashmool-dashmoolarishta",
+   "n": 24,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "dashmool-dashmoolarishta",
+   "n": 33,
+   "name": "Krsna jiraka",
+   "wrong": [
+    "/herb/cumin-herb/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: krsna jiraka = Carum carvi (OCR list A). The link went to cumin-herb (Cuminum cyminum, which is jiraka). No Carum carvi page exists here."
+  },
+  {
+   "formulation": "dashmool-dashmoolarishta",
+   "n": 41,
+   "name": "Satapuspa",
+   "wrong": [
+    "/herb/shirisha/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss satahva; API Vol. II Satahva = Anethum sowa. The link went to shirisha (Albizia lebbeck) on an approximate name match. No Anethum sowa page exists here."
+  },
+  {
+   "formulation": "dashmool-dashmoolarishta",
+   "n": 50,
+   "name": "Mahameda",
+   "wrong": [
+    "/herb/madayantika/"
+   ],
+   "monograph": null,
+   "evidence": "API Vol. V Mahameda = Polygonatum cirrhifolium. The link went to madayantika (Lawsonia inermis) on an approximate name match. No Mahameda page exists here (the meda page is Meda, a separate drug of the astavarga)."
+  },
+  {
+   "formulation": "dashmool-dashmoolarishta",
+   "n": 62,
+   "name": "Jala",
+   "wrong": [
+    "/herb/koshataki/"
+   ],
+   "monograph": "/herb/hrivera/",
+   "evidence": "Printed gloss hrivera; AFI Part I list of plant drugs: hrivera = Coleus vettiveroides. The link went to koshataki (Luffa acutangula) on an approximate name match; the hrivera page is this drug."
+  },
+  {
+   "formulation": "dhanwantaram-gutika",
+   "n": 13,
+   "name": "Karigitha (as OCR'd)",
+   "wrong": [
+    "/herb/dhava/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of drugs of animal origin: karigitha = excreta of a new born elephant (OCR line 37161). The link went to dhava (Anogeissus latifolia) on an approximate name match."
+  },
+  {
+   "formulation": "dhanwantaram-thailam",
+   "n": 3,
+   "name": "Payah",
+   "wrong": [
+    "/herb/gavedhuka/"
+   ],
+   "monograph": "/herb/godugdha/",
+   "evidence": "Printed gloss godugdha (cow milk). The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match; the godugdha page is cow milk."
+  },
+  {
+   "formulation": "dhanwantaram-thailam",
+   "n": 5,
+   "name": "Kola",
+   "wrong": [
+    "/herb/kulattha/"
+   ],
+   "monograph": "/herb/badara/",
+   "evidence": "AFI Part I list of plant drugs: kola = Zizyphus mauritiana. The link went to kulattha (Macrotyloma uniflorum) on an approximate name match; the badara page is Ziziphus mauritiana."
+  },
+  {
+   "formulation": "dhanwantaram-thailam",
+   "n": 20,
+   "name": "Mahameda",
+   "wrong": [
+    "/herb/madayantika/"
+   ],
+   "monograph": null,
+   "evidence": "API Vol. V Mahameda = Polygonatum cirrhifolium. The link went to madayantika (Lawsonia inermis) on an approximate name match. No Mahameda page exists here (the meda page is Meda, a separate drug of the astavarga)."
+  },
+  {
+   "formulation": "dhanwantaram-thailam",
+   "n": 35,
+   "name": "Agaru",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "drakshadi-kashayam",
+   "n": 3,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "eladi-vati",
+   "n": 6,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "guggulutiktakam-ghritam",
+   "n": 13,
+   "name": "Sarji ksara",
+   "wrong": [
+    "/herb/sarja/"
+   ],
+   "monograph": null,
+   "evidence": "Sarji ksara is an alkali (printed gloss svarji ksara), not sarja resin (Vateria indica). The link went to sarja on an approximate name match."
+  },
+  {
+   "formulation": "haridra-khanda",
+   "n": 3,
+   "name": "Ksira",
+   "wrong": [
+    "/herb/gavedhuka/"
+   ],
+   "monograph": "/herb/godugdha/",
+   "evidence": "Printed gloss godugdha (cow milk). The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match; the godugdha page is cow milk."
+  },
+  {
+   "formulation": "hingvashtak-churna",
+   "n": 7,
+   "name": "Krsna jiraka",
+   "wrong": [
+    "/herb/cumin-herb/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: krsna jiraka = Carum carvi (OCR list A). The link went to cumin-herb (Cuminum cyminum, which is jiraka). No Carum carvi page exists here."
+  },
+  {
+   "formulation": "hingwashtak-churna",
+   "n": 7,
+   "name": "Krsna jiraka",
+   "wrong": [
+    "/herb/cumin-herb/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: krsna jiraka = Carum carvi (OCR list A). The link went to cumin-herb (Cuminum cyminum, which is jiraka). No Carum carvi page exists here."
+  },
+  {
+   "formulation": "indukantham-ghritam",
+   "n": 14,
+   "name": "Ksira",
+   "wrong": [
+    "/herb/gavedhuka/"
+   ],
+   "monograph": "/herb/godugdha/",
+   "evidence": "Printed gloss godugdha (cow milk). The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match; the godugdha page is cow milk."
+  },
+  {
+   "formulation": "irimedadi-taila",
+   "n": 6,
+   "name": "Ambu",
+   "wrong": [
+    "/herb/amra/"
+   ],
+   "monograph": "/herb/hrivera/",
+   "evidence": "Printed gloss hrivera; AFI Part I list of plant drugs: hrivera = Coleus vettiveroides. The link went to amra (Mangifera indica) on an approximate name match; the hrivera page is this drug."
+  },
+  {
+   "formulation": "irimedadi-taila",
+   "n": 28,
+   "name": "Jongaka",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "irimedadi-taila",
+   "n": 35,
+   "name": "Aila",
+   "wrong": [
+    "/herb/ela/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss elavaluka; AFI Part I list of plant drugs: elavaluka = Prunus avium. The link went to ela (Elettaria cardamomum) on an approximate name match. No Prunus avium page exists here."
+  },
+  {
+   "formulation": "jatyadi-ghrita",
+   "n": 12,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "jatyadi-taila",
+   "n": 4,
+   "name": "Naktamala",
+   "wrong": [
+    "/herb/latakaranja/"
+   ],
+   "monograph": "/herb/karanja/",
+   "evidence": "AFI Part I list of plant drugs and API: karanja = Pongamia pinnata. The link went to latakaranja (Caesalpinia bonduc) on an approximate name match; the karanja page is Millettia pinnata (syn. Pongamia pinnata)."
+  },
+  {
+   "formulation": "jatyadi-taila",
+   "n": 6,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "jatyadi-taila",
+   "n": 18,
+   "name": "Naktamala",
+   "wrong": [
+    "/herb/latakaranja/"
+   ],
+   "monograph": "/herb/karanja/",
+   "evidence": "AFI Part I list of plant drugs and API: karanja = Pongamia pinnata. The link went to latakaranja (Caesalpinia bonduc) on an approximate name match; the karanja page is Millettia pinnata (syn. Pongamia pinnata)."
+  },
+  {
+   "formulation": "kalyanaka-ghrita",
+   "n": 9,
+   "name": "Krsna sariva",
+   "wrong": [
+    "/herb/ananta-mool/"
+   ],
+   "monograph": null,
+   "evidence": "API Vol. IV Krsnasariva = Cryptolepis buchanani. The link went to ananta-mool (Hemidesmus indicus, which is sveta sariva). No Cryptolepis page exists here."
+  },
+  {
+   "formulation": "kalyanaka-ghritam",
+   "n": 9,
+   "name": "Krsna sariva",
+   "wrong": [
+    "/herb/ananta-mool/"
+   ],
+   "monograph": null,
+   "evidence": "API Vol. IV Krsnasariva = Cryptolepis buchanani. The link went to ananta-mool (Hemidesmus indicus, which is sveta sariva). No Cryptolepis page exists here."
+  },
+  {
+   "formulation": "khadiradi-vati",
+   "n": 32,
+   "name": "Agaru",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "kottamchukkadi-thailam",
+   "n": 1,
+   "name": "Kottam",
+   "wrong": [
+    "/herb/kapittha/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss kustha; AFI Part I list of plant drugs and API: kustha = Saussurea lappa. The link went to kapittha on an approximate name match. No Saussurea page exists here."
+  },
+  {
+   "formulation": "kottamchukkadi-thailam",
+   "n": 11,
+   "name": "Dadhi",
+   "wrong": [
+    "/herb/dadima/"
+   ],
+   "monograph": "/herb/dadhi/",
+   "evidence": "Printed gloss go dadhi (curd of cow milk). The link went to dadima (Punica granatum) on an approximate name match; the dadhi page is curd."
+  },
+  {
+   "formulation": "kshirabala-thailam",
+   "n": 4,
+   "name": "Ksira (godugdha)",
+   "wrong": [
+    "/herb/gavedhuka/"
+   ],
+   "monograph": "/herb/godugdha/",
+   "evidence": "Printed gloss godugdha (cow milk). The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match; the godugdha page is cow milk."
+  },
+  {
+   "formulation": "kumaryasava",
+   "n": 31,
+   "name": "Madhurasa",
+   "wrong": [
+    "/herb/murva/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to murva (Marsdenia tenacissima) on the name."
+  },
+  {
+   "formulation": "kumaryasava",
+   "n": 38,
+   "name": "Satapuspa",
+   "wrong": [
+    "/herb/shirisha/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss satahva; API Vol. II Satahva = Anethum sowa. The link went to shirisha (Albizia lebbeck) on an approximate name match. No Anethum sowa page exists here."
+  },
+  {
+   "formulation": "kumkumadi-tailam",
+   "n": 6,
+   "name": "Kaliyaka",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "kumkumadi-tailam",
+   "n": 9,
+   "name": "Madhu",
+   "wrong": [
+    "/herb/madhu/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhu (honey) on the bare name."
+  },
+  {
+   "formulation": "kumkumadi-tailam",
+   "n": 28,
+   "name": "Payas",
+   "wrong": [
+    "/herb/gavedhuka/"
+   ],
+   "monograph": "/herb/godugdha/",
+   "evidence": "Printed gloss godugdha (cow milk). The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match; the godugdha page is cow milk."
+  },
+  {
+   "formulation": "kumkumadi-thailam",
+   "n": 6,
+   "name": "Kaliyaka",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "kumkumadi-thailam",
+   "n": 9,
+   "name": "Madhu",
+   "wrong": [
+    "/herb/madhu/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhu (honey) on the bare name."
+  },
+  {
+   "formulation": "kumkumadi-thailam",
+   "n": 28,
+   "name": "Payas",
+   "wrong": [
+    "/herb/gavedhuka/"
+   ],
+   "monograph": "/herb/godugdha/",
+   "evidence": "Printed gloss godugdha (cow milk). The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match; the godugdha page is cow milk."
+  },
+  {
+   "formulation": "madhusnuhi-rasayana",
+   "n": 16,
+   "name": "Krsna jiraka",
+   "wrong": [
+    "/herb/cumin-herb/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: krsna jiraka = Carum carvi (OCR list A). The link went to cumin-herb (Cuminum cyminum, which is jiraka). No Carum carvi page exists here."
+  },
+  {
+   "formulation": "madhusnuhi-rasayana",
+   "n": 17,
+   "name": "Vanya jiraka",
+   "wrong": [
+    "/herb/cumin-herb/"
+   ],
+   "monograph": "/herb/aranya-jeeraka/",
+   "evidence": "AFI Part I list of plant drugs: vanya jiraka = Centratherum anthelminticum. The link went to cumin-herb (Cuminum cyminum); the aranya-jeeraka page is Centratherum anthelminticum."
+  },
+  {
+   "formulation": "maha-narayana-thailam",
+   "n": 27,
+   "name": "Agaru",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "maha-narayana-thailam",
+   "n": 46,
+   "name": "Mahameda",
+   "wrong": [
+    "/herb/madayantika/"
+   ],
+   "monograph": null,
+   "evidence": "API Vol. V Mahameda = Polygonatum cirrhifolium. The link went to madayantika (Lawsonia inermis) on an approximate name match. No Mahameda page exists here (the meda page is Meda, a separate drug of the astavarga)."
+  },
+  {
+   "formulation": "maha-narayana-thailam",
+   "n": 48,
+   "name": "Ksira Kakoli",
+   "wrong": [
+    "/herb/kankola/"
+   ],
+   "monograph": null,
+   "evidence": "API Vol. V Ksirakakoli = Fritillaria roylei. The link went to kankola (Piper cubeba) on an approximate name match. No Ksirakakoli page exists here."
+  },
+  {
+   "formulation": "maha-narayana-thailam",
+   "n": 51,
+   "name": "Ambu",
+   "wrong": [
+    "/herb/amra/"
+   ],
+   "monograph": "/herb/hrivera/",
+   "evidence": "Printed gloss hrivera; AFI Part I list of plant drugs: hrivera = Coleus vettiveroides. The link went to amra (Mangifera indica) on an approximate name match; the hrivera page is this drug."
+  },
+  {
+   "formulation": "maha-narayana-thailam",
+   "n": 58,
+   "name": "Kasmira",
+   "wrong": [
+    "/herb/gambhari/"
+   ],
+   "monograph": "/herb/saffron/",
+   "evidence": "Printed gloss kunkuma; AFI Part I list of plant drugs and API: kunkuma = Crocus sativus; part printed Stl./Stg. The link went to gambhari (Gmelina arborea) on an approximate name match; the saffron page is Crocus sativus."
+  },
+  {
+   "formulation": "mahayograj-guggul",
+   "n": 27,
+   "name": "Naga-bhasma",
+   "wrong": [
+    "/herb/nagakesara/"
+   ],
+   "monograph": "/herb/naga-bhasma/",
+   "evidence": "Naga bhasma is calcined lead, not nagakesara (Mesua ferrea). The naga-bhasma page is this preparation."
+  },
+  {
+   "formulation": "mahayograj-guggul",
+   "n": 28,
+   "name": "Loha sara (lauha) bhasma",
+   "wrong": [
+    "/herb/priyala/"
+   ],
+   "monograph": null,
+   "evidence": "A calcined iron preparation (printed gloss lauha), not priyala. The link went to priyala (Buchanania lanzan) on an approximate name match."
+  },
+  {
+   "formulation": "mahayograj-guggul",
+   "n": 31,
+   "name": "Rasa Sindura (parada)",
+   "wrong": [
+    "/herb/nirgundi/"
+   ],
+   "monograph": null,
+   "evidence": "Rasa sindura is a mercurial preparation (printed gloss parada), not nirgundi. The link went to nirgundi (Vitex negundo) on an approximate name match."
+  },
+  {
+   "formulation": "mishraka-sneha",
+   "n": 11,
+   "name": "Svarna ksiri",
+   "wrong": [
+    "/herb/satyanashi/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: svarnaksiri = Euphorbia thomsoniana (OCR list 8, line 42305). The link went to satyanashi (Argemone mexicana). No Euphorbia thomsoniana page exists here."
+  },
+  {
+   "formulation": "mishraka-sneha",
+   "n": 16,
+   "name": "Karanja",
+   "wrong": [
+    "/herb/latakaranja/"
+   ],
+   "monograph": "/herb/karanja/",
+   "evidence": "AFI Part I list of plant drugs and API: karanja = Pongamia pinnata. The link went to latakaranja (Caesalpinia bonduc) on an approximate name match; the karanja page is Millettia pinnata (syn. Pongamia pinnata)."
+  },
+  {
+   "formulation": "narayana-thailam",
+   "n": 16,
+   "name": "Satapuspa",
+   "wrong": [
+    "/herb/shirisha/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss satahva; API Vol. II Satahva = Anethum sowa. The link went to shirisha (Albizia lebbeck) on an approximate name match. No Anethum sowa page exists here."
+  },
+  {
+   "formulation": "neelibringadi-thailam",
+   "n": 3,
+   "name": "Satakratu lata",
+   "wrong": [
+    "/herb/indravaruni/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss karnasphota; AFI Part I list of plant drugs: karnasphota = Cardiospermum halicacabum. The link went to indravaruni (Citrullus colocynthis) on an approximate name match. No Cardiospermum page exists here."
+  },
+  {
+   "formulation": "neelibringadi-thailam",
+   "n": 11,
+   "name": "Gunja mula",
+   "wrong": [
+    "/herb/mulaka/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss gunja; AFI Part I list of plant drugs and API: gunja = Abrus precatorius. The link went to mulaka (Raphanus sativus) on the part word mula. No Abrus page exists here."
+  },
+  {
+   "formulation": "nyagrodhadi-churna",
+   "n": 7,
+   "name": "Amra",
+   "wrong": [
+    "/herb/vatsanabha/"
+   ],
+   "monograph": "/herb/amra/",
+   "evidence": "AFI Part I list of plant drugs and API: amra = Mangifera indica. The link went to vatsanabha (Aconitum ferox) on an approximate name match; the amra page is Mangifera indica."
+  },
+  {
+   "formulation": "nyagrodhadi-churna",
+   "n": 14,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "nyagrodhadi-churna",
+   "n": 23,
+   "name": "Karanja",
+   "wrong": [
+    "/herb/latakaranja/"
+   ],
+   "monograph": "/herb/karanja/",
+   "evidence": "AFI Part I list of plant drugs and API: karanja = Pongamia pinnata. The link went to latakaranja (Caesalpinia bonduc) on an approximate name match; the karanja page is Millettia pinnata (syn. Pongamia pinnata)."
+  },
+  {
+   "formulation": "nyagrodhadi-kvatha-churna",
+   "n": 12,
+   "name": "Amra",
+   "wrong": [
+    "/herb/vatsanabha/"
+   ],
+   "monograph": "/herb/amra/",
+   "evidence": "AFI Part I list of plant drugs and API: amra = Mangifera indica. The link went to vatsanabha (Aconitum ferox) on an approximate name match; the amra page is Mangifera indica."
+  },
+  {
+   "formulation": "nyagrodhadi-kvatha-churna",
+   "n": 17,
+   "name": "Koli",
+   "wrong": [
+    "/herb/kulattha/"
+   ],
+   "monograph": "/herb/badara/",
+   "evidence": "AFI Part I list of plant drugs: kola = Zizyphus mauritiana. The link went to kulattha (Macrotyloma uniflorum) on an approximate name match; the badara page is Ziziphus mauritiana."
+  },
+  {
+   "formulation": "nyagrodhadi-kvatha-churna",
+   "n": 20,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "panchagavya-ghrita",
+   "n": 2,
+   "name": "Ksira",
+   "wrong": [
+    "/herb/gavedhuka/"
+   ],
+   "monograph": "/herb/godugdha/",
+   "evidence": "Printed gloss godugdha (cow milk). The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match; the godugdha page is cow milk."
+  },
+  {
+   "formulation": "panchagavya-ghrita",
+   "n": 3,
+   "name": "Dadhi",
+   "wrong": [
+    "/herb/dadima/"
+   ],
+   "monograph": "/herb/dadhi/",
+   "evidence": "Printed gloss go dadhi (curd of cow milk). The link went to dadima (Punica granatum) on an approximate name match; the dadhi page is curd."
+  },
+  {
+   "formulation": "phala-ghrita",
+   "n": 11,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "phala-ghrita",
+   "n": 15,
+   "name": "Payasya",
+   "wrong": [
+    "/herb/vidari/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss ksira vidari; AFI Part I list of plant drugs: ksiravidari = Ipomoea digitata (OCR list A, line 39882). The vidari page is Pueraria tuberosa, a different plant. No Ipomoea digitata page exists here."
+  },
+  {
+   "formulation": "pushyanuga-churna",
+   "n": 25,
+   "name": "Madhuka",
+   "wrong": [
+    "/herb/madhuka/"
+   ],
+   "monograph": "/herb/yashtimadhu/",
+   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhuka (Madhuca longifolia) on the bare name."
+  },
+  {
+   "formulation": "sahacharadi-thailam",
+   "n": 22,
+   "name": "Ambu",
+   "wrong": [
+    "/herb/amra/"
+   ],
+   "monograph": "/herb/hrivera/",
+   "evidence": "Printed gloss hrivera; AFI Part I list of plant drugs: hrivera = Coleus vettiveroides. The link went to amra (Mangifera indica) on an approximate name match; the hrivera page is this drug."
+  },
+  {
+   "formulation": "sahacharadi-thailam",
+   "n": 26,
+   "name": "Loha",
+   "wrong": [
+    "/herb/apamarga/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
+  },
+  {
+   "formulation": "sahacharadi-thailam",
+   "n": 32,
+   "name": "Ksira",
+   "wrong": [
+    "/herb/gavedhuka/"
+   ],
+   "monograph": "/herb/godugdha/",
+   "evidence": "Printed gloss godugdha (cow milk). The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match; the godugdha page is cow milk."
+  },
+  {
+   "formulation": "sarivadyasava",
+   "n": 9,
+   "name": "Bala",
+   "wrong": [
+    "/herb/bala/"
+   ],
+   "monograph": "/herb/hrivera/",
+   "evidence": "Printed gloss hrivera; AFI Part I list of plant drugs: hrivera = Coleus vettiveroides. The link went to bala (Sida cordifolia) on the bare name; the hrivera page is this drug."
+  },
+  {
+   "formulation": "sarshapadi-pralepa",
+   "n": 7,
+   "name": "Amla takra",
+   "wrong": [
+    "/herb/dadima/"
+   ],
+   "monograph": null,
+   "evidence": "A curd product (printed gloss go dadhi), not pomegranate. The link went to dadima (Punica granatum) on an approximate name match."
+  },
+  {
+   "formulation": "sitopaladi-churna",
+   "n": 1,
+   "name": "Sitopala",
+   "wrong": [
+    "/herb/kamala/"
+   ],
+   "monograph": null,
+   "evidence": "Sitopala is sugar candy (a sweetener), not lotus. The link went to kamala (Nelumbo nucifera) on an approximate name match."
+  },
+  {
+   "formulation": "sukumaram-ghritam",
+   "n": 16,
+   "name": "Darbha-mula",
+   "wrong": [
+    "/herb/kusha/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: darbha = Imperata cylindrica. The kusha page is Desmostachya bipinnata, a different grass. No Imperata page exists here."
+  },
+  {
+   "formulation": "sukumaram-ghritam",
+   "n": 17,
+   "name": "Kusa-mula",
+   "wrong": [
+    "/herb/kusumbha/"
+   ],
+   "monograph": "/herb/kusha/",
+   "evidence": "AFI Part I list of plant drugs: kusa = Desmostachya bipinnata. The link went to kusumbha (Carthamus tinctorius) on an approximate name match; the kusha page is Desmostachya bipinnata."
+  },
+  {
+   "formulation": "sukumaram-ghritam",
+   "n": 18,
+   "name": "Sara-mula",
+   "wrong": [
+    "/herb/priyala/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: sara = Saccharum bengalense (a grass of the trnapancamula). The link went to priyala (Buchanania lanzan) on an approximate name match. No Saccharum bengalense page exists here."
+  },
+  {
+   "formulation": "sukumaram-ghritam",
+   "n": 19,
+   "name": "Kasa-mula",
+   "wrong": [
+    "/herb/gavedhuka/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs and API Vol. III: kasa = Saccharum spontaneum. The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match. No Saccharum spontaneum page exists here."
+  },
+  {
+   "formulation": "sukumaram-ghritam",
+   "n": 20,
+   "name": "Iksu-mula",
+   "wrong": [
+    "/herb/mulaka/"
+   ],
+   "monograph": "/herb/ikshu/",
+   "evidence": "AFI Part I list of plant drugs: iksu = Saccharum officinarum. The link went to mulaka (Raphanus sativus) on the part word mula; the ikshu page is Saccharum officinarum."
+  },
+  {
+   "formulation": "sukumaram-ghritam",
+   "n": 21,
+   "name": "Potagala-mula",
+   "wrong": [
+    "/herb/mulaka/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: potagala = Typha elephantina. The link went to mulaka (Raphanus sativus) on the part word mula. No Typha page exists here."
+  },
+  {
+   "formulation": "triphala-guggulu",
+   "n": 4,
+   "name": "Krsna (pippali)",
+   "wrong": [
+    "/herb/ashwattha/"
+   ],
+   "monograph": "/herb/pippali/",
+   "evidence": "AFI Part I list of plant drugs and API: pippali = Piper longum. The link went to ashwattha (Ficus religiosa, pippala) on an approximate name match; the pippali page is Piper longum."
+  },
+  {
+   "formulation": "vidaryadi-ghrita",
+   "n": 15,
+   "name": "Vira",
+   "wrong": [
+    "/herb/atasi/"
+   ],
+   "monograph": null,
+   "evidence": "Printed gloss ksiravidari; AFI Part I list of plant drugs: ksiravidari = Ipomoea digitata. The link went to atasi (Linum usitatissimum) on an approximate name match. No Ipomoea digitata page exists here (the vidari page is Pueraria tuberosa)."
+  },
+  {
+   "formulation": "yogaraja-guggulu",
+   "n": 4,
+   "name": "karavi",
+   "wrong": [
+    "/herb/cumin-herb/"
+   ],
+   "monograph": null,
+   "evidence": "AFI Part I list of plant drugs: krsna jiraka = Carum carvi (OCR list A). The link went to cumin-herb (Cuminum cyminum, which is jiraka). No Carum carvi page exists here."
+  }
+ ]
+}

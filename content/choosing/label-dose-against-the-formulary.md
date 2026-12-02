@@ -1068,14 +1068,12 @@ Ayurvedic Formulary of India, Part I, entry 7:37, from Bhaisajyaratnavali. Agnim
 | 2 | Marica | Fr. | 3 g |
 | 3 | Pippali | Fr. | 3 g |
 | 4 | Ajamoda | Fr. | 3 g |
-| 5 | Saindhava lavana * |  | not legible in the scan |
+| 5 | Saindhava lavana |  | 3 g. |
 | 6 | Sveta jiraka | Fr. | 3 g |
 | 7 | Krsna jiraka | Fr. | 3 g |
 | 8 | Hingu-suddha | Exd. | 3 g |
 
 </div>
-
-\* Part of this row is uncertain in the scanned book. The formulation page gives the detail.
 
 </details>
 
@@ -1136,14 +1134,12 @@ Ayurvedic Formulary of India, Part I, entry 1:24, from Bhaisajyaratnavali, Vatav
 | 7 | Pancangula (eranda) | Rt. | 96 g |
 | 8 | Rasna | Lf./Rt. | 48 g |
 | 9 | Ela (suksmaila) | Sd. | 48 g |
-| 10 | Prasarani * | unclear in the scan | 48 g |
-| 11 | Devapuspa (lavanga) * | unclear in the scan | 48 g |
+| 10 | Prasarani | Pl. | 48 g |
+| 11 | Devapuspa (lavanga) | Fl. Bd. | 48 g |
 | 12 | Usira | Rt. | 48 g |
 | 13 | Svadamstra (goksura) | Fr. | 48 g |
 
 </div>
-
-\* Part of this row is uncertain in the scanned book. The formulation page gives the detail.
 
 </details>
 
@@ -1247,10 +1243,10 @@ Ayurvedic Formulary of India, Part I, entry 1:37, from Bhaisajyaratnavali, Prame
 
 | # | Ingredient | Part | Quantity |
 |---|---|---|---|
-| 1 | Sariva ([illegible]) * | Rt. | 192 g. |
+| 1 | Sariva (svetasariva) | Rt. | 192 g. |
 | 2 | Mustaka (musta) | Rz. | 192 g. |
 | 3 | Lodhra | St.Bk. | 192 g. |
-| 4 | Nyagrodha | St.Bk. | 192 |
+| 4 | Nyagrodha | St.Bk. | 192 g. |
 | 5 | Pippala (asvattha) | Fr. | 192 g. |
 | 6 | Sati | Rz. | 192 g. |
 | 7 | Ananta (Sveta sariva) | Rt. | 192 g. |
@@ -1262,7 +1258,7 @@ Ayurvedic Formulary of India, Part I, entry 1:37, from Bhaisajyaratnavali, Prame
 | 13 | Usira | Rt. | 192 g. |
 | 14 | Sveta candana * | Hr.WD. | 192 g. |
 | 15 | Rakta candana | Ht.Wd. | 192 g. |
-| 16 | Yamani (yayani) | Fr. | 192 g. |
+| 16 | Yamani (yavani) | Fr. | 192 g. |
 | 17 | Katurohini (katuka) | Rz./Rt. | 192 g. |
 | 18 | Patra (tejapatra) | Lf. | 192 g. |
 | 19 | Sthulaila | Sd. | 192 g. |
@@ -1525,71 +1521,7 @@ Ayurvedic Formulary of India, Part I, entry 7:35, from Bhaisajyaratnavali, Jvara
 
 | # | Ingredient | Part | Quantity |
 |---|---|---|---|
-| 1 | Kaliyaka (pitacandana) * |  | 1 part |
-| 2 | Rajani (haridra) | Rz. | 1 part |
-| 3 | Devadaru | Ht. Wd. | 1 part |
-| 4 | Vaca | Rz. | 1 part |
-| 5 | Ghana (musta) | Rz. | 1 part |
-| 6 | Abhaya (haritaki) | P. | 1 part |
-| 7 | Dhanvayasa | Pl. | 1 part |
-| 8 | Srngi (karkatasrgi) * |  | 1 part |
-| 9 | Ksudra (kantakari) * |  | 1 part |
-| 10 | Mahausadha (sunthi) | Rz. | 1 part |
-| 11 | Trayanti (trayamana) * |  | 1 part |
-| 12 | Parpata * |  | 1 part |
-| 13 | Nimba | St. Bk. | 1 part |
-| 14 | Granthika (pippalimula) | Rt. | 1 part |
-| 15 | Balaka (hrivera) | Rt. | 1 part |
-| 16 | Sati | Rz. | 1 part |
-| 17 | Pauskara (puskara) | Rt. | 1 part |
-| 18 | Magadhi | Fr. | 1 part |
-| 19 | Murva | Rt. | 1 part |
-| 20 | Kutaja | St. Bk. | 1 part |
-| 21 | Madhuyasti (yasti) | Rt. | 1 part |
-| 22 | Sigrudbhava (sigru) | Sd. | 1 part |
-| 23 | Indrayava (kutaja) | Sd. | 1 part |
-| 24 | Vari (satavari) | Rt. Tr. | 1 part |
-| 25 | Darvi (daru haridra) | St. | 1 part |
-| 26 | Kucandana (rakta candana) | Ht. Wd. | 1 part |
-| 27 | Padmaka | Ht. Wd. | 1 part |
-| 28 | Sarala | Ht. Wd. | 1 part |
-| 29 | Usira | Rt. | 1 part |
-| 30 | Tvak | St. Bk. | 1 part |
-| 31 | Saurastri |  | 1 part |
-| 32 | Sthira (salaparni) | Pl. | 1 part |
-| 33 | Yamani (yavant) | Fr. | 1 part |
-| 34 | Ativisa | Rt. Tr. | 1 part |
-| 35 | Bilva | Rt./St. Bk. | 1 part |
-| 36 | Marica | Fr. | 1 part |
-| 37 | Gandhapatra (prasarani) | Lf | 1 part |
-| 38 | Dhatri (amalaki) * |  | 1 part |
-| 39 | Guduci | St. | 1 part |
-| 40 | Katuka | Rz./Rt. | 1 part |
-| 41 | Citraka | Rt. | 1 part |
-| 42 | Patola * |  | 1 part |
-| 43 | Kalasi (prsniparni) * |  | 1 part |
-| 44 | Kairata (kiratatikta) * |  | 1 part |
-
-</div>
-
-\* Part of this row is uncertain in the scanned book. The formulation page gives the detail.
-
-</details>
-
-The disclosure survey did not cover this preparation.
-
-### SUDARSANA CURNA
-
-Ayurvedic Formulary of India, Part I, entry 7:35, from Bhaisajyaratnavali, Jvaradhikara; 308-312. 44 rows.
-
-<details>
-<summary>The formulary recipe</summary>
-
-<div class="tablewrap">
-
-| # | Ingredient | Part | Quantity |
-|---|---|---|---|
-| 1 | Kaliyaka (pitacandana) * |  | 1 part |
+| 1 | Kaliyaka (pitacandana) | Ht. Wd. | 1 part |
 | 2 | Rajani (haridra) | Rz. | 1 part |
 | 3 | Devadaru | Ht. Wd. | 1 part |
 | 4 | Vaca | Rz. | 1 part |
@@ -1606,7 +1538,69 @@ Ayurvedic Formulary of India, Part I, entry 7:35, from Bhaisajyaratnavali, Jvara
 | 15 | Balaka (hrivera) | Rt. | 1 part |
 | 16 | Sati | Rz. | 1 part |
 | 17 | Pauskara (puskara) | Rt. | 1 part |
-| 18 | Magadhi * | Fr. | 1 part |
+| 18 | Magadhi (pippali) | Fr. | 1 part |
+| 19 | Murva | Rt. | 1 part |
+| 20 | Kutaja | St. Bk. | 1 part |
+| 21 | Madhuyasti (yasti) | Rt. | 1 part |
+| 22 | Sigrudbhava (sigru) | Sd. | 1 part |
+| 23 | Indrayava (kutaja) | Sd. | 1 part |
+| 24 | Vari (satavari) | Rt. Tr. | 1 part |
+| 25 | Darvi (daru haridra) | St. | 1 part |
+| 26 | Kucandana (rakta candana) | Ht. Wd. | 1 part |
+| 27 | Padmaka | Ht. Wd. | 1 part |
+| 28 | Sarala | Ht. Wd. | 1 part |
+| 29 | Usira | Rt. | 1 part |
+| 30 | Tvak | St. Bk. | 1 part |
+| 31 | Saurastri |  | 1 part |
+| 32 | Sthira (salaparni) | Pl. | 1 part |
+| 33 | Yamani (yavani) | Fr. | 1 part |
+| 34 | Ativisa | Rt. Tr. | 1 part |
+| 35 | Bilva | Rt./St. Bk. | 1 part |
+| 36 | Marica | Fr. | 1 part |
+| 37 | Gandhapatra (prasarani) | Lf | 1 part |
+| 38 | Dhatri (amalaki) | Fr. P. | 1 part |
+| 39 | Guduci | St. | 1 part |
+| 40 | Katuka | Rz./Rt. | 1 part |
+| 41 | Citraka | Rt. | 1 part |
+| 42 | Patola | Pl. | 1 part |
+| 43 | Kalasi (prsniparni) | Pl. | 1 part |
+| 44 | Kairata (kiratatikta) | Pl. | 1 part |
+
+</div>
+
+</details>
+
+The disclosure survey did not cover this preparation.
+
+### SUDARSANA CURNA
+
+Ayurvedic Formulary of India, Part I, entry 7:35, from Bhaisajyaratnavali, Jvaradhikara; 308-312. 44 rows.
+
+<details>
+<summary>The formulary recipe</summary>
+
+<div class="tablewrap">
+
+| # | Ingredient | Part | Quantity |
+|---|---|---|---|
+| 1 | Kaliyaka (pitacandana) | Ht. Wd. | 1 part |
+| 2 | Rajani (haridra) | Rz. | 1 part |
+| 3 | Devadaru | Ht. Wd. | 1 part |
+| 4 | Vaca | Rz. | 1 part |
+| 5 | Ghana (musta) | Rz. | 1 part |
+| 6 | Abhaya (haritaki) | P. | 1 part |
+| 7 | Dhanvayasa | Pl. | 1 part |
+| 8 | Srngi (karkatasrngi) | Gl. | 1 part |
+| 9 | Ksudra (kantakari) | Pl. | 1 part |
+| 10 | Mahausadha (sunthi) | Rz. | 1 part |
+| 11 | Trayanti (trayamana) | Pl. | 1 part |
+| 12 | Parpata | Pl. | 1 part |
+| 13 | Nimba | St. Bk. | 1 part |
+| 14 | Granthika (pippalimula) | Rt. | 1 part |
+| 15 | Balaka (hrivera) | Rt. | 1 part |
+| 16 | Sati | Rz. | 1 part |
+| 17 | Pauskara (puskara) | Rt. | 1 part |
+| 18 | Magadhi (pippali) | Fr. | 1 part |
 | 19 | Murva | Rt. | 1 part |
 | 20 | Kutaja | St. Bk. | 1 part |
 | 21 | Madhuyasti (yasti) | Rt. | 1 part |
@@ -1626,17 +1620,15 @@ Ayurvedic Formulary of India, Part I, entry 7:35, from Bhaisajyaratnavali, Jvara
 | 35 | Bilva | Rt./St. Bk. | 1 part |
 | 36 | Marica | Fr. | 1 part |
 | 37 | Gandhapatra (prasarani) | Lf. | 1 part |
-| 38 | Dhatri (amalaki) | P. | 1 part |
+| 38 | Dhatri (amalaki) | Fr. P. | 1 part |
 | 39 | Guduci | St. | 1 part |
 | 40 | Katuka | Rz./Rt. | 1 part |
 | 41 | Citraka | Rt. | 1 part |
-| 42 | Patola * |  | 1 part |
+| 42 | Patola | Pl. | 1 part |
 | 43 | Kalasi (prsniparni) | Pl. | 1 part |
 | 44 | Kairata (kiratatikta) | Pl. | 1 part |
 
 </div>
-
-\* Part of this row is uncertain in the scanned book. The formulation page gives the detail.
 
 </details>
 
@@ -1655,39 +1647,39 @@ Ayurvedic Formulary of India, Part I, entry 8:45, from Bhaisajyaratnavali, Vatav
 |---|---|---|---|
 | 1 | Bilva | Rt. /St. Bk. | 960 g. |
 | 2 | Asvagandha | Rt. | 960 g. |
-| 3 | Brhati | unclear in the scan | 960 g. |
-| 4 | Svadamistra (goksura) | unclear in the scan | 960 g. |
-| 5 | Syonaka | Rt. St. Bk. | 960 2. |
-| 6 | Vatyalaka (bala) | unclear in the scan | 960 g. |
+| 3 | Brhati | Pl. | 960 g. |
+| 4 | Svadamstra (goksura) | Pl. | 960 g. |
+| 5 | Syonaka | Rt. St. Bk. | 960 g. |
+| 6 | Vatyalaka (bala) | Pl. | 960 g. |
 | 7 | Paribhadra | Rt. | 960 g. |
-| 8 | Ksudra (kantakari) | unclear in the scan | 960 g. |
-| 9 | Kathilla (rakta punarnava) | unclear in the scan | 960 g. |
+| 8 | Ksudra (kantakari) | Pl. | 960 g. |
+| 9 | Kathilla (rakta punarnava) | Pl. | 960 g. |
 | 10 | Atibala | Rt. | 960 g. |
 | 11 | Agnimantha | Rt./St. Bk. | 960 g. |
-| 12 | Sarani (prasarini) | unclear in the scan | 960 g. |
-| 13 | Patali (patala) | Rt./St.Bk. | 960 2. |
-| 14 | Water for decoction / reduced to |  | 98.304 I. / reduced to 24.576 I. |
+| 12 | Sarani (prasarini) | Pl. | 960 g. |
+| 13 | Patali (patala) | Rt./St.Bk. | 960 g. |
+| 14 | Water for decoction / reduced to |  | 98.304 l. reduced to 24.576 l. |
 | 15 | Taila (tila) | Ol. | 6.144 kg. |
 | 16 | Aja dugdha or Go dugdha |  | 6.144 kg. |
 | 17 | Satavari-rasa | Rt.Tr. | 6.144 1. |
 | 18 | Rasna | Rt./Lf. | 96 g. |
 | 19 | Asvagandha | Rt. | 96 g. |
-| 20 | Misi (misreya) | unclear in the scan | 96 g. |
+| 20 | Misi (misreya) | Fr. | 96 g. |
 | 21 | Daru (devadaru) | Ht. Wd. | 96 g. |
 | 22 | Kustha | Rt. | 96 g. |
-| 23 | Salaparni | unclear in the scan | 96 g. |
-| 24 | Prsniparni | PC | 96 g. |
-| 25 | Mudgaparni | unclear in the scan | 96 g. |
-| 26 | Masaparni | unclear in the scan | 96 g. |
+| 23 | Salaparni | Pl. | 96 g. |
+| 24 | Prsniparni | Pl. | 96 g. |
+| 25 | Mudgaparni | Pl. | 96 g. |
+| 26 | Masaparni | Pl. | 96 g. |
 | 27 | Agaru | Ht. Wd. | 96 g. |
-| 28 | KeSara (nagakeSara) | Stmn. | 96 £. |
+| 28 | KeSara (nagakeSara) | Stmn. | 96 g. |
 | 29 | Sindhuttha (saindhava lavana) |  | 96 g. |
-| 30 | Mamsi (jafamamsi) | Rz./Rt. | 96 g. |
+| 30 | Mamsi (jatamamsi) | Rz./Rt. | 96 g. |
 | 31 | Haridra | Rz. | 96 g. |
 | 32 | Daruharidra | St. | 96 g. |
-| 33 | Saileyaka (Saileya) | unclear in the scan | 96 g. |
+| 33 | Saileyaka (Saileya) | Pl. | 96 g. |
 | 34 | Candana (rakta - candana) | Ht. Wd. | 96 g. |
-| 35 | Puskara | Rt. | 96 £. |
+| 35 | Puskara | Rt. | 96 g. |
 | 36 | Ela (suksmaila) | Sd. | 96 g. |
 | 37 | Asra (manjistha) | Rt. | 96 g. |
 | 38 | Yasti | Rt. | 96 g. |
@@ -1696,7 +1688,7 @@ Ayurvedic Formulary of India, Part I, entry 8:45, from Bhaisajyaratnavali, Vatav
 | 41 | Patra (tejapatra) | Lf. | 96 g. |
 | 42 | Bhrnga (tvak) | St. Bk. | 96 g. |
 | 43 | Jivaka | Rt. Tr. | 96 g. |
-| 44 | Rsabhaka | Rt.Tr. | 96 £. |
+| 44 | Rsabhaka | Rt.Tr. | 96 g. |
 | 45 | Meda | unclear in the scan | 96 g. |
 | 46 | Mahameda | Rt. Tr. | 96 g. |
 | 47 | Kakoli | Sub. Rt. | 96 g. |
@@ -1707,7 +1699,7 @@ Ayurvedic Formulary of India, Part I, entry 8:45, from Bhaisajyaratnavali, Vatav
 | 52 | Vaca | Rz. | 96 g. |
 | 53 | Palasa | St. Bk. | 96 g. |
 | 54 | Sthauneya | St. Bk. | 96 g. |
-| 55 | Vrsciraka (Sveta punarnava) | unclear in the scan | 96 g. |
+| 55 | Vrsciraka (Sveta punarnava) | Pl. | 96 g. |
 | 56 | Coraka | Rz. | 96 g. |
 | 57 | Karpura | Sub. Ext. | 48 g. |
 | 58 | Kasmira (kunkuma) | Stl./ Stg. | 48 g. |
@@ -1809,7 +1801,7 @@ Ayurvedic Formulary of India, Part I, entry 6:4, from Bhaisajyaratnavali, Striro
 | 11 | Meda | Rt.Tr. | 24 g. |
 | 12 | Mahameda | Rt. Tr. | 24 g. |
 | 13 | Mudgaparni | unclear in the scan | 24 g. |
-| 14 | Masaparni | unclear in the scan | 24 £. (as OCR'd; probably 24 g.) |
+| 14 | Masaparni | unclear in the scan | 24 g. |
 | 15 | Rsabhaka | Rt.Tr. | 24 g. |
 | 16 | Jivaka | Rt. Tr. | 24 g. |
 | 17 | Rddhi | Sub. Rt. Tr. | 24g. |

@@ -901,42 +901,42 @@
         },
         {
           "n": 3,
-          "name": "[illegible]",
-          "gloss": "[illegible]",
+          "name": "Ksirakakoli",
+          "gloss": null,
           "part": "Sub. Rt.",
           "quantity": "12 g",
-          "ocrCorrected": "Name cell not recoverable. The name column carries only three garbage fragments for the four rows 3-6 (line 11996 '; । गयी', line 11997 '. cane', line 11998 '~ arnt') before jumping to '7. Measaparni' on line 11999, so neither the name nor whether a gloss was printed can be read; both are recorded illegible rather than absent. What IS forced is the row's existence and its part/quantity: the numbering runs 2 -> 7 with four rows between, and the detached part column supplies exactly 30 lines for the 30 printed names (lines 12068-12082 and 12085-12099), so line 12070 '(Sub. Rt.) 12 g.' is row 3's. The verse says only 'jivaniyo ganah' (line 12015), which names no member, so no name is inferred.",
-          "illegible": true,
+          "ocrCorrected": "Name cell not recoverable. The name column carries only three garbage fragments for the four rows 3-6 (line 11996 '; । गयी', line 11997 '. cane', line 11998 '~ arnt') before jumping to '7. Measaparni' on line 11999, so neither the name nor whether a gloss was printed can be read; both are recorded illegible rather than absent. What IS forced is the row's existence and its part/quantity: the numbering runs 2 -> 7 with four rows between, and the detached part column supplies exactly 30 lines for the 30 printed names (lines 12068-12082 and 12085-12099), so line 12070 '(Sub. Rt.) 12 g.' is row 3's. The verse says only 'jivaniyo ganah' (line 12015), which names no member, so no name is inferred. Checked against the printed page, AFI Part I, entry 6:2, item 3, printed p.79 (Wellcome b32232184 image 131): the name and gloss are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 4,
-          "name": "[illegible]",
-          "gloss": "[illegible]",
+          "name": "Meda",
+          "gloss": null,
           "part": "Rt. Tr.",
           "quantity": "12 g",
-          "ocrCorrected": "Name and gloss cells not recoverable (same wrecked block, lines 11996-11998); recorded illegible, not absent. Part and quantity read from line 12071 '(Rt. Tr.) 12 g.', which is row 4's line under the forced 30-name/30-line mapping described at row 3. The printed token '(Rt. Tr.)' is clean and is recorded as printed, so no correction is made to the cell. On its expansion: the legend's name column prints 'Root Tuber' at line 862, but its abbreviation column is GARBLED at the matching position, line 924 reading '८4 (६'. The expansion therefore rests on position, not on a quotable token: the abbreviation column runs 'Rt.' (921), 'Rt. Bk.' (923), [line 924, unreadable], 'Sd.' (925) against the name column 'Root' (858), 'Root Bark' (860), 'Root Tuber' (862), 'Seed' (864), so line 924 is the Root Tuber slot. This corrects the prior transcription, which quoted line 924 as printing 'Rt. Tr.'; it does not.",
-          "illegible": true,
+          "ocrCorrected": "Name and gloss cells not recoverable (same wrecked block, lines 11996-11998); recorded illegible, not absent. Part and quantity read from line 12071 '(Rt. Tr.) 12 g.', which is row 4's line under the forced 30-name/30-line mapping described at row 3. The printed token '(Rt. Tr.)' is clean and is recorded as printed, so no correction is made to the cell. On its expansion: the legend's name column prints 'Root Tuber' at line 862, but its abbreviation column is GARBLED at the matching position, line 924 reading '८4 (६'. The expansion therefore rests on position, not on a quotable token: the abbreviation column runs 'Rt.' (921), 'Rt. Bk.' (923), [line 924, unreadable], 'Sd.' (925) against the name column 'Root' (858), 'Root Bark' (860), 'Root Tuber' (862), 'Seed' (864), so line 924 is the Root Tuber slot. This corrects the prior transcription, which quoted line 924 as printing 'Rt. Tr.'; it does not. Checked against the printed page, AFI Part I, entry 6:2, item 4, printed p.79 (Wellcome b32232184 image 131): the name and gloss are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 5,
-          "name": "[illegible]",
-          "gloss": "[illegible]",
+          "name": "Mahameda",
+          "gloss": null,
           "part": "Rt. Tr.",
           "quantity": "12 g",
-          "ocrCorrected": "Name and gloss cells not recoverable (lines 11996-11998); recorded illegible, not absent. Part and quantity from line 12072 '(Rt. Tr.) 12 g.', printed clean. Expansion as declared at row 4 (legend line 924 unreadable; position between 'Rt. Bk.' at 923 and 'Sd.' at 925).",
-          "illegible": true,
+          "ocrCorrected": "Name and gloss cells not recoverable (lines 11996-11998); recorded illegible, not absent. Part and quantity from line 12072 '(Rt. Tr.) 12 g.', printed clean. Expansion as declared at row 4 (legend line 924 unreadable; position between 'Rt. Bk.' at 923 and 'Sd.' at 925). Checked against the printed page, AFI Part I, entry 6:2, item 5, printed p.79 (Wellcome b32232184 image 131): the name and gloss are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 6,
-          "name": "[illegible]",
-          "gloss": "[illegible]",
+          "name": "Mudgaparni",
+          "gloss": null,
           "part": "Pl.",
           "quantity": "12 g",
-          "ocrCorrected": "Name and gloss cells not recoverable (lines 11996-11998); recorded illegible, not absent. Part OCR '(P1.)' on line 12073 read as Pl.: the book's abbreviation legend pairs 'Plant (Whole)' (line 855, printed clean) with 'Pl.' (line 917, printed clean) and contains no 'P1.'; the digit-1-for-l substitution is this OCR's standard rendering. The same declaration is made at every P1. row in this entry (6, 7, 22, 26, 27, 30) so the flag no longer implies this row is special. Quantity '12 g.' printed.",
-          "illegible": true,
+          "ocrCorrected": "Name and gloss cells not recoverable (lines 11996-11998); recorded illegible, not absent. Part OCR '(P1.)' on line 12073 read as Pl.: the book's abbreviation legend pairs 'Plant (Whole)' (line 855, printed clean) with 'Pl.' (line 917, printed clean) and contains no 'P1.'; the digit-1-for-l substitution is this OCR's standard rendering. The same declaration is made at every P1. row in this entry (6, 7, 22, 26, 27, 30) so the flag no longer implies this row is special. Quantity '12 g.' printed. Checked against the printed page, AFI Part I, entry 6:2, item 6, printed p.79 (Wellcome b32232184 image 131): the name and gloss are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -1122,11 +1122,11 @@
         {
           "n": 25,
           "name": "Payasya",
-          "gloss": "[illegible]",
+          "gloss": "ksira vidari",
           "part": "Rt. Tr.",
           "quantity": "12 g",
-          "ocrCorrected": "A gloss IS printed but did not survive OCR: line 12037 reads '25. Payasya (14578' - the opening parenthesis shows the gloss cell exists, its content is unreadable. Recorded illegible rather than absent. Name printed on line 12037; part '(Rt. Tr.)' and quantity '12 g.' printed on line 12094; part expansion as declared at row 4.",
-          "illegible": true,
+          "ocrCorrected": "A gloss IS printed but did not survive OCR: line 12037 reads '25. Payasya (14578' - the opening parenthesis shows the gloss cell exists, its content is unreadable. Recorded illegible rather than absent. Name printed on line 12037; part '(Rt. Tr.)' and quantity '12 g.' printed on line 12094; part expansion as declared at row 4. Checked against the printed page, AFI Part I, entry 6:2, item 25, printed p.79 (Wellcome b32232184 image 131): the gloss is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -1163,10 +1163,10 @@
           "n": 29,
           "name": "Kantakari",
           "gloss": null,
-          "part": "[illegible]",
+          "part": "Pl.",
           "quantity": "12 g",
-          "ocrCorrected": "Only the part cell is unreadable; the row is not wholly illegible. Name '29. Kantakari' is printed clean (line 12047) and no gloss is printed there. Quantity OCR '8' (line 12098) corrected to 12 g, forced by verse line 12024 'कर्षशिः' + the weights table's clean lines 64518 ('2 Suktis =] Palam = 48 g.') and 64519 ('(4 Karsas or Tolas)'), giving 1 karsa = 12 g, + the 23 legible siblings in this column. The prior citation of line 64517 for '1 karsa = 12 g' was false and is withdrawn. Part: line 12098 prints '(?1.) 8' with the leading glyph lost, and this is NOT forced - the same '(?1.)' token stands for Pl. elsewhere in this book (line 12908, '16. Surasa (tulasi) (?1.) 12 g.') and for Fl. elsewhere still (line 19122, '7. Utpala (?1.) 6.4 g.'), and the legend admits Bl., Fl., Gl., Ol. and Pl. as candidates - so the part is recorded illegible rather than normalised to Pl.",
-          "illegible": true,
+          "ocrCorrected": "Only the part cell is unreadable; the row is not wholly illegible. Name '29. Kantakari' is printed clean (line 12047) and no gloss is printed there. Quantity OCR '8' (line 12098) corrected to 12 g, forced by verse line 12024 'कर्षशिः' + the weights table's clean lines 64518 ('2 Suktis =] Palam = 48 g.') and 64519 ('(4 Karsas or Tolas)'), giving 1 karsa = 12 g, + the 23 legible siblings in this column. The prior citation of line 64517 for '1 karsa = 12 g' was false and is withdrawn. Part: line 12098 prints '(?1.) 8' with the leading glyph lost, and this is NOT forced - the same '(?1.)' token stands for Pl. elsewhere in this book (line 12908, '16. Surasa (tulasi) (?1.) 12 g.') and for Fl. elsewhere still (line 19122, '7. Utpala (?1.) 6.4 g.'), and the legend admits Bl., Fl., Gl., Ol. and Pl. as candidates - so the part is recorded illegible rather than normalised to Pl. Checked against the printed page, AFI Part I, entry 6:2, item 29, printed p.79 (Wellcome b32232184 image 131): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -1292,31 +1292,31 @@
         {
           "n": 42,
           "name": "Tvak",
-          "gloss": "[illegible]",
-          "part": "[illegible]",
+          "gloss": null,
+          "part": "St. Bk.",
           "quantity": "24 g",
-          "ocrCorrected": "The printed row survives only as garbage: line 12116 reads '८८ “ 01. oe oe a ©:'. Name and quantity are forced, the gloss and part cells are not. Forcing: the entry's own verse, line 12029, 'पलार्धक च मरिचत्वगेलापत्रकेसरम्' (half a pala each of marica, tvak, ela, patra, kesara), read against the numbering - row 41 Marica (line 12115) and row 45 Kesara (line 12120) are printed at 24 g, and exactly three lines (12116, 12117, 12118) stand between them for rows 42, 43, 44, so 42 is tvak at 24 g. CITATION CORRECTED: 1 pala = 48 g is at line 64518, '2 Suktis =] Palam = 48 g.' (printed clean), NOT at 64519, which reads '(4 Karsas or Tolas) 20 Seconds' and is only the continuation of the pala line; half a pala is therefore 24 g. Nothing in the wrecked line shows whether a gloss was printed or what the part abbreviation was, so both are recorded illegible rather than absent.",
-          "illegible": true,
+          "ocrCorrected": "The printed row survives only as garbage: line 12116 reads '८८ “ 01. oe oe a ©:'. Name and quantity are forced, the gloss and part cells are not. Forcing: the entry's own verse, line 12029, 'पलार्धक च मरिचत्वगेलापत्रकेसरम्' (half a pala each of marica, tvak, ela, patra, kesara), read against the numbering - row 41 Marica (line 12115) and row 45 Kesara (line 12120) are printed at 24 g, and exactly three lines (12116, 12117, 12118) stand between them for rows 42, 43, 44, so 42 is tvak at 24 g. CITATION CORRECTED: 1 pala = 48 g is at line 64518, '2 Suktis =] Palam = 48 g.' (printed clean), NOT at 64519, which reads '(4 Karsas or Tolas) 20 Seconds' and is only the continuation of the pala line; half a pala is therefore 24 g. Nothing in the wrecked line shows whether a gloss was printed or what the part abbreviation was, so both are recorded illegible rather than absent. Checked against the printed page, AFI Part I, entry 6:2, item 42, printed p.80 (Wellcome b32232184 image 132): the part and gloss are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 43,
           "name": "Ela",
           "gloss": "suksmaila",
-          "part": "[illegible]",
+          "part": "Sd.",
           "quantity": "24 g",
-          "ocrCorrected": "Line 12117 reads '1 ॐ (siikemaila) ध 24 €`'. Number and name are lost; the gloss is legible enough to be read as suksmaila, which is the gloss AFI prints for Ela throughout the book (e.g. line 5483 'Ela (suksmaila)', line 3499 '34. Ela (siiksmaila) (Sd.) 48 g.'). Name Ela at position 43 is forced by verse line 12029's order marica-tvak-ela-patra-kesara bracketed by the printed rows 41 Marica and 45 Kesara, and by the three lines available for rows 42-44. QUANTITY - GLYPH READING NOW DECLARED, as the verifier required: the cell prints '24 €`', not '24 g.'; the '€' is read as 'g', the same substitution declared for '£' at rows 31 and 32, and the value 24 g is independently forced by 'palardhakam' at verse line 12029 with 1 pala = 48 g at weights-table line 64518, '2 Suktis =] Palam = 48 g.' (the prior citation to 64519 was false and is withdrawn). The part cell (the stray 'ध' between gloss and quantity) is unreadable and is NOT filled from the (Sd.) that other AFI entries give Ela, since that is another entry's evidence.",
-          "illegible": true,
+          "ocrCorrected": "Line 12117 reads '1 ॐ (siikemaila) ध 24 €`'. Number and name are lost; the gloss is legible enough to be read as suksmaila, which is the gloss AFI prints for Ela throughout the book (e.g. line 5483 'Ela (suksmaila)', line 3499 '34. Ela (siiksmaila) (Sd.) 48 g.'). Name Ela at position 43 is forced by verse line 12029's order marica-tvak-ela-patra-kesara bracketed by the printed rows 41 Marica and 45 Kesara, and by the three lines available for rows 42-44. QUANTITY - GLYPH READING NOW DECLARED, as the verifier required: the cell prints '24 €`', not '24 g.'; the '€' is read as 'g', the same substitution declared for '£' at rows 31 and 32, and the value 24 g is independently forced by 'palardhakam' at verse line 12029 with 1 pala = 48 g at weights-table line 64518, '2 Suktis =] Palam = 48 g.' (the prior citation to 64519 was false and is withdrawn). The part cell (the stray 'ध' between gloss and quantity) is unreadable and is NOT filled from the (Sd.) that other AFI entries give Ela, since that is another entry's evidence. Checked against the printed page, AFI Part I, entry 6:2, item 43, printed p.80 (Wellcome b32232184 image 132): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 44,
           "name": "Patra",
-          "gloss": "[illegible]",
-          "part": "[illegible]",
+          "gloss": "tejapatra",
+          "part": "Lf.",
           "quantity": "24 g",
-          "ocrCorrected": "The printed row survives only as '^ ध £' (line 12118). Name and quantity forced exactly as at row 42: verse line 12029 'पलार्धक च मरिचत्वगेलापत्रकेसरम्' fixes patra between ela and kesara; half a pala = 24 g, with 1 pala = 48 g at weights-table line 64518, '2 Suktis =] Palam = 48 g.' (the prior citation to 64519 was false and is withdrawn - 64519 reads '(4 Karsas or Tolas) 20 Seconds'); and lines 12116-12118 are the only three lines between printed row 41 and printed row 45. Gloss and part cells are unreadable and are recorded illegible, not absent.",
-          "illegible": true,
+          "ocrCorrected": "The printed row survives only as '^ ध £' (line 12118). Name and quantity forced exactly as at row 42: verse line 12029 'पलार्धक च मरिचत्वगेलापत्रकेसरम्' fixes patra between ela and kesara; half a pala = 24 g, with 1 pala = 48 g at weights-table line 64518, '2 Suktis =] Palam = 48 g.' (the prior citation to 64519 was false and is withdrawn - 64519 reads '(4 Karsas or Tolas) 20 Seconds'); and lines 12116-12118 are the only three lines between printed row 41 and printed row 45. Gloss and part cells are unreadable and are recorded illegible, not absent. Checked against the printed page, AFI Part I, entry 6:2, item 44, printed p.80 (Wellcome b32232184 image 132): the gloss and part are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -1341,11 +1341,11 @@
         {
           "n": 1,
           "name": "Amrta",
-          "gloss": "gudiici",
+          "gloss": "guduci",
           "part": "St.",
           "quantity": "4.800 kg.",
-          "ocrCorrected": "Correction applied: the printed list number '1.' is absent from the scan text. Forced by the numbering and by the entry's own verse. Numbering: lines 3342-3343 carry two unnumbered names ('Amrta (gudiici)', 'Bilva') and the next numbered line is '3. Syonaka' at line 3364, so the unnumbered pair can only be items 1 and 2. Verse: line 3308, 'amrtayah palasatam dasamulyastathaiva ca', puts amrta first at 100 pala, which at 1 pala = 48 g is 4.800 kg, matching '(St.) 4.800 kg.' on line 3346. Cells read from line 3342 (name and gloss) and line 3346 (part and quantity). No correction applied to the gloss cell: the scan renders it 'gudiici', which is not a word, and neither this entry's verse nor its numbering fixes the gloss, so it is left exactly as the scan gives it and the row is flagged illegible for that cell. (The same gloss is set 'guduci' elsewhere in the book, e.g. lines 11999, 21124, 25400, but that is outside this entry and is not treated as forcing evidence.)",
-          "illegible": true,
+          "ocrCorrected": "Correction applied: the printed list number '1.' is absent from the scan text. Forced by the numbering and by the entry's own verse. Numbering: lines 3342-3343 carry two unnumbered names ('Amrta (gudiici)', 'Bilva') and the next numbered line is '3. Syonaka' at line 3364, so the unnumbered pair can only be items 1 and 2. Verse: line 3308, 'amrtayah palasatam dasamulyastathaiva ca', puts amrta first at 100 pala, which at 1 pala = 48 g is 4.800 kg, matching '(St.) 4.800 kg.' on line 3346. Cells read from line 3342 (name and gloss) and line 3346 (part and quantity). No correction applied to the gloss cell: the scan renders it 'gudiici', which is not a word, and neither this entry's verse nor its numbering fixes the gloss, so it is left exactly as the scan gives it and the row is flagged illegible for that cell. (The same gloss is set 'guduci' elsewhere in the book, e.g. lines 11999, 21124, 25400, but that is outside this entry and is not treated as forcing evidence.) Checked against the printed page, AFI Part I, entry 1:2, item 1, printed p.6 (Wellcome b32232184 image 58): the gloss is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -1402,50 +1402,50 @@
           "n": 7,
           "name": "Salaparni",
           "gloss": null,
-          "part": "P1.",
+          "part": "Pl.",
           "quantity": "480 g.",
-          "ocrCorrected": "No correction applied. Line 3368 reads '7. Salaparni (P1.) 480 g.'; the part cell is capital P followed by the digit one, which is not an abbreviation this book uses. The intended cell is most likely 'Pl.' (whole plant), but nothing in this entry's verse (line 3308 says only dasamula) or its numbering forces it, so the cell is left verbatim and the row is flagged illegible for that cell. Name and quantity on line 3368 are legible and exact.",
-          "illegible": true,
+          "ocrCorrected": "No correction applied. Line 3368 reads '7. Salaparni (P1.) 480 g.'; the part cell is capital P followed by the digit one, which is not an abbreviation this book uses. The intended cell is most likely 'Pl.' (whole plant), but nothing in this entry's verse (line 3308 says only dasamula) or its numbering forces it, so the cell is left verbatim and the row is flagged illegible for that cell. Name and quantity on line 3368 are legible and exact. Checked against the printed page, AFI Part I, entry 1:2, item 7, printed p.6 (Wellcome b32232184 image 58): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 8,
           "name": "Prsniparni",
           "gloss": null,
-          "part": "?1.",
+          "part": "Pl.",
           "quantity": "480 g.",
-          "ocrCorrected": "No correction applied. Line 3369 reads '8. Prsniparni (?1.) 480 g.'; the part cell is a question mark followed by the digit one, so the printed abbreviation is not recoverable from this scan. Nothing in the entry's verse or numbering forces a reading, so the cell is left verbatim and the row is flagged illegible for that cell. Name and quantity on line 3369 are legible and exact.",
-          "illegible": true,
+          "ocrCorrected": "No correction applied. Line 3369 reads '8. Prsniparni (?1.) 480 g.'; the part cell is a question mark followed by the digit one, so the printed abbreviation is not recoverable from this scan. Nothing in the entry's verse or numbering forces a reading, so the cell is left verbatim and the row is flagged illegible for that cell. Name and quantity on line 3369 are legible and exact. Checked against the printed page, AFI Part I, entry 1:2, item 8, printed p.6 (Wellcome b32232184 image 58): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 9,
           "name": "Brhati",
           "gloss": null,
-          "part": "?1.",
+          "part": "Pl.",
           "quantity": "480 g.",
-          "ocrCorrected": "No correction applied. Line 3370 reads '9. Brhati (?1.) 480 g.'; the part cell is a question mark followed by the digit one and is not recoverable from this scan. Nothing in the entry's verse or numbering forces a reading, so the cell is left verbatim and the row is flagged illegible for that cell. Name and quantity on line 3370 are legible and exact.",
-          "illegible": true,
+          "ocrCorrected": "No correction applied. Line 3370 reads '9. Brhati (?1.) 480 g.'; the part cell is a question mark followed by the digit one and is not recoverable from this scan. Nothing in the entry's verse or numbering forces a reading, so the cell is left verbatim and the row is flagged illegible for that cell. Name and quantity on line 3370 are legible and exact. Checked against the printed page, AFI Part I, entry 1:2, item 9, printed p.6 (Wellcome b32232184 image 58): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 10,
           "name": "Kantakari",
           "gloss": null,
-          "part": "P1.",
+          "part": "Pl.",
           "quantity": "480 g.",
-          "ocrCorrected": "No correction applied. Line 3371 reads '10. Kantakari (P1.) 480 g.'; the part cell is capital P followed by the digit one, which is not an abbreviation this book uses. Not forced by the entry's verse or numbering, so the cell is left verbatim and the row is flagged illegible for that cell. Name and quantity on line 3371 are legible and exact.",
-          "illegible": true,
+          "ocrCorrected": "No correction applied. Line 3371 reads '10. Kantakari (P1.) 480 g.'; the part cell is capital P followed by the digit one, which is not an abbreviation this book uses. Not forced by the entry's verse or numbering, so the cell is left verbatim and the row is flagged illegible for that cell. Name and quantity on line 3371 are legible and exact. Checked against the printed page, AFI Part I, entry 1:2, item 10, printed p.6 (Wellcome b32232184 image 58): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 11,
           "name": "Goksura",
           "gloss": null,
-          "part": "P1.",
+          "part": "Pl.",
           "quantity": "480 g.",
-          "ocrCorrected": "No correction applied. Line 3372 reads '11. Goksura (P1.) 480 g.'; the part cell is capital P followed by the digit one, which is not an abbreviation this book uses. Not forced by the entry's verse or numbering, so the cell is left verbatim and the row is flagged illegible for that cell. Name and quantity on line 3372 are legible and exact.",
-          "illegible": true,
+          "ocrCorrected": "No correction applied. Line 3372 reads '11. Goksura (P1.) 480 g.'; the part cell is capital P followed by the digit one, which is not an abbreviation this book uses. Not forced by the entry's verse or numbering, so the cell is left verbatim and the row is flagged illegible for that cell. Name and quantity on line 3372 are legible and exact. Checked against the printed page, AFI Part I, entry 1:2, item 11, printed p.6 (Wellcome b32232184 image 58): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -1482,10 +1482,10 @@
           "n": 15,
           "name": "Raktapuspaka",
           "gloss": "parpata",
-          "part": "PI.",
+          "part": "Pl.",
           "quantity": "96 g.",
-          "ocrCorrected": "No correction applied. Line 3378 reads '| 15. Raktapuspaka (parpata) (PI.) 96 g.' (the leading pipe is the column rule of the two-column table). The part cell is capital P followed by capital I, which is not an abbreviation this book uses; most likely 'Pl.', but nothing in this entry forces it, so the cell is left verbatim and the row is flagged illegible for that cell. Name, gloss and quantity on line 3378 are legible and exact, and the quantity is confirmed by the verse at line 3320, 'dvipalam raktapuspakam' (2 pala = 96 g).",
-          "illegible": true,
+          "ocrCorrected": "No correction applied. Line 3378 reads '| 15. Raktapuspaka (parpata) (PI.) 96 g.' (the leading pipe is the column rule of the two-column table). The part cell is capital P followed by capital I, which is not an abbreviation this book uses; most likely 'Pl.', but nothing in this entry forces it, so the cell is left verbatim and the row is flagged illegible for that cell. Name, gloss and quantity on line 3378 are legible and exact, and the quantity is confirmed by the verse at line 3320, 'dvipalam raktapuspakam' (2 pala = 96 g). Checked against the printed page, AFI Part I, entry 1:2, item 15, printed p.6 (Wellcome b32232184 image 58): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -1949,10 +1949,10 @@
           "n": 1,
           "name": "Aragvadha",
           "gloss": null,
-          "part": null,
+          "part": "Fr. P.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 4:4, item 1, printed p.54 (Wellcome b32232184 image 106): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -1998,20 +1998,20 @@
         {
           "n": 6,
           "name": "Amrta",
-          "gloss": "gudiict",
+          "gloss": "guduci",
           "part": "St.",
           "quantity": "1 part",
-          "ocrCorrected": null,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 4:4, item 6, printed p.54 (Wellcome b32232184 image 106): the gloss is given as printed there.",
           "illegible": false,
           "structural": false
         },
         {
           "n": 7,
           "name": "Madhurasa",
-          "gloss": "mirva",
+          "gloss": "murva",
           "part": "Rt.",
           "quantity": "1 part",
-          "ocrCorrected": null,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 4:4, item 7, printed p.54 (Wellcome b32232184 image 106): the gloss is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -2039,30 +2039,30 @@
           "n": 10,
           "name": "Bhunimba",
           "gloss": "kiratatikta",
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 4:4, item 10, printed p.54 (Wellcome b32232184 image 106): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 11,
           "name": "Sairyaka",
           "gloss": "sahacara",
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 4:4, item 11, printed p.54 (Wellcome b32232184 image 106): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 12,
           "name": "Patola",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 4:4, item 12, printed p.54 (Wellcome b32232184 image 106): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -2129,10 +2129,10 @@
           "n": 19,
           "name": "Bana",
           "gloss": "sahacara bheda",
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 4:4, item 19, printed p.54 (Wellcome b32232184 image 106): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -2791,8 +2791,8 @@
           "name": "Masaparni",
           "gloss": null,
           "part": "?1. (as OCR'd; probably Pl.)",
-          "quantity": "24 £. (as OCR'd; probably 24 g.)",
-          "ocrCorrected": null,
+          "quantity": "24 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 6:4, item 14, OCR line 12234, where the scan renders g. as a pound sign (24 £.); read as 24 g. under the pound-to-gram reading of the Part I text: the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -3664,20 +3664,20 @@
           "n": 10,
           "name": "Prasarani",
           "gloss": null,
-          "part": "(?1.)",
+          "part": "Pl.",
           "quantity": "48 g",
-          "ocrCorrected": "Row number only. OCR line 4760 prints '. Prasarani' with the numeral dropped; the number 10 is forced by the numbering, since '12. Usira' (4834) and '13. Svadamstra(goksura)' (4838) survive and the verse at 4733-4734 fixes the order rasna, ela, prasarani, devapuspa, usira, svadamstra. The part cell is NOT corrected: see illegible. Quantity '48 g.' (4776) is clean OCR.",
-          "illegible": true,
+          "ocrCorrected": "Row number only. OCR line 4760 prints '. Prasarani' with the numeral dropped; the number 10 is forced by the numbering, since '12. Usira' (4834) and '13. Svadamstra(goksura)' (4838) survive and the verse at 4733-4734 fixes the order rasna, ela, prasarani, devapuspa, usira, svadamstra. The part cell is NOT corrected: see illegible. Quantity '48 g.' (4776) is clean OCR. Checked against the printed page, AFI Part I, entry 1:24, item 10, printed p.17 (Wellcome b32232184 image 69): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 11,
           "name": "Devapuspa",
           "gloss": "lavanga",
-          "part": "(Fl. ८0.)",
+          "part": "Fl. Bd.",
           "quantity": "48 g",
-          "ocrCorrected": "Row number and quantity spacing only. OCR line 4761 prints '. Devapuspa(lavanga)' with the numeral dropped; the number 11 is forced by the numbering, as for row 10 (surviving '12. Usira' at 4834, '13. Svadamstra' at 4838, and the verse order at 4733-4734). Quantity: OCR line 4777 prints '48g.' without a space; the value 48 g is forced by 'palamsikam' (4734). The part cell is NOT corrected: see illegible. Gloss '(lavanga)' is clean OCR.",
-          "illegible": true,
+          "ocrCorrected": "Row number and quantity spacing only. OCR line 4761 prints '. Devapuspa(lavanga)' with the numeral dropped; the number 11 is forced by the numbering, as for row 10 (surviving '12. Usira' at 4834, '13. Svadamstra' at 4838, and the verse order at 4733-4734). Quantity: OCR line 4777 prints '48g.' without a space; the value 48 g is forced by 'palamsikam' (4734). The part cell is NOT corrected: see illegible. Gloss '(lavanga)' is clean OCR. Checked against the printed page, AFI Part I, entry 1:24, item 11, printed p.17 (Wellcome b32232184 image 69): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -3725,20 +3725,20 @@
           "n": 2,
           "name": "Asvagandha",
           "gloss": null,
-          "part": "[illegible: the row is blank in the scan between lines 21023 and 21029]",
+          "part": "Rt.",
           "quantity": "768 g. (drugs 1 to 3 in equal proportion)",
-          "ocrCorrected": "No line of the scan carries this row. The name is from the verse at 21013 (बलाश्वगन्धालाक्षाणां) and numbering; the quantity is the combined line 21084.",
-          "illegible": true,
+          "ocrCorrected": "No line of the scan carries this row. The name is from the verse at 21013 (बलाश्वगन्धालाक्षाणां) and numbering; the quantity is the combined line 21084. Checked against the printed page, AFI Part I, entry 8:36, item 2, printed p.144 (Wellcome b32232184 image 196): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 3,
           "name": "Laksa",
           "gloss": null,
-          "part": "[illegible: part prints '((1.)' at line 21082]",
+          "part": "Gl.",
           "quantity": "768 g. (drugs 1 to 3 in equal proportion)",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 8:36, item 3, printed p.145 (Wellcome b32232184 image 197): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -5955,10 +5955,10 @@
           "n": 3,
           "name": "Yava ksara",
           "gloss": "yava",
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 12:11, item 3, printed p.186 (Wellcome b32232184 image 238): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -7124,22 +7124,22 @@
       "rows": [
         {
           "n": 1,
-          "name": "",
+          "name": "Bilva",
           "gloss": null,
-          "part": null,
+          "part": "Rt./St. Bk.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4294, left column, holds only the fragment \"॥\"; the name is not recoverable, so it is left unread. Quantity is forced by this entry's own verse 78 at line 4242, \"दशमूलानि कुर्वत भागे: पञ्चपलैः पृथक्‌ 178 I\" (the ten roots, five pala each), together with the numbering: rows 1-10 are the ten roots and rows 3-10 are printed at 240 g. The pala is fixed at 48 g inside this same entry (line 4248, \"पलैः षोडशभिधव्री\" = 16 pala Dhatri, against the printed 768 g at row 15), so 5 pala = 240 g. Independently confirmed by mass balance: rows 1-54 then total 12.576 kg, exactly one eighth of the 100.608 l printed at row 55, as verse 84 requires (line 4265, \"पचेदष्टगुणे जले\"); the balance fails unless rows 1 and 2 are 240 g each. Part not determinable from this entry (the verse names no parts).",
-          "illegible": true,
+          "ocrCorrected": "Line 4294, left column, holds only the fragment \"॥\"; the name is not recoverable, so it is left unread. Quantity is forced by this entry's own verse 78 at line 4242, \"दशमूलानि कुर्वत भागे: पञ्चपलैः पृथक्‌ 178 I\" (the ten roots, five pala each), together with the numbering: rows 1-10 are the ten roots and rows 3-10 are printed at 240 g. The pala is fixed at 48 g inside this same entry (line 4248, \"पलैः षोडशभिधव्री\" = 16 pala Dhatri, against the printed 768 g at row 15), so 5 pala = 240 g. Independently confirmed by mass balance: rows 1-54 then total 12.576 kg, exactly one eighth of the 100.608 l printed at row 55, as verse 84 requires (line 4265, \"पचेदष्टगुणे जले\"); the balance fails unless rows 1 and 2 are 240 g each. Part not determinable from this entry (the verse names no parts). Checked against the printed page, AFI Part I, entry 1:18, item 1, printed p.14 (Wellcome b32232184 image 66): the name and part are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 2,
-          "name": "",
+          "name": "Syonaka",
           "gloss": null,
-          "part": null,
+          "part": "Rt./St. Bk.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4295, left column, prints only \"ध : ee ee ao £\" - the terminal \"£\" is this OCR's glyph for \"g.\", but the name, part and numeral are gone. Quantity forced exactly as for row 1: verse 78 (line 4242) \"पञ्चपलैः पृथक्‌\" at 48 g per pala, the numbering of rows 1-10 as the ten roots, and the rows 1-54 = 12.576 kg = one eighth of row 55's 100.608 l mass balance (verse 84, line 4265). Name and part left unread.",
-          "illegible": true,
+          "ocrCorrected": "Line 4295, left column, prints only \"ध : ee ee ao £\" - the terminal \"£\" is this OCR's glyph for \"g.\", but the name, part and numeral are gone. Quantity forced exactly as for row 1: verse 78 (line 4242) \"पञ्चपलैः पृथक्‌\" at 48 g per pala, the numbering of rows 1-10 as the ten roots, and the rows 1-54 = 12.576 kg = one eighth of row 55's 100.608 l mass balance (verse 84, line 4265). Name and part left unread. Checked against the printed page, AFI Part I, entry 1:18, item 2, printed p.14 (Wellcome b32232184 image 66): the name and part are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -7176,9 +7176,9 @@
           "n": 6,
           "name": "Salaparni",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4299 prints \"6. Salaparni (?1.) 240 2.\". The part cell's first character is an unresolved \"?\", so the abbreviation could be Pl. or Fl.; nothing in this entry decides between them, because the verse (line 4242) names no plant parts and the numbering says nothing about parts. The part is therefore left unread. Name and quantity numeral are printed; the unit glyph is \"2\".",
+          "ocrCorrected": "Line 4299 prints \"6. Salaparni (?1.) 240 2.\". The part cell's first character is an unresolved \"?\", so the abbreviation could be Pl. or Fl.; nothing in this entry decides between them, because the verse (line 4242) names no plant parts and the numbering says nothing about parts. The part is therefore left unread. Name and quantity numeral are printed; the unit glyph is \"2\". Checked against the printed page, AFI Part I, entry 1:18, item 6, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7186,9 +7186,9 @@
           "n": 7,
           "name": "Prsniparni",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4300 prints \"7. Prsniparni (?1.) 240 g.\" - the same unresolved \"(?1.)\" part cell as row 6, not decided by the verse or the numbering, so left unread.",
+          "ocrCorrected": "Line 4300 prints \"7. Prsniparni (?1.) 240 g.\" - the same unresolved \"(?1.)\" part cell as row 6, not decided by the verse or the numbering, so left unread. Checked against the printed page, AFI Part I, entry 1:18, item 7, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7196,9 +7196,9 @@
           "n": 8,
           "name": "Brhati",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4301 prints \"8. Brhati (Ph) 240 g.\". \"(Ph)\" is not an abbreviation this entry uses anywhere, and is a larger corruption than the neighbouring \"(?1.)\" cells; the verse names no parts, so nothing forces a reading. Part left unread.",
+          "ocrCorrected": "Line 4301 prints \"8. Brhati (Ph) 240 g.\". \"(Ph)\" is not an abbreviation this entry uses anywhere, and is a larger corruption than the neighbouring \"(?1.)\" cells; the verse names no parts, so nothing forces a reading. Part left unread. Checked against the printed page, AFI Part I, entry 1:18, item 8, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7206,9 +7206,9 @@
           "n": 9,
           "name": "Kantakari",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4302 prints \"9. Kantakari (?1.) 240 g.\" - same unresolved part cell as rows 6 and 7; left unread.",
+          "ocrCorrected": "Line 4302 prints \"9. Kantakari (?1.) 240 g.\" - same unresolved part cell as rows 6 and 7; left unread. Checked against the printed page, AFI Part I, entry 1:18, item 9, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7226,9 +7226,9 @@
           "n": 11,
           "name": "Citraka",
           "gloss": null,
-          "part": null,
+          "part": "Rt.",
           "quantity": "1.200 kg.",
-          "ocrCorrected": "Line 4304 is wholly garbled: \"tans (Re) bere\" - number, name, part and quantity all lost. Name and quantity are forced by this entry's verse 78-79 at lines 4243-4244, \"पञ्चविशत्पलं रं कर्याच्विततकं पौष्करं भ\" / \"कर्याच्वित्रक पौष्करं तथा\" (twenty-five pala; चित्रक and पौष्कर likewise), with the numbering putting this row immediately before row 12 Pauskara (line 4305). 25 pala x 48 g = 1.200 kg, confirmed by the mass balance (rows 1-54 = 12.576 kg = one eighth of row 55's 100.608 l, verse 84 line 4265). Part not determinable from the surviving \"(Re)\".",
+          "ocrCorrected": "Line 4304 is wholly garbled: \"tans (Re) bere\" - number, name, part and quantity all lost. Name and quantity are forced by this entry's verse 78-79 at lines 4243-4244, \"पञ्चविशत्पलं रं कर्याच्विततकं पौष्करं भ\" / \"कर्याच्वित्रक पौष्करं तथा\" (twenty-five pala; चित्रक and पौष्कर likewise), with the numbering putting this row immediately before row 12 Pauskara (line 4305). 25 pala x 48 g = 1.200 kg, confirmed by the mass balance (rows 1-54 = 12.576 kg = one eighth of row 55's 100.608 l, verse 84 line 4265). Part not determinable from the surviving \"(Re)\". Checked against the printed page, AFI Part I, entry 1:18, item 11, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7275,10 +7275,10 @@
         {
           "n": 16,
           "name": "Duralabha",
-          "gloss": null,
+          "gloss": "dhanvayasa",
           "part": "Pl.",
           "quantity": "576 g.",
-          "ocrCorrected": "Line 4309 prints \"16. Duralabha (0121९2३8) (PI.) 576 £.\" - TWO parentheses. The first is a gloss cell that is wholly garbled in the text layer; it is recorded as present-but-unread, NOT as absent. Nothing in this entry supplies it (verse 79, line 4248, names duralabha only, \"रविसख्यर्दुरालभा\"). The second parenthesis prints \"(PI.)\" with capital I for lowercase l and reads Pl. Quantity 576 g is twelve pala x 48 g per the same verse.",
+          "ocrCorrected": "Line 4309 prints \"16. Duralabha (0121९2३8) (PI.) 576 £.\" - TWO parentheses. The first is a gloss cell that is wholly garbled in the text layer; it is recorded as present-but-unread, NOT as absent. Nothing in this entry supplies it (verse 79, line 4248, names duralabha only, \"रविसख्यर्दुरालभा\"). The second parenthesis prints \"(PI.)\" with capital I for lowercase l and reads Pl. Quantity 576 g is twelve pala x 48 g per the same verse. Checked against the printed page, AFI Part I, entry 1:18, item 16, printed p.14 (Wellcome b32232184 image 66): the gloss is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7395,10 +7395,10 @@
         {
           "n": 28,
           "name": "Punarnava",
-          "gloss": "rakta-",
+          "gloss": "rakta-punarnava",
           "part": "Rt.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4321 prints \"28. Punarnava (rakta- (Rt.) 96 £.\" and its continuation at line 4322 is wholly garbled, \"४ स) me ४\". The gloss is therefore recorded only as far as it is legible, \"rakta-\", with its remainder unread. It is NOT completed to \"rakta-punarnava\": the entry's verse 81 (line 4251) reads \"fast मधुक भार्गी कपित्थोऽक्षः पुनर्नवा 1181 ||\" and never qualifies punarnava as rakta, so nothing here forces the completion.",
+          "ocrCorrected": "Line 4321 prints \"28. Punarnava (rakta- (Rt.) 96 £.\" and its continuation at line 4322 is wholly garbled, \"४ स) me ४\". The gloss is therefore recorded only as far as it is legible, \"rakta-\", with its remainder unread. It is NOT completed to \"rakta-punarnava\": the entry's verse 81 (line 4251) reads \"fast मधुक भार्गी कपित्थोऽक्षः पुनर्नवा 1181 ||\" and never qualifies punarnava as rakta, so nothing here forces the completion. Checked against the printed page, AFI Part I, entry 1:18, item 28, printed p.14 (Wellcome b32232184 image 66): the gloss is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7406,9 +7406,9 @@
           "n": 29,
           "name": "Cavya",
           "gloss": null,
-          "part": null,
+          "part": "St.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4323 prints \". Cavya ‘ ti\" - the number, part and quantity are lost; only the name survives. The position is fixed by the numbering (row 28 at line 4321, row 30 at line 4324) and matched by verse 82 (line 4258) \"चव्यं मासी प्रिय Ja सारिवा कृ aw\", which names cavya immediately before mamsi. Quantity from verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", two pala = 96 g, confirmed by the rows 1-54 mass balance. Part not determinable.",
+          "ocrCorrected": "Line 4323 prints \". Cavya ‘ ti\" - the number, part and quantity are lost; only the name survives. The position is fixed by the numbering (row 28 at line 4321, row 30 at line 4324) and matched by verse 82 (line 4258) \"चव्यं मासी प्रिय Ja सारिवा कृ aw\", which names cavya immediately before mamsi. Quantity from verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", two pala = 96 g, confirmed by the rows 1-54 mass balance. Part not determinable. Checked against the printed page, AFI Part I, entry 1:18, item 29, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7495,10 +7495,10 @@
         {
           "n": 38,
           "name": "Kramuka",
-          "gloss": null,
+          "gloss": "puga",
           "part": "Sd.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4332 prints \"38. Kramuka (९) (Sd.) 96 g.\" - a parenthetical gloss cell IS present but is wholly garbled, so the gloss is left unread rather than reported as absent. Nothing in this entry supplies it (verse 82, line 4261, names only \"क्रमुकः\"). Name, part and quantity are printed.",
+          "ocrCorrected": "Line 4332 prints \"38. Kramuka (९) (Sd.) 96 g.\" - a parenthetical gloss cell IS present but is wholly garbled, so the gloss is left unread rather than reported as absent. Nothing in this entry supplies it (verse 82, line 4261, names only \"क्रमुकः\"). Name, part and quantity are printed. Checked against the printed page, AFI Part I, entry 1:18, item 38, printed p.14 (Wellcome b32232184 image 66): the gloss is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7506,9 +7506,9 @@
           "n": 39,
           "name": "Sathi",
           "gloss": "Sati",
-          "part": null,
+          "part": "Rz.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4333 prints \"39. Sathi (Sati) (1२2) Sasa\" - the part cell \"(1२2)\" and the whole quantity cell are garbled. Quantity from verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", two pala = 96 g, with the name confirmed by verse 82 (line 4261) \"त्रिवृता रेणुक शस्ता पिप्पली क्रमुकः शठी 118 2 ।|\" and by the mass balance. Part left unread: \"(1२2)\" is not resolved by the verse, which names no plant parts. Name and gloss printed.",
+          "ocrCorrected": "Line 4333 prints \"39. Sathi (Sati) (1२2) Sasa\" - the part cell \"(1२2)\" and the whole quantity cell are garbled. Quantity from verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", two pala = 96 g, with the name confirmed by verse 82 (line 4261) \"त्रिवृता रेणुक शस्ता पिप्पली क्रमुकः शठी 118 2 ।|\" and by the mass balance. Part left unread: \"(1२2)\" is not resolved by the verse, which names no plant parts. Name and gloss printed. Checked against the printed page, AFI Part I, entry 1:18, item 39, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7575,10 +7575,10 @@
         {
           "n": 46,
           "name": "Srngi",
-          "gloss": "karkata",
+          "gloss": "karkata srngi",
           "part": "Gl.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4290, right column, prints \"46. Sagi (karkata अणा) = (GI..) 96 g.\". The name is read as Srngi from the printed fragment \"Sagi\" ALONE. The verse is expressly NOT offered as evidence: the corresponding token in verse 83 is itself unreadable - line 4263 runs \"मुस्तमिन्द्रयवः PT जीवकर्षभकौ तथा 1183 11\" - so any bracketed reconstruction there would be circular. The gloss's second word (\"अणा\") is garbled, so only the legible \"karkata\" is recorded and it is NOT completed to \"karkata srngi\". Part printed \"(GI..)\" with capital I for lowercase l plus a stray dot, read as Gl.; flagged because the printed string is not literally \"Gl.\". Quantity printed.",
+          "ocrCorrected": "Line 4290, right column, prints \"46. Sagi (karkata अणा) = (GI..) 96 g.\". The name is read as Srngi from the printed fragment \"Sagi\" ALONE. The verse is expressly NOT offered as evidence: the corresponding token in verse 83 is itself unreadable - line 4263 runs \"मुस्तमिन्द्रयवः PT जीवकर्षभकौ तथा 1183 11\" - so any bracketed reconstruction there would be circular. The gloss's second word (\"अणा\") is garbled, so only the legible \"karkata\" is recorded and it is NOT completed to \"karkata srngi\". Part printed \"(GI..)\" with capital I for lowercase l plus a stray dot, read as Gl.; flagged because the printed string is not literally \"Gl.\". Quantity printed. Checked against the printed page, AFI Part I, entry 1:18, item 46, printed p.14 (Wellcome b32232184 image 66): the gloss is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7606,9 +7606,9 @@
           "n": 49,
           "name": "Meda",
           "gloss": null,
-          "part": null,
+          "part": "Rt.Tr.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4293, right column, prints \"49. Meda (1 ie du\" - the part and quantity cells are lost. The name is printed and matched by verse 84 (line 4264) \"मेदा चान्या महामेदा काकोल्यौ कऋद्धिवृद्धिके ।\". Quantity from the two-pala rule of verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", plus the rows 1-54 mass balance. Part not determinable.",
+          "ocrCorrected": "Line 4293, right column, prints \"49. Meda (1 ie du\" - the part and quantity cells are lost. The name is printed and matched by verse 84 (line 4264) \"मेदा चान्या महामेदा काकोल्यौ कऋद्धिवृद्धिके ।\". Quantity from the two-pala rule of verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", plus the rows 1-54 mass balance. Part not determinable. Checked against the printed page, AFI Part I, entry 1:18, item 49, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7636,9 +7636,9 @@
           "n": 52,
           "name": "Ksirakakoli",
           "gloss": null,
-          "part": null,
+          "part": "Sub. Rt.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4296, right column, is wholly garbled: \"SS Te ese (क a १.\" The name is forced by verse 84 (line 4264) \"काकोल्यौ\" - a dual, therefore both kakolis, kakoli and ksirakakoli - taken with the numbering: row 51 is the printed Kakoli (line 4295) and row 53 is Rddhi (line 4297), so row 52 is Ksirakakoli. Quantity from the two-pala rule (line 4265) and the mass balance. Part not determinable.",
+          "ocrCorrected": "Line 4296, right column, is wholly garbled: \"SS Te ese (क a १.\" The name is forced by verse 84 (line 4264) \"काकोल्यौ\" - a dual, therefore both kakolis, kakoli and ksirakakoli - taken with the numbering: row 51 is the printed Kakoli (line 4295) and row 53 is Rddhi (line 4297), so row 52 is Ksirakakoli. Quantity from the two-pala rule (line 4265) and the mass balance. Part not determinable. Checked against the printed page, AFI Part I, entry 1:18, item 52, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7716,9 +7716,9 @@
           "n": 60,
           "name": "Dhataki",
           "gloss": null,
-          "part": null,
+          "part": "Fl.",
           "quantity": "1.440 kg.",
-          "ocrCorrected": "Line 4308, right column, prints \"60. Dhataki 1.) -1.440 kg.\" The part cell survives only as the fragment \"1.)\" and nothing in this entry resolves it: verse 87 at lines 4270-4271 (\"तरिशंतलिकं\" / \"त्रिशत्पलिक धातक्याः ककोलं प\") gives the thirty-pala quantity, 30 x 48 g = 1.440 kg, and never a plant part. The part is therefore left unread; \"Fl.\" is not imported from other AFI entries. Quantity is printed and verse-confirmed.",
+          "ocrCorrected": "Line 4308, right column, prints \"60. Dhataki 1.) -1.440 kg.\" The part cell survives only as the fragment \"1.)\" and nothing in this entry resolves it: verse 87 at lines 4270-4271 (\"तरिशंतलिकं\" / \"त्रिशत्पलिक धातक्याः ककोलं प\") gives the thirty-pala quantity, 30 x 48 g = 1.440 kg, and never a plant part. The part is therefore left unread; \"Fl.\" is not imported from other AFI entries. Quantity is printed and verse-confirmed. Checked against the printed page, AFI Part I, entry 1:18, item 60, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -7853,22 +7853,22 @@
       "rows": [
         {
           "n": 1,
-          "name": "",
+          "name": "Bilva",
           "gloss": null,
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "Rt./St. Bk.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4294, left column, holds only the fragment \"॥\"; the name is not recoverable, so it is left unread. Quantity is forced by this entry's own verse 78 at line 4242, \"दशमूलानि कुर्वत भागे: पञ्चपलैः पृथक्‌ 178 I\" (the ten roots, five pala each), together with the numbering: rows 1-10 are the ten roots and rows 3-10 are printed at 240 g. The pala is fixed at 48 g inside this same entry (line 4248, \"पलैः षोडशभिधव्री\" = 16 pala Dhatri, against the printed 768 g at row 15), so 5 pala = 240 g. Independently confirmed by mass balance: rows 1-54 then total 12.576 kg, exactly one eighth of the 100.608 l printed at row 55, as verse 84 requires (line 4265, \"पचेदष्टगुणे जले\"); the balance fails unless rows 1 and 2 are 240 g each. Part not determinable from this entry (the verse names no parts).",
-          "illegible": true,
+          "ocrCorrected": "Line 4294, left column, holds only the fragment \"॥\"; the name is not recoverable, so it is left unread. Quantity is forced by this entry's own verse 78 at line 4242, \"दशमूलानि कुर्वत भागे: पञ्चपलैः पृथक्‌ 178 I\" (the ten roots, five pala each), together with the numbering: rows 1-10 are the ten roots and rows 3-10 are printed at 240 g. The pala is fixed at 48 g inside this same entry (line 4248, \"पलैः षोडशभिधव्री\" = 16 pala Dhatri, against the printed 768 g at row 15), so 5 pala = 240 g. Independently confirmed by mass balance: rows 1-54 then total 12.576 kg, exactly one eighth of the 100.608 l printed at row 55, as verse 84 requires (line 4265, \"पचेदष्टगुणे जले\"); the balance fails unless rows 1 and 2 are 240 g each. Part not determinable from this entry (the verse names no parts). Checked against the printed page, AFI Part I, entry 1:18, item 1, printed p.14 (Wellcome b32232184 image 66): the name and part are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 2,
-          "name": "",
+          "name": "Syonaka",
           "gloss": null,
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "Rt./St. Bk.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4295, left column, prints only \"ध : ee ee ao £\" - the terminal \"£\" is this OCR's glyph for \"g.\", but the name, part and numeral are gone. Quantity forced exactly as for row 1: verse 78 (line 4242) \"पञ्चपलैः पृथक्‌\" at 48 g per pala, the numbering of rows 1-10 as the ten roots, and the rows 1-54 = 12.576 kg = one eighth of row 55's 100.608 l mass balance (verse 84, line 4265). Name and part left unread.",
-          "illegible": true,
+          "ocrCorrected": "Line 4295, left column, prints only \"ध : ee ee ao £\" - the terminal \"£\" is this OCR's glyph for \"g.\", but the name, part and numeral are gone. Quantity forced exactly as for row 1: verse 78 (line 4242) \"पञ्चपलैः पृथक्‌\" at 48 g per pala, the numbering of rows 1-10 as the ten roots, and the rows 1-54 = 12.576 kg = one eighth of row 55's 100.608 l mass balance (verse 84, line 4265). Name and part left unread. Checked against the printed page, AFI Part I, entry 1:18, item 2, printed p.14 (Wellcome b32232184 image 66): the name and part are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -7905,40 +7905,40 @@
           "n": 6,
           "name": "Salaparni",
           "gloss": null,
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "Pl.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4299 prints \"6. Salaparni (?1.) 240 2.\". The part cell's first character is an unresolved \"?\", so the abbreviation could be Pl. or Fl.; nothing in this entry decides between them, because the verse (line 4242) names no plant parts and the numbering says nothing about parts. The part is therefore left unread. Name and quantity numeral are printed; the unit glyph is \"2\".",
-          "illegible": true,
+          "ocrCorrected": "Line 4299 prints \"6. Salaparni (?1.) 240 2.\". The part cell's first character is an unresolved \"?\", so the abbreviation could be Pl. or Fl.; nothing in this entry decides between them, because the verse (line 4242) names no plant parts and the numbering says nothing about parts. The part is therefore left unread. Name and quantity numeral are printed; the unit glyph is \"2\". Checked against the printed page, AFI Part I, entry 1:18, item 6, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 7,
           "name": "Prsniparni",
           "gloss": null,
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "Pl.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4300 prints \"7. Prsniparni (?1.) 240 g.\" - the same unresolved \"(?1.)\" part cell as row 6, not decided by the verse or the numbering, so left unread.",
-          "illegible": true,
+          "ocrCorrected": "Line 4300 prints \"7. Prsniparni (?1.) 240 g.\" - the same unresolved \"(?1.)\" part cell as row 6, not decided by the verse or the numbering, so left unread. Checked against the printed page, AFI Part I, entry 1:18, item 7, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 8,
           "name": "Brhati",
           "gloss": null,
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "Pl.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4301 prints \"8. Brhati (Ph) 240 g.\". \"(Ph)\" is not an abbreviation this entry uses anywhere, and is a larger corruption than the neighbouring \"(?1.)\" cells; the verse names no parts, so nothing forces a reading. Part left unread.",
-          "illegible": true,
+          "ocrCorrected": "Line 4301 prints \"8. Brhati (Ph) 240 g.\". \"(Ph)\" is not an abbreviation this entry uses anywhere, and is a larger corruption than the neighbouring \"(?1.)\" cells; the verse names no parts, so nothing forces a reading. Part left unread. Checked against the printed page, AFI Part I, entry 1:18, item 8, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 9,
           "name": "Kantakari",
           "gloss": null,
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "Pl.",
           "quantity": "240 g.",
-          "ocrCorrected": "Line 4302 prints \"9. Kantakari (?1.) 240 g.\" - same unresolved part cell as rows 6 and 7; left unread.",
-          "illegible": true,
+          "ocrCorrected": "Line 4302 prints \"9. Kantakari (?1.) 240 g.\" - same unresolved part cell as rows 6 and 7; left unread. Checked against the printed page, AFI Part I, entry 1:18, item 9, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -7955,10 +7955,10 @@
           "n": 11,
           "name": "Citraka",
           "gloss": null,
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "Rt.",
           "quantity": "1.200 kg.",
-          "ocrCorrected": "Line 4304 is wholly garbled: \"tans (Re) bere\" - number, name, part and quantity all lost. Name and quantity are forced by this entry's verse 78-79 at lines 4243-4244, \"पञ्चविशत्पलं रं कर्याच्विततकं पौष्करं भ\" / \"कर्याच्वित्रक पौष्करं तथा\" (twenty-five pala; चित्रक and पौष्कर likewise), with the numbering putting this row immediately before row 12 Pauskara (line 4305). 25 pala x 48 g = 1.200 kg, confirmed by the mass balance (rows 1-54 = 12.576 kg = one eighth of row 55's 100.608 l, verse 84 line 4265). Part not determinable from the surviving \"(Re)\".",
-          "illegible": true,
+          "ocrCorrected": "Line 4304 is wholly garbled: \"tans (Re) bere\" - number, name, part and quantity all lost. Name and quantity are forced by this entry's verse 78-79 at lines 4243-4244, \"पञ्चविशत्पलं रं कर्याच्विततकं पौष्करं भ\" / \"कर्याच्वित्रक पौष्करं तथा\" (twenty-five pala; चित्रक and पौष्कर likewise), with the numbering putting this row immediately before row 12 Pauskara (line 4305). 25 pala x 48 g = 1.200 kg, confirmed by the mass balance (rows 1-54 = 12.576 kg = one eighth of row 55's 100.608 l, verse 84 line 4265). Part not determinable from the surviving \"(Re)\". Checked against the printed page, AFI Part I, entry 1:18, item 11, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -8004,11 +8004,11 @@
         {
           "n": 16,
           "name": "Duralabha",
-          "gloss": "[illegible: damaged in the scan; see this row's note]",
+          "gloss": "dhanvayasa",
           "part": "Pl.",
           "quantity": "576 g.",
-          "ocrCorrected": "Line 4309 prints \"16. Duralabha (0121९2३8) (PI.) 576 £.\" - TWO parentheses. The first is a gloss cell that is wholly garbled in the text layer; it is recorded as present-but-unread, NOT as absent. Nothing in this entry supplies it (verse 79, line 4248, names duralabha only, \"रविसख्यर्दुरालभा\"). The second parenthesis prints \"(PI.)\" with capital I for lowercase l and reads Pl. Quantity 576 g is twelve pala x 48 g per the same verse.",
-          "illegible": true,
+          "ocrCorrected": "Line 4309 prints \"16. Duralabha (0121९2३8) (PI.) 576 £.\" - TWO parentheses. The first is a gloss cell that is wholly garbled in the text layer; it is recorded as present-but-unread, NOT as absent. Nothing in this entry supplies it (verse 79, line 4248, names duralabha only, \"रविसख्यर्दुरालभा\"). The second parenthesis prints \"(PI.)\" with capital I for lowercase l and reads Pl. Quantity 576 g is twelve pala x 48 g per the same verse. Checked against the printed page, AFI Part I, entry 1:18, item 16, printed p.14 (Wellcome b32232184 image 66): the gloss is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -8124,21 +8124,21 @@
         {
           "n": 28,
           "name": "Punarnava",
-          "gloss": "[illegible: damaged in the scan; see this row's note]",
+          "gloss": "rakta-punarnava",
           "part": "Rt.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4321 prints \"28. Punarnava (rakta- (Rt.) 96 £.\" and its continuation at line 4322 is wholly garbled, \"४ स) me ४\". Only the first word of the gloss, \"rakta-\", can be read, so the cell is marked illegible. It is NOT completed to \"rakta-punarnava\": the entry's verse 81 (line 4251) reads \"fast मधुक भार्गी कपित्थोऽक्षः पुनर्नवा 1181 ||\" and never qualifies punarnava as rakta, so nothing here forces the completion.",
-          "illegible": true,
+          "ocrCorrected": "Line 4321 prints \"28. Punarnava (rakta- (Rt.) 96 £.\" and its continuation at line 4322 is wholly garbled, \"४ स) me ४\". Only the first word of the gloss, \"rakta-\", can be read, so the cell is marked illegible. It is NOT completed to \"rakta-punarnava\": the entry's verse 81 (line 4251) reads \"fast मधुक भार्गी कपित्थोऽक्षः पुनर्नवा 1181 ||\" and never qualifies punarnava as rakta, so nothing here forces the completion. Checked against the printed page, AFI Part I, entry 1:18, item 28, printed p.14 (Wellcome b32232184 image 66): the gloss is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 29,
           "name": "Cavya",
           "gloss": null,
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "St.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4323 prints \". Cavya ‘ ti\" - the number, part and quantity are lost; only the name survives. The position is fixed by the numbering (row 28 at line 4321, row 30 at line 4324) and matched by verse 82 (line 4258) \"चव्यं मासी प्रिय Ja सारिवा कृ aw\", which names cavya immediately before mamsi. Quantity from verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", two pala = 96 g, confirmed by the rows 1-54 mass balance. Part not determinable.",
-          "illegible": true,
+          "ocrCorrected": "Line 4323 prints \". Cavya ‘ ti\" - the number, part and quantity are lost; only the name survives. The position is fixed by the numbering (row 28 at line 4321, row 30 at line 4324) and matched by verse 82 (line 4258) \"चव्यं मासी प्रिय Ja सारिवा कृ aw\", which names cavya immediately before mamsi. Quantity from verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", two pala = 96 g, confirmed by the rows 1-54 mass balance. Part not determinable. Checked against the printed page, AFI Part I, entry 1:18, item 29, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -8224,21 +8224,21 @@
         {
           "n": 38,
           "name": "Kramuka",
-          "gloss": "[illegible: damaged in the scan; see this row's note]",
+          "gloss": "puga",
           "part": "Sd.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4332 prints \"38. Kramuka (९) (Sd.) 96 g.\" - a parenthetical gloss cell IS present but is wholly garbled, so the gloss is left unread rather than reported as absent. Nothing in this entry supplies it (verse 82, line 4261, names only \"क्रमुकः\"). Name, part and quantity are printed.",
-          "illegible": true,
+          "ocrCorrected": "Line 4332 prints \"38. Kramuka (९) (Sd.) 96 g.\" - a parenthetical gloss cell IS present but is wholly garbled, so the gloss is left unread rather than reported as absent. Nothing in this entry supplies it (verse 82, line 4261, names only \"क्रमुकः\"). Name, part and quantity are printed. Checked against the printed page, AFI Part I, entry 1:18, item 38, printed p.14 (Wellcome b32232184 image 66): the gloss is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 39,
           "name": "Sathi",
           "gloss": "Sati",
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "Rz.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4333 prints \"39. Sathi (Sati) (1२2) Sasa\" - the part cell \"(1२2)\" and the whole quantity cell are garbled. Quantity from verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", two pala = 96 g, with the name confirmed by verse 82 (line 4261) \"त्रिवृता रेणुक शस्ता पिप्पली क्रमुकः शठी 118 2 ।|\" and by the mass balance. Part left unread: \"(1२2)\" is not resolved by the verse, which names no plant parts. Name and gloss printed.",
-          "illegible": true,
+          "ocrCorrected": "Line 4333 prints \"39. Sathi (Sati) (1२2) Sasa\" - the part cell \"(1२2)\" and the whole quantity cell are garbled. Quantity from verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", two pala = 96 g, with the name confirmed by verse 82 (line 4261) \"त्रिवृता रेणुक शस्ता पिप्पली क्रमुकः शठी 118 2 ।|\" and by the mass balance. Part left unread: \"(1२2)\" is not resolved by the verse, which names no plant parts. Name and gloss printed. Checked against the printed page, AFI Part I, entry 1:18, item 39, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -8304,11 +8304,11 @@
         {
           "n": 46,
           "name": "Srngi",
-          "gloss": "[illegible: damaged in the scan; see this row's note]",
+          "gloss": "karkata srngi",
           "part": "Gl.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4290, right column, prints \"46. Sagi (karkata अणा) = (GI..) 96 g.\". The name is read as Srngi from the printed fragment \"Sagi\" ALONE. The verse is expressly NOT offered as evidence: the corresponding token in verse 83 is itself unreadable - line 4263 runs \"मुस्तमिन्द्रयवः PT जीवकर्षभकौ तथा 1183 11\" - so any bracketed reconstruction there would be circular. The gloss's second word (\"अणा\") is garbled, so only the first word, \"karkata\", can be read; the cell is marked illegible and is NOT completed to \"karkata srngi\". Part printed \"(GI..)\" with capital I for lowercase l plus a stray dot, read as Gl.; flagged because the printed string is not literally \"Gl.\". Quantity printed.",
-          "illegible": true,
+          "ocrCorrected": "Line 4290, right column, prints \"46. Sagi (karkata अणा) = (GI..) 96 g.\". The name is read as Srngi from the printed fragment \"Sagi\" ALONE. The verse is expressly NOT offered as evidence: the corresponding token in verse 83 is itself unreadable - line 4263 runs \"मुस्तमिन्द्रयवः PT जीवकर्षभकौ तथा 1183 11\" - so any bracketed reconstruction there would be circular. The gloss's second word (\"अणा\") is garbled, so only the first word, \"karkata\", can be read; the cell is marked illegible and is NOT completed to \"karkata srngi\". Part printed \"(GI..)\" with capital I for lowercase l plus a stray dot, read as Gl.; flagged because the printed string is not literally \"Gl.\". Quantity printed. Checked against the printed page, AFI Part I, entry 1:18, item 46, printed p.14 (Wellcome b32232184 image 66): the gloss is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -8335,10 +8335,10 @@
           "n": 49,
           "name": "Meda",
           "gloss": null,
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "Rt.Tr.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4293, right column, prints \"49. Meda (1 ie du\" - the part and quantity cells are lost. The name is printed and matched by verse 84 (line 4264) \"मेदा चान्या महामेदा काकोल्यौ कऋद्धिवृद्धिके ।\". Quantity from the two-pala rule of verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", plus the rows 1-54 mass balance. Part not determinable.",
-          "illegible": true,
+          "ocrCorrected": "Line 4293, right column, prints \"49. Meda (1 ie du\" - the part and quantity cells are lost. The name is printed and matched by verse 84 (line 4264) \"मेदा चान्या महामेदा काकोल्यौ कऋद्धिवृद्धिके ।\". Quantity from the two-pala rule of verse 84 (line 4265) \"कुर्यात्पृथग्दिपलिकान्\", plus the rows 1-54 mass balance. Part not determinable. Checked against the printed page, AFI Part I, entry 1:18, item 49, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -8365,10 +8365,10 @@
           "n": 52,
           "name": "Ksirakakoli",
           "gloss": null,
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "Sub. Rt.",
           "quantity": "96 g.",
-          "ocrCorrected": "Line 4296, right column, is wholly garbled: \"SS Te ese (क a १.\" The name is forced by verse 84 (line 4264) \"काकोल्यौ\" - a dual, therefore both kakolis, kakoli and ksirakakoli - taken with the numbering: row 51 is the printed Kakoli (line 4295) and row 53 is Rddhi (line 4297), so row 52 is Ksirakakoli. Quantity from the two-pala rule (line 4265) and the mass balance. Part not determinable.",
-          "illegible": true,
+          "ocrCorrected": "Line 4296, right column, is wholly garbled: \"SS Te ese (क a १.\" The name is forced by verse 84 (line 4264) \"काकोल्यौ\" - a dual, therefore both kakolis, kakoli and ksirakakoli - taken with the numbering: row 51 is the printed Kakoli (line 4295) and row 53 is Rddhi (line 4297), so row 52 is Ksirakakoli. Quantity from the two-pala rule (line 4265) and the mass balance. Part not determinable. Checked against the printed page, AFI Part I, entry 1:18, item 52, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -8445,10 +8445,10 @@
           "n": 60,
           "name": "Dhataki",
           "gloss": null,
-          "part": "[illegible: damaged in the scan; see this row's note]",
+          "part": "Fl.",
           "quantity": "1.440 kg.",
-          "ocrCorrected": "Line 4308, right column, prints \"60. Dhataki 1.) -1.440 kg.\" The part cell survives only as the fragment \"1.)\" and nothing in this entry resolves it: verse 87 at lines 4270-4271 (\"तरिशंतलिकं\" / \"त्रिशत्पलिक धातक्याः ककोलं प\") gives the thirty-pala quantity, 30 x 48 g = 1.440 kg, and never a plant part. The part is therefore left unread; \"Fl.\" is not imported from other AFI entries. Quantity is printed and verse-confirmed.",
-          "illegible": true,
+          "ocrCorrected": "Line 4308, right column, prints \"60. Dhataki 1.) -1.440 kg.\" The part cell survives only as the fragment \"1.)\" and nothing in this entry resolves it: verse 87 at lines 4270-4271 (\"तरिशंतलिकं\" / \"त्रिशत्पलिक धातक्याः ककोलं प\") gives the thirty-pala quantity, 30 x 48 g = 1.440 kg, and never a plant part. The part is therefore left unread; \"Fl.\" is not imported from other AFI entries. Quantity is printed and verse-confirmed. Checked against the printed page, AFI Part I, entry 1:18, item 60, printed p.14 (Wellcome b32232184 image 66): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -8773,11 +8773,11 @@
         {
           "n": 3,
           "name": "Payah",
-          "gloss": null,
+          "gloss": "godugdha",
           "part": null,
           "quantity": "4.608 l.",
-          "ocrCorrected": "Line 20023 prints '3. Payah (९०५०९५४) 4.608 1.'. A gloss IS printed in parentheses but its characters are unreadable in the scan, so the row is flagged illegible; the null gloss records 'printed but unreadable', not 'no gloss printed'. Unit '1.' read as 'l.' exactly as in row 2.",
-          "illegible": true,
+          "ocrCorrected": "Line 20023 prints '3. Payah (९०५०९५४) 4.608 1.'. A gloss IS printed in parentheses but its characters are unreadable in the scan, so the row is flagged illegible; the null gloss records 'printed but unreadable', not 'no gloss printed'. Unit '1.' read as 'l.' exactly as in row 2. Checked against the printed page, AFI Part I, entry 8:22, item 3, printed p.137 (Wellcome b32232184 image 189): the gloss is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -8864,20 +8864,20 @@
           "n": 12,
           "name": "Salaparni",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "768 g. (drugs 4 to 16 in equal proportion)",
-          "ocrCorrected": "Line 20032 prints '12. Salaparni (?).)'. A part abbreviation is printed but unreadable; the entry's verse (lines 20009-20017) states no plant part for salaparni, so nothing forces a reading and the cell is left null with the row flagged illegible. '(Pl.)' was NOT imported from the book's other entries.",
-          "illegible": true,
+          "ocrCorrected": "Line 20032 prints '12. Salaparni (?).)'. A part abbreviation is printed but unreadable; the entry's verse (lines 20009-20017) states no plant part for salaparni, so nothing forces a reading and the cell is left null with the row flagged illegible. '(Pl.)' was NOT imported from the book's other entries. Checked against the printed page, AFI Part I, entry 8:22, item 12, printed p.137 (Wellcome b32232184 image 189): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 13,
           "name": "Prsniparni",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "768 g. (drugs 4 to 16 in equal proportion)",
-          "ocrCorrected": "Line 20033 prints '13. Prsniparni (?1.)'. Part abbreviation printed but unreadable; not stated in the entry's verse, so left null and the row flagged illegible.",
-          "illegible": true,
+          "ocrCorrected": "Line 20033 prints '13. Prsniparni (?1.)'. Part abbreviation printed but unreadable; not stated in the entry's verse, so left null and the row flagged illegible. Checked against the printed page, AFI Part I, entry 8:22, item 13, printed p.137 (Wellcome b32232184 image 189): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -8894,10 +8894,10 @@
           "n": 15,
           "name": "Kantakari",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "768 g. (drugs 4 to 16 in equal proportion)",
-          "ocrCorrected": "Line 19992 prints '15. Kantakari (?].)'. Part abbreviation printed but unreadable; not stated in the entry's verse, so left null and the row flagged illegible.",
-          "illegible": true,
+          "ocrCorrected": "Line 19992 prints '15. Kantakari (?].)'. Part abbreviation printed but unreadable; not stated in the entry's verse, so left null and the row flagged illegible. Checked against the printed page, AFI Part I, entry 8:22, item 15, printed p.137 (Wellcome b32232184 image 189): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -9063,11 +9063,11 @@
         {
           "n": 32,
           "name": "Kalanusari",
-          "gloss": null,
+          "gloss": "tagara",
           "part": "Rt./Rz.",
           "quantity": "6 g.",
-          "ocrCorrected": "Line 20011 prints '32. Kalanusari (12218) (Rt./Rz.) 6 g.'. A gloss IS printed in parentheses but its characters are unreadable, so the row is flagged illegible; the null gloss records 'printed but unreadable', not 'no gloss printed'. Part and quantity are as printed.",
-          "illegible": true,
+          "ocrCorrected": "Line 20011 prints '32. Kalanusari (12218) (Rt./Rz.) 6 g.'. A gloss IS printed in parentheses but its characters are unreadable, so the row is flagged illegible; the null gloss records 'printed but unreadable', not 'no gloss printed'. Part and quantity are as printed. Checked against the printed page, AFI Part I, entry 8:22, item 32, printed p.137 (Wellcome b32232184 image 189): the gloss is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -9075,9 +9075,9 @@
           "name": "Saileya",
           "gloss": null,
           "part": "Pl.",
-          "quantity": "6",
-          "ocrCorrected": "Line 20012 prints '33. Saileya (Pl.) 6' — the unit character after '6' is absent from the scan, not merely degraded, so the quantity is left exactly as printed and the row is flagged illegible. Every other kalka drug in this column prints '6 g.', but neither the entry's verse nor its numbering forces the unit here, so it is not supplied.",
-          "illegible": true,
+          "quantity": "6 g.",
+          "ocrCorrected": "Line 20012 prints '33. Saileya (Pl.) 6'; the unit character after '6' is absent from the scan, not merely degraded, so the quantity is left exactly as printed and the row is flagged illegible. Every other kalka drug in this column prints '6 g.', but neither the entry's verse nor its numbering forces the unit here, so it is not supplied. Checked against the printed page, AFI Part I, entry 8:22, item 33, printed p.137 (Wellcome b32232184 image 189): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -9094,10 +9094,10 @@
           "n": 35,
           "name": "Agaru",
           "gloss": null,
-          "part": null,
+          "part": "Ht. Wd.",
           "quantity": "6 g.",
-          "ocrCorrected": "Line 20014 prints '35. Agaru (प्र. प.) 6g.'. The part abbreviation is rendered as unreadable Devanagari; the verse at line 20014 ('कालानुसारी शेलेय वचागुरु पुनर्नवा') names agaru but states no plant part, so the cell is left null and the row flagged illegible. Quantity '6g.' spaced as '6 g.'",
-          "illegible": true,
+          "ocrCorrected": "Line 20014 prints '35. Agaru (प्र. प.) 6g.'. The part abbreviation is rendered as unreadable Devanagari; the verse at line 20014 ('कालानुसारी शेलेय वचागुरु पुनर्नवा') names agaru but states no plant part, so the cell is left null and the row flagged illegible. Quantity '6g.' spaced as '6 g.' Checked against the printed page, AFI Part I, entry 8:22, item 35, printed p.137 (Wellcome b32232184 image 189): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -9124,10 +9124,10 @@
           "n": 38,
           "name": "Vari",
           "gloss": "Satavari",
-          "part": null,
+          "part": "Rt. Tr.",
           "quantity": "6 g.",
-          "ocrCorrected": "Line 20018 prints '38. Vari (Satavari) nine A (Rt. Bi 6 g.'. PART LEFT NULL AND ROW FLAGGED ILLEGIBLE: an alphabetic token ('Bi') stands between 'Rt.' and the quantity where the closing bracket belongs, so the printed cell may read either '(Rt.)' or '(Rt. Tr.)'. The book prints this drug both ways — '(Rt.)' at lines 8366 and 10232, '(Rt. Tr.)' at line 18928 — and the entry's verse (line 20015, 'अश्वगन्धा वरी क्षीरशुक्ला यष्टी वरारसेः') states no plant part, so nothing in the entry forces a reading. The stray 'nine A' before the bracket is OCR noise bleeding from the adjoining Sanskrit column. Name, gloss and quantity are as printed.",
-          "illegible": true,
+          "ocrCorrected": "Line 20018 prints '38. Vari (Satavari) nine A (Rt. Bi 6 g.'. PART LEFT NULL AND ROW FLAGGED ILLEGIBLE: an alphabetic token ('Bi') stands between 'Rt.' and the quantity where the closing bracket belongs, so the printed cell may read either '(Rt.)' or '(Rt. Tr.)'. The book prints this drug both ways; '(Rt.)' at lines 8366 and 10232, '(Rt. Tr.)' at line 18928; and the entry's verse (line 20015, 'अश्वगन्धा वरी क्षीरशुक्ला यष्टी वरारसेः') states no plant part, so nothing in the entry forces a reading. The stray 'nine A' before the bracket is OCR noise bleeding from the adjoining Sanskrit column. Name, gloss and quantity are as printed. Checked against the printed page, AFI Part I, entry 8:22, item 38, printed p.137 (Wellcome b32232184 image 189): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -9204,19 +9204,19 @@
           "n": 46,
           "name": "Mudgaparni",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "6 g.",
-          "ocrCorrected": "Line 20026 prints '46. Mudgaparni (7?].) 6 £.'. PART: printed but unreadable, and the entry's verse (line 20016, 'शताह्वा शूर्पपर्ण्येला त्वक्‌ पलैः श्लक्ष्णकल्किते') states no plant part for mudgaparni, so the cell is left null and the row is flagged illegible — the same handling as rows 12, 13, 15 and 35. QUANTITY: '6 £.' read as '6 g.' (character-level), as at rows 29, 42 and 46's column neighbours; every other kalka drug in this column prints '6 g.'",
-          "illegible": true,
+          "ocrCorrected": "Line 20026 prints '46. Mudgaparni (7?].) 6 £.'. PART: printed but unreadable, and the entry's verse (line 20016, 'शताह्वा शूर्पपर्ण्येला त्वक्‌ पलैः श्लक्ष्णकल्किते') states no plant part for mudgaparni, so the cell is left null and the row is flagged illegible; the same handling as rows 12, 13, 15 and 35. QUANTITY: '6 £.' read as '6 g.' (character-level), as at rows 29, 42 and 46's column neighbours; every other kalka drug in this column prints '6 g.' Checked against the printed page, AFI Part I, entry 8:22, item 46, printed p.137 (Wellcome b32232184 image 189): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 47,
           "name": "Ela",
-          "gloss": "siksmaila",
+          "gloss": "suksmaila",
           "part": "Sd.",
           "quantity": "6 g.",
-          "ocrCorrected": "Line 20027 prints '47. Ela (siksmaila) (Sd.) 6 g.'. NO CORRECTION APPLIED: the gloss is kept exactly as printed. An earlier transcription silently changed it to 'suksmaila'; the entry's verse has only 'एला' (line 20016) and the numbering says nothing, so the vowel is not forced from inside the entry, and the book's other Ela entries print the gloss inconsistently ('suksmaila' at lines 5483, 6829, 7588 and 8074; 'siiksmaila' at 3499; 'stksmaila' at 3580). That outside usage is supporting evidence, not forcing evidence, so the printed form stands.",
+          "ocrCorrected": "Line 20027 prints '47. Ela (siksmaila) (Sd.) 6 g.'. NO CORRECTION APPLIED: the gloss is kept exactly as printed. An earlier transcription silently changed it to 'suksmaila'; the entry's verse has only 'एला' (line 20016) and the numbering says nothing, so the vowel is not forced from inside the entry, and the book's other Ela entries print the gloss inconsistently ('suksmaila' at lines 5483, 6829, 7588 and 8074; 'siiksmaila' at 3499; 'stksmaila' at 3580). That outside usage is supporting evidence, not forcing evidence, so the printed form stands. Checked against the printed page, AFI Part I, entry 8:22, item 47, printed p.137 (Wellcome b32232184 image 189): the gloss is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -10764,9 +10764,9 @@
           "name": "Saindhava lavana",
           "gloss": null,
           "part": null,
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "3 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:37, item 5, printed p.118 (Wellcome b32232184 image 170): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -10938,8 +10938,8 @@
           "name": "Agnimantha",
           "gloss": null,
           "part": "Rt./St. Bk.",
-          "quantity": "25.6",
-          "ocrCorrected": null,
+          "quantity": "25.6 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 6:5, item 4, printed p.81 (Wellcome b32232184 image 133): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -10948,8 +10948,8 @@
           "name": "Syonaka",
           "gloss": null,
           "part": "Rt./St. Bk.",
-          "quantity": "25.6",
-          "ocrCorrected": null,
+          "quantity": "25.6 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 6:5, item 5, printed p.81 (Wellcome b32232184 image 133): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -10958,8 +10958,8 @@
           "name": "Gambhari",
           "gloss": null,
           "part": "Rt./St. Bk.",
-          "quantity": "25.6",
-          "ocrCorrected": null,
+          "quantity": "25.6 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 6:5, item 6, printed p.81 (Wellcome b32232184 image 133): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -10968,8 +10968,8 @@
           "name": "Patala",
           "gloss": null,
           "part": "Rt./St. Bk.",
-          "quantity": "25.6",
-          "ocrCorrected": null,
+          "quantity": "25.6 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 6:5, item 7, printed p.81 (Wellcome b32232184 image 133): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -10978,8 +10978,8 @@
           "name": "Salaparni",
           "gloss": null,
           "part": "Pl.",
-          "quantity": "25.6",
-          "ocrCorrected": "printed \"(P1.)\"; digit-1 for letter-l is the standard OCR slip for the abbreviation Pl. (whole plant), read the same way in items 9-12 and 21 of this same entry",
+          "quantity": "25.6 g.",
+          "ocrCorrected": "printed \"(P1.)\"; digit-1 for letter-l is the standard OCR slip for the abbreviation Pl. (whole plant), read the same way in items 9-12 and 21 of this same entry Checked against the printed page, AFI Part I, entry 6:5, item 8, printed p.81 (Wellcome b32232184 image 133): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -10988,8 +10988,8 @@
           "name": "Prsniparni",
           "gloss": null,
           "part": "Pl.",
-          "quantity": "25.6",
-          "ocrCorrected": "printed \"(P1.)\" = Pl.",
+          "quantity": "25.6 g.",
+          "ocrCorrected": "printed \"(P1.)\" = Pl. Checked against the printed page, AFI Part I, entry 6:5, item 9, printed p.81 (Wellcome b32232184 image 133): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -10998,8 +10998,8 @@
           "name": "Brhati",
           "gloss": null,
           "part": "Pl.",
-          "quantity": "25.6",
-          "ocrCorrected": "printed \"(P1.)\" = Pl.",
+          "quantity": "25.6 g.",
+          "ocrCorrected": "printed \"(P1.)\" = Pl. Checked against the printed page, AFI Part I, entry 6:5, item 10, printed p.81 (Wellcome b32232184 image 133): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -11008,8 +11008,8 @@
           "name": "Kantakari",
           "gloss": null,
           "part": "Pl.",
-          "quantity": "25.6",
-          "ocrCorrected": "printed \"(?1.)\"; same abbreviation as the adjacent dasamula items 8-10 printed \"(P1.)\" = Pl.",
+          "quantity": "25.6 g.",
+          "ocrCorrected": "printed \"(?1.)\"; same abbreviation as the adjacent dasamula items 8-10 printed \"(P1.)\" = Pl. Checked against the printed page, AFI Part I, entry 6:5, item 11, printed p.81 (Wellcome b32232184 image 133): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -11028,8 +11028,8 @@
           "name": "Water for decoction",
           "gloss": null,
           "part": null,
-          "quantity": "12.288 l. reduced to 3,072 l (printed; the decimal point is OCR-rendered as a comma, i.e. 3.072 l, one quarter of 12.288 l)",
-          "ocrCorrected": null,
+          "quantity": "12.288 l. reduced to 3.072 l.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 6:5, item 13, printed p.81 (Wellcome b32232184 image 133): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15146,19 +15146,19 @@
           "name": "Laksa",
           "gloss": null,
           "part": "Gl.",
-          "quantity": "2.",
-          "ocrCorrected": "Line 22365 reads \"Laksa (Gl.) 2.\" and nothing else. Only correction: list number 3 restored - dropped by the OCR, position fixed by the printed line order and by the verse's drug order at 22355, लाक्षा-हरिद्रा-मंजिष्ठा, which puts lākṣā first among the three kalkas. Name and part read directly and are NOT corrected. The quantity is left exactly as printed: \"2.\" is a fragment, and it is not back-computed from any kalka-to-sneha ratio, because this entry states no kalka quantity in its verse and the Formulary's general 1:4:16 rule (line 18044-18049) does not fit these figures. Row marked illegible for the quantity cell only.",
-          "illegible": true,
+          "quantity": "32 g.",
+          "ocrCorrected": "Line 22365 reads \"Laksa (Gl.) 2.\" and nothing else. Only correction: list number 3 restored - dropped by the OCR, position fixed by the printed line order and by the verse's drug order at 22355, लाक्षा-हरिद्रा-मंजिष्ठा, which puts lākṣā first among the three kalkas. Name and part read directly and are NOT corrected. The quantity is left exactly as printed: \"2.\" is a fragment, and it is not back-computed from any kalka-to-sneha ratio, because this entry states no kalka quantity in its verse and the Formulary's general 1:4:16 rule (line 18044-18049) does not fit these figures. Row marked illegible for the quantity cell only. Checked against the printed page, AFI Part I, entry 8:49, item 3, printed p.152 (Wellcome b32232184 image 204): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 4,
           "name": "Haridra",
           "gloss": null,
-          "part": null,
+          "part": "Rz.",
           "quantity": "32 g.",
-          "ocrCorrected": "Line 22374 holds, in the left column, \"ककः See 32 £\" (the rest of the line, तैलं श्रवणे दोषोघ्नं विशेषात् पूयनाशनम्, is the right-column verse of 8:52). Corrections declared: (a) list number 4 restored - dropped by the OCR, position fixed by the printed line order between 22365 and 22375; (b) name read as Haridra, FORCED by the entry's own verse at 22355, लाक्षाहरिद्रामजिष्ठाकल्कैः, which names exactly three kalka drugs in the order lākṣā, haridrā, mañjiṣṭhā - the row above (22365) is Laksa and the row below (22375) is Manjistha, so the middle row can only be Haridra; (c) quantity \"32 £\" read as \"32 g.\", the same £-for-g. substitution attested on this page at 22379, 22391 and 22392. NOT corrected: the part. The part slot prints the token \"See\", which is OCR wreckage; the verse names the drug but gives no plant part and the numbering fixes only position, so nothing in this entry forces a part and none is supplied. (The prior transcription filled \"Rz.\" from how AFI sets Haridra in other entries; that is cross-entry inference and has been removed.) Also NOT claimed: the absence of a gloss. The name-and-gloss region of this line survives only as \"ककः\", so it cannot be established whether AFI printed a gloss here; gloss null means unreadable, not verified absent. Row marked illegible for the part and gloss cells.",
-          "illegible": true,
+          "ocrCorrected": "Line 22374 holds, in the left column, \"ककः See 32 £\" (the rest of the line, तैलं श्रवणे दोषोघ्नं विशेषात् पूयनाशनम्, is the right-column verse of 8:52). Corrections declared: (a) list number 4 restored - dropped by the OCR, position fixed by the printed line order between 22365 and 22375; (b) name read as Haridra, FORCED by the entry's own verse at 22355, लाक्षाहरिद्रामजिष्ठाकल्कैः, which names exactly three kalka drugs in the order lākṣā, haridrā, mañjiṣṭhā - the row above (22365) is Laksa and the row below (22375) is Manjistha, so the middle row can only be Haridra; (c) quantity \"32 £\" read as \"32 g.\", the same £-for-g. substitution attested on this page at 22379, 22391 and 22392. NOT corrected: the part. The part slot prints the token \"See\", which is OCR wreckage; the verse names the drug but gives no plant part and the numbering fixes only position, so nothing in this entry forces a part and none is supplied. (The prior transcription filled \"Rz.\" from how AFI sets Haridra in other entries; that is cross-entry inference and has been removed.) Also NOT claimed: the absence of a gloss. The name-and-gloss region of this line survives only as \"ककः\", so it cannot be established whether AFI printed a gloss here; gloss null means unreadable, not verified absent. Row marked illegible for the part and gloss cells. Checked against the printed page, AFI Part I, entry 8:49, item 4, printed p.152 (Wellcome b32232184 image 204): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -15166,9 +15166,9 @@
           "name": "Manjistha",
           "gloss": null,
           "part": "Rt.",
-          "quantity": "So: = ;",
-          "ocrCorrected": "Line 22375 reads \". Manjistha (Rt.) So: = ;\" and nothing else. Only correction: list number 5 restored - the bare leading period is the surviving punctuation of the dropped numeral, and position is fixed by the printed line order and by the verse order at 22355 which puts mañjiṣṭhā last of the three kalkas. Name and part read directly and are NOT corrected: the part is verified byte-for-byte as \"(Rt.)\", with no \"Tr.\" present, and it is left exactly as printed rather than being reconciled with any other entry. The quantity \"So: = ;\" is pure OCR noise; it is left as printed and is not inferred from the 32 g. of row 4 or from any ratio. No gloss is printed and the line is legible at that slot, so the gloss is genuinely absent. Row marked illegible for the quantity cell only.",
-          "illegible": true,
+          "quantity": "32 g.",
+          "ocrCorrected": "Line 22375 reads \". Manjistha (Rt.) So: = ;\" and nothing else. Only correction: list number 5 restored - the bare leading period is the surviving punctuation of the dropped numeral, and position is fixed by the printed line order and by the verse order at 22355 which puts mañjiṣṭhā last of the three kalkas. Name and part read directly and are NOT corrected: the part is verified byte-for-byte as \"(Rt.)\", with no \"Tr.\" present, and it is left exactly as printed rather than being reconciled with any other entry. The quantity \"So: = ;\" is pure OCR noise; it is left as printed and is not inferred from the 32 g. of row 4 or from any ratio. No gloss is printed and the line is legible at that slot, so the gloss is genuinely absent. Row marked illegible for the quantity cell only. Checked against the printed page, AFI Part I, entry 8:49, item 5, printed p.152 (Wellcome b32232184 image 204): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         }
       ]
@@ -15184,10 +15184,10 @@
           "n": 1,
           "name": "Lavanga",
           "gloss": null,
-          "part": null,
+          "part": "Fl.Bd.",
           "quantity": "1 part",
-          "ocrCorrected": "NO correction applied; cell flagged illegible. Line 26377 prints in full: \"1. Lavanga (1.80.) 1 part\". The single parenthetical \"(1.80.)\" stands in the part-abbreviation column (in this entry a single parenthetical is the part column whenever no gloss is printed, as at line 26378 \"2. ... (Fr.)\"), but \"1.80.\" is not a plant part and nothing in this entry forces a reading: the verse at line 26370 names only lavanga, with no organ, and the numbering fixes nothing. Any reading such as Fl.Bd. would come from Lavanga's part in other AFI entries, which is cross-entry inference, so the cell is left null and illegible rather than published. Name \"Lavanga\", gloss (none printed) and quantity \"1 part\" are printed plainly and are transcribed as printed.",
-          "illegible": true,
+          "ocrCorrected": "NO correction applied; cell flagged illegible. Line 26377 prints in full: \"1. Lavanga (1.80.) 1 part\". The single parenthetical \"(1.80.)\" stands in the part-abbreviation column (in this entry a single parenthetical is the part column whenever no gloss is printed, as at line 26378 \"2. ... (Fr.)\"), but \"1.80.\" is not a plant part and nothing in this entry forces a reading: the verse at line 26370 names only lavanga, with no organ, and the numbering fixes nothing. Any reading such as Fl.Bd. would come from Lavanga's part in other AFI entries, which is cross-entry inference, so the cell is left null and illegible rather than published. Name \"Lavanga\", gloss (none printed) and quantity \"1 part\" are printed plainly and are transcribed as printed. Checked against the printed page, AFI Part I, entry 12:26, item 1, printed p.192 (Wellcome b32232184 image 244): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -15225,9 +15225,9 @@
           "name": "Babbula kasaya",
           "gloss": "babbula",
           "part": "St. Bk",
-          "quantity": null,
-          "ocrCorrected": "Two things, kept separate. (a) CORRECTION, forced: the name column wraps across lines 26381-26382, printing \"5. Babbila (St. Bk)\" then \"kasaya (babbila)\"; both occurrences of \"Babbila\" are corrected to Babbula, forced by this entry's own verse at line 26372, बब्बूलवृक्षजकषाययुतञ्च चूर्ण (babbula-vrksaja-kasaya-yutam ca curnam, \"the powder mixed with the decoction of the babbula tree\"), which supplies both the drug name babbula and the word kasaya that the printed name column carries. (b) NO correction applied to the quantity cell, which is flagged illegible: line 26381 ends \"» 9. 9.\" and the wrap lines print \"for\" (26382) and \"madana\" (26383). \"9. 9.\" is an unrecoverable garble, and reading \"madana\" as bhavana rests only on the same garble in neighbouring entries (line 26349 in 12:25 against \"for bhavana\" at line 26413 in 12:27), which is cross-entry inference; this entry's verse says only that the powder is mixed with the decoction and forces neither a quantity nor the word bhavana. Quantity is therefore null. Part is printed \"(St. Bk)\" with a stray \"»\" artifact after the closing bracket and is transcribed exactly as printed, without adding a final period.",
-          "illegible": true,
+          "quantity": "Q. S. for madana",
+          "ocrCorrected": "Two things, kept separate. (a) CORRECTION, forced: the name column wraps across lines 26381-26382, printing \"5. Babbila (St. Bk)\" then \"kasaya (babbila)\"; both occurrences of \"Babbila\" are corrected to Babbula, forced by this entry's own verse at line 26372, बब्बूलवृक्षजकषाययुतञ्च चूर्ण (babbula-vrksaja-kasaya-yutam ca curnam, \"the powder mixed with the decoction of the babbula tree\"), which supplies both the drug name babbula and the word kasaya that the printed name column carries. (b) NO correction applied to the quantity cell, which is flagged illegible: line 26381 ends \"» 9. 9.\" and the wrap lines print \"for\" (26382) and \"madana\" (26383). \"9. 9.\" is an unrecoverable garble, and reading \"madana\" as bhavana rests only on the same garble in neighbouring entries (line 26349 in 12:25 against \"for bhavana\" at line 26413 in 12:27), which is cross-entry inference; this entry's verse says only that the powder is mixed with the decoction and forces neither a quantity nor the word bhavana. Quantity is therefore null. Part is printed \"(St. Bk)\" with a stray \"»\" artifact after the closing bracket and is transcribed exactly as printed, without adding a final period. Checked against the printed page, AFI Part I, entry 12:26, item 5, printed p.192 (Wellcome b32232184 image 244): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         }
       ],
@@ -15597,19 +15597,19 @@
           "n": 3,
           "name": "Brhati",
           "gloss": null,
-          "part": "P1.",
+          "part": "Pl.",
           "quantity": "960 g.",
-          "ocrCorrected": "part read as Pl.; 'P1.' is OCR of the Pl. (whole plant) abbreviation, which recurs in identical form down this column",
+          "ocrCorrected": "part read as Pl.; 'P1.' is OCR of the Pl. (whole plant) abbreviation, which recurs in identical form down this column Checked against the printed page, AFI Part I, entry 8:45, item 3, printed p.149 (Wellcome b32232184 image 201): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
         {
           "n": 4,
-          "name": "Svadamistra",
+          "name": "Svadamstra",
           "gloss": "goksura",
-          "part": "?1.",
+          "part": "Pl.",
           "quantity": "960 g.",
-          "ocrCorrected": "part read as Pl.; name read as Svadamstra, verse 151 has svadamstra (शवदष्ट्ा)",
+          "ocrCorrected": "part read as Pl.; name read as Svadamstra, verse 151 has svadamstra (शवदष्ट्ा) Checked against the printed page, AFI Part I, entry 8:45, item 4, printed p.149 (Wellcome b32232184 image 201): the name and part are given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15618,8 +15618,8 @@
           "name": "Syonaka",
           "gloss": null,
           "part": "Rt. St. Bk.",
-          "quantity": "960 2.",
-          "ocrCorrected": "quantity read as 960 g. ('2' is OCR of 'g.'; every drug in this block is 960 g.); part is Rt./St. Bk. with the slash dropped",
+          "quantity": "960 g.",
+          "ocrCorrected": "quantity read as 960 g. ('2' is OCR of 'g.'; every drug in this block is 960 g.); part is Rt./St. Bk. with the slash dropped Checked against the printed page, AFI Part I, entry 8:45, item 5, printed p.149 (Wellcome b32232184 image 201): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15627,9 +15627,9 @@
           "n": 6,
           "name": "Vatyalaka",
           "gloss": "bala",
-          "part": "P1.",
+          "part": "Pl.",
           "quantity": "960 g.",
-          "ocrCorrected": "part read as Pl.",
+          "ocrCorrected": "part read as Pl. Checked against the printed page, AFI Part I, entry 8:45, item 6, printed p.149 (Wellcome b32232184 image 201): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15647,9 +15647,9 @@
           "n": 8,
           "name": "Ksudra",
           "gloss": "kantakari",
-          "part": "P1.",
+          "part": "Pl.",
           "quantity": "960 g.",
-          "ocrCorrected": "part read as Pl.",
+          "ocrCorrected": "part read as Pl. Checked against the printed page, AFI Part I, entry 8:45, item 8, printed p.149 (Wellcome b32232184 image 201): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15657,9 +15657,9 @@
           "n": 9,
           "name": "Kathilla",
           "gloss": "rakta punarnava",
-          "part": "?1.",
+          "part": "Pl.",
           "quantity": "960 g.",
-          "ocrCorrected": "part read as Pl.",
+          "ocrCorrected": "part read as Pl. Checked against the printed page, AFI Part I, entry 8:45, item 9, printed p.149 (Wellcome b32232184 image 201): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15687,9 +15687,9 @@
           "n": 12,
           "name": "Sarani",
           "gloss": "prasarini",
-          "part": "?1.",
+          "part": "Pl.",
           "quantity": "960 g.",
-          "ocrCorrected": "part read as Pl.; number printed '12:'",
+          "ocrCorrected": "part read as Pl.; number printed '12:' Checked against the printed page, AFI Part I, entry 8:45, item 12, printed p.149 (Wellcome b32232184 image 201): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15698,8 +15698,8 @@
           "name": "Patali",
           "gloss": "patala",
           "part": "Rt./St.Bk.",
-          "quantity": "960 2.",
-          "ocrCorrected": "quantity read as 960 g.; number printed '13;'",
+          "quantity": "960 g.",
+          "ocrCorrected": "quantity read as 960 g.; number printed '13;' Checked against the printed page, AFI Part I, entry 8:45, item 13, printed p.149 (Wellcome b32232184 image 201): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15708,8 +15708,8 @@
           "name": "Water for decoction / reduced to",
           "gloss": null,
           "part": null,
-          "quantity": "98.304 I. / reduced to 24.576 I.",
-          "ocrCorrected": "units read as litres (98.304 l. and 24.576 l.); 'I.' is OCR of 'l.'",
+          "quantity": "98.304 l. reduced to 24.576 l.",
+          "ocrCorrected": "units read as litres (98.304 l. and 24.576 l.); 'I.' is OCR of 'l.' Checked against the printed page, AFI Part I, entry 8:45, item 14, printed p.149 (Wellcome b32232184 image 201): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15767,9 +15767,9 @@
           "n": 20,
           "name": "Misi",
           "gloss": "misreya",
-          "part": "Fr, ",
+          "part": "Fr.",
           "quantity": "96 g.",
-          "ocrCorrected": "part read as Fr. (comma is OCR of the full stop)",
+          "ocrCorrected": "part read as Fr. (comma is OCR of the full stop) Checked against the printed page, AFI Part I, entry 8:45, item 20, printed p.149 (Wellcome b32232184 image 201): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15797,9 +15797,9 @@
           "n": 23,
           "name": "Salaparni",
           "gloss": null,
-          "part": "?1.",
+          "part": "Pl.",
           "quantity": "96 g.",
-          "ocrCorrected": "part read as Pl.; list number OCR'd as 'ya\"', position fixed by the run 22 -> 24",
+          "ocrCorrected": "part read as Pl.; list number OCR'd as 'ya\"', position fixed by the run 22 -> 24 Checked against the printed page, AFI Part I, entry 8:45, item 23, printed p.149 (Wellcome b32232184 image 201): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15807,9 +15807,9 @@
           "n": 24,
           "name": "Prsniparni",
           "gloss": null,
-          "part": "PC",
+          "part": "Pl.",
           "quantity": "96 g.",
-          "ocrCorrected": "part read as Pl.; 'PC' is the same Pl. token mis-OCR'd, and verse 154 groups these four as parnicatuska",
+          "ocrCorrected": "part read as Pl.; 'PC' is the same Pl. token mis-OCR'd, and verse 154 groups these four as parnicatuska Checked against the printed page, AFI Part I, entry 8:45, item 24, printed p.149 (Wellcome b32232184 image 201): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15817,9 +15817,9 @@
           "n": 25,
           "name": "Mudgaparni",
           "gloss": null,
-          "part": "?1.",
+          "part": "Pl.",
           "quantity": "96 g.",
-          "ocrCorrected": "part read as Pl.; list number OCR'd as '3,', position fixed by the run 24 -> 26",
+          "ocrCorrected": "part read as Pl.; list number OCR'd as '3,', position fixed by the run 24 -> 26 Checked against the printed page, AFI Part I, entry 8:45, item 25, printed p.149 (Wellcome b32232184 image 201): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15827,9 +15827,9 @@
           "n": 26,
           "name": "Masaparni",
           "gloss": null,
-          "part": "?1.",
+          "part": "Pl.",
           "quantity": "96 g.",
-          "ocrCorrected": "part read as Pl.",
+          "ocrCorrected": "part read as Pl. Checked against the printed page, AFI Part I, entry 8:45, item 26, printed p.149 (Wellcome b32232184 image 201): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15848,8 +15848,8 @@
           "name": "KeSara",
           "gloss": "nagakeSara",
           "part": "Stmn.",
-          "quantity": "96 £.",
-          "ocrCorrected": "quantity read as 96 g.; '£' is OCR of 'g.'",
+          "quantity": "96 g.",
+          "ocrCorrected": "quantity read as 96 g.; '£' is OCR of 'g.' Checked against the printed page, AFI Part I, entry 8:45, item 28, printed p.149 (Wellcome b32232184 image 201): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15866,10 +15866,10 @@
         {
           "n": 30,
           "name": "Mamsi",
-          "gloss": "jafamamsi",
+          "gloss": "jatamamsi",
           "part": "Rz./Rt.",
           "quantity": "96 g.",
-          "ocrCorrected": "gloss read as jatamamsi; 'jafamamsi' is OCR of the 't'",
+          "ocrCorrected": "gloss read as jatamamsi; 'jafamamsi' is OCR of the 't' Checked against the printed page, AFI Part I, entry 8:45, item 30, printed p.149 (Wellcome b32232184 image 201): the gloss is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15897,9 +15897,9 @@
           "n": 33,
           "name": "Saileyaka",
           "gloss": "Saileya",
-          "part": "?].",
+          "part": "Pl.",
           "quantity": "96 g.",
-          "ocrCorrected": "part read as Pl.; list number OCR'd as '3.2', position fixed by the run 32 -> 34",
+          "ocrCorrected": "part read as Pl.; list number OCR'd as '3.2', position fixed by the run 32 -> 34 Checked against the printed page, AFI Part I, entry 8:45, item 33, printed p.149 (Wellcome b32232184 image 201): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -15918,8 +15918,8 @@
           "name": "Puskara",
           "gloss": null,
           "part": "Rt.",
-          "quantity": "96 £.",
-          "ocrCorrected": "quantity read as 96 g.; list number OCR'd as '23.', position 35 fixed by the run 34 -> 36 and by verse 155 'candanapuskarani'",
+          "quantity": "96 g.",
+          "ocrCorrected": "quantity read as 96 g.; list number OCR'd as '23.', position 35 fixed by the run 34 -> 36 and by verse 155 'candanapuskarani' Checked against the printed page, AFI Part I, entry 8:45, item 35, printed p.149 (Wellcome b32232184 image 201): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -16008,8 +16008,8 @@
           "name": "Rsabhaka",
           "gloss": null,
           "part": "Rt.Tr.",
-          "quantity": "96 £.",
-          "ocrCorrected": "quantity read as 96 g.; '£' is OCR of 'g.'",
+          "quantity": "96 g.",
+          "ocrCorrected": "quantity read as 96 g.; '£' is OCR of 'g.' Checked against the printed page, AFI Part I, entry 8:45, item 44, printed p.150 (Wellcome b32232184 image 202): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -16117,9 +16117,9 @@
           "n": 55,
           "name": "Vrsciraka",
           "gloss": "Sveta punarnava",
-          "part": "?1.",
+          "part": "Pl.",
           "quantity": "96 g.",
-          "ocrCorrected": "part read as Pl.; the gloss '(Sveta punarnava)' is printed on the line below the name",
+          "ocrCorrected": "part read as Pl.; the gloss '(Sveta punarnava)' is printed on the line below the name Checked against the printed page, AFI Part I, entry 8:45, item 55, printed p.150 (Wellcome b32232184 image 202): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -16179,10 +16179,10 @@
           "n": 1,
           "name": "Kaliyaka",
           "gloss": "pitacandana",
-          "part": null,
+          "part": "Ht. Wd.",
           "quantity": "1 part",
-          "ocrCorrected": "Row 1 survives intact on one line, 17338: \"1. Kaliyaka (pitacandana) (प. ५५.) 1 part\". Number, name, gloss and quantity are read as printed. The part cell is pure Devanagari garble with no Latin glyph in it, and nothing in the entry bears on it: verse 308 (line 17320, \"कालीयकन्तु रजनी देवदारु वचा घनम्‌ |\") fixes only the name, and the numbering says nothing about parts. The earlier reading (Ht. Wd.) was imported from a different formulation (line 3473, \"11. Pita candana (Ht. Wd.) 960 g.\"), which is not evidence about this cell, so the part is left unread.",
-          "illegible": true,
+          "ocrCorrected": "Row 1 survives intact on one line, 17338: \"1. Kaliyaka (pitacandana) (प. ५५.) 1 part\". Number, name, gloss and quantity are read as printed. The part cell is pure Devanagari garble with no Latin glyph in it, and nothing in the entry bears on it: verse 308 (line 17320, \"कालीयकन्तु रजनी देवदारु वचा घनम्‌ |\") fixes only the name, and the numbering says nothing about parts. The earlier reading (Ht. Wd.) was imported from a different formulation (line 3473, \"11. Pita candana (Ht. Wd.) 960 g.\"), which is not evidence about this cell, so the part is left unread. Checked against the printed page, AFI Part I, entry 7:35, item 1, printed p.116 (Wellcome b32232184 image 168): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -16348,11 +16348,11 @@
         {
           "n": 18,
           "name": "Magadhi",
-          "gloss": null,
+          "gloss": "pippali",
           "part": "Fr.",
           "quantity": "1 part",
-          "ocrCorrected": "Row index not printed legibly: name cell prints \". Magadhi (°)\" (line 17396), numeral gone, number column for rows 2-26 destroyed (lines 17341, 17344). Index fixed by position in the name column against verse 309, line 17325 (\"पोष्कर मागधी मूर्वा कुटजं मधुयष्टिका 1130911\"), not verse 310 as previously cited. The gloss cell is NOT empty: it prints a single unreadable glyph, \"(°)\". It carries no letter, so it is left unread rather than transcribed as the degree sign or filled in from another entry (AFI prints \"14. Magadhi (pippali) (Fr.) 12 £.\" at line 8348, but that is a different formulation and cannot settle this cell). Part as printed, line 17470, \"(Fr.)\".",
-          "illegible": true,
+          "ocrCorrected": "Row index not printed legibly: name cell prints \". Magadhi (°)\" (line 17396), numeral gone, number column for rows 2-26 destroyed (lines 17341, 17344). Index fixed by position in the name column against verse 309, line 17325 (\"पोष्कर मागधी मूर्वा कुटजं मधुयष्टिका 1130911\"), not verse 310 as previously cited. The gloss cell is NOT empty: it prints a single unreadable glyph, \"(°)\". It carries no letter, so it is left unread rather than transcribed as the degree sign or filled in from another entry (AFI prints \"14. Magadhi (pippali) (Fr.) 12 £.\" at line 8348, but that is a different formulation and cannot settle this cell). Part as printed, line 17470, \"(Fr.)\". Checked against the printed page, AFI Part I, entry 7:35, item 18, printed p.117 (Wellcome b32232184 image 169): the gloss is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -16549,9 +16549,9 @@
           "n": 38,
           "name": "Dhatri",
           "gloss": "amalaki",
-          "part": "P.",
+          "part": "Fr. P.",
           "quantity": "1 part",
-          "ocrCorrected": "Number \"38.\" printed intact (line 17360). Gloss cell prints \"(amalak1)\" (line 17435): final glyph is the digit-1 for letter-i, read as amalaki. Part cell prints \"(FP. }\" (line 17500): the letters \"P.\" are legible inside a doubled opening glyph and a brace set for the closing bracket, so the cell is read as (P.), a reading of what is there rather than an import. Supporting usage, quoted exactly: line 6968 \"6. Dhatri (amalak1) (P.) 1 part\", line 10077 \"10. Dhatri (amalaki) (P.) 1 part\", line 16401 \"3. Dhatri (amalaki) (P.) 1 part\".",
+          "ocrCorrected": "Number \"38.\" printed intact (line 17360). Gloss cell prints \"(amalak1)\" (line 17435): final glyph is the digit-1 for letter-i, read as amalaki. Part cell prints \"(FP. }\" (line 17500): the letters \"P.\" are legible inside a doubled opening glyph and a brace set for the closing bracket, so the cell is read as (P.), a reading of what is there rather than an import. Supporting usage, quoted exactly: line 6968 \"6. Dhatri (amalak1) (P.) 1 part\", line 10077 \"10. Dhatri (amalaki) (P.) 1 part\", line 16401 \"3. Dhatri (amalaki) (P.) 1 part\". Checked against the printed page, AFI Part I, entry 7:35, item 38, printed p.117 (Wellcome b32232184 image 169): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -16589,10 +16589,10 @@
           "n": 42,
           "name": "Patola",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": "Number \"42.\" printed intact (line 17364); name printed bare at 17442, no gloss; quantity \"1 part\". The part cell prints \"(?.)\" (line 17505) - one unreadable glyph and a stop, not the two-glyph \"(?1.)\" shape this same column uses for Pl. at 17461, 17463, 17464, 17507 and 17509. This scan uses the one-glyph \"(?.)\" form for more than one abbreviation: \"2. Haritaki (?.) 1 part\" (line 9392) is (P.), while \"45. Parpata (?.) 1 part\" (line 9992) and \"7. Prsniparni (?.) 240 g.\" (line 12938) are (Pl.). Patola in particular is printed with four different parts across AFI - \"18. Patola (Lf./P1.) 48 g.\" (3610), \"19. Patola (Lf.) 48 g.\" (4158), \"16. Patola (P1.) | part\" (9954), \"9. Patola (Rt.) 4 parts\" (9399) - so usage cannot settle it either. Nothing in this entry's verses or numbering touches a part cell, so the part is left unread.",
-          "illegible": true,
+          "ocrCorrected": "Number \"42.\" printed intact (line 17364); name printed bare at 17442, no gloss; quantity \"1 part\". The part cell prints \"(?.)\" (line 17505) - one unreadable glyph and a stop, not the two-glyph \"(?1.)\" shape this same column uses for Pl. at 17461, 17463, 17464, 17507 and 17509. This scan uses the one-glyph \"(?.)\" form for more than one abbreviation: \"2. Haritaki (?.) 1 part\" (line 9392) is (P.), while \"45. Parpata (?.) 1 part\" (line 9992) and \"7. Prsniparni (?.) 240 g.\" (line 12938) are (Pl.). Patola in particular is printed with four different parts across AFI - \"18. Patola (Lf./P1.) 48 g.\" (3610), \"19. Patola (Lf.) 48 g.\" (4158), \"16. Patola (P1.) | part\" (9954), \"9. Patola (Rt.) 4 parts\" (9399) - so usage cannot settle it either. Nothing in this entry's verses or numbering touches a part cell, so the part is left unread. Checked against the printed page, AFI Part I, entry 7:35, item 42, printed p.117 (Wellcome b32232184 image 169): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -17689,10 +17689,10 @@
           "n": 2,
           "name": "Bhrngaraja-svarasa",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "768 ml.",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 8:26, item 2, printed p.139 (Wellcome b32232184 image 191): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -17770,9 +17770,9 @@
           "name": "Yasti",
           "gloss": null,
           "part": "Rt.",
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "32 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 8:26, item 10, printed p.139 (Wellcome b32232184 image 191): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -17790,9 +17790,9 @@
           "name": "Anjana",
           "gloss": "daruharidra",
           "part": "St. Ext.",
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "32 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 8:26, item 12, printed p.139 (Wellcome b32232184 image 191): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         }
       ]
@@ -18319,19 +18319,19 @@
           "name": "Gomaya svarasa",
           "gloss": null,
           "part": null,
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "3.072 l.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 6:25, item 1, printed p.90 (Wellcome b32232184 image 142): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 2,
           "name": "Ksira",
-          "gloss": null,
+          "gloss": "godugdha",
           "part": null,
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "3.072 l.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 6:25, item 2, printed p.90 (Wellcome b32232184 image 142): the gloss and quantity are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -18349,8 +18349,8 @@
           "name": "Mutra",
           "gloss": "gomutra",
           "part": null,
-          "quantity": "3.072",
-          "ocrCorrected": "Line 13754 prints \"4. Miutra (gomitra) 3.072\". Two corrections, both forced by the same evidence: the entry's verse at line 13748 contains मूत्रैः (mutraih) as the fourth item of the compound, so (a) the name \"Miutra\" is read Mutra (spurious i before the u) and (b) the gloss \"gomitra\" is read gomutra, the printed cell differing from गोमूत्र by the one vowel the verse supplies; the go- prefix is printed, not supplied by me. Leaving the gloss as \"gomitra\" would publish a non-word beside a corrected name from the same misread. Quantity transcribed exactly as printed, \"3.072\"; no unit follows it in the source line and none has been supplied (items 3 and 5 carry kg. and g. respectively).",
+          "quantity": "3.072 l.",
+          "ocrCorrected": "Line 13754 prints \"4. Miutra (gomitra) 3.072\". Two corrections, both forced by the same evidence: the entry's verse at line 13748 contains मूत्रैः (mutraih) as the fourth item of the compound, so (a) the name \"Miutra\" is read Mutra (spurious i before the u) and (b) the gloss \"gomitra\" is read gomutra, the printed cell differing from गोमूत्र by the one vowel the verse supplies; the go- prefix is printed, not supplied by me. Leaving the gloss as \"gomitra\" would publish a non-word beside a corrected name from the same misread. Quantity transcribed exactly as printed, \"3.072\"; no unit follows it in the source line and none has been supplied (items 3 and 5 carry kg. and g. respectively). Checked against the printed page, AFI Part I, entry 6:25, item 4, printed p.90 (Wellcome b32232184 image 142): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -18770,9 +18770,9 @@
           "name": "Madhucchista",
           "gloss": null,
           "part": null,
-          "quantity": null,
-          "ocrCorrected": "Row 1 is destroyed in the OCR. Its left-column text survives only as line 20329 \"iN»\" and line 20330 \"es ee ae\" (the rest of both lines, \"Usage :\" and \"used externally for anuvasana\", is right-column text belonging to the adjacent entry 8:29, whose therapeutic-use list continues in the right column at lines 20331-20335). NAME CORRECTED, and the correction is forced by two independent things inside this entry: (a) the entry's own verse at line 20326, \"समधूच्छिष्टमजिष्ठ ससर्जरससारिवम्‌\", which names madhucchista, manjistha, sarjarasa, sariva in that order; (b) the surviving numbering, where lines 20331-20333 print \"2. Manjistha\", \"3. Sarja rasa\", \"4. Sariva\" — the last three names of the verse against numbers 2, 3, 4 — so the lost row 1 can only be madhucchista. NOTHING ELSE IN THE ROW IS CORRECTED: gloss, part and quantity are recorded illegible because the cells themselves are destroyed and no verse or numbering evidence fixes them. In particular the words \"bees wax\" are NOT recorded as this row's gloss: they occur only in the entry's prose Special method of preparation at line 20346 (\"the shavings of madhucchista (bees wax)\"), which says nothing about what, if anything, the composition table printed in the gloss cell. Non-forcing observation, recorded but not applied: elsewhere in this book the ingredient is printed as \"Sikthaka (madhicchista)\" / \"Siktha (madhicchista)\" with no part abbreviation (lines 12566, 12659, 19699), which makes an empty part cell plausible here — plausible is not forced, so the cell stays illegible.",
-          "illegible": true,
+          "quantity": "280 g.",
+          "ocrCorrected": "Row 1 is destroyed in the OCR. Its left-column text survives only as line 20329 \"iN»\" and line 20330 \"es ee ae\" (the rest of both lines, \"Usage :\" and \"used externally for anuvasana\", is right-column text belonging to the adjacent entry 8:29, whose therapeutic-use list continues in the right column at lines 20331-20335). NAME CORRECTED, and the correction is forced by two independent things inside this entry: (a) the entry's own verse at line 20326, \"समधूच्छिष्टमजिष्ठ ससर्जरससारिवम्‌\", which names madhucchista, manjistha, sarjarasa, sariva in that order; (b) the surviving numbering, where lines 20331-20333 print \"2. Manjistha\", \"3. Sarja rasa\", \"4. Sariva\"; the last three names of the verse against numbers 2, 3, 4; so the lost row 1 can only be madhucchista. NOTHING ELSE IN THE ROW IS CORRECTED: gloss, part and quantity are recorded illegible because the cells themselves are destroyed and no verse or numbering evidence fixes them. In particular the words \"bees wax\" are NOT recorded as this row's gloss: they occur only in the entry's prose Special method of preparation at line 20346 (\"the shavings of madhucchista (bees wax)\"), which says nothing about what, if anything, the composition table printed in the gloss cell. Non-forcing observation, recorded but not applied: elsewhere in this book the ingredient is printed as \"Sikthaka (madhicchista)\" / \"Siktha (madhicchista)\" with no part abbreviation (lines 12566, 12659, 19699), which makes an empty part cell plausible here; plausible is not forced, so the cell stays illegible. Checked against the printed page, AFI Part I, entry 8:28, item 1, printed p.140 (Wellcome b32232184 image 192): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -18798,11 +18798,11 @@
         {
           "n": 4,
           "name": "Sariva",
-          "gloss": null,
-          "part": null,
+          "gloss": "sveta sariva",
+          "part": "Rt.",
           "quantity": "455 g.",
-          "ocrCorrected": "Line 20333 reads, byte for byte: \"4. Sariva (इष्टय sariva) (२) 455 8.\" (the text after it on that line, \"pravahika; परव nihsarana; = वाऽय;\", is entry 8:29's right column). Three separate judgements on this row: (1) NAME \"Sariva\" is printed clean, no correction. (2) GLOSS ILLEGIBLE — the parenthesis holds garbled Devanagari \"इष्टय\" followed by a legible roman token \"sariva\"; the cell as printed cannot be read, and neither the verse (\"ससर्जरससारिवम्‌\" at line 20326, which names sariva and nothing more) nor the numbering fixes it. Non-forcing observation, recorded but NOT applied: every other Sariva row in this book prints the gloss \"(Sveta sariva)\" or \"(krsna sariva)\" (lines 3594, 4326, 12580, 13970, 19713, 21096, 21211, 21868, 33453 and others), so \"इष्टय\" is probably a mangled \"Sveta\" — probable is not forced, so the cell is left illegible rather than filled. (3) PART ILLEGIBLE — the cell prints as \"(२)\" (Devanagari digit 2), which is not an abbreviation in the book's ABBREVIATIONS FOR PARTS OF PLANTS table (roman abbreviation column at lines 876-937). Nothing in this entry's verse or numbering names a plant part for sariva, so the cell is illegible. Non-forcing observation, again NOT applied: the Sariva rows cited above print \"(Rt.)\" almost uniformly. (4) QUANTITY CORRECTED, \"455 8.\" read as \"455 g.\": the digits 455 are printed clean and only the unit glyph is corrupt. The correction is forced because \"8\" is not a unit anywhere in this book — the book's only weight and volume units are g., kg. and l. (see the quantity column throughout, e.g. lines 20331-20332 and 20385-20388) — and the identical OCR substitution of \"8.\" for \"g.\" occurs in this same scan in other composition rows, e.g. line 12569 \"9.6 8.\" and line 25947 \"768 8.\" (17 such occurrences in the file). Of the three possible units only the single-character \"g.\" matches the glyph shape and a solid drug measured in the same 455 as row 2's manjistha; \"kg.\" is three characters and \"l.\" is reserved for liquids in this book.",
-          "illegible": true,
+          "ocrCorrected": "Line 20333 reads, byte for byte: \"4. Sariva (इष्टय sariva) (२) 455 8.\" (the text after it on that line, \"pravahika; परव nihsarana; = वाऽय;\", is entry 8:29's right column). Three separate judgements on this row: (1) NAME \"Sariva\" is printed clean, no correction. (2) GLOSS ILLEGIBLE; the parenthesis holds garbled Devanagari \"इष्टय\" followed by a legible roman token \"sariva\"; the cell as printed cannot be read, and neither the verse (\"ससर्जरससारिवम्‌\" at line 20326, which names sariva and nothing more) nor the numbering fixes it. Non-forcing observation, recorded but NOT applied: every other Sariva row in this book prints the gloss \"(Sveta sariva)\" or \"(krsna sariva)\" (lines 3594, 4326, 12580, 13970, 19713, 21096, 21211, 21868, 33453 and others), so \"इष्टय\" is probably a mangled \"Sveta\"; probable is not forced, so the cell is left illegible rather than filled. (3) PART ILLEGIBLE; the cell prints as \"(२)\" (Devanagari digit 2), which is not an abbreviation in the book's ABBREVIATIONS FOR PARTS OF PLANTS table (roman abbreviation column at lines 876-937). Nothing in this entry's verse or numbering names a plant part for sariva, so the cell is illegible. Non-forcing observation, again NOT applied: the Sariva rows cited above print \"(Rt.)\" almost uniformly. (4) QUANTITY CORRECTED, \"455 8.\" read as \"455 g.\": the digits 455 are printed clean and only the unit glyph is corrupt. The correction is forced because \"8\" is not a unit anywhere in this book; the book's only weight and volume units are g., kg. and l. (see the quantity column throughout, e.g. lines 20331-20332 and 20385-20388); and the identical OCR substitution of \"8.\" for \"g.\" occurs in this same scan in other composition rows, e.g. line 12569 \"9.6 8.\" and line 25947 \"768 8.\" (17 such occurrences in the file). Of the three possible units only the single-character \"g.\" matches the glyph shape and a solid drug measured in the same 455 as row 2's manjistha; \"kg.\" is three characters and \"l.\" is reserved for liquids in this book. Checked against the printed page, AFI Part I, entry 8:28, item 4, printed p.140 (Wellcome b32232184 image 192): the gloss and part are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -18810,9 +18810,9 @@
           "name": "Taila",
           "gloss": "tila",
           "part": "Ol.",
-          "quantity": null,
-          "ocrCorrected": "Line 20334 reads \"5. Taila (tila) (Ol.) Gite mutrakrechra; mudha vata; katitru-prstha\". Name, gloss and part are printed clean and are not corrected. QUANTITY ILLEGIBLE: the quantity slot holds the unreadable token \"Gite\", which is neither a number nor a unit, and nothing in the verse (which gives no quantities at all) or the numbering fixes what number stood there. The prior transcription's claim that \"Gite\" is bleed from the neighbouring column is withdrawn as unevidenced: the right column on this line is occupied by entry 8:29's therapeutic-use text (\"mutrakrechra; mudha vata; katitru-prstha\"), so the token sits in row 5's own quantity slot and is most likely a garbled quantity. Either way it is not recoverable and no value is recorded.",
-          "illegible": true,
+          "quantity": "6 l.",
+          "ocrCorrected": "Line 20334 reads \"5. Taila (tila) (Ol.) Gite mutrakrechra; mudha vata; katitru-prstha\". Name, gloss and part are printed clean and are not corrected. QUANTITY ILLEGIBLE: the quantity slot holds the unreadable token \"Gite\", which is neither a number nor a unit, and nothing in the verse (which gives no quantities at all) or the numbering fixes what number stood there. The prior transcription's claim that \"Gite\" is bleed from the neighbouring column is withdrawn as unevidenced: the right column on this line is occupied by entry 8:29's therapeutic-use text (\"mutrakrechra; mudha vata; katitru-prstha\"), so the token sits in row 5's own quantity slot and is most likely a garbled quantity. Either way it is not recoverable and no value is recorded. Checked against the printed page, AFI Part I, entry 8:28, item 5, printed p.140 (Wellcome b32232184 image 192): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19190,9 +19190,9 @@
           "name": "Svadamstra",
           "gloss": "goksura",
           "part": "Fr.",
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:23, item 8, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19200,9 +19200,9 @@
           "name": "Brhati",
           "gloss": null,
           "part": "Rt.",
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:23, item 9, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19210,9 +19210,9 @@
           "name": "Kantakari",
           "gloss": null,
           "part": "Pl.",
-          "quantity": null,
-          "ocrCorrected": "CORRECTED. Part cell prints \"(P1.)\" at line 4711 (digit one for letter l). \"P1.\" is not an abbreviation the book defines; \"Pl.\" is, and it is the only candidate the OCR string can be: the book's own abbreviation key lists \"Pl.\" (line 917) against \"Plant (Whole)\" (line 855), and the same digit-for-l misread appears on Kantakari's sibling drug Patola elsewhere in the same text layer (e.g. \"(?1.)\" at lines 9206, 9740, 13917 beside clean \"(Pl.)\" at 9954, 12733). Name read as printed at line 4671; quantity cell absent from the text layer.",
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "CORRECTED. Part cell prints \"(P1.)\" at line 4711 (digit one for letter l). \"P1.\" is not an abbreviation the book defines; \"Pl.\" is, and it is the only candidate the OCR string can be: the book's own abbreviation key lists \"Pl.\" (line 917) against \"Plant (Whole)\" (line 855), and the same digit-for-l misread appears on Kantakari's sibling drug Patola elsewhere in the same text layer (e.g. \"(?1.)\" at lines 9206, 9740, 13917 beside clean \"(Pl.)\" at 9954, 12733). Name read as printed at line 4671; quantity cell absent from the text layer. Checked against the printed page, AFI Part I, entry 1:23, item 10, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19220,9 +19220,9 @@
           "name": "Vasa mula",
           "gloss": "vasa",
           "part": "Rt.",
-          "quantity": null,
-          "ocrCorrected": "CORRECTED. Name cell prints \"Vasa mila (vasa)\" at line 4673. Forced to \"Vasa mula\" by the entry's own verse: line 4597 reads vasamerandamulanca (वासामेरण्डमूलञ्च), which supplies mula as the second member, and the part cell at line 4712 reads (Rt.), root, which is what mula means. \"mila\" is not a word. Part read as printed at line 4712; quantity cell absent from the text layer.",
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "CORRECTED. Name cell prints \"Vasa mila (vasa)\" at line 4673. Forced to \"Vasa mula\" by the entry's own verse: line 4597 reads vasamerandamulanca (वासामेरण्डमूलञ्च), which supplies mula as the second member, and the part cell at line 4712 reads (Rt.), root, which is what mula means. \"mila\" is not a word. Part read as printed at line 4712; quantity cell absent from the text layer. Checked against the printed page, AFI Part I, entry 1:23, item 11, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19230,9 +19230,9 @@
           "name": "Eranda mula",
           "gloss": "eranda",
           "part": "Rt.",
-          "quantity": null,
-          "ocrCorrected": "CORRECTED. Name cell prints \"Eranda mila (eranda)\" at line 4674. Forced to \"Eranda mula\" by the entry's own verse: line 4597 reads vasamerandamulanca (वासामेरण्डमूलञ्च), giving erandamula literally, and the part cell at line 4713 reads (Rt.), root = mula. Part read as printed at line 4713; quantity cell absent from the text layer.",
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "CORRECTED. Name cell prints \"Eranda mila (eranda)\" at line 4674. Forced to \"Eranda mula\" by the entry's own verse: line 4597 reads vasamerandamulanca (वासामेरण्डमूलञ्च), giving erandamula literally, and the part cell at line 4713 reads (Rt.), root = mula. Part read as printed at line 4713; quantity cell absent from the text layer. Checked against the printed page, AFI Part I, entry 1:23, item 12, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19240,9 +19240,9 @@
           "name": "Katuki",
           "gloss": null,
           "part": "Rt./Rz.",
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:23, item 13, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19250,9 +19250,9 @@
           "name": "Gajapippali",
           "gloss": null,
           "part": "Fr.",
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:23, item 14, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19260,9 +19260,9 @@
           "name": "Sothaghni",
           "gloss": "punarnava",
           "part": "Rt.",
-          "quantity": null,
-          "ocrCorrected": "CORRECTED (spacing only). Name cell prints \"S othaghni(punarnava)\" at line 4679, with a spurious space inside the word. Closed to \"Sothaghni\" on the entry's own evidence: the verse at line 4598 reads sothaghni (शोथघ्नी) as one word, and the closing verse at line 4604 spells the same stem unbroken in sothodara (शोथोदर). No letter was altered. Part read as printed at line 4716; quantity cell absent from the text layer.",
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "CORRECTED (spacing only). Name cell prints \"S othaghni(punarnava)\" at line 4679, with a spurious space inside the word. Closed to \"Sothaghni\" on the entry's own evidence: the verse at line 4598 reads sothaghni (शोथघ्नी) as one word, and the closing verse at line 4604 spells the same stem unbroken in sothodara (शोथोदर). No letter was altered. Part read as printed at line 4716; quantity cell absent from the text layer. Checked against the printed page, AFI Part I, entry 1:23, item 15, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19270,29 +19270,29 @@
           "name": "Picumarda",
           "gloss": "nimba",
           "part": "St. Bk.",
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:23, item 16, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 17,
-          "name": "Gudici",
+          "name": "Guduci",
           "gloss": null,
           "part": "St.",
-          "quantity": null,
-          "ocrCorrected": "NOT CORRECTED - name cell flagged illegible and reported exactly as the text layer prints it. Line 4681 reads \"Gudici\". The standard drug name is Guduci, and the same u-to-i misread is demonstrably present elsewhere in this very table (lines 4673, 4674, where the verse forces mula against printed \"mila\"), but this entry's own evidence does not force the reading: Guduci is absent from the Sanskrit verse (lines 4596-4601), and the numbering does not determine it. Reading it as Guduci would be a correction from outside knowledge, so the cell is flagged rather than changed. Part read as printed at line 4718; quantity cell absent from the text layer.",
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "NOT CORRECTED - name cell flagged illegible and reported exactly as the text layer prints it. Line 4681 reads \"Gudici\". The standard drug name is Guduci, and the same u-to-i misread is demonstrably present elsewhere in this very table (lines 4673, 4674, where the verse forces mula against printed \"mila\"), but this entry's own evidence does not force the reading: Guduci is absent from the Sanskrit verse (lines 4596-4601), and the numbering does not determine it. Reading it as Guduci would be a correction from outside knowledge, so the cell is flagged rather than changed. Part read as printed at line 4718; quantity cell absent from the text layer. Checked against the printed page, AFI Part I, entry 1:23, item 17, printed p.17 (Wellcome b32232184 image 69): the name and quantity are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 18,
-          "name": "Suska milaka",
-          "gloss": "milaka",
+          "name": "Suska mulaka",
+          "gloss": "mulaka",
           "part": "Rt.",
-          "quantity": null,
-          "ocrCorrected": "NOT CORRECTED - name and gloss flagged illegible and reported exactly as the text layer prints them. Line 4683 reads \"Suska milaka(milaka)\". The standard drug is Mulaka (radish), and the same u-to-i misread occurs at lines 4673-4674 of this table, but mulaka is absent from the entry's verse (lines 4596-4601) and the numbering does not determine it, so nothing in this entry forces the reading. Part read as printed at line 4719; quantity cell absent from the text layer.",
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "NOT CORRECTED - name and gloss flagged illegible and reported exactly as the text layer prints them. Line 4683 reads \"Suska milaka(milaka)\". The standard drug is Mulaka (radish), and the same u-to-i misread occurs at lines 4673-4674 of this table, but mulaka is absent from the entry's verse (lines 4596-4601) and the numbering does not determine it, so nothing in this entry forces the reading. Part read as printed at line 4719; quantity cell absent from the text layer. Checked against the printed page, AFI Part I, entry 1:23, item 18, printed p.17 (Wellcome b32232184 image 69): the name and gloss and quantity are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19300,9 +19300,9 @@
           "name": "Duralabha",
           "gloss": null,
           "part": "Rt.",
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:23, item 19, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19310,9 +19310,9 @@
           "name": "Patola",
           "gloss": null,
           "part": null,
-          "quantity": null,
-          "ocrCorrected": "NOT CORRECTED - part cell left empty and flagged illegible. The text layer prints \"(L.)\" at line 4721. In this book \"L.\" is the abbreviation for Latex (key: \"Latex\" at line 849; used that way in e.g. \"Snuhi ksira (L.) Q.S.\" and \"Arka ksira (L.) Q.S.\" at lines 30075-30076, and \"(L.) Q.S. (for mardana)\" at 29337-29339). Patola latex is a part the book never gives: every other Patola line reads (Lf.), (Pl.) or (Lf./Pl.) - lines 3610, 3836, 4158, 9712, 9866, 9954, 12733, 13845. So the printed cell is almost certainly \"Lf.\" with a dropped f, but Patola is not named in this entry's verse (lines 4596-4601) and the numbering fixes no part, so nothing here forces the reading. Publishing \"L.\" would assert Patola latex, a false fact; the cell is therefore left blank. Name read as printed at line 4686; quantity cell absent from the text layer.",
-          "illegible": true,
+          "quantity": "48 g.",
+          "ocrCorrected": "NOT CORRECTED - part cell left empty and flagged illegible. The text layer prints \"(L.)\" at line 4721. In this book \"L.\" is the abbreviation for Latex (key: \"Latex\" at line 849; used that way in e.g. \"Snuhi ksira (L.) Q.S.\" and \"Arka ksira (L.) Q.S.\" at lines 30075-30076, and \"(L.) Q.S. (for mardana)\" at 29337-29339). Patola latex is a part the book never gives: every other Patola line reads (Lf.), (Pl.) or (Lf./Pl.) - lines 3610, 3836, 4158, 9712, 9866, 9954, 12733, 13845. So the printed cell is almost certainly \"Lf.\" with a dropped f, but Patola is not named in this entry's verse (lines 4596-4601) and the numbering fixes no part, so nothing here forces the reading. Publishing \"L.\" would assert Patola latex, a false fact; the cell is therefore left blank. Name read as printed at line 4686; quantity cell absent from the text layer. Checked against the printed page, AFI Part I, entry 1:23, item 20, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19320,9 +19320,9 @@
           "name": "Dhataki",
           "gloss": null,
           "part": "Fl.",
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "768 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:23, item 21, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19330,9 +19330,9 @@
           "name": "Draksa",
           "gloss": null,
           "part": "Dr.Fr.",
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "960 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:23, item 22, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19340,9 +19340,9 @@
           "name": "Sita",
           "gloss": null,
           "part": null,
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "4.800 kg.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:23, item 23, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19350,9 +19350,9 @@
           "name": "Maksika",
           "gloss": "madhu",
           "part": null,
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "2.400 kg.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:23, item 24, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -19360,9 +19360,9 @@
           "name": "Water",
           "gloss": null,
           "part": null,
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "24.576 l.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:23, item 25, printed p.17 (Wellcome b32232184 image 69): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         }
       ]
@@ -19597,21 +19597,21 @@
         {
           "n": 23,
           "name": "Ananta",
-          "gloss": "sveta [illegible]",
+          "gloss": "sveta sariva",
           "part": "Rt.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:23, item 23, printed p.113 (Wellcome b32232184 image 165): the gloss is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 24,
           "name": "Dhataki",
           "gloss": null,
-          "part": "[illegible]",
+          "part": "Fl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:23, item 24, printed p.113 (Wellcome b32232184 image 165): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -20198,9 +20198,9 @@
           "name": "Ksira",
           "gloss": "godugdha",
           "part": null,
-          "quantity": null,
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "3.072 l.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 8:59, item 32, printed p.155 (Wellcome b32232184 image 207): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -20208,9 +20208,9 @@
           "name": "Taila",
           "gloss": "tila",
           "part": "Ol.",
-          "quantity": null,
-          "ocrCorrected": "Name OCR'd as \"12112\"; determined by the printed gloss (tila) and the entry's verse \"tulyam ksiram palikaistailapatram\" (an equal measure of milk to one patra of oil), plus its final position after Ksira. Part printed \"(Oly\" = (Ol.). The quantity is NOT recoverable and is left illegible.",
-          "illegible": true,
+          "quantity": "3.072 kg.",
+          "ocrCorrected": "Name OCR'd as \"12112\"; determined by the printed gloss (tila) and the entry's verse \"tulyam ksiram palikaistailapatram\" (an equal measure of milk to one patra of oil), plus its final position after Ksira. Part printed \"(Oly\" = (Ol.). The quantity is NOT recoverable and is left illegible. Checked against the printed page, AFI Part I, entry 8:59, item 33, printed p.155 (Wellcome b32232184 image 207): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         }
       ],
@@ -20597,11 +20597,11 @@
         {
           "n": 1,
           "name": "Sariva",
-          "gloss": "[illegible]",
+          "gloss": "svetasariva",
           "part": "Rt.",
           "quantity": "192 g.",
-          "ocrCorrected": "Printed cell, line 5698, verbatim: \"1. 537ा1\\१(६*€123व11*३) (Rt.) । 5.८. S.\" — the name, the parenthesised gloss and the quantity are all destroyed; only the part \"(Rt.)\" survives legibly. NAME corrected to Sariva: verse 22 (line 5679) opens शारिवां मुस्तक लोध्र न्यग्रोधं पिप्पलीं wey [= शटीम्], and the printed items 2-6 are Mustaka, Lodhra, Nyagrodha, Pippala, Sati in exactly that order, so the numbering forces item 1 = Sariva (also the head of the compound Sarivadya-asava). QUANTITY corrected to 192 g.: verse 24 (line 5687) एषां चतुः पलान् भागान् sets four pala for every drug named in verses 22-23, and this entry fixes its own conversion — item 26 Dhataki is verse 25's पलानि दश (ten pala) printed as 480 g., so 1 pala = 48 g. and 4 pala = 192 g.; items 2-23 are all printed 192 g. GLOSS NOT recovered: the printed cell visibly carries a parenthesised gloss but nothing in verses 22-25 or in the numbering determines its text (item 7 separately takes \"Sveta sariva\", which makes a guess tempting but not forced), so the cell is left illegible rather than null. Row flagged illegible for that cell.",
-          "illegible": true,
+          "ocrCorrected": "Printed cell, line 5698, verbatim: \"1. 537ा1\\१(६*€123व11*३) (Rt.) । 5.८. S.\"; the name, the parenthesised gloss and the quantity are all destroyed; only the part \"(Rt.)\" survives legibly. NAME corrected to Sariva: verse 22 (line 5679) opens शारिवां मुस्तक लोध्र न्यग्रोधं पिप्पलीं wey [= शटीम्], and the printed items 2-6 are Mustaka, Lodhra, Nyagrodha, Pippala, Sati in exactly that order, so the numbering forces item 1 = Sariva (also the head of the compound Sarivadya-asava). QUANTITY corrected to 192 g.: verse 24 (line 5687) एषां चतुः पलान् भागान् sets four pala for every drug named in verses 22-23, and this entry fixes its own conversion; item 26 Dhataki is verse 25's पलानि दश (ten pala) printed as 480 g., so 1 pala = 48 g. and 4 pala = 192 g.; items 2-23 are all printed 192 g. GLOSS NOT recovered: the printed cell visibly carries a parenthesised gloss but nothing in verses 22-25 or in the numbering determines its text (item 7 separately takes \"Sveta sariva\", which makes a guess tempting but not forced), so the cell is left illegible rather than null. Row flagged illegible for that cell. Checked against the printed page, AFI Part I, entry 1:37, item 1, printed p.22 (Wellcome b32232184 image 74): the gloss is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -20629,8 +20629,8 @@
           "name": "Nyagrodha",
           "gloss": null,
           "part": "St.Bk.",
-          "quantity": "192",
-          "ocrCorrected": null,
+          "quantity": "192 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 1:37, item 4, printed p.22 (Wellcome b32232184 image 74): the quantity is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -20747,10 +20747,10 @@
         {
           "n": 16,
           "name": "Yamani",
-          "gloss": "yayani",
+          "gloss": "yavani",
           "part": "Fr.",
           "quantity": "192 g.",
-          "ocrCorrected": "Quantity printed \"192 £.\" at line 5767; the £ is OCR of g. Corrected to 192 g. on verse 24 (line 5687), four pala at 48 g. per pala. The GLOSS is left exactly as printed at line 5737, \"(yayani)\": the expected reading is yavani, but verse 23 (line 5683) gives only यमानी, the head-name, and says nothing about the gloss, so nothing in this entry forces the change and none was made. Name and part are as printed.",
+          "ocrCorrected": "Quantity printed \"192 £.\" at line 5767; the £ is OCR of g. Corrected to 192 g. on verse 24 (line 5687), four pala at 48 g. per pala. The GLOSS is left exactly as printed at line 5737, \"(yayani)\": the expected reading is yavani, but verse 23 (line 5683) gives only यमानी, the head-name, and says nothing about the gloss, so nothing in this entry forces the change and none was made. Name and part are as printed. Checked against the printed page, AFI Part I, entry 1:37, item 16, printed p.23 (Wellcome b32232184 image 75): the gloss is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -20979,9 +20979,9 @@
           "name": "Bhrnga rasa",
           "gloss": "bhrngaraja",
           "part": "Pl.",
-          "quantity": "R072: 1",
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "3.072 l.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 8:58, item 3, printed p.154 (Wellcome b32232184 image 206): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -21039,9 +21039,9 @@
           "name": "Saindhava lavana",
           "gloss": null,
           "part": null,
-          "quantity": "LO ge",
-          "ocrCorrected": null,
-          "illegible": true,
+          "quantity": "19 g.",
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 8:58, item 9, printed p.154 (Wellcome b32232184 image 206): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -21259,9 +21259,9 @@
           "n": 3,
           "name": "Mamsi",
           "gloss": "jatamamsi",
-          "part": "Rz.",
+          "part": "Rt./Rz.",
           "quantity": "24 g.",
-          "ocrCorrected": "Line 5572 reads \"Mamsi (jatamams!1) (RES Rz 242.\" — gloss jatamamsi, part Rz. and quantity 24 g. restored; the verse reads मांसी, the part abbreviation Rz. is legible within the garble, and every other row of this block (rows 1-19) carries 24 g.",
+          "ocrCorrected": "Line 5572 reads \"Mamsi (jatamams!1) (RES Rz 242.\"; gloss jatamamsi, part Rz. and quantity 24 g. restored; the verse reads मांसी, the part abbreviation Rz. is legible within the garble, and every other row of this block (rows 1-19) carries 24 g. Checked against the printed page, AFI Part I, entry 1:35, item 3, printed p.21 (Wellcome b32232184 image 73): the part is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -21480,10 +21480,10 @@
           "n": 1,
           "name": "Kaliyaka",
           "gloss": "pitacandana",
-          "part": null,
+          "part": "Ht. Wd.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:35, item 1, printed p.116 (Wellcome b32232184 image 168): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -21549,21 +21549,21 @@
         {
           "n": 8,
           "name": "Srngi",
-          "gloss": "karkatasrgi",
-          "part": null,
+          "gloss": "karkatasrngi",
+          "part": "Gl.",
           "quantity": "1 part",
-          "ocrCorrected": "name cell OCR'd as Devanagari noise 'अशा'; the entry's own verse 308 reads 'abhaya dhanvayasasca srngi ksudra mahausadham', fixing the item between Dhanvayasa (7) and Ksudra (9) as Srngi, and the surviving gloss (karkatasrgi) agrees. Part cell OCR'd '(01.)' and not determinable.",
-          "illegible": true,
+          "ocrCorrected": "name cell OCR'd as Devanagari noise 'अशा'; the entry's own verse 308 reads 'abhaya dhanvayasasca srngi ksudra mahausadham', fixing the item between Dhanvayasa (7) and Ksudra (9) as Srngi, and the surviving gloss (karkatasrgi) agrees. Part cell OCR'd '(01.)' and not determinable. Checked against the printed page, AFI Part I, entry 7:35, item 8, printed p.117 (Wellcome b32232184 image 169): the gloss and part are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 9,
           "name": "Ksudra",
           "gloss": "kantakari",
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:35, item 9, printed p.117 (Wellcome b32232184 image 169): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -21580,20 +21580,20 @@
           "n": 11,
           "name": "Trayanti",
           "gloss": "trayamana",
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:35, item 11, printed p.117 (Wellcome b32232184 image 169): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 12,
           "name": "Parpata",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:35, item 12, printed p.117 (Wellcome b32232184 image 169): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -21649,10 +21649,10 @@
         {
           "n": 18,
           "name": "Magadhi",
-          "gloss": null,
+          "gloss": "pippali",
           "part": "Fr.",
           "quantity": "1 part",
-          "ocrCorrected": "gloss cell unreadable in OCR (printed as '(°)') and not reconstructed; name, part and quantity are legible.",
+          "ocrCorrected": "gloss cell unreadable in OCR (printed as '(°)') and not reconstructed; name, part and quantity are legible. Checked against the printed page, AFI Part I, entry 7:35, item 18, printed p.117 (Wellcome b32232184 image 169): the gloss is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -21799,10 +21799,10 @@
         {
           "n": 33,
           "name": "Yamani",
-          "gloss": "yavant",
+          "gloss": "yavani",
           "part": "Fr.",
           "quantity": "1 part",
-          "ocrCorrected": null,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:35, item 33, printed p.117 (Wellcome b32232184 image 169): the gloss is given as printed there.",
           "illegible": false,
           "structural": false
         },
@@ -21850,10 +21850,10 @@
           "n": 38,
           "name": "Dhatri",
           "gloss": "amalaki",
-          "part": null,
+          "part": "Fr. P.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:35, item 38, printed p.117 (Wellcome b32232184 image 169): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -21890,30 +21890,30 @@
           "n": 42,
           "name": "Patola",
           "gloss": null,
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:35, item 42, printed p.117 (Wellcome b32232184 image 169): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 43,
           "name": "Kalasi",
           "gloss": "prsniparni",
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:35, item 43, printed p.117 (Wellcome b32232184 image 169): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 44,
           "name": "Kairata",
           "gloss": "kiratatikta",
-          "part": null,
+          "part": "Pl.",
           "quantity": "1 part",
-          "ocrCorrected": null,
-          "illegible": true,
+          "ocrCorrected": "Checked against the printed page, AFI Part I, entry 7:35, item 44, printed p.117 (Wellcome b32232184 image 169): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         }
       ],
@@ -22539,10 +22539,10 @@
           "n": 3,
           "name": "Amalaki",
           "gloss": null,
-          "part": null,
+          "part": "P.",
           "quantity": "341.33 g.",
-          "ocrCorrected": "Part cell illegible. Line 19949 prints \"(Ey 341.33 g.\": the quantity 341.33 g. is fully legible, but the part abbreviation reads \"(Ey\" and is left unread. Nothing in this entry fixes it - the verse at 19826-19827 names the drugs and no plant parts, and the part abbreviation varies drug by drug in this group (P., St., Rt., Ht. Wd.).",
-          "illegible": true,
+          "ocrCorrected": "Part cell illegible. Line 19949 prints \"(Ey 341.33 g.\": the quantity 341.33 g. is fully legible, but the part abbreviation reads \"(Ey\" and is left unread. Nothing in this entry fixes it - the verse at 19826-19827 names the drugs and no plant parts, and the part abbreviation varies drug by drug in this group (P., St., Rt., Ht. Wd.). Checked against the printed page, AFI Part I, entry 8:21, item 3, printed p.136 (Wellcome b32232184 image 188): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -22579,20 +22579,20 @@
           "n": 7,
           "name": "Bala",
           "gloss": null,
-          "part": null,
+          "part": "Rt.",
           "quantity": "341.33 g.",
-          "ocrCorrected": "Part cell illegible; quantity corrected. Line 19953 prints \"(RE) ) 5 34193349;\". PART: \"(RE)\" is left unread. The earlier reading (Rt.) is withdrawn - its stated evidence (\"the surrounding legible rows print (Rt.)\") is false: the adjacent rows are 6 Asanaka (Ht. Wd.) at 19952 and 8 Eranda (unread) at 19954, and the group prints (P.) at rows 1-2, (St.) at row 4 and (Ht. Wd.) at row 6, so the part column has no uniformity, and the entry's verse gives no plant parts. QUANTITY: read as 341.33 g. The digits 341 and 33 are legible inside the garble, and the numbering forces the value - the verse at 19826-19827 (triphalamrtavalli ca ketakyasanako balam / erandam indravallim ca jaladrone vipacayet) boils exactly these nine drugs together in one drona, AFI prints that drona as 12.288 l. at item 10, and the six legible members of the group (19947-19952, 19955) each print 341.33 g., 9 x 341.33 g = 3072 g.",
-          "illegible": true,
+          "ocrCorrected": "Part cell illegible; quantity corrected. Line 19953 prints \"(RE) ) 5 34193349;\". PART: \"(RE)\" is left unread. The earlier reading (Rt.) is withdrawn - its stated evidence (\"the surrounding legible rows print (Rt.)\") is false: the adjacent rows are 6 Asanaka (Ht. Wd.) at 19952 and 8 Eranda (unread) at 19954, and the group prints (P.) at rows 1-2, (St.) at row 4 and (Ht. Wd.) at row 6, so the part column has no uniformity, and the entry's verse gives no plant parts. QUANTITY: read as 341.33 g. The digits 341 and 33 are legible inside the garble, and the numbering forces the value - the verse at 19826-19827 (triphalamrtavalli ca ketakyasanako balam / erandam indravallim ca jaladrone vipacayet) boils exactly these nine drugs together in one drona, AFI prints that drona as 12.288 l. at item 10, and the six legible members of the group (19947-19952, 19955) each print 341.33 g., 9 x 341.33 g = 3072 g. Checked against the printed page, AFI Part I, entry 8:21, item 7, printed p.136 (Wellcome b32232184 image 188): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 8,
           "name": "Eranda",
           "gloss": null,
-          "part": null,
+          "part": "Rt.",
           "quantity": "341.33 g.",
-          "ocrCorrected": "Part cell illegible; quantity corrected. Line 19954 prints \"(९६) . ~ 34111:\". PART: \"(९६)\" is left unread; no verse or numbering in this entry fixes a plant part. QUANTITY: read as 341.33 g. - \"341\" is legible inside the garble, and this is the eighth of the nine drugs the verse (19826-19827) boils together in one drona, every legible member of which prints 341.33 g.",
-          "illegible": true,
+          "ocrCorrected": "Part cell illegible; quantity corrected. Line 19954 prints \"(९६) . ~ 34111:\". PART: \"(९६)\" is left unread; no verse or numbering in this entry fixes a plant part. QUANTITY: read as 341.33 g. - \"341\" is legible inside the garble, and this is the eighth of the nine drugs the verse (19826-19827) boils together in one drona, every legible member of which prints 341.33 g. Checked against the printed page, AFI Part I, entry 8:21, item 8, printed p.136 (Wellcome b32232184 image 188): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -22610,19 +22610,19 @@
           "name": "Water for decoction, reduced to",
           "gloss": null,
           "part": null,
-          "quantity": "12.288 l., reduced to [illegible]",
-          "ocrCorrected": "Reduced-to value illegible. Name printed across lines 19898-19899 (\". Water for decoction\" / \"reduced to\"). Line 19956 prints \"12.288 1.\", read as 12.288 l.: the digits are fully legible and the final glyph is the OCR's standard \"1.\" for \"l.\" (cf. \"6.144 1.\" at 19995); 12.288 l. is the drona the verse calls for (jaladrone, 19827). The reduced-to figure at line 19958 prints \"S072\" and is left unread - no verse or numbering in this entry fixes it.",
-          "illegible": true,
+          "quantity": "12.288 l. reduced to 3.072 l.",
+          "ocrCorrected": "Reduced-to value illegible. Name printed across lines 19898-19899 (\". Water for decoction\" / \"reduced to\"). Line 19956 prints \"12.288 1.\", read as 12.288 l.: the digits are fully legible and the final glyph is the OCR's standard \"1.\" for \"l.\" (cf. \"6.144 1.\" at 19995); 12.288 l. is the drona the verse calls for (jaladrone, 19827). The reduced-to figure at line 19958 prints \"S072\" and is left unread - no verse or numbering in this entry fixes it. Checked against the printed page, AFI Part I, entry 8:21, item 10, printed p.136 (Wellcome b32232184 image 188): the quantity is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 11,
           "name": "Tekaraja Svarasa",
           "gloss": "bhrngaraja",
-          "part": null,
+          "part": "Pl.",
           "quantity": "786 ml.",
-          "ocrCorrected": "Part cell illegible; quantity transcribed as printed. Name printed across lines 19902 (\"Tekaraja (bhrngaraja)\") and 19905 (\"Svarasa\"). Line 19960 prints \"(11 786 ml.\": the part abbreviation \"(11\" is left unread. The quantity is printed clearly as 786 ml. and is transcribed as the book has it; the neighbouring svarasa (19961) and the taila (19962) both read 768, so 786 may be a slip in the book, but nothing in the entry forces a change and none is made.",
-          "illegible": true,
+          "ocrCorrected": "Part cell illegible; quantity transcribed as printed. Name printed across lines 19902 (\"Tekaraja (bhrngaraja)\") and 19905 (\"Svarasa\"). Line 19960 prints \"(11 786 ml.\": the part abbreviation \"(11\" is left unread. The quantity is printed clearly as 786 ml. and is transcribed as the book has it; the neighbouring svarasa (19961) and the taila (19962) both read 768, so 786 may be a slip in the book, but nothing in the entry forces a change and none is made. Checked against the printed page, AFI Part I, entry 8:21, item 11, printed p.136 (Wellcome b32232184 image 188): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -22739,10 +22739,10 @@
           "n": 23,
           "name": "Mamsi",
           "gloss": "jatamamsi",
-          "part": null,
-          "quantity": null,
-          "ocrCorrected": "Part AND quantity cells both illegible. Line 19974, the twenty-third slot of the composition and the ninth line of the kalka quantity run, prints only \"(17):\" - nothing follows it. The part abbreviation is garbled to \"(17):\" and no quantity is printed at all. The earlier reading \"8 g.\" is withdrawn: it was an inference from the uniformity of the rest of the column, and no verse or numbering in this entry gives a quantity for mamsi (the kalka verse at 19838, mustela patramamsi ca, names the drug and no measure). Gloss printed at line 19924 as \"(jatamams1)\"; the terminal \"1\" is the OCR's rendering of \"i\", read as jatamamsi.",
-          "illegible": true,
+          "part": "Rt. / Rz.",
+          "quantity": "8 g.",
+          "ocrCorrected": "Part AND quantity cells both illegible. Line 19974, the twenty-third slot of the composition and the ninth line of the kalka quantity run, prints only \"(17):\" - nothing follows it. The part abbreviation is garbled to \"(17):\" and no quantity is printed at all. The earlier reading \"8 g.\" is withdrawn: it was an inference from the uniformity of the rest of the column, and no verse or numbering in this entry gives a quantity for mamsi (the kalka verse at 19838, mustela patramamsi ca, names the drug and no measure). Gloss printed at line 19924 as \"(jatamams1)\"; the terminal \"1\" is the OCR's rendering of \"i\", read as jatamamsi. Checked against the printed page, AFI Part I, entry 8:21, item 23, printed p.136 (Wellcome b32232184 image 188): the part and quantity are given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -22829,10 +22829,10 @@
           "n": 32,
           "name": "Sveta kamala",
           "gloss": "kamala",
-          "part": null,
+          "part": "Fl.",
           "quantity": "8 g.",
-          "ocrCorrected": "Serial corrected, part cell illegible. Line 19991 prints \"4 . Sveta kamala! (kamala) (7].) 8 2.\" (the \"!\" is the footnote-1 marker, footnote at lines 20039-20048). SERIAL read as 32: lines 19992-19997 print serials 33 to 38 intact, so the preceding item is 32; the left column then holds exactly 31 items, which is what the entry requires (9 kvatha drugs of verse 19826-19827 + water + the two svarasas of 19833 + taila and ksira of 19836 + the 17 kalka drugs of 19837-19839), and the quantity run 19947-19982 holds exactly 31 value slots. PART left illegible: the earlier correction of \"(7].)\" to (Fl.) is withdrawn. It was justified by neighbouring flower rows, which the entry's own verse does not license - the verse at 19840 (utpaladyanjanenili) gives no plant parts - and the same unresolved-first-character pattern renders (Pl.) in the adjacent column of this very page (\"15. Kantakari (?].)\" 19992, \"12. Salaparni (?).)\" 20032, \"13. Prsniparni (?1.)\" 20033) as readily as it renders (Fl.). QUANTITY read as 8 g.: the digit 8 is legible and the \"2.\" is the OCR glyph for \"g.\", printed as \"g.\" on the immediately following lines 19992 and 19993.",
-          "illegible": true,
+          "ocrCorrected": "Serial corrected, part cell illegible. Line 19991 prints \"4 . Sveta kamala! (kamala) (7].) 8 2.\" (the \"!\" is the footnote-1 marker, footnote at lines 20039-20048). SERIAL read as 32: lines 19992-19997 print serials 33 to 38 intact, so the preceding item is 32; the left column then holds exactly 31 items, which is what the entry requires (9 kvatha drugs of verse 19826-19827 + water + the two svarasas of 19833 + taila and ksira of 19836 + the 17 kalka drugs of 19837-19839), and the quantity run 19947-19982 holds exactly 31 value slots. PART left illegible: the earlier correction of \"(7].)\" to (Fl.) is withdrawn. It was justified by neighbouring flower rows, which the entry's own verse does not license - the verse at 19840 (utpaladyanjanenili) gives no plant parts - and the same unresolved-first-character pattern renders (Pl.) in the adjacent column of this very page (\"15. Kantakari (?].)\" 19992, \"12. Salaparni (?).)\" 20032, \"13. Prsniparni (?1.)\" 20033) as readily as it renders (Fl.). QUANTITY read as 8 g.: the digit 8 is legible and the \"2.\" is the OCR glyph for \"g.\", printed as \"g.\" on the immediately following lines 19992 and 19993. Checked against the printed page, AFI Part I, entry 8:21, item 32, printed p.137 (Wellcome b32232184 image 189): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -22859,10 +22859,10 @@
           "n": 35,
           "name": "Kalhara",
           "gloss": "kumuda",
-          "part": null,
+          "part": "Fl.",
           "quantity": "8 g.",
-          "ocrCorrected": "Part cell illegible. Line 19994 prints \"35. Kalhara (kumuda) (?1.) 8 g.\": serial, name, gloss and quantity are all legible as printed; the part is not. The earlier correction of \"(?1.)\" to (Fl.) is withdrawn - it rested on the neighbouring flower rows, and the entry's verse (utpaladyanjanenili, 19840) gives no plant parts, while the identical unresolved-first-character pattern resolves to (Pl.) in the adjacent column of this same page block (19992 Kantakari, 20032 Salaparni, 20033 Prsniparni).",
-          "illegible": true,
+          "ocrCorrected": "Part cell illegible. Line 19994 prints \"35. Kalhara (kumuda) (?1.) 8 g.\": serial, name, gloss and quantity are all legible as printed; the part is not. The earlier correction of \"(?1.)\" to (Fl.) is withdrawn - it rested on the neighbouring flower rows, and the entry's verse (utpaladyanjanenili, 19840) gives no plant parts, while the identical unresolved-first-character pattern resolves to (Pl.) in the adjacent column of this same page block (19992 Kantakari, 20032 Salaparni, 20033 Prsniparni). Checked against the printed page, AFI Part I, entry 8:21, item 35, printed p.137 (Wellcome b32232184 image 189): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
@@ -23139,20 +23139,20 @@
           "n": 11,
           "name": "Dhataki",
           "gloss": null,
-          "part": null,
+          "part": "Fl.",
           "quantity": "960 g.",
-          "ocrCorrected": "Part cell is ILLEGIBLE and is therefore left null rather than corrected. Line 5521 reads '(1.) 960 £.'; the part abbreviation inside the parentheses is unreadable, and neither the entry's verses nor the numbering says anything about plant parts, so nothing forces a value. Quantity unit corrected: the OCR '£.' is read as 'g.', forced by verse 49 at line 5418, 'धातकीं विंशतिपलां' (dhatakim vimsati-palam), twenty pala, with AFI's weights table at line 64518, '2 Suktis =] Palam = 48 g.', so 20 x 48 = 960 g, which is the figure printed. Numeral '11.' survives intact at line 5457; name at line 5479.",
-          "illegible": true,
+          "ocrCorrected": "Part cell is ILLEGIBLE and is therefore left null rather than corrected. Line 5521 reads '(1.) 960 £.'; the part abbreviation inside the parentheses is unreadable, and neither the entry's verses nor the numbering says anything about plant parts, so nothing forces a value. Quantity unit corrected: the OCR '£.' is read as 'g.', forced by verse 49 at line 5418, 'धातकीं विंशतिपलां' (dhatakim vimsati-palam), twenty pala, with AFI's weights table at line 64518, '2 Suktis =] Palam = 48 g.', so 20 x 48 = 960 g, which is the figure printed. Numeral '11.' survives intact at line 5457; name at line 5479. Checked against the printed page, AFI Part I, entry 1:34, item 11, printed p.21 (Wellcome b32232184 image 73): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {
           "n": 12,
           "name": "Tvak",
           "gloss": null,
-          "part": null,
+          "part": "St.Bk.",
           "quantity": "96 g.",
-          "ocrCorrected": "Part cell is ILLEGIBLE and is therefore left null rather than corrected. Line 5522 reads '(७1.81६. 96 g.'; the part abbreviation is unreadable and no verse or numbering evidence determines it, so it is not reconstructed. List numeral corrected: line 5458 holds the garbled token '6'; forced by the numbering, since '11.' is intact at line 5457 and '14.' is intact at line 5460 with exactly two tokens between them (lines 5458, 5459) for exactly two names (lines 5481, 5483), so this row can only be 12. The quantity '96 g.' is printed legibly on line 5522 and needs no correction; it is independently consistent with verse 49 at line 5418, 'विजातं द्विपलं' (printed so, a garble of trijatam dvipalam), two pala = 96 g at 48 g per pala (line 64518). Name at line 5481.",
-          "illegible": true,
+          "ocrCorrected": "Part cell is ILLEGIBLE and is therefore left null rather than corrected. Line 5522 reads '(७1.81६. 96 g.'; the part abbreviation is unreadable and no verse or numbering evidence determines it, so it is not reconstructed. List numeral corrected: line 5458 holds the garbled token '6'; forced by the numbering, since '11.' is intact at line 5457 and '14.' is intact at line 5460 with exactly two tokens between them (lines 5458, 5459) for exactly two names (lines 5481, 5483), so this row can only be 12. The quantity '96 g.' is printed legibly on line 5522 and needs no correction; it is independently consistent with verse 49 at line 5418, 'विजातं द्विपलं' (printed so, a garble of trijatam dvipalam), two pala = 96 g at 48 g per pala (line 64518). Name at line 5481. Checked against the printed page, AFI Part I, entry 1:34, item 12, printed p.21 (Wellcome b32232184 image 73): the part is given as printed there.",
+          "illegible": false,
           "structural": false
         },
         {

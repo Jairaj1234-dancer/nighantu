@@ -204,6 +204,36 @@ const resolveOne = (name, gloss) => {
   return null;
 };
 
+/**
+ * Rows checked by hand against the botanical identity the formulary or the pharmacopoeia prints.
+ *
+ * The approximate matcher bridges real spelling variants, and it also produced links to the wrong
+ * plant: Agaru resolved to apamarga (Achyranthes aspera) and Mahameda to madayantika (Lawsonia
+ * inermis), because a consonant skeleton does not know which drug a name means. Each row in
+ * src/data/afi-crosswalk-fixes.json names the page the matcher chose, the page the evidence
+ * supports (or null where this site has no page for that drug) and the evidence. A fix applies
+ * only while the row still resolves to the page it was written against, so a later change to the
+ * matcher or the monographs is reported rather than silently overridden.
+ */
+const FIXES_FILE = path.join('src', 'data', 'afi-crosswalk-fixes.json');
+const fixes = new Map();
+if (fs.existsSync(FIXES_FILE)) {
+  for (const f of read(FIXES_FILE).rows) fixes.set(`${f.formulation}#${f.n}`, f);
+}
+const staleFixes = [];
+const applyFix = (slug, r, got) => {
+  const f = fixes.get(`${slug}#${r.n}`);
+  if (!f || norm(f.name) !== norm(r.name)) return { got, fixed: null };
+  const now = got ? `/${got.monograph}/` : null;
+  if (now === f.monograph) return { got, fixed: null };
+  if (!f.wrong.includes(now)) { staleFixes.push(`${slug} #${r.n} ${r.name}: resolves to ${now}, fix written against ${f.wrong.join(' ')}`); return { got, fixed: null }; }
+  if (!f.monograph) return { got: null, fixed: { from: now, to: null, evidence: f.evidence } };
+  return {
+    got: { monograph: f.monograph.replace(/^\/|\/$/g, ''), matchedOn: String(r.gloss ?? r.name).trim(), exact: true, basis: 'checked-against-the-formulary' },
+    fixed: { from: now, to: f.monograph, evidence: f.evidence },
+  };
+};
+
 // ------------------------------------------------------------------------------ classify
 /**
  * What kind of thing a cluster is, which decides whether an unresolved one is a gap at all.
@@ -235,7 +265,7 @@ for (const [slug, rec] of Object.entries(afi)) {
   const where = `Part ${rec.afiPart}, ${rec.entryNumber}`;
   for (const r of (rec.rows ?? []).filter((x) => !x.structural)) {
     if (!r.name || ILLEGIBLE.test(r.name)) continue;
-    const got = resolveOne(r.name, r.gloss);
+    const { got, fixed } = applyFix(slug, r, resolveOne(r.name, r.gloss));
     const kind = classOf([r.name, r.gloss ?? ''].filter(Boolean));
     const row = {
       formulation: slug,
@@ -250,6 +280,7 @@ for (const [slug, rec] of Object.entries(afi)) {
       family: got ? family.get(got.monograph) ?? null : null,
       basis: got?.basis ?? 'unresolved',
       exactName: got ? got.exact : null,
+      ...(fixed ? { correction: { previously: fixed.from, evidence: fixed.evidence } } : {}),
     };
     rows.push(row);
     const key = norm(r.name);
@@ -288,6 +319,11 @@ const viaGloss = rows.filter((r) => r.basis.startsWith('printed-gloss')).length;
 const viaSanskrit = rows.filter((r) => r.basis === 'monograph-sanskrit').length;
 const approximate = rows.filter((r) => r.monograph && !r.exactName).length;
 
+console.log(`hand-checked rows                     ${rows.filter((r) => r.basis === 'checked-against-the-formulary').length} relinked, ${rows.filter((r) => r.correction && !r.monograph).length} unlinked`);
+if (staleFixes.length) {
+  console.error(`fixes no longer matching their row: ${staleFixes.length}`);
+  for (const x of staleFixes) console.error(`  ${x}`);
+}
 console.log(`formulary ingredient rows             ${rows.length}`);
 console.log(`  resolved to a monograph             ${resolvedRows}  ${pc(resolvedRows, rows.length)}`);
 console.log(`    via a gloss the book prints       ${viaGloss}`);
@@ -343,9 +379,12 @@ fs.writeFileSync(OUT, `${JSON.stringify({
     'monograph-name-approximate': 'the printed name matches a monograph only approximately, by token and consonant skeleton. Weaker evidence, because a vowel can separate two unrelated drugs: Pippali is Piper longum and Pippala is Ficus religiosa.',
     'monograph-sanskrit': "the printed name matches the Sanskrit name in a monograph's own names table",
     unresolved: 'no source in this project establishes an identity for this name; deliberately not guessed',
+    'checked-against-the-formulary': 'the name-based match pointed at a different plant; the row was checked against the botanical identity the formulary or the pharmacopoeia gives and linked to the page for that drug',
   },
   summary: {
+    entries: new Set(rows.map((r) => r.formulation)).size,
     ingredientRows: rows.length,
+    rowsCorrectedByHand: rows.filter((r) => r.correction).length,
     rowsResolved: resolvedRows,
     rowsResolvedViaAPrintedGloss: viaGloss,
     rowsResolvedOnAnApproximateName: approximate,
