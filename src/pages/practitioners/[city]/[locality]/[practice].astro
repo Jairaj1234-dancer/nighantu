@@ -22,7 +22,9 @@ const locality = city.localities.find((l) => l.slug === localityOf(p))!;
 const canonical = urlOf(p);
 const doctors = p.practitioners.map((d: any) => d.name);
 const where = `${p.address.locality}, ${p.address.city}`;
-const title = `${p.practiceName}, ${where}: Ayurvedic practitioner ${doctors[0]}${doctors.length > 1 ? ` and ${doctors.length - 1} more` : ''}`;
+const title = doctors.length
+  ? `${p.practiceName}, ${where}: Ayurvedic practitioner ${doctors[0]}${doctors.length > 1 ? ` and ${doctors.length - 1} more` : ''}`
+  : `${p.practiceName}, ${where}: Ayurvedic practice`;
 const summary = summaryOf(p);
 const description = summary;
 const others = locality.practices.filter((x: any) => x.id !== p.id).slice(0, 8);
@@ -47,12 +49,12 @@ const clinic = {
   ...(p.geo ? { geo: { '@type': 'GeoCoordinates', latitude: p.geo.lat, longitude: p.geo.lon } } : {}),
   ...(p.hours ? { openingHours: p.hours } : {}),
   knowsAbout: ['Ayurveda', ...(p.services ?? [])],
-  employee: p.practitioners.map((d: any) => ({
+  ...(p.practitioners.length ? { employee: p.practitioners.map((d: any) => ({
     '@type': 'Person',
     name: d.name,
     jobTitle: 'Ayurvedic practitioner',
     ...(d.qualification ? { hasCredential: { '@type': 'EducationalOccupationalCredential', name: d.qualification } } : {}),
-  })),
+  })) } : {}),
   ...(p.website ? { sameAs: [p.website, ...(p.reviewLinks ?? []).map((r: any) => r.url)] } : {}),
 };
 /** A prefilled email for the practice to confirm, correct or remove this listing; the site ships no script. */
@@ -80,10 +82,10 @@ const FIELD = { practiceName: 'Practice name', practitioners: 'Practitioners', a
   <p class="answer">{summary}</p>
 
   <dl class="facts">
-    <dt>Practitioners</dt>
+    {p.practitioners.length > 0 && <><dt>Practitioners</dt>
     <dd>{p.practitioners.map((d: any, i: number) => (
       <span>{i > 0 && '; '}{d.name}{d.qualification && <>, {d.qualification}</>}{d.registration && <>, registration <a href={d.registration.source}>{d.registration.number}</a></>}</span>
-    ))}</dd>
+    ))}</dd></>}
     <dt>Address</dt><dd>{p.address.line}, {where} {p.address.pin}</dd>
     <dt>Phone</dt><dd>{p.phone.map((t: string, i: number) => <>{i > 0 && ', '}<a href={telHref(t)}>{t}</a></>)}</dd>
     {p.website && <><dt>Website</dt><dd><a href={p.website} rel="noopener">{p.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a></dd></>}
@@ -133,7 +135,7 @@ const FIELD = { practiceName: 'Practice name', practitioners: 'Practitioners', a
   {others.length > 0 && (
     <section>
       <h2>Other Ayurvedic practices in {locality.name}</h2>
-      <ul>{others.map((o: any) => <li><a href={rel(urlOf(o))}>{o.practiceName}</a>, {o.practitioners[0].name}</li>)}</ul>
+      <ul>{others.map((o: any) => <li><a href={rel(urlOf(o))}>{o.practiceName}</a>{o.practitioners.length > 0 && `, ${o.practitioners[0].name}`}</li>)}</ul>
     </section>
   )}
 </Page>

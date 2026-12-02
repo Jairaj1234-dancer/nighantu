@@ -27,7 +27,7 @@ const updated = l.practices.map((p: any) => p.checkedOn).sort().pop();
     {l.practices.map((p: any) => (
       <li>
         <a href={rel(urlOf(p))}><strong>{p.practiceName}</strong></a><br />
-        {p.practitioners.map((d: any) => d.name).join(', ')}<br />
+        {p.practitioners.length > 0 && <>{p.practitioners.map((d: any) => d.name).join(', ')}<br /></>}
         {p.address.line}, {l.name} {p.address.pin}<br />
         <a href={telHref(p.phone[0])}>{p.phone[0]}</a>
       </li>
