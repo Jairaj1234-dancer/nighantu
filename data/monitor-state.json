@@ -2998,9 +2998,9 @@
       "https://nighantu.ageayurveda.com/practitioners/jaysingpur/jaysingpur/dr-j-j-magdum-ayurved-medical-college-and-hospital/": "af635bff060d0ed0",
       "https://nighantu.ageayurveda.com/practitioners/jaysingpur/shahunagar/": "6d5200ea405bff70",
       "https://nighantu.ageayurveda.com/practitioners/jaysingpur/shahunagar/rudra-ayurved-chikitsalay-va-panchakarma-kendra/": "a10c5d8aa24a3922",
-      "https://nighantu.ageayurveda.com/practitioners/jodhpur/": "304bed290fbe708d",
-      "https://nighantu.ageayurveda.com/practitioners/jodhpur/air-force-area/": "e24032658fa3640b",
-      "https://nighantu.ageayurveda.com/practitioners/jodhpur/air-force-area/l-n-ayurveda-and-kshar-sutra-clinic/": "0c014bc7fc1b9bac",
+      "https://nighantu.ageayurveda.com/practitioners/jodhpur/": "263a314693235bca",
+      "https://nighantu.ageayurveda.com/practitioners/jodhpur/basani/": "f12a4a715fd99879",
+      "https://nighantu.ageayurveda.com/practitioners/jodhpur/basani/l-n-ayurveda-and-kshar-sutra-clinic/": "5d34e7014befbdf1",
       "https://nighantu.ageayurveda.com/practitioners/jodhpur/bhagat-ki-kothi/": "9c07ba2b4519db01",
       "https://nighantu.ageayurveda.com/practitioners/jodhpur/bhagat-ki-kothi/arogyam-ayurvedic-panchakarma-hospital-and-research-centre/": "78d57814c72da9c1",
       "https://nighantu.ageayurveda.com/practitioners/jodhpur/pal-road/": "a8989bf6e2fb8d44",
@@ -4234,7 +4234,7 @@
       "https://nighantu.ageayurveda.com/practitioners/state/maharashtra/": "604879d08a0d438f",
       "https://nighantu.ageayurveda.com/practitioners/state/odisha/": "f10b46b0a0083d8f",
       "https://nighantu.ageayurveda.com/practitioners/state/punjab/": "9d06067a9a6599f4",
-      "https://nighantu.ageayurveda.com/practitioners/state/rajasthan/": "ed6dbcc1dfaaa2a7",
+      "https://nighantu.ageayurveda.com/practitioners/state/rajasthan/": "63211fab7e05a646",
       "https://nighantu.ageayurveda.com/practitioners/state/tamil-nadu/": "a711388e5ae3ed65",
       "https://nighantu.ageayurveda.com/practitioners/state/telangana/": "960a98297443cc14",
       "https://nighantu.ageayurveda.com/practitioners/state/uttar-pradesh/": "fda6469576ea2adc",
@@ -4669,7 +4669,7 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "751df7b4356228c4",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "9eb84c9b37830989"
     },
-    "lastSubmittedAt": "2026-11-30T09:28:31.902Z",
+    "lastSubmittedAt": "2026-12-02T04:13:04.983Z",
     "lastSubmittedCount": 4,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
@@ -7199,6 +7199,8 @@
       "https://nighantu.ageayurveda.com/practitioners/jodhpur/",
       "https://nighantu.ageayurveda.com/practitioners/jodhpur/air-force-area/",
       "https://nighantu.ageayurveda.com/practitioners/jodhpur/air-force-area/l-n-ayurveda-and-kshar-sutra-clinic/",
+      "https://nighantu.ageayurveda.com/practitioners/jodhpur/basani/",
+      "https://nighantu.ageayurveda.com/practitioners/jodhpur/basani/l-n-ayurveda-and-kshar-sutra-clinic/",
       "https://nighantu.ageayurveda.com/practitioners/jodhpur/bhagat-ki-kothi/",
       "https://nighantu.ageayurveda.com/practitioners/jodhpur/bhagat-ki-kothi/arogyam-ayurvedic-panchakarma-hospital-and-research-centre/",
       "https://nighantu.ageayurveda.com/practitioners/jodhpur/pal-road/",
@@ -10197,6 +10199,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-01T18:07:49.708Z",
+  "updatedAt": "2026-12-02T04:13:04.983Z",
   "version": 1
 }
