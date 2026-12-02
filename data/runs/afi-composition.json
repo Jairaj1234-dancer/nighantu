@@ -1,6 +1,6 @@
 {
  "run": "afi-composition",
- "examined": 142,
+ "examined": 147,
  "published": [
   {
    "slug": "abhayarishta",
@@ -631,6 +631,36 @@
    "afi": "Part I 1:18",
    "rows": 72,
    "ocrCorrected": 36
+  },
+  {
+   "slug": "chandanasava",
+   "afi": "Part I 1:15",
+   "rows": 27,
+   "ocrCorrected": 1
+  },
+  {
+   "slug": "nyagrodhadi-kvatha-churna",
+   "afi": "Part I 4:16",
+   "rows": 21,
+   "ocrCorrected": 0
+  },
+  {
+   "slug": "mishraka-sneha",
+   "afi": "Part I 6:37",
+   "rows": 24,
+   "ocrCorrected": 0
+  },
+  {
+   "slug": "nyagrodhadi-churna",
+   "afi": "Part I 7:21",
+   "rows": 28,
+   "ocrCorrected": 2
+  },
+  {
+   "slug": "sarshapadi-pralepa",
+   "afi": "Part I 11:11",
+   "rows": 7,
+   "ocrCorrected": 0
   }
  ],
  "notFound": [
@@ -1484,11 +1514,11 @@
   ]
  },
  "summary": {
-  "examined": 142,
-  "published": 105,
+  "examined": 147,
+  "published": 110,
   "notInAfi": 37,
   "rejected": 0,
-  "rows": 2110,
+  "rows": 2217,
   "pagesWhereDbDisagrees": 122
  }
 }

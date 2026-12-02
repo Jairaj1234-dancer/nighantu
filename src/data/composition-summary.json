@@ -1,7 +1,7 @@
 {
-  "formulations": 106,
-  "ingredientRows": 2158,
-  "rowsWithQuantity": 2099,
+  "formulations": 111,
+  "ingredientRows": 2265,
+  "rowsWithQuantity": 2206,
   "rowsIllegibleInScan": 60,
-  "rowsWithAnOcrCorrection": 880
+  "rowsWithAnOcrCorrection": 883
 }
