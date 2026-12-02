@@ -31,6 +31,15 @@ const pages = [];
   }
 })(DIST);
 
+/**
+ * Redirect stubs (astro.config.mjs `redirects`) are not pages: they are meant to be noindex, out of the
+ * sitemap and without an h1, and point by canonical to the page that replaced them. Count, do not audit.
+ */
+const isStub = (p) => /^<!doctype html><title>Redirecting to: [^<]*<\/title><meta http-equiv="refresh"/i.test(fs.readFileSync(p, 'utf8'));
+const stubs = pages.filter(isStub);
+for (const s of stubs) pages.splice(pages.indexOf(s), 1);
+console.log(`redirects    ${stubs.length} stub(s) skipped`);
+
 const urlOf = (p) => `${BASE}/${path.relative(DIST, path.dirname(p))}/`.replace(/\/+/g, '/').replace(/^\/\//, '/');
 
 // ---------------------------------------------------------------- per page
