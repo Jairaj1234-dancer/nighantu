@@ -13,6 +13,8 @@ grounding:
 faq:
   - q: "What is Schedule T?"
     a: "It is the schedule to India's Drugs and Cosmetics Rules, 1945 that sets good manufacturing practice for Ayurvedic, Siddha and Unani medicines. Rule 157 requires these medicines to be made in premises and under hygienic conditions that meet it."
+  - q: "What licence is needed to manufacture Ayurvedic medicines in India?"
+    a: "A manufacturing licence in Form 25-D, granted or renewed by the state licensing authority under rule 157 of the Drugs and Cosmetics Rules, 1945, only after the premises and conditions of manufacture are found to meet Schedule T. Since 2010 the authority issues a GMP certificate in Form 26 E-I with it, and a unit making bhasma or other herbo-mineral-metallic preparations also needs the supplementary certificate under Part D."
   - q: "How does a manufacturer get a GMP certificate for Ayurvedic medicines?"
     a: "Under rule 157(1A), the state licensing authority checks the unit against Schedule T and issues the GMP certificate in Form 26 E-I at the same time as it grants or renews the manufacturing licence in Form 25-D."
   - q: "Does a vaidya preparing medicines for patients need GMP?"
