@@ -1,19 +1,19 @@
 {
- "updatedAt": "2026-11-03T12:18:00.591Z",
+ "updatedAt": "2026-12-04T05:31:29.970Z",
  "summary": {
-  "papers": 3590,
-  "withDoi": 3407,
-  "subjectsCovered": 487,
+  "papers": 3603,
+  "withDoi": 3419,
+  "subjectsCovered": 488,
   "citedByMultiple": 652,
   "byTier": {
    "A": 158,
    "B": 105,
-   "C": 1176,
-   "D": 2151
+   "C": 1180,
+   "D": 2160
   },
   "byDecade": {
-   "2020s": 2179,
-   "2010s": 1101,
+   "2020s": 2184,
+   "2010s": 1109,
    "2000s": 220,
    "1990s": 43,
    "1980s": 25,
@@ -26,7 +26,7 @@
   "topJournals": [
    {
     "name": "Journal of ethnopharmacology",
-    "count": 221
+    "count": 222
    },
    {
     "name": "Molecules (Basel, Switzerland)",
@@ -34,7 +34,7 @@
    },
    {
     "name": "Natural product research",
-    "count": 76
+    "count": 78
    },
    {
     "name": "Plants (Basel, Switzerland)",
@@ -58,7 +58,7 @@
    },
    {
     "name": "Frontiers in pharmacology",
-    "count": 55
+    "count": 56
    },
    {
     "name": "Heliyon",
@@ -9631,6 +9631,35 @@
      "slug": "matulunga",
      "title": "Matulunga",
      "binomial": "citrus medica"
+    }
+   ]
+  },
+  {
+   "pmid": "40435094",
+   "doi": "10.1590/1519-6984.294310",
+   "title": "Exploring the anticancer potential of Costus speciosus: a comprehensive review",
+   "journal": "Brazilian journal of biology = Revista brasleira de biologia",
+   "year": 2025,
+   "authors": [
+    "Al-Dhuayan IS",
+    "Alnamshan MM",
+    "Alqosaibi AI",
+    "ElMazoudy R",
+    "Al-Eidan AA",
+    "Alkhulaifi FM",
+    "AlAhmady NF",
+    "Alenezi NA",
+    "Almustafa MM",
+    "Al-Dossari SS"
+   ],
+   "tier": "C",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40435094/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
     }
    ]
   },
@@ -28038,6 +28067,32 @@
    ]
   },
   {
+   "pmid": "30772798",
+   "doi": "",
+   "title": "Antimicrobial, antiquorum sensing, and antiproliferative activities of sesquiterpenes from Costus speciosus rhizomes",
+   "journal": "Pakistan journal of pharmaceutical sciences",
+   "year": 2019,
+   "authors": [
+    "Ibrahim SRM",
+    "Ahmed El-Shaer NSA",
+    "Asfour HZ",
+    "Elshali KZ",
+    "Awad Shaaban MI",
+    "Al-Attas AAM",
+    "Allah Mohamed GA"
+   ],
+   "tier": "C",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30772798/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
+    }
+   ]
+  },
+  {
    "pmid": "30790614",
    "doi": "10.1016/j.jep.2019.02.033",
    "title": "Beyond tribulus (Tribulus terrestris L.): The effects of phytotherapics on testosterone, sperm and prostate parameters",
@@ -29644,6 +29699,29 @@
      "slug": "matulunga",
      "title": "Matulunga",
      "binomial": "citrus medica"
+    }
+   ]
+  },
+  {
+   "pmid": "28814124",
+   "doi": "10.1080/14786419.2017.1365069",
+   "title": "Comparative metabolic profiling of Costus speciosus leaves and rhizomes using NMR, GC-MS and UPLC/ESI-MS/MS",
+   "journal": "Natural product research",
+   "year": 2018,
+   "authors": [
+    "Kumar A",
+    "Maurya AK",
+    "Chand G",
+    "Agnihotri VK"
+   ],
+   "tier": "C",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28814124/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
     }
    ]
   },
@@ -32782,6 +32860,28 @@
      "slug": "matulunga",
      "title": "Matulunga",
      "binomial": "citrus medica"
+    }
+   ]
+  },
+  {
+   "pmid": "27515456",
+   "doi": "10.2174/1570163813666160802154403",
+   "title": "Possible Anticancer Mechanisms of Some Costus speciosus Active Ingredients Concerning Drug Discovery",
+   "journal": "Current drug discovery technologies",
+   "year": 2016,
+   "authors": [
+    "El-Far AH",
+    "Badria FA",
+    "Shaheen HM"
+   ],
+   "tier": "C",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27515456/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
     }
    ]
   },
@@ -39405,6 +39505,33 @@
      "slug": "karira",
      "title": "Karira",
      "binomial": "capparis decidua"
+    }
+   ]
+  },
+  {
+   "pmid": "43128989",
+   "doi": "10.3389/fphar.2026.1967955",
+   "title": "Integrated metabolomic, systems-pharmacology and in vivo characterization of the nephroprotective effects of Baliospermum solanifolium leaf extract in cisplatin-induced acute kidney injury and mercuric chloride nephrotoxicity",
+   "journal": "Frontiers in pharmacology",
+   "year": 2026,
+   "authors": [
+    "Rajesh KS",
+    "Vinay CM",
+    "Amin SS",
+    "Shrungeswara AH",
+    "Fareeha F",
+    "Prasad TSK",
+    "Bhat GS",
+    "Sadananda V"
+   ],
+   "tier": "D",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43128989/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "danti-moola",
+     "title": "Danti Moola",
+     "binomial": "baliospermum solanifolium"
     }
    ]
   },
@@ -59757,6 +59884,34 @@
    ]
   },
   {
+   "pmid": "37376674",
+   "doi": "10.3390/v15061375",
+   "title": "The Aqueous Leaf Extract of the Medicinal Herb Costus speciosus Suppresses Influenza A H1N1 Viral Activity under In Vitro and In Vivo Conditions",
+   "journal": "Viruses",
+   "year": 2023,
+   "authors": [
+    "Senevirathne A",
+    "Jayathilaka EHTT",
+    "Haluwana DK",
+    "Chathuranga K",
+    "Senevirathne M",
+    "Jeong JS",
+    "Kim TW",
+    "Lee JS",
+    "De Zoysa M"
+   ],
+   "tier": "D",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37376674/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
+    }
+   ]
+  },
+  {
    "pmid": "36827106",
    "doi": "10.3390/md21020065",
    "title": "The Benefits of Collaboration",
@@ -62301,6 +62456,33 @@
      "slug": "ketaki",
      "title": "Ketaki",
      "binomial": "pandanus odorifer"
+    }
+   ]
+  },
+  {
+   "pmid": "35597521",
+   "doi": "10.1016/j.toxicon.2022.05.002",
+   "title": "Costus speciosus extract protects against the oxidative damage of zearalenone via modulation of inflammatory cytokines, Nrf2 and iNOS gene expression in rats",
+   "journal": "Toxicon : official journal of the International Society on Toxinology",
+   "year": 2022,
+   "authors": [
+    "Gheraibia S",
+    "Belattar N",
+    "Diab KA",
+    "Hassan ME",
+    "El-Nekeety AA",
+    "Abdel-Aziem SH",
+    "Hassan NS",
+    "Abdel-Wahhab MA"
+   ],
+   "tier": "D",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35597521/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
     }
    ]
   },
@@ -68037,6 +68219,31 @@
    ]
   },
   {
+   "pmid": "34477938",
+   "doi": "10.1007/s00253-021-11501-w",
+   "title": "Eco-friendly polyurethane acrylate (PUA)/natural filler-based composite as an antifouling product for marine coating",
+   "journal": "Applied microbiology and biotechnology",
+   "year": 2021,
+   "authors": [
+    "El-Sheshtawy HS",
+    "Sofy MR",
+    "Ghareeb DA",
+    "Yacout GA",
+    "Eldemellawy MA",
+    "Ibrahim BM"
+   ],
+   "tier": "D",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34477938/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
+    }
+   ]
+  },
+  {
    "pmid": "33641101",
    "doi": "10.1007/s11356-021-12995-7",
    "title": "Ecological restoration of coal fly ash-dumped area through bamboo plantation",
@@ -73008,6 +73215,31 @@
    ]
   },
   {
+   "pmid": "30799249",
+   "doi": "10.1016/j.joim.2019.02.002",
+   "title": "Antioxidant and antihyperlipidemic activity of Costus speciosus against atherogenic diet-induced hyperlipidemia in rabbits",
+   "journal": "Journal of integrative medicine",
+   "year": 2019,
+   "authors": [
+    "Shediwah FMH",
+    "Naji KM",
+    "Gumaih HS",
+    "Alhadi FA",
+    "Al-Hammami AL",
+    "D'Souza MR"
+   ],
+   "tier": "D",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30799249/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
+    }
+   ]
+  },
+  {
    "pmid": "35514831",
    "doi": "10.1039/c9ra01659g",
    "title": "Biogenesis of ZnO nanoparticles using Pandanus odorifer leaf extract: anticancer and antimicrobial activities",
@@ -74518,6 +74750,28 @@
      "slug": "kanchanara-guggulu",
      "title": "Kanchanara Guggulu",
      "binomial": ""
+    }
+   ]
+  },
+  {
+   "pmid": "28480734",
+   "doi": "10.1080/14786419.2017.1324962",
+   "title": "A new oxo-sterol derivative from the rhizomes of Costus speciosus",
+   "journal": "Natural product research",
+   "year": 2018,
+   "authors": [
+    "Kumar A",
+    "Chand G",
+    "Agnihotri VK"
+   ],
+   "tier": "D",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28480734/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
     }
    ]
   },
@@ -79929,6 +80183,28 @@
    ]
   },
   {
+   "pmid": "26727889",
+   "doi": "10.1186/s12906-015-0982-z",
+   "title": "α-glucosidase and glycation inhibitory effects of costus speciosus leaves",
+   "journal": "BMC complementary and alternative medicine",
+   "year": 2016,
+   "authors": [
+    "Perera HK",
+    "Premadasa WK",
+    "Poongunran J"
+   ],
+   "tier": "D",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26727889/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
+    }
+   ]
+  },
+  {
    "pmid": "27313420",
    "doi": "10.4103/0974-8520.182748",
    "title": "A contemporary approach on design, development, and evaluation of Ayurvedic formulation - Triphala Guggulu",
@@ -84280,6 +84556,31 @@
    ]
   },
   {
+   "pmid": "23901165",
+   "doi": "10.4103/0250-474X.113532",
+   "title": "Antiinflammatory, Analgesic and Antipyretic Activities of Aerial Parts of Costus speciosus Koen",
+   "journal": "Indian journal of pharmaceutical sciences",
+   "year": 2013,
+   "authors": [
+    "Srivastava S",
+    "Singh P",
+    "Jha KK",
+    "Mishra G",
+    "Srivastava S",
+    "Khosa RL"
+   ],
+   "tier": "D",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23901165/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
+    }
+   ]
+  },
+  {
    "pmid": "23954323",
    "doi": "10.1016/j.jep.2013.08.003",
    "title": "Antimalarial and safety evaluation of Pluchea lanceolata (DC.) Oliv. & Hiern: in-vitro and in-vivo study",
@@ -87641,6 +87942,32 @@
      "slug": "dronapushpi",
      "title": "Dronapushpi",
      "binomial": "leucas cephalotes"
+    }
+   ]
+  },
+  {
+   "pmid": "21094237",
+   "doi": "10.1016/j.jep.2010.11.037",
+   "title": "Antituberculosis potential of some ethnobotanically selected Malaysian plants",
+   "journal": "Journal of ethnopharmacology",
+   "year": 2011,
+   "authors": [
+    "Mohamad S",
+    "Zin NM",
+    "Wahab HA",
+    "Ibrahim P",
+    "Sulaiman SF",
+    "Zahariluddin AS",
+    "Noor SS"
+   ],
+   "tier": "D",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21094237/",
+   "subjects": [
+    {
+     "kind": "herb",
+     "slug": "kembuka",
+     "title": "Kembuka",
+     "binomial": "costus speciosus"
     }
    ]
   },

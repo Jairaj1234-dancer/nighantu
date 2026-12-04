@@ -1,6 +1,6 @@
 {
- "checkedAt": "2026-11-30",
- "papersChecked": 3590,
+ "checkedAt": "2026-12-04",
+ "papersChecked": 3390,
  "note": "Cumulative. This list only grows: a paper already dropped from the corpus is no longer cited, so a later run cannot rediscover it, and overwriting would un-block it.",
  "byKind": {
   "erratum-notice": 5,

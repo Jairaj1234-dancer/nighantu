@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-03T12:18:00.591Z",
+ "updatedAt": "2026-12-04T05:31:29.970Z",
  "pages": {
   "formulation/abhayarishta": {
    "title": "Abhayarishta",
@@ -1391,6 +1391,11 @@
   },
   "formulation/caturjata-churna": {
    "title": "Caturjata Churna",
+   "binomial": "",
+   "citations": []
+  },
+  "formulation/chandanasava": {
+   "title": "Chandanasava",
    "binomial": "",
    "citations": []
   },
@@ -3299,6 +3304,11 @@
     }
    ]
   },
+  "formulation/mishraka-sneha": {
+   "title": "Mishraka Sneha",
+   "binomial": "",
+   "citations": []
+  },
   "formulation/murivenna": {
    "title": "Murivenna",
    "binomial": "",
@@ -3477,6 +3487,16 @@
   },
   "formulation/neelibringadi-thailam": {
    "title": "Neelibringadi Thailam",
+   "binomial": "",
+   "citations": []
+  },
+  "formulation/nyagrodhadi-churna": {
+   "title": "Nyagrodhadi Churna",
+   "binomial": "",
+   "citations": []
+  },
+  "formulation/nyagrodhadi-kvatha-churna": {
+   "title": "Nyagrodhadi Kvatha Churna",
    "binomial": "",
    "citations": []
   },
@@ -3935,6 +3955,11 @@
   },
   "formulation/sarivadyasava": {
    "title": "Sarivadyasava",
+   "binomial": "",
+   "citations": []
+  },
+  "formulation/sarshapadi-pralepa": {
+   "title": "Sarshapadi Pralepa",
    "binomial": "",
    "citations": []
   },
@@ -24902,6 +24927,29 @@
      "doi": "10.1016/j.fitote.2026.107537",
      "url": "https://pubmed.ncbi.nlm.nih.gov/42962935/",
      "tier": "C",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "43128989",
+     "title": "Integrated metabolomic, systems-pharmacology and in vivo characterization of the nephroprotective effects of Baliospermum solanifolium leaf extract in cisplatin-induced acute kidney injury and mercuric chloride nephrotoxicity",
+     "journal": "Frontiers in pharmacology",
+     "year": 2026,
+     "authors": [
+      "Rajesh KS",
+      "Vinay CM",
+      "Amin SS",
+      "Shrungeswara AH",
+      "Fareeha F",
+      "Prasad TSK",
+      "Bhat GS",
+      "Sadananda V"
+     ],
+     "pubtypes": [
+      "Journal Article"
+     ],
+     "doi": "10.3389/fphar.2026.1967955",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43128989/",
+     "tier": "D",
      "source": "pubmed-live"
     },
     {
@@ -49379,7 +49427,267 @@
   "herb/kembuka": {
    "title": "Kembuka",
    "binomial": "costus speciosus",
-   "citations": []
+   "citations": [
+    {
+     "pmid": "40435094",
+     "title": "Exploring the anticancer potential of Costus speciosus: a comprehensive review",
+     "journal": "Brazilian journal of biology = Revista brasleira de biologia",
+     "year": 2025,
+     "authors": [
+      "Al-Dhuayan IS",
+      "Alnamshan MM",
+      "Alqosaibi AI",
+      "ElMazoudy R",
+      "Al-Eidan AA",
+      "Alkhulaifi FM",
+      "AlAhmady NF",
+      "Alenezi NA",
+      "Almustafa MM",
+      "Al-Dossari SS"
+     ],
+     "pubtypes": [
+      "Journal Article",
+      "Review"
+     ],
+     "doi": "10.1590/1519-6984.294310",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40435094/",
+     "tier": "C",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "30772798",
+     "title": "Antimicrobial, antiquorum sensing, and antiproliferative activities of sesquiterpenes from Costus speciosus rhizomes",
+     "journal": "Pakistan journal of pharmaceutical sciences",
+     "year": 2019,
+     "authors": [
+      "Ibrahim SRM",
+      "Ahmed El-Shaer NSA",
+      "Asfour HZ",
+      "Elshali KZ",
+      "Awad Shaaban MI",
+      "Al-Attas AAM",
+      "Allah Mohamed GA"
+     ],
+     "pubtypes": [
+      "Comparative Study",
+      "Journal Article"
+     ],
+     "doi": "",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30772798/",
+     "tier": "C",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "28814124",
+     "title": "Comparative metabolic profiling of Costus speciosus leaves and rhizomes using NMR, GC-MS and UPLC/ESI-MS/MS",
+     "journal": "Natural product research",
+     "year": 2018,
+     "authors": [
+      "Kumar A",
+      "Maurya AK",
+      "Chand G",
+      "Agnihotri VK"
+     ],
+     "pubtypes": [
+      "Comparative Study",
+      "Journal Article"
+     ],
+     "doi": "10.1080/14786419.2017.1365069",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28814124/",
+     "tier": "C",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "27515456",
+     "title": "Possible Anticancer Mechanisms of Some Costus speciosus Active Ingredients Concerning Drug Discovery",
+     "journal": "Current drug discovery technologies",
+     "year": 2016,
+     "authors": [
+      "El-Far AH",
+      "Badria FA",
+      "Shaheen HM"
+     ],
+     "pubtypes": [
+      "Journal Article",
+      "Review"
+     ],
+     "doi": "10.2174/1570163813666160802154403",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27515456/",
+     "tier": "C",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "37376674",
+     "title": "The Aqueous Leaf Extract of the Medicinal Herb Costus speciosus Suppresses Influenza A H1N1 Viral Activity under In Vitro and In Vivo Conditions",
+     "journal": "Viruses",
+     "year": 2023,
+     "authors": [
+      "Senevirathne A",
+      "Jayathilaka EHTT",
+      "Haluwana DK",
+      "Chathuranga K",
+      "Senevirathne M",
+      "Jeong JS",
+      "Kim TW",
+      "Lee JS",
+      "De Zoysa M"
+     ],
+     "pubtypes": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+     ],
+     "doi": "10.3390/v15061375",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37376674/",
+     "tier": "D",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "35597521",
+     "title": "Costus speciosus extract protects against the oxidative damage of zearalenone via modulation of inflammatory cytokines, Nrf2 and iNOS gene expression in rats",
+     "journal": "Toxicon : official journal of the International Society on Toxinology",
+     "year": 2022,
+     "authors": [
+      "Gheraibia S",
+      "Belattar N",
+      "Diab KA",
+      "Hassan ME",
+      "El-Nekeety AA",
+      "Abdel-Aziem SH",
+      "Hassan NS",
+      "Abdel-Wahhab MA"
+     ],
+     "pubtypes": [
+      "Journal Article"
+     ],
+     "doi": "10.1016/j.toxicon.2022.05.002",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35597521/",
+     "tier": "D",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "34477938",
+     "title": "Eco-friendly polyurethane acrylate (PUA)/natural filler-based composite as an antifouling product for marine coating",
+     "journal": "Applied microbiology and biotechnology",
+     "year": 2021,
+     "authors": [
+      "El-Sheshtawy HS",
+      "Sofy MR",
+      "Ghareeb DA",
+      "Yacout GA",
+      "Eldemellawy MA",
+      "Ibrahim BM"
+     ],
+     "pubtypes": [
+      "Journal Article"
+     ],
+     "doi": "10.1007/s00253-021-11501-w",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34477938/",
+     "tier": "D",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "30799249",
+     "title": "Antioxidant and antihyperlipidemic activity of Costus speciosus against atherogenic diet-induced hyperlipidemia in rabbits",
+     "journal": "Journal of integrative medicine",
+     "year": 2019,
+     "authors": [
+      "Shediwah FMH",
+      "Naji KM",
+      "Gumaih HS",
+      "Alhadi FA",
+      "Al-Hammami AL",
+      "D'Souza MR"
+     ],
+     "pubtypes": [
+      "Journal Article"
+     ],
+     "doi": "10.1016/j.joim.2019.02.002",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30799249/",
+     "tier": "D",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "28480734",
+     "title": "A new oxo-sterol derivative from the rhizomes of Costus speciosus",
+     "journal": "Natural product research",
+     "year": 2018,
+     "authors": [
+      "Kumar A",
+      "Chand G",
+      "Agnihotri VK"
+     ],
+     "pubtypes": [
+      "Journal Article"
+     ],
+     "doi": "10.1080/14786419.2017.1324962",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28480734/",
+     "tier": "D",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "26727889",
+     "title": "α-glucosidase and glycation inhibitory effects of costus speciosus leaves",
+     "journal": "BMC complementary and alternative medicine",
+     "year": 2016,
+     "authors": [
+      "Perera HK",
+      "Premadasa WK",
+      "Poongunran J"
+     ],
+     "pubtypes": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+     ],
+     "doi": "10.1186/s12906-015-0982-z",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26727889/",
+     "tier": "D",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "23901165",
+     "title": "Antiinflammatory, Analgesic and Antipyretic Activities of Aerial Parts of Costus speciosus Koen",
+     "journal": "Indian journal of pharmaceutical sciences",
+     "year": 2013,
+     "authors": [
+      "Srivastava S",
+      "Singh P",
+      "Jha KK",
+      "Mishra G",
+      "Srivastava S",
+      "Khosa RL"
+     ],
+     "pubtypes": [
+      "Journal Article"
+     ],
+     "doi": "10.4103/0250-474X.113532",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23901165/",
+     "tier": "D",
+     "source": "pubmed-live"
+    },
+    {
+     "pmid": "21094237",
+     "title": "Antituberculosis potential of some ethnobotanically selected Malaysian plants",
+     "journal": "Journal of ethnopharmacology",
+     "year": 2011,
+     "authors": [
+      "Mohamad S",
+      "Zin NM",
+      "Wahab HA",
+      "Ibrahim P",
+      "Sulaiman SF",
+      "Zahariluddin AS",
+      "Noor SS"
+     ],
+     "pubtypes": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+     ],
+     "doi": "10.1016/j.jep.2010.11.037",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21094237/",
+     "tier": "D",
+     "source": "pubmed-live"
+    }
+   ]
   },
   "herb/ketaki": {
    "title": "Ketaki",
