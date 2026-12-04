@@ -23,6 +23,8 @@ faq:
     a: "For a classical drug, the Drugs and Cosmetics Rules require the name on the label to be the name in the authoritative book, forbid adding a prefix or suffix to it unless the book does, and require the label to list every ingredient with its quantity and to refer to the method of preparation as the book prescribes it."
   - q: "Can a company use a classical drug name for its own proprietary product?"
     a: "Not under rule 157(1C) of the Drugs and Cosmetics Rules, which bars the name of a section 3(a) drug from being used for a patent or proprietary medicine. The rule exempts proprietary products based on a single plant ingredient."
+  - q: "What is the difference between a classical and a proprietary Ayurvedic medicine?"
+    a: "A classical Ayurvedic drug, under section 3(a) of the Drugs and Cosmetics Act, is made exclusively to a formula in one of the First Schedule books and carries that book's name. A patent or proprietary Ayurvedic medicine, under section 3(h) and rule 158B, uses only ingredients that appear in those books but in a formula of the maker's own, and rule 157(1C) bars it from using a classical drug's name, except for a single-plant product."
 ---
 
 The First Schedule is the part of the Drugs and Cosmetics Act, 1940 that names the books Indian law
