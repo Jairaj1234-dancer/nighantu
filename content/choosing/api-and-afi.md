@@ -22,6 +22,8 @@ faq:
     a: "Part I holds monographs on single drugs, mostly plant materials, published over several volumes. Each gives the botanical source and part, a description, identity tests, purity limits such as ash and extractive values, and the classical properties and dose. Part II holds monographs on compound formulations. A later volume of Part I carries the stability-study guidelines that rule 161B applies to shelf life."
   - q: "Who publishes the API and the AFI?"
     a: "The Pharmacopoeia Commission for Indian Medicine and Homoeopathy (PCIM&H), Ghaziabad, a body under the Ministry of Ayush. Both are sold in print; neither is published under an open licence."
+  - q: "What is the Ayurvedic Pharmacopoeia of India?"
+    a: "The Ayurvedic Pharmacopoeia of India (API) is India's official book of quality standards for Ayurvedic drugs, published by the Pharmacopoeia Commission for Indian Medicine and Homoeopathy. Part I gives monographs on single drugs, mostly plant materials, with the botanical source and part, identity tests and purity limits; Part II covers compound formulations. It is entry 54-C of the First Schedule, and rule 168 makes its standards binding on the drugs it covers."
 ---
 
 India has two official reference books for Ayurvedic drugs, and they answer different questions.
