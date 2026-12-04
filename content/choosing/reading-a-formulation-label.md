@@ -15,6 +15,8 @@ faq:
     a: "Either one is following a different classical text, which the formulary expressly permits, or it uses a permitted substitute, which it also allows within limits. What is not permitted is claiming the formulary's entry and then deviating from its ingredients or quantities."
   - q: "Is the plant part important?"
     a: "It is part of the specification for plant drugs, and different parts of one plant are different drugs with different constituents. The formulary states a part for most plant ingredients and omits it for liquids, milks, sugars, minerals and animal products, which need none."
+  - q: "How do you check an Ayurvedic product label against the Ayurvedic Formulary of India?"
+    a: "Find the formulary entry for the product's name, then compare the label's ingredient list with it: extra or missing actives mean the product is not that entry. Check the plant part named for each herb, and for powders, decoction powders, pills and gugguls compare the quantities too, since those are weighed and mixed as the entry states. Whether the batch was tested is a separate question the formulary does not answer."
 ---
 
 A classical preparation is not a brand's recipe. It is a formula from a classical text, and
