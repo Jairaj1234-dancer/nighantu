@@ -75,17 +75,44 @@ const rows = rec
 const show = Boolean(rec) && rows.length >= MIN;
 const oursHere = rows.find((r) => r.ours);
 const readDates = [...new Set(rows.map((r) => r.readOn).filter(Boolean))].sort();
-const dateSpan = readDates.length > 1
-  ? `${readDates[0]} to ${readDates[readDates.length - 1]}`
-  : readDates[0];
 const fmtDate = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+/*
+ * The table, said in one sentence, under a heading phrased as the question a reader asks about this
+ * preparation. Same rows, same alphabetical order inside each group, same read date; nothing is
+ * added that the table does not already show. The groups follow the order of the three states the
+ * survey records, which is the order of the table's legend, not an ordering of the companies.
+ */
+const joinNames = (xs: string[]) => xs.length <= 1
+  ? (xs[0] ?? '')
+  : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`;
+const label = (r: any) => `${r.name}${r.ours ? " (this site's publisher)" : ''}${r.mixed ? ` (on ${r.pagesInThatState} of its ${r.pages} pages)` : ''}`;
+const inState = (s: string) => rows.filter((r) => r.state === s);
+const parts: string[] = [];
+const q = inState('quantities');
+parts.push(q.length
+  ? `${q.length} published the ingredients with the quantity of each (${joinNames(q.map(label))})`
+  : 'none published the quantity of each ingredient');
+const l = inState('list');
+if (l.length) parts.push(`${l.length} published an ingredient list without quantities (${joinNames(l.map(label))})`);
+const n = inState('neither');
+if (n.length) parts.push(`${n.length} published neither an ingredient list nor quantities (${joinNames(n.map(label))})`);
+const whenRead = readDates.length > 1
+  ? `between ${fmtDate(readDates[0])} and ${fmtDate(readDates[readDates.length - 1])}`
+  : readDates[0] ? `on ${fmtDate(readDates[0])}` : '';
+const answer = rec
+  ? `Of the ${rows.length} companies surveyed that sell ${rec.name}, when their product pages were read${whenRead ? ` ${whenRead}` : ''}: `
+    + `${parts.length > 1 ? `${parts.slice(0, -1).join('; ')}; and ${parts[parts.length - 1]}` : parts[0]}.`
+  : '';
 ---
 {show && (
   <section class="disclosure" aria-labelledby="disclosure-heading">
-    <h2 id="disclosure-heading">What manufacturers publish about this preparation</h2>
+    <h2 id="disclosure-heading">Which companies list the ingredients of {rec.name} on their product pages?</h2>
+
+    <p>{answer}</p>
 
     <p class="disclosure-note">
-      <strong>Disclosure first.</strong> This site is published by Age Ayurveda, which sells
+      <strong>Disclosure.</strong> This site is published by Age Ayurveda, which sells
       Ayurvedic products{oursHere ? <> and sells this preparation, so it is in the table below on the
       same terms as everyone else</> : <>, though not this preparation</>}. Every cell states what
       that company's own product page carried when it was read, not our judgement of it. There is no
@@ -94,9 +121,8 @@ const fmtDate = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString
 
     <p class="disclosure-note">
       The formulary entry above fixes the ingredients and the quantity of each. Whether you can
-      check a particular product against it depends on what its manufacturer publishes. Of the
-      {' '}{rows.length} companies surveyed that sell a product under this name, this is what their
-      pages carried when they were read{dateSpan ? <> on {fmtDate(readDates[0])}</> : ''}.
+      check a particular product against it depends on what its manufacturer publishes. The table
+      gives each company's row.
     </p>
 
     <div class="table-scroll">
