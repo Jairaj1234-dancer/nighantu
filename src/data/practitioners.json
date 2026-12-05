@@ -1,6 +1,6 @@
 {
   "note": "Ayurvedic practices admitted to the directory: each has a named practitioner, a practice name, a full address and a business phone published by the practice itself or an official list, with the source URL of each field. Built from measurement/practitioners/ by scripts/build-practitioners.mjs.",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-04",
   "practices": [
     {
       "practiceName": "Government Ayurveda Dispensary, Mampuram (Abdu Rahiman Nagar Grama Panchayat)",
@@ -36950,6 +36950,56 @@
       "id": "govt-ayurveda-hospital-kothala"
     },
     {
+      "practiceName": "Nangelil Hospital and Orthopaedic Centre",
+      "practitioners": [
+        {
+          "name": "Dr Vijayan Nangelil",
+          "qualification": null,
+          "registration": null
+        },
+        {
+          "name": "Dr Jaya Vijayan",
+          "qualification": "DAM",
+          "registration": null
+        },
+        {
+          "name": "Dr Vijith V Nangelil",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Nangelippadi, Nellikuzhi P.O.",
+        "locality": "Nellikuzhi",
+        "city": "Kothamangalam",
+        "pin": "686691",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 485 283 8300",
+        "+91 85898 98822"
+      ],
+      "website": "https://www.nangelilhospital.com/",
+      "email": "info@nangelil.com",
+      "hours": "Monday to Saturday 8:00 AM to 6:00 PM (appointment hours)",
+      "services": [
+        "Asthi Marma Chikitsa (orthopaedics)",
+        "Kaya Chikitsa",
+        "Panchakarma",
+        "Physiotherapy"
+      ],
+      "sources": {
+        "practiceName": "https://www.nangelilhospital.com/contact-us",
+        "practitioners": "https://www.nangelilhospital.com/",
+        "address": "https://www.nangelilhospital.com/contact-us",
+        "phone": "https://www.nangelilhospital.com/contact-us"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-04",
+      "id": "nangelil-hospital-and-orthopaedic-centre"
+    },
+    {
       "practiceName": "Vaidyaratnam P.S. Varier Ayurveda College Hospital, Kottakkal",
       "practitioners": [
         {
@@ -46347,6 +46397,57 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "government-ayurveda-dispensary-muttil"
+    },
+    {
+      "practiceName": "Samwarthika Ayurveda Hospital",
+      "practitioners": [
+        {
+          "name": "Dr K. N. Subramanian Namboothiri",
+          "qualification": "BAMS, MD (Ay)",
+          "registration": null
+        },
+        {
+          "name": "Dr Jeevan K Jose",
+          "qualification": "BAMS, MD (Ay)",
+          "registration": null
+        },
+        {
+          "name": "Dr Jomy Joseph",
+          "qualification": "BAMS, MD (Ay)",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Pallikkavu Road Jn., Arakuzha Road",
+        "locality": "Arakuzha Road",
+        "city": "Muvattupuzha",
+        "pin": "686661",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 94463 65601",
+        "+91 73566 22201"
+      ],
+      "website": "https://www.samwarthika.com/",
+      "email": "info@samwarthika.com",
+      "hours": "24x7 (per contact page)",
+      "services": [
+        "Panchakarma",
+        "Kerala therapies",
+        "Ayur-physio",
+        "Stroke rehabilitation",
+        "Inpatient care"
+      ],
+      "sources": {
+        "practiceName": "https://www.samwarthika.com/departments/",
+        "practitioners": "https://www.samwarthika.com/our-doctors/",
+        "address": "https://www.samwarthika.com/contact-us/",
+        "phone": "https://www.samwarthika.com/contact-us/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-04",
+      "id": "samwarthika-ayurveda-hospital"
     },
     {
       "practiceName": "Government Ayurveda Dispensary, Pala",
@@ -63969,6 +64070,43 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "sreedhareeyam-ayurvedic-eye-clinic-and-panchakarma-centre"
+    },
+    {
+      "practiceName": "ACTYMED Healthcare, Thodupuzha (Ayurvedic sports medicine clinic)",
+      "practitioners": [
+        {
+          "name": "Dr Ajeesh T Alex",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Actymed Building, Near Newman College, Newman College Road",
+        "locality": "Newman College Road",
+        "city": "Thodupuzha",
+        "pin": "685584",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 94965 02248"
+      ],
+      "website": "https://actymed.health/locations/thodupuzha/",
+      "email": "contact@actymed.in",
+      "hours": "Open 24 hours, 7 days",
+      "services": [
+        "Ayurvedic orthopaedics and sports medicine",
+        "Inpatient Panchakarma"
+      ],
+      "sources": {
+        "practiceName": "https://actymed.health/locations/thodupuzha/",
+        "practitioners": "https://actymed.health/locations/thodupuzha/",
+        "address": "https://actymed.health/locations/thodupuzha/",
+        "phone": "https://actymed.health/locations/thodupuzha/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-04",
+      "id": "actymed-healthcare-thodupuzha-ayurvedic-sports-medicine"
     },
     {
       "practiceName": "Government Ayurveda Dispensary, Puthussery",

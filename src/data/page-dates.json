@@ -6643,7 +6643,7 @@
   "practitioners": {
     "hash": "f5703f7eb53ebe82",
     "published": "2026-10-26",
-    "modified": "2026-12-02",
+    "modified": "2026-12-04",
     "render": "14935a81d1095875"
   },
   "practitioners/abdu-rahiman-nagar": {
@@ -15630,6 +15630,21 @@
     "modified": "2026-10-28",
     "render": "b1ec4ea1f78d1a97"
   },
+  "practitioners/kothamangalam": {
+    "hash": "95f4305d198ac233",
+    "published": "2026-12-04",
+    "modified": "2026-12-04"
+  },
+  "practitioners/kothamangalam/nellikuzhi": {
+    "hash": "95f4305d198ac233",
+    "published": "2026-12-04",
+    "modified": "2026-12-04"
+  },
+  "practitioners/kothamangalam/nellikuzhi/nangelil-hospital-and-orthopaedic-centre": {
+    "hash": "95f4305d198ac233",
+    "published": "2026-12-04",
+    "modified": "2026-12-04"
+  },
   "practitioners/kottakkal": {
     "hash": "ca91243fb0b31c6b",
     "published": "2026-10-28",
@@ -17855,6 +17870,21 @@
     "published": "2026-10-28",
     "modified": "2026-10-28",
     "render": "d696116e8add1973"
+  },
+  "practitioners/muvattupuzha": {
+    "hash": "66e7424486e52375",
+    "published": "2026-12-04",
+    "modified": "2026-12-04"
+  },
+  "practitioners/muvattupuzha/arakuzha-road": {
+    "hash": "66e7424486e52375",
+    "published": "2026-12-04",
+    "modified": "2026-12-04"
+  },
+  "practitioners/muvattupuzha/arakuzha-road/samwarthika-ayurveda-hospital": {
+    "hash": "66e7424486e52375",
+    "published": "2026-12-04",
+    "modified": "2026-12-04"
   },
   "practitioners/muzhakkunnu": {
     "hash": "fc2fcf512c1152a1",
@@ -21632,9 +21662,9 @@
     "modified": "2026-11-30"
   },
   "practitioners/state/kerala": {
-    "hash": "781f5d58889ee818",
+    "hash": "066cd335d0ef2244",
     "published": "2026-10-26",
-    "modified": "2026-12-02"
+    "modified": "2026-12-04"
   },
   "practitioners/state/madhya-pradesh": {
     "hash": "cb4ca9bc322e7868",
@@ -22450,6 +22480,21 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "aeab89a8e8e845ba"
+  },
+  "practitioners/thodupuzha": {
+    "hash": "28bfc611a4758498",
+    "published": "2026-12-04",
+    "modified": "2026-12-04"
+  },
+  "practitioners/thodupuzha/newman-college-road": {
+    "hash": "28bfc611a4758498",
+    "published": "2026-12-04",
+    "modified": "2026-12-04"
+  },
+  "practitioners/thodupuzha/newman-college-road/actymed-healthcare-thodupuzha-ayurvedic-sports-medicine": {
+    "hash": "28bfc611a4758498",
+    "published": "2026-12-04",
+    "modified": "2026-12-04"
   },
   "practitioners/thondernad": {
     "hash": "4b1d09bb6c08dfba",
