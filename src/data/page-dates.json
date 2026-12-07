@@ -575,7 +575,7 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "82bf6bacc3098c02",
+    "hash": "25443fee3b0674cb",
     "published": "2026-09-09",
     "modified": "2026-12-07"
   },
@@ -831,9 +831,9 @@
     "render": "a630543c45ede4cc"
   },
   "formulation/dadimadi-ghrita": {
-    "hash": "1e1f8b374f269576",
+    "hash": "eeb8ef6b8aee972f",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-07",
     "render": "2424382621935d65"
   },
   "formulation/dadimashtaka-churna": {
@@ -1173,9 +1173,9 @@
     "render": "a42ac912eb373572"
   },
   "formulation/maha-narayana-thailam": {
-    "hash": "fbb315a4e26a6437",
+    "hash": "e76c4c5288fe1bac",
     "published": "2026-09-09",
-    "modified": "2026-12-02",
+    "modified": "2026-12-07",
     "render": "c3d6a08885a7b2c2"
   },
   "formulation/mahasudarshan-churna": {
@@ -1361,9 +1361,9 @@
     "render": "f5d05d59ab0abcc7"
   },
   "formulation/srikhandasava": {
-    "hash": "363f00444da54611",
+    "hash": "b372e5aa7de3d95e",
     "published": "2026-09-09",
-    "modified": "2026-12-02",
+    "modified": "2026-12-07",
     "render": "ff81023466c5d5e2"
   },
   "formulation/sudarshan-churna": {
