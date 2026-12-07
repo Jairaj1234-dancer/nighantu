@@ -1,11 +1,11 @@
 {
   "note": "Freshness record for public/parquet/composition.parquet. The parquet file is committed rather than built in CI, so scripts/check-parquet.mjs compares this against src/data/composition.json on every build and fails if they have parted.",
   "builtFrom": "src/data/composition.json",
-  "sourceSha256": "5794c0d7503926fea0a4ee4c783d3915a4941d1ed9af7b3c926d277ea927a42a",
+  "sourceSha256": "9defa19611e117bb75502c5f2f56b9024dad14af4af0ea3235ad75cccdaf2a29",
   "rows": 2265,
   "formulations": 111,
   "rowsWithAParsedQuantity": 2223,
   "rowsIllegibleInScan": 37,
   "rowsStatingAQuantity": 2235,
-  "rowsWhoseUnitTheScanLost": 7
+  "rowsWhoseUnitTheScanLost": 6
 }
