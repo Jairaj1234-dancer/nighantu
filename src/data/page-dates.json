@@ -1,8 +1,8 @@
 {
   "": {
-    "hash": "7ff6ef4f11053f44",
+    "hash": "946730aa55b2716e",
     "published": "2026-10-09",
-    "modified": "2026-10-26",
+    "modified": "2026-12-07",
     "render": "84b7e0719c1d8e31"
   },
   "about": {
@@ -4706,6 +4706,11 @@
     "published": "2026-11-12",
     "modified": "2026-11-12",
     "render": "8410f1cc277fa77d"
+  },
+  "label-check": {
+    "hash": "75039c86783fb845",
+    "published": "2026-12-07",
+    "modified": "2026-12-07"
   },
   "lexicon": {
     "hash": "9431b260d6aba1e2",

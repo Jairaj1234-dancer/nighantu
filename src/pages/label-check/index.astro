@@ -1,0 +1,127 @@
+---
+import Page from '../../layouts/Page.astro';
+import { PUBLISHER, waLink } from '../../lib/site';
+
+const title = 'Label and claim check for Ayurvedic products';
+const description = 'A claim-by-claim compliance screen of Ayurvedic labels, product pages and ads '
+  + 'against the Drugs and Magic Remedies Act, the Drugs Rules, FSSAI, Legal Metrology and CCPA '
+  + 'rules, with the rule quoted and a compliant rewrite for each claim.';
+
+/**
+ * A request page, not a self-serve tool: the reader fills a few fields and the request goes to the
+ * publisher on WhatsApp, where the label photo or text follows. Nothing is uploaded or stored by
+ * this page. Without JavaScript the plain link below still opens a chat with a generic request.
+ *
+ * The examples deliberately avoid naming any condition from the DMR Act Schedule: this page carries
+ * a WhatsApp link, and the audit fails any page that combines one with a scheduled term.
+ */
+const fallback = waLink('Hi, I would like a label and claim check for an Ayurvedic product. (ref NIG-LABEL)');
+---
+<Page
+  title={title}
+  description={description}
+  canonical="/label-check/"
+  trail={[{ label: 'Label and claim check' }]}
+  lede="Send us a label, a product page or an ad. You get back every claim on it marked allowed, risky or prohibited, the exact rule each one turns on, a compliant rewrite, and a check of the mandatory label particulars for your product's category."
+>
+  <h2>What is checked</h2>
+  <p>The screen reads the copy against the full text of these instruments, current as of December 2026:</p>
+  <ul>
+    <li>Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954 and Rules, 1955: banned purposes, magic-remedy claims and the Schedule of conditions.</li>
+    <li>Drugs and Cosmetics Act, 1940, Chapter IVA, and the Drugs Rules, 1945: misbranding, naming rules for classical and proprietary medicines, label particulars, and the Schedule E(1) caution as replaced from 6 October 2026.</li>
+    <li>FSSAI regulations for Ayurveda Aahara (2022), health supplements and nutraceuticals, advertising and claims (2018), and labelling and display (2020).</li>
+    <li>Legal Metrology (Packaged Commodities) Rules, 2011: MRP, net quantity, dates, consumer care and unit sale price.</li>
+    <li>Consumer Protection Act, 2019, the CCPA guidelines on misleading advertisements (2022), and the ASCI code (self-regulation, flagged as risk rather than law).</li>
+  </ul>
+  <p>
+    It also reflects changes many labels have not caught up with: Rule 170 is omitted, so
+    advertisements need no prior approval, and the wider Schedule E(1) list now brings many more
+    medicines under the "to be taken under medical supervision" caution.
+  </p>
+
+  <h2>What the report looks like</h2>
+  <p>Each claim gets a verdict, the reason, the rule quoted word for word, and a rewrite. Two examples:</p>
+  <ul>
+    <li>
+      <strong>"Approved by the Ministry of AYUSH"</strong>: prohibited. An implied government
+      endorsement the product does not have. Rewrite: state the actual licence, for example
+      "Manufactured under Drug Licence No. ...".
+    </li>
+    <li>
+      <strong>"100% natural with zero side effects"</strong>: risky. Absolute claims that need
+      substantiation under the CCPA guidelines. Rewrite: "Made with natural ingredients. Use as
+      directed."
+    </li>
+  </ul>
+  <p>
+    Every rule quoted in a report is matched automatically against the source text, and anything
+    that does not match is marked for verification. The screen reads the product category first
+    (classical or proprietary medicine, Ayurveda Aahara, supplement or cosmetic) and applies only
+    the rules for that category.
+  </p>
+
+  <h2>Request a check</h2>
+  <form id="lc" class="pk">
+    <label>Company <input name="company" type="text" autocomplete="organization" /></label>
+    <label>Product name <input name="product" type="text" /></label>
+    <label>Product category
+      <select name="category">
+        <option>Not sure</option>
+        <option>Classical Ayurvedic medicine</option>
+        <option>Proprietary Ayurvedic medicine</option>
+        <option>Ayurveda Aahara (food)</option>
+        <option>Health supplement or nutraceutical</option>
+        <option>Cosmetic</option>
+      </select>
+    </label>
+    <label>What to check
+      <select name="channel">
+        <option>Pack label</option>
+        <option>Product page</option>
+        <option>Advertisement or social post</option>
+      </select>
+    </label>
+    <label>Number of products <input name="count" type="number" min="1" value="1" /></label>
+    <button type="submit">Continue on WhatsApp</button>
+  </form>
+  <p data-whatsapp-cta>
+    Or <a id="lc-wa" href={fallback} rel="noopener">message {PUBLISHER} on WhatsApp</a> directly.
+    Send the label artwork, a clear photo, or the copy as text in the chat.
+  </p>
+  <p class="note">
+    {PUBLISHER}, which publishes this reference, runs the checks. Nothing on this page is uploaded
+    or stored; the button only opens WhatsApp with your request typed in. We use what you send only
+    to prepare your report.
+  </p>
+
+  <h2>Limits</h2>
+  <p>
+    This is an automated compliance screen, not legal advice. A few texts in the rule library come
+    from reliable secondary consolidations because the official copy could not be retrieved, and
+    reports say so where they rely on one. Have your regulatory adviser confirm before printing.
+  </p>
+</Page>
+
+<script is:inline data-enhancement>
+  // Progressive enhancement: the plain WhatsApp link above works without this. The script only
+  // types the form's answers into the message.
+  (() => {
+    const form = document.getElementById('lc');
+    const base = document.getElementById('lc-wa').href.split('?')[0];
+    form.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const f = new FormData(form);
+      const v = (k) => String(f.get(k) || '').trim();
+      const lines = [
+        'Hi, I would like a label and claim check. (ref NIG-LABEL)',
+        v('company') && `Company: ${v('company')}`,
+        v('product') && `Product: ${v('product')}`,
+        `Category: ${v('category')}`,
+        `Check: ${v('channel')}`,
+        `Products: ${v('count') || '1'}`,
+        'I will send the label or copy in this chat.',
+      ].filter(Boolean);
+      window.open(`${base}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
+    });
+  })();
+</script>
