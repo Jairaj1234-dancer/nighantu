@@ -836,8 +836,8 @@
       "https://nighantu.ageayurveda.com/formulation/jatyadi-taila/": "b9f781deb410381f",
       "https://nighantu.ageayurveda.com/formulation/jeerakarishtam/": "c36dc25c35f7200a",
       "https://nighantu.ageayurveda.com/formulation/kaishore-guggul/": "042bf082faab5f1b",
-      "https://nighantu.ageayurveda.com/formulation/kalyanaka-ghrita/": "b43d3ef0efd8e87b",
-      "https://nighantu.ageayurveda.com/formulation/kalyanaka-ghritam/": "135fe770d8c4f2cd",
+      "https://nighantu.ageayurveda.com/formulation/kalyanaka-ghrita/": "eb68c4f5bec016bb",
+      "https://nighantu.ageayurveda.com/formulation/kalyanaka-ghritam/": "46726827e0bd569b",
       "https://nighantu.ageayurveda.com/formulation/kanchanara-guggulu/": "e38f497b0023e373",
       "https://nighantu.ageayurveda.com/formulation/kanthasudharak-vati/": "c36d13038dd52d7e",
       "https://nighantu.ageayurveda.com/formulation/kapha-shirodhara-taila/": "9f3eba69a91ac21a",
@@ -4723,7 +4723,7 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "751df7b4356228c4",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "9eb84c9b37830989"
     },
-    "lastSubmittedAt": "2026-12-07T12:54:41.823Z",
+    "lastSubmittedAt": "2026-12-07T14:49:54.248Z",
     "lastSubmittedCount": 2,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
@@ -10281,6 +10281,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-07T12:54:41.824Z",
+  "updatedAt": "2026-12-07T14:49:54.248Z",
   "version": 1
 }
