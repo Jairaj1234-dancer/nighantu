@@ -31,7 +31,6 @@ Ashtanga Hrudayam Uttarasthana 6/26-33 ([Mahakalyanaka Ghritam](/glossary/concep
 
 ## How does it work?
 
-- Polyherbal synergy of 28+ plant extracts in lipid medium enhances bioavailability of [neuroprotective](/reference/neuroprotective/) compounds
 - [Haridra](/herb/haridra/) ([curcumin](/herb/curcumin/)) is reported to have anti-inflammatory and [antioxidant](/reference/antioxidant/) activity
 - [Sariva](/herb/sariva/) and [Daruharidra](/herb/daruharidra/) provide cooling, pitta-pacifying action that calms aggravated mental states
 - Balances Tridosha with emphasis on Vata-Pitta pacification, restoring equilibrium in Manovaha Srotas (mental channels)
