@@ -1490,6 +1490,14 @@
    "old": "24 £. (as OCR'd; probably 24 g.)",
    "new": "24 g.",
    "source": "AFI Part I, entry 6:4, item 14, OCR line 12234, where the scan renders g. as a pound sign (24 £.); read as 24 g. under the pound-to-gram reading of the Part I text"
+  },
+  {
+   "slug": "maha-narayana-thailam",
+   "n": 17,
+   "field": "quantity",
+   "old": "6.144 1.",
+   "new": "6.144 l.",
+   "source": "AFI Part I, entry 8:45, item 17, printed p.149 (Wellcome b32232184 image 201)"
   }
  ]
 }
