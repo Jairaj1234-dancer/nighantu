@@ -1661,7 +1661,7 @@ Ayurvedic Formulary of India, Part I, entry 8:45, from Bhaisajyaratnavali, Vatav
 | 14 | Water for decoction / reduced to |  | 98.304 l. reduced to 24.576 l. |
 | 15 | Taila (tila) | Ol. | 6.144 kg. |
 | 16 | Aja dugdha or Go dugdha |  | 6.144 kg. |
-| 17 | Satavari-rasa | Rt.Tr. | 6.144 1. |
+| 17 | Satavari-rasa | Rt.Tr. | 6.144 l. |
 | 18 | Rasna | Rt./Lf. | 96 g. |
 | 19 | Asvagandha | Rt. | 96 g. |
 | 20 | Misi (misreya) | Fr. | 96 g. |
