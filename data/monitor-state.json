@@ -579,7 +579,7 @@
   },
   "indexnow": {
     "hashes": {
-      "https://nighantu.ageayurveda.com/": "cc72ad397ecb5c75",
+      "https://nighantu.ageayurveda.com/": "cd66c5609fcc6e0b",
       "https://nighantu.ageayurveda.com/about/": "2e8f35a8c5a61f4a",
       "https://nighantu.ageayurveda.com/afi/": "ca7e2ad53eaaeaa5",
       "https://nighantu.ageayurveda.com/bhavaprakasha/": "794b9f6cf4082412",
@@ -1432,6 +1432,7 @@
       "https://nighantu.ageayurveda.com/how-we-source/": "d0a58d064ba13538",
       "https://nighantu.ageayurveda.com/icd-tm2/": "024417b5de68eaf4",
       "https://nighantu.ageayurveda.com/image-credits/": "a375582e8a021c02",
+      "https://nighantu.ageayurveda.com/label-check/": "99acd86894ac9922",
       "https://nighantu.ageayurveda.com/lexicon/": "eecfbd9f0e927e6b",
       "https://nighantu.ageayurveda.com/lexicon/achara-rasayana/": "d70426909a32774a",
       "https://nighantu.ageayurveda.com/lexicon/adana-kala/": "2cda634755ec1428",
@@ -4722,8 +4723,8 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "751df7b4356228c4",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "9eb84c9b37830989"
     },
-    "lastSubmittedAt": "2026-12-07T08:55:46.090Z",
-    "lastSubmittedCount": 5,
+    "lastSubmittedAt": "2026-12-07T12:54:41.823Z",
+    "lastSubmittedCount": 2,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
       "https://nighantu.ageayurveda.com/about/",
@@ -5578,6 +5579,7 @@
       "https://nighantu.ageayurveda.com/how-we-source/",
       "https://nighantu.ageayurveda.com/icd-tm2/",
       "https://nighantu.ageayurveda.com/image-credits/",
+      "https://nighantu.ageayurveda.com/label-check/",
       "https://nighantu.ageayurveda.com/lexicon/",
       "https://nighantu.ageayurveda.com/lexicon/achara-rasayana/",
       "https://nighantu.ageayurveda.com/lexicon/adana-kala/",
@@ -10279,6 +10281,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-07T10:33:19.211Z",
+  "updatedAt": "2026-12-07T12:54:41.824Z",
   "version": 1
 }
