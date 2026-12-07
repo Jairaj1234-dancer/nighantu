@@ -763,7 +763,7 @@
       "https://nighantu.ageayurveda.com/formulation/agastya-haritaki-rasayana/": "0251ed7243cca34f",
       "https://nighantu.ageayurveda.com/formulation/agnitundi-vati/": "8ebe0a203abf22a6",
       "https://nighantu.ageayurveda.com/formulation/ajamoda-arka/": "6091aad219e3c324",
-      "https://nighantu.ageayurveda.com/formulation/ajamodadi-churna/": "930ed1b53e6ed021",
+      "https://nighantu.ageayurveda.com/formulation/ajamodadi-churna/": "579bb92857ad2c79",
       "https://nighantu.ageayurveda.com/formulation/amalaka-rasayana/": "0ef035c5f7bf1525",
       "https://nighantu.ageayurveda.com/formulation/amalaki-rasayana/": "454fb0b72e3c7dca",
       "https://nighantu.ageayurveda.com/formulation/amrita-ghrita/": "28d6f0e8a003f983",
@@ -771,7 +771,7 @@
       "https://nighantu.ageayurveda.com/formulation/amritarishta/": "9927546a80c7df52",
       "https://nighantu.ageayurveda.com/formulation/amritottaram-kashayam/": "3afdd0f18ccce889",
       "https://nighantu.ageayurveda.com/formulation/anu-taila/": "333023b2f84d66f2",
-      "https://nighantu.ageayurveda.com/formulation/aragvadhadi-kwath/": "45672c124b6a6e28",
+      "https://nighantu.ageayurveda.com/formulation/aragvadhadi-kwath/": "f5c961b59ca26816",
       "https://nighantu.ageayurveda.com/formulation/aravindasava/": "15b939dc6b402b94",
       "https://nighantu.ageayurveda.com/formulation/ardraka-svarasa/": "dddc37c90befe80a",
       "https://nighantu.ageayurveda.com/formulation/arishtaka/": "905880882d77d633",
@@ -802,7 +802,7 @@
       "https://nighantu.ageayurveda.com/formulation/chyawanprash/": "8143bcbb11296f2b",
       "https://nighantu.ageayurveda.com/formulation/coconut-oil-narikela-taila/": "8b5d519fd8d46a78",
       "https://nighantu.ageayurveda.com/formulation/dadimadi-ghrita/": "ce6fef60637971d6",
-      "https://nighantu.ageayurveda.com/formulation/dadimashtaka-churna/": "8d352ffffa112c01",
+      "https://nighantu.ageayurveda.com/formulation/dadimashtaka-churna/": "f931adfbdabbbaa5",
       "https://nighantu.ageayurveda.com/formulation/dashamoola-katutraya-kashayam/": "837beb33d40c052b",
       "https://nighantu.ageayurveda.com/formulation/dashamula/": "e8510a3f49430f67",
       "https://nighantu.ageayurveda.com/formulation/dashamularishta/": "552465cfb7d5fb6f",
@@ -827,7 +827,7 @@
       "https://nighantu.ageayurveda.com/formulation/guloochyadi-kashayam/": "87ddb445ed96b096",
       "https://nighantu.ageayurveda.com/formulation/haridra-khanda/": "5937495a07ae00f1",
       "https://nighantu.ageayurveda.com/formulation/himasagara-thailam/": "a2bb60877732415f",
-      "https://nighantu.ageayurveda.com/formulation/hinguvachadi-churna/": "213ab5a9268d9baf",
+      "https://nighantu.ageayurveda.com/formulation/hinguvachadi-churna/": "d256fc725b2e041c",
       "https://nighantu.ageayurveda.com/formulation/hingvashtak-churna/": "969720f2cb369d19",
       "https://nighantu.ageayurveda.com/formulation/hingwashtak-churna/": "26614dddad6c4618",
       "https://nighantu.ageayurveda.com/formulation/indukantham-ghritam/": "5e3889302e4c3cfd",
@@ -836,7 +836,7 @@
       "https://nighantu.ageayurveda.com/formulation/jatyadi-taila/": "b9f781deb410381f",
       "https://nighantu.ageayurveda.com/formulation/jeerakarishtam/": "c36dc25c35f7200a",
       "https://nighantu.ageayurveda.com/formulation/kaishore-guggul/": "042bf082faab5f1b",
-      "https://nighantu.ageayurveda.com/formulation/kalyanaka-ghrita/": "7bf3497d719cad8b",
+      "https://nighantu.ageayurveda.com/formulation/kalyanaka-ghrita/": "b43d3ef0efd8e87b",
       "https://nighantu.ageayurveda.com/formulation/kalyanaka-ghritam/": "135fe770d8c4f2cd",
       "https://nighantu.ageayurveda.com/formulation/kanchanara-guggulu/": "e38f497b0023e373",
       "https://nighantu.ageayurveda.com/formulation/kanthasudharak-vati/": "c36d13038dd52d7e",
@@ -4722,8 +4722,8 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "751df7b4356228c4",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "9eb84c9b37830989"
     },
-    "lastSubmittedAt": "2026-12-07T08:47:41.932Z",
-    "lastSubmittedCount": 63,
+    "lastSubmittedAt": "2026-12-07T08:55:46.090Z",
+    "lastSubmittedCount": 5,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
       "https://nighantu.ageayurveda.com/about/",
@@ -10284,6 +10284,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-07T08:47:41.933Z",
+  "updatedAt": "2026-12-07T08:55:46.090Z",
   "version": 1
 }
