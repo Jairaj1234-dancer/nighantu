@@ -575,9 +575,9 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "06939389549fa82c",
+    "hash": "7214b64360e9b200",
     "published": "2026-09-09",
-    "modified": "2026-12-04"
+    "modified": "2026-12-07"
   },
   "formulation/abhayarishta": {
     "hash": "9f698e7b3d7e9fe4",
@@ -604,9 +604,9 @@
     "render": "27abc1c0c96e3c02"
   },
   "formulation/ajamodadi-churna": {
-    "hash": "1679bafdf43b8449",
+    "hash": "e26ab99b0c332dc0",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-07",
     "render": "d8cc96604cb31f74"
   },
   "formulation/amalaka-rasayana": {
@@ -652,9 +652,9 @@
     "render": "dde512c051a69ecd"
   },
   "formulation/aragvadhadi-kwath": {
-    "hash": "9b737117b254c159",
+    "hash": "8f6354242ef5ae63",
     "published": "2026-09-09",
-    "modified": "2026-12-02",
+    "modified": "2026-12-07",
     "render": "057d259a0742048d"
   },
   "formulation/aravindasava": {
@@ -837,9 +837,9 @@
     "render": "2424382621935d65"
   },
   "formulation/dadimashtaka-churna": {
-    "hash": "97a8719866d2cd9d",
+    "hash": "0016726acd1bc064",
     "published": "2026-09-09",
-    "modified": "2026-11-02",
+    "modified": "2026-12-07",
     "render": "10f33cbdb3acd151"
   },
   "formulation/dashamoola-katutraya-kashayam": {
@@ -987,9 +987,9 @@
     "render": "a13510c410130abb"
   },
   "formulation/hinguvachadi-churna": {
-    "hash": "fdee1f363debe58a",
+    "hash": "ce5c3e4cf564254e",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-07",
     "render": "6ce3422121cdfbe8"
   },
   "formulation/hingvashtak-churna": {
@@ -1041,9 +1041,9 @@
     "render": "93f032883d4deb05"
   },
   "formulation/kalyanaka-ghrita": {
-    "hash": "bd28071e1484986c",
+    "hash": "eb91c02d6332cd84",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-07",
     "render": "716bce19b35cb945"
   },
   "formulation/kalyanaka-ghritam": {
