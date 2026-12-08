@@ -1,6 +1,6 @@
 {
   "note": "Ayurvedic practices admitted to the directory: each has a named practitioner, a practice name, a full address and a business phone published by the practice itself or an official list, with the source URL of each field. Built from measurement/practitioners/ by scripts/build-practitioners.mjs.",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-07",
   "practices": [
     {
       "practiceName": "Government Ayurveda Dispensary, Mampuram (Abdu Rahiman Nagar Grama Panchayat)",
@@ -1965,6 +1965,40 @@
       "id": "madhavbaug-ayurvedic-clinic-kaulkhed-chowk"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Alanallur",
+      "practitioners": [
+        {
+          "name": "Dr Mishkath M",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Goverment Ayurveda Dispensary Alanallur Alanallur PO Palakkad 678601",
+        "locality": "Alanallur",
+        "city": "Alanallur",
+        "pin": "678601",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 492 426 2940"
+      ],
+      "website": null,
+      "email": "gadalanellur@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=450 (e-DROP institution 8217, Alanallur(G09032): Government Ayurveda Dispensary Alanallur)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=450 (e-DROP institution 8217, contact person: DR MISHKATH M)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=450 (e-DROP institution 8217: Goverment Ayurveda Dispensary alanallur Alanallur PO Palakkad 678601)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 19, Sl No 728, GAD Alanallur, Alanallur GP, 04924 262940)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-alanallur"
+    },
+    {
       "practiceName": "Duah Ayur Care",
       "practitioners": [
         {
@@ -3103,6 +3137,40 @@
       "id": "ashvin-rural-ayurved-college-and-hospital-manchi-hill"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Vettilappara",
+      "practitioners": [
+        {
+          "name": "Dr Jeslin Jose",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Vettilappara, Vettilappara P O, Thrissur Dist - 680721",
+        "locality": "Vettilappara",
+        "city": "Athirappilly",
+        "pin": "680721",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 487 297 0708"
+      ],
+      "website": null,
+      "email": "gadvettilappara@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 37984, Athirappilly (G08088): Govt Ayurveda Dispensary Vettilappara)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 37984, contact person: DR JESLIN JOSE)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 37984: Govt Ayurveda Dispensary Vettilappara, Vettilappara P O, Thrissur Dist - 680721)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 19, Sl No 700, GAD Vettilappara, Athirappilly GP, 0487 2970708)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-vettilappara"
+    },
+    {
       "practiceName": "Maria Ayurveda Medical College and Hospital",
       "practitioners": [
         {
@@ -3810,6 +3878,50 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "mithila-ayurvedic-hospital"
+    },
+    {
+      "practiceName": "Avtar Clinic & Panchkarma Center",
+      "practitioners": [
+        {
+          "name": "Dr R.A. Gangwar",
+          "qualification": "BAMS",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Opposite The Guru School, Near Karam Chari Nagar Police Chowki",
+        "locality": "Karamchari Nagar",
+        "city": "Bareilly",
+        "pin": "243122",
+        "state": "Uttar Pradesh"
+      },
+      "phone": [
+        "+91 77956 48347",
+        "+91 94104 31599",
+        "+91 84459 62911"
+      ],
+      "website": "https://avtarayurvedicclinic.com/",
+      "email": "avtarclinic@gmail.com",
+      "hours": "Monday to Saturday 8:00 AM to 7:00 PM; Sunday 8:00 AM to 2:00 PM",
+      "services": [
+        "Panchakarma",
+        "Abhyanga",
+        "Janu Vasti",
+        "Patra Pinda Sweda",
+        "Vasti",
+        "Nasya",
+        "Shirodhara"
+      ],
+      "sources": {
+        "practiceName": "https://avtarayurvedicclinic.com/contact",
+        "practitioners": "https://avtarayurvedicclinic.com/about",
+        "address": "https://avtarayurvedicclinic.com/contact",
+        "phone": "https://avtarayurvedicclinic.com/contact"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "avtar-clinic-and-panchkarma-center"
     },
     {
       "practiceName": "Rajshree Ayurvedic Medical College & Hospital",
@@ -11123,6 +11235,40 @@
       "id": "abhilashi-ayurvedic-college-and-research-institute-hospital"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Chempanoda",
+      "practitioners": [
+        {
+          "name": "Dr Seena B Madathil",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Chempanoda Chempanoda Post Peruvannamoozhi Via 673528",
+        "locality": "Chempanoda",
+        "city": "Chakkittapara",
+        "pin": "673528",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 496 266 6526"
+      ],
+      "website": null,
+      "email": "chempanodagad@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=473 (e-DROP institution 24503, Chakkittappara(G11034): Govt Ayurveda Dispensary Chempanoda)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=473 (e-DROP institution 24503, contact person: DR SEENA B MADATHIL)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=473 (e-DROP institution 24503: Govt Ayurveda Dispensary Chempanoda Chempanoda Post Peruvannamoozhi Via 673528)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 25, Sl No 962, GAD Chempanoda, Chakkittapara GP, 0496 2666526)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-chempanoda"
+    },
+    {
       "practiceName": "K.P. Pathrose Vaidyan's Kandamkulathy Ayursoukhyam Ayurveda Hospital, Athirappilly",
       "practitioners": [
         {
@@ -11863,6 +12009,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "vallabhassery-thwakroga-chikilsalayam-home-clinic-and-ip"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Chembilode",
+      "practitioners": [
+        {
+          "name": "Dr Mangala Laxman",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary, Chembilode, P.o.koyyode, Kannur 670621",
+        "locality": "Chembilode",
+        "city": "Chembilode",
+        "pin": "670621",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 497 282 2042"
+      ],
+      "website": null,
+      "email": "gadchembilode@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=480 (e-DROP institution 27084, Chembilode(G13045): Govt Ayurveda Dispensary, Chembilode)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=480 (e-DROP institution 27084, contact person: DR MANGALA LAXMAN)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=480 (e-DROP institution 27084: Govt Ayurveda Dispensary, Chembilode, P.O.Koyyode, Kannur 670621)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 29, Sl No 1083, GAD Chembilode, Chembilode GP, 0497 2822042)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-chembilode"
     },
     {
       "practiceName": "Sanjeevani Ayurveda and Yoga Centre, Adyar",
@@ -13693,6 +13873,40 @@
       "id": "sreepathy-ayurveda-hospital"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Cheruthana",
+      "practitioners": [
+        {
+          "name": "Dr Manu V K",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Cheruthana, Cheruthana P O, Ayaparambu, 690517",
+        "locality": "Cheruthana",
+        "city": "Cheruthana",
+        "pin": "690517",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 479 241 4993"
+      ],
+      "website": null,
+      "email": "gadcheruthana@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 14613, Cheruthana(G04053): GOVT.AYURVEDA HOSPITAL, CHERUTHANA)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 14613, contact person: Dr Manu V K)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 14613: Govt Ayurveda Dispensary Cheruthana, Cheruthana P O, Ayaparambu, 690517)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 8, Sl No 286, GAD Cheruthana, Cheruthana GP, 0479 2414993)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-cheruthana"
+    },
+    {
       "practiceName": "Key Ayurveda Solutions",
       "practitioners": [
         {
@@ -13806,6 +14020,49 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "madhavbaug-ayurvedic-clinic-garkheda-chhatrapati"
+    },
+    {
+      "practiceName": "Shree Vishwa Waman Ayurvedic Clinic & Panchakarma Center",
+      "practitioners": [
+        {
+          "name": "Dr Dhananjay Deshmukh",
+          "qualification": "M.D. (Ayurveda)",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "M-2 Road, opposite Lifeline Hospital, above Janseva Medical, Hudco, N-9",
+        "locality": "Hudco N-9",
+        "city": "Chhatrapati Sambhajinagar",
+        "pin": "431003",
+        "state": "Maharashtra"
+      },
+      "phone": [
+        "+91 90217 77372"
+      ],
+      "website": "https://vishwawaman.in/",
+      "email": "shreevishwawaman@gmail.com",
+      "hours": "Daily 10:00 AM to 1:00 PM, 6:00 PM to 9:00 PM",
+      "services": [
+        "Nadi Parikshan",
+        "Prakriti analysis",
+        "Panchakarma",
+        "Swarna Prashana",
+        "Agnikarma",
+        "Viddhakarma",
+        "Shirodhara",
+        "Kati Basti"
+      ],
+      "sources": {
+        "practiceName": "https://vishwawaman.in/contact",
+        "practitioners": "https://vishwawaman.in/contact",
+        "address": "https://vishwawaman.in/contact",
+        "phone": "https://vishwawaman.in/contact"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "shree-vishwa-waman-ayurvedic-clinic-and-panchakarma-center"
     },
     {
       "practiceName": "Dr Gopal Gaikwad's Shri Vishwastha Ayurvedalay and Panchakarma Centre",
@@ -14280,6 +14537,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "shri-krishna-ayurvedic-medical-college-and-hospital"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Chowannur",
+      "practitioners": [
+        {
+          "name": "Dr Salini S",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Government Ayurveda Dispensary Chowannur, Chemmanthatta P O, Pazhunnana,680501",
+        "locality": "Chowannur",
+        "city": "Chowannur",
+        "pin": "680501",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 4885 299634"
+      ],
+      "website": null,
+      "email": "gadchowannur2016@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=452 (e-DROP institution 16679, Chowannur(G08007): Government Ayurveda Dispensary Chowannur)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=452 (e-DROP institution 16679, contact person: DR SALINI S)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=452 (e-DROP institution 16679: Government Ayurveda Dispensary Chowannur, Chemmanthatta P O, Pazhunnana,680501)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 17, Sl No 632, GAD Chowannur, Chowannur GP, 04885 299634)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-chowannur"
     },
     {
       "practiceName": "RR Ayurveda & Wellness Centre",
@@ -18276,6 +18567,44 @@
       "id": "p-p-savani-ayurvedic-college-and-hospital"
     },
     {
+      "practiceName": "Dhaara Conscious Ayurvedic Living",
+      "practitioners": [
+        {
+          "name": "Dr Gitanjali Thapa",
+          "qualification": "BAMS",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Ward Number 14, Darnu Road, Dari, District Kangra",
+        "locality": "Dari",
+        "city": "Dharamshala",
+        "pin": "176057",
+        "state": "Himachal Pradesh"
+      },
+      "phone": [
+        "+91 98166 23138"
+      ],
+      "website": "https://www.dhaara.co.in/",
+      "email": "dhaaracentreforconsiousliving@gmail.com",
+      "hours": null,
+      "services": [
+        "Abhyanga",
+        "Shirodhara",
+        "Steam therapy"
+      ],
+      "sources": {
+        "practiceName": "https://www.dhaara.co.in/contact",
+        "practitioners": "https://www.dhaara.co.in/about",
+        "address": "https://www.dhaara.co.in/contact",
+        "phone": "https://www.dhaara.co.in/contact"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "dhaara-conscious-ayurvedic-living"
+    },
+    {
       "practiceName": "Ayuskama Ayurveda Clinic and Panchakarma Centre, Dharamkot",
       "practitioners": [
         {
@@ -19356,6 +19685,74 @@
       "id": "government-ayurveda-hospital-pathirichal"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Erattayar",
+      "practitioners": [
+        {
+          "name": "Dr Sreeja R",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Erattayar , Erattayar P O ,idukki 685514",
+        "locality": "Erattayar",
+        "city": "Erattayar",
+        "pin": "685514",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 486 827 6999"
+      ],
+      "website": null,
+      "email": "gaderattayar@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 19137, Erattayar(G06039): GOVT AYURVEDA DISPENSARY ERATTAYAR)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 19137, contact person: DR SREEJA R)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 19137: Govt Ayurveda Dispensary Erattayar , Erattayar P O ,Idukki 685514)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 12, Sl No 444, GAD Erattayar, Erattayar GP, 04868 276999)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-erattayar"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Vallamkulam",
+      "practitioners": [
+        {
+          "name": "Dr Rajitha T Varghese",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Vallamkulam Pathanamthitta 689541",
+        "locality": "Vallamkulam",
+        "city": "Eraviperoor",
+        "pin": "689541",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 469 260 8108"
+      ],
+      "website": null,
+      "email": "gadvallamkulam@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 2155, Eraviperoor(G03014): Ayurveda Hospital Vallamkulam)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 2155, contact person: Dr Rajitha T Varghese)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 2155: Govt Ayurveda Dispensary Vallamkulam Pathanamthitta 689541)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 7, Sl No 254, GAD Vallamkulam, Eraviperoor GP, 0469 2608108)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-vallamkulam"
+    },
+    {
       "practiceName": "Nandha Ayurveda Medical College and Hospital",
       "practitioners": [
         {
@@ -19512,6 +19909,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "prakriti-ayurveda-hospital"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Ezhukone",
+      "practitioners": [
+        {
+          "name": "Dr Parvathy K R",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Ezhukone, Karuvelil P O, Ezhukone, Kollam 691505",
+        "locality": "Ezhukone",
+        "city": "Ezhukone",
+        "pin": "691505",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 474 248 3575"
+      ],
+      "website": null,
+      "email": "gadezhukone2016@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 29662, Ezhukone(G02037): Govt Ayurveda Dispensary Ezhukone)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 29662, contact person: DR PARVATHY K R)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 29662: Govt Ayurveda Dispensary Ezhukone, Karuvelil P O, Ezhukone, Kollam 691505)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 4, Sl No 136, GAD Ezhukone, Ezhukone GP, 0474 2483575)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-ezhukone"
     },
     {
       "practiceName": "Kayakalp Global (Ayurvedic skin clinic), Sector 17",
@@ -20047,6 +20478,47 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "madhavbaug-ayurvedic-clinic-gadhinglaj"
+    },
+    {
+      "practiceName": "Atharva Ayurveda Clinic",
+      "practitioners": [
+        {
+          "name": "Dr Kavita K Thacker",
+          "qualification": "B.A.M.S. (G.A.U.), Reg. GBI-15270",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "102, 1st Floor, Capital Six, Plot No 233, DC-2, Gurukul Road, Near Swaminarayan Gurukul",
+        "locality": "Gurukul Road",
+        "city": "Gandhidham",
+        "pin": "370201",
+        "state": "Gujarat"
+      },
+      "phone": [
+        "+91 98248 76969"
+      ],
+      "website": "https://atharvaayurveda.co.in/",
+      "email": "doctor@atharvaayurveda.co.in",
+      "hours": "Mon to Sat 9:00 AM to 1:00 PM, 5:30 PM to 8:00 PM; Sunday closed",
+      "services": [
+        "Panchakarma",
+        "Abhyanga",
+        "Shirodhara",
+        "Potli Sweda",
+        "Suvarnaprashan",
+        "Garbh Sanskar"
+      ],
+      "sources": {
+        "practiceName": "https://atharvaayurveda.co.in/",
+        "practitioners": "https://atharvaayurveda.co.in/",
+        "address": "https://atharvaayurveda.co.in/",
+        "phone": "https://atharvaayurveda.co.in/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "atharva-ayurveda-clinic"
     },
     {
       "practiceName": "State Model Ayurved College attached Hospital, SMIAS Campus (State Model Institute of Ayurveda Sciences, Government of Gujarat)",
@@ -25615,6 +26087,49 @@
       "id": "jeena-sikho-hiims-hospital-greater-noida-shuddhi-ayurveda"
     },
     {
+      "practiceName": "Purna Ojas Ayurveda Multi Speciality Clinic",
+      "practitioners": [
+        {
+          "name": "Dr Dinesh Kumar Sharma",
+          "qualification": "BAMS",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "D-382, P-3, Near Gate No. 4, Behind Kendriya Vihar",
+        "locality": "P-3",
+        "city": "Greater Noida",
+        "pin": "201310",
+        "state": "Uttar Pradesh"
+      },
+      "phone": [
+        "+91 82879 08081",
+        "+91 120 448 5212"
+      ],
+      "website": "https://www.purnaojas.com/",
+      "email": "purnaojas@gmail.com",
+      "hours": "Tuesday to Sunday 9:00 AM to 7:00 PM; Monday closed",
+      "services": [
+        "Consultation",
+        "Panchakarma",
+        "Abhyangam",
+        "Shirodhara",
+        "Kati Vasti",
+        "Janu Vasti",
+        "Yoga therapy"
+      ],
+      "sources": {
+        "practiceName": "https://www.purnaojas.com/",
+        "practitioners": "https://www.purnaojas.com/",
+        "address": "https://www.purnaojas.com/",
+        "phone": "https://www.purnaojas.com/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "purna-ojas-ayurveda-multi-speciality-clinic"
+    },
+    {
       "practiceName": "Sri Venkateswara Ayurvedic Hospital (Head Office)",
       "practitioners": [
         {
@@ -29866,6 +30381,48 @@
       "id": "vishnu-siree-ayurvedic-hospital-nizampet"
     },
     {
+      "practiceName": "Sri RN Ayurveda & Panchakarma Clinic",
+      "practitioners": [
+        {
+          "name": "Dr Akshay Kale",
+          "qualification": "BAMS, MD Ayurveda",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Shop No. 01, Sai Aadhya Residency, Kakatiya Hills, Pragathi Nagar",
+        "locality": "Pragathi Nagar",
+        "city": "Hyderabad",
+        "pin": "500090",
+        "state": "Telangana"
+      },
+      "phone": [
+        "+91 99855 29791"
+      ],
+      "website": "https://srirnayurved.com/",
+      "email": "contact@srirnayurved.com",
+      "hours": "Mon to Sat 9:30 AM to 1:30 PM, 4:30 PM to 8:30 PM; Sun 4:30 PM to 8:30 PM",
+      "services": [
+        "Nadi Pariksha",
+        "Panchakarma",
+        "Abhyanga",
+        "Shirodhara",
+        "Nasya",
+        "Netra Tarpana",
+        "Swarnaprashan"
+      ],
+      "sources": {
+        "practiceName": "https://srirnayurved.com/contact-us",
+        "practitioners": "https://srirnayurved.com/contact-us",
+        "address": "https://srirnayurved.com/contact-us",
+        "phone": "https://srirnayurved.com/contact-us"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "sri-rn-ayurveda-and-panchakarma-clinic"
+    },
+    {
       "practiceName": "Travancore Ayurveda, Sainikpuri",
       "practitioners": [
         {
@@ -31693,6 +32250,47 @@
       "id": "the-veda-vibe-ayurvedic-clinic-and-panchakarma-centre"
     },
     {
+      "practiceName": "Siddheshwar Ayurved Chikitsalaya",
+      "practitioners": [
+        {
+          "name": "Dr Satish Shindadkar",
+          "qualification": "B.A.M.S., M.D. Kaya Chikitsa",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "3, Manjusha Society, Ganesh Wadi",
+        "locality": "Ganesh Wadi",
+        "city": "Jalgaon",
+        "pin": "425001",
+        "state": "Maharashtra"
+      },
+      "phone": [
+        "+91 90288 30622"
+      ],
+      "website": "https://www.siddheshwarayurved.com/",
+      "email": "satish_vs2@rediffmail.com",
+      "hours": null,
+      "services": [
+        "Panchakarma",
+        "Vamana",
+        "Virechana",
+        "Basti",
+        "Nasya",
+        "Raktamokshana"
+      ],
+      "sources": {
+        "practiceName": "https://www.siddheshwarayurved.com/",
+        "practitioners": "https://www.siddheshwarayurved.com/",
+        "address": "https://www.siddheshwarayurved.com/",
+        "phone": "https://www.siddheshwarayurved.com/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "siddheshwar-ayurved-chikitsalaya"
+    },
+    {
       "practiceName": "Madhavbaug Ayurvedic Clinic, Mahabal, Jalgaon",
       "practitioners": [
         {
@@ -32605,6 +33203,40 @@
       "id": "shri-basaveshwara-ayurvedic-medical-college-hospital-and"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Kangarappady",
+      "practitioners": [
+        {
+          "name": "Dr Saju K Raj",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Kangarappady, Behind Mini Town Hall, Kangarappady Vadacode P O, Ernakulam 682021",
+        "locality": "Kangarappady",
+        "city": "Kalamassery",
+        "pin": "682021",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 484 297 2195"
+      ],
+      "website": null,
+      "email": "gadkangarappady123@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=475 (e-DROP institution 28024, Kalamassery (M07026): Government Ayurveda Dispensary Kangarappady)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=475 (e-DROP institution 28024, contact person: DR SAJU K RAJ)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=475 (e-DROP institution 28024: Govt Ayurveda Dispensary Kangarappady, Behind Mini Town Hall, Kangarappady Vadacode P O, Ernakulam 682021)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 14, Sl No 534, GAD Kangarappady, Kalamassery Municipality, 0484 2972195)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-kangarappady"
+    },
+    {
       "practiceName": "BGGAC Hospital (Shri B.G. Garaiya Ayurveda College)",
       "practitioners": [
         {
@@ -33060,6 +33692,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-26",
       "id": "tattvaveda-ayurvedic-clinic"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Kangazha",
+      "practitioners": [
+        {
+          "name": "Dr Sreejith S",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary, Kangazha, Kanjirappara (p.o.), Kangazha,kottayam 686555",
+        "locality": "Kangazha",
+        "city": "Kangazha",
+        "pin": "686555",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 481 249 6744"
+      ],
+      "website": null,
+      "email": "govtayurveda@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=480 (e-DROP institution 5895, Kangazha(G05057): GOVT AYURVEDA DISPENSARY KANGAZHA)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=480 (e-DROP institution 5895, contact person: DR SREEJITH S)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=480 (e-DROP institution 5895: GOVT AYURVEDA DISPENSARY, KANGAZHA, KANJIRAPPARA (P.O.), KANGAZHA,KOTTAYAM 686555)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 10, Sl No 373, GAD Kangazha, Kangazha GP, 0481 2496744)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-kangazha"
     },
     {
       "practiceName": "Dr. Sharda Ayurveda, Kangra",
@@ -34123,6 +34789,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "government-ayurveda-dispensary-keezhallur"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Keezhariyur",
+      "practitioners": [
+        {
+          "name": "Dr Ansy B",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Keezhariyoor, Naduvathur (po), Pin : 673620",
+        "locality": "Keezhariyur",
+        "city": "Keezhariyur",
+        "pin": "673620",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 496 296 5959"
+      ],
+      "website": null,
+      "email": "moakeezhariyoor@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=475 (e-DROP institution 1669, Keezhariyur(G11024): Ayurveda Hospital Keezhariyur)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=475 (e-DROP institution 1669, contact person: Dr Ansy B)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=475 (e-DROP institution 1669: GOVT AYURVEDA DISPENSARY KEEZHARIYOOR, NADUVATHUR (PO), PIN : 673620)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 26, Sl No 979, GAD Keezhariyur, Keezhariyur GP, 0496 2965959)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-keezhariyur"
     },
     {
       "practiceName": "Prajna Kuteera Ayurveda Centre",
@@ -37981,6 +38681,40 @@
       "id": "christu-raj-hospital-bvm-ayurvedic-centre"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Kuzhur",
+      "practitioners": [
+        {
+          "name": "Dr Nisha K",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Kuzhur Kuzhur PO 680734",
+        "locality": "Kuzhur",
+        "city": "Kuzhur",
+        "pin": "680734",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 480 277 7350"
+      ],
+      "website": null,
+      "email": "gadkuzhur@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=476 (e-DROP institution 9334, Kuzhur (G08080): GOVT AYURVEDA DISPENSARY KUZHUR)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=476 (e-DROP institution 9334, contact person: DR NISHA K)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=476 (e-DROP institution 9334: GOVT AYURVEDA DISPENSARY KUZHUR KUZHUR PO 680734)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 18, Sl No 658, GAD Kuzhur, Kuzhur GP, 0480 2777350)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-kuzhur"
+    },
+    {
       "practiceName": "Late Babruwan Vitthalrao Kale Ayurved Medical College and Hospital (Manjara Ayurved), Latur",
       "practitioners": [
         {
@@ -38393,6 +39127,47 @@
       "id": "dr-pawani-health-and-wellness-clinic"
     },
     {
+      "practiceName": "Shreya Ayurved Panchkarma & Wellness Centre",
+      "practitioners": [
+        {
+          "name": "Dr Vikas Singh",
+          "qualification": "MD (Ayurveda) Kayachikitsa",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Sector M-656, Ashiana Colony, Kanpur Road, Opp. Chiranjeev Bharti School",
+        "locality": "Ashiana",
+        "city": "Lucknow",
+        "pin": "226012",
+        "state": "Uttar Pradesh"
+      },
+      "phone": [
+        "+91 98897 31693",
+        "+91 78399 19178"
+      ],
+      "website": "https://shreyaayurved.co.in/",
+      "email": "drvikassingh20@gmail.com",
+      "hours": null,
+      "services": [
+        "Panchakarma",
+        "Cupping",
+        "Agni Karma",
+        "Leech therapy",
+        "Diet and lifestyle guidance"
+      ],
+      "sources": {
+        "practiceName": "https://shreyaayurved.co.in/",
+        "practitioners": "https://shreyaayurved.co.in/about-us/",
+        "address": "https://shreyaayurved.co.in/",
+        "phone": "https://shreyaayurved.co.in/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "shreya-ayurved-panchkarma-and-wellness-centre"
+    },
+    {
       "practiceName": "Goel Ayurvedic Medical College and Hospital",
       "practitioners": [
         {
@@ -38511,6 +39286,47 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "aasha-ayurveda-centre-lucknow"
+    },
+    {
+      "practiceName": "Ayurvedic Remedies - Marma, Panchakarma & Acupuncture Clinic",
+      "practitioners": [
+        {
+          "name": "Dr Anurag Dikshit",
+          "qualification": "BAMS, MD (Ayu.)",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "D 4/426, Vijayant Khand, Gomti Nagar",
+        "locality": "Gomti Nagar",
+        "city": "Lucknow",
+        "pin": "226010",
+        "state": "Uttar Pradesh"
+      },
+      "phone": [
+        "+91 94153 35166",
+        "+91 86011 24100",
+        "+91 87954 90355"
+      ],
+      "website": "https://ayurvedicremedies.org/",
+      "email": "dranurag28@gmail.com",
+      "hours": "Mon to Sat 9:00 AM to 8:00 PM; Sunday 9:00 AM to 12 noon",
+      "services": [
+        "Panchakarma",
+        "Marma therapy",
+        "Acupuncture",
+        "Ayurvedic consultation"
+      ],
+      "sources": {
+        "practiceName": "https://ayurvedicremedies.org/",
+        "practitioners": "https://ayurvedicremedies.org/",
+        "address": "https://ayurvedicremedies.org/",
+        "phone": "https://ayurvedicremedies.org/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "ayurvedic-remedies-marma-panchakarma-and-acupuncture-clinic"
     },
     {
       "practiceName": "DJI Ayurveda and Panchakarma Multispeciality Clinic and Hospital",
@@ -39794,6 +40610,40 @@
       "id": "anima-ayurvedic-medical-centre"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Kandassamkadavu",
+      "practitioners": [
+        {
+          "name": "Dr Shiji P K",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Kandassamkadavu Kandassamkadavu Pin 680613",
+        "locality": "Kandassamkadavu",
+        "city": "Manalur",
+        "pin": "680613",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 487 296 0077"
+      ],
+      "website": null,
+      "email": "gadkandassamkadavu@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=475 (e-DROP institution 9653, Manalur (G08056): GOVT:AYURVEDA DISPENSARY KANDASSAMKADAVU)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=475 (e-DROP institution 9653, contact person: DR SHIJI P K)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=475 (e-DROP institution 9653: GOVT AYURVEDA DISPENSARY KANDASSAMKADAVU KANDASSAMKADAVU PIN 680613)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 17, Sl No 647, GAD Kandassamkadavu, Manalur GP, 0487 2960077)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-kandassamkadavu"
+    },
+    {
       "practiceName": "Rama Ayurvedic Medical College and Hospital",
       "practitioners": [
         {
@@ -40063,6 +40913,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "dev-bhoomi-medical-college-of-ayurveda-and-hospital"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Ezhakkaranad",
+      "practitioners": [
+        {
+          "name": "Dr Hemesh P Joshi",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Ezhakkaranad South P.o Maneed - 682308",
+        "locality": "Ezhakkaranad",
+        "city": "Maneed",
+        "pin": "682308",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 485 224 5874"
+      ],
+      "website": null,
+      "email": "gadezhakkaranadu@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 20451, Maneedu(G07047): GOVT. AYURVEDA DISPENSARY EZHAKKARANAD)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 20451, contact person: DR HEMESH P JOSHI)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=474 (e-DROP institution 20451: GOVT AYURVEDA DISPENSARY EZHAKKARANAD SOUTH P.O MANEED - 682308)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 14, Sl No 529, GAD Ezhakkaranad, Maneed GP, 0485 2245874)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-ezhakkaranad"
     },
     {
       "practiceName": "Karnataka Ayurveda Medical College Hospital, Ashok Nagar",
@@ -40975,6 +41859,40 @@
       "id": "kalmathada-pujya-shri-virupaksha-shivacharya-kpsvs-ayurvedic"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Maruthonkara",
+      "practitioners": [
+        {
+          "name": "Dr Renjusha C",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Maruthonkara Maruthonkara Po Kavilumpara Via Kozhikode-673513",
+        "locality": "Maruthonkara",
+        "city": "Maruthonkara",
+        "pin": "673513",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 496 266 6500"
+      ],
+      "website": null,
+      "email": "gadmaruthonkara@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=476 (e-DROP institution 6054, Maruthonkara(G11017): GOVT AYURVEDA DISPENSARY MARUTHONKARA)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=476 (e-DROP institution 6054, contact person: DR RENJUSHA C)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=476 (e-DROP institution 6054: Govt ayurveda dispensary maruthonkara Maruthonkara po kavilumpara via kozhikode-673513)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 26, Sl No 987, GAD Maruthonkara, Maruthonkara GP, 0496 2666500)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-maruthonkara"
+    },
+    {
       "practiceName": "Sanskriti Ayurvedic Medical College & Hospital",
       "practitioners": [
         {
@@ -41101,6 +42019,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "rural-institute-of-ayurved-research-center-and-hospital"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Umayanalloor",
+      "practitioners": [
+        {
+          "name": "Dr Volga E K",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Umayanalloor, Umayanalloor P O, Kollam. Pin 691589",
+        "locality": "Umayanalloor",
+        "city": "Mayyanad",
+        "pin": "691589",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 474 291 9451"
+      ],
+      "website": null,
+      "email": "umayanalloorgad@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 31714, Mayyanad(G02053): Govt Ayurveda Dispensary Umayanalloor)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 31714, contact person: DR VOLGA E K)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 31714: Govt Ayurveda Dispensary Umayanalloor, Umayanalloor P O, Kollam. Pin 691589)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 5, Sl No 172, GAD Umayanalloor, Mayyanad GP, 0474 2919451)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-umayanalloor"
     },
     {
       "practiceName": "Itoozhi Ayurveda Hospital and Research Centre (Itoozhi Namboothiri's Ayurveda Nursing Home)",
@@ -41395,6 +42347,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "government-ayurveda-mobile-dispensary-meppadi"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Mezhuveli",
+      "practitioners": [
+        {
+          "name": "Dr Anju G S",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary,mezhuveli,nediyakala,elavumthitta (po),pathanamthitta,pin-689625",
+        "locality": "Mezhuveli",
+        "city": "Mezhuveli",
+        "pin": "689625",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 468 225 9252"
+      ],
+      "website": null,
+      "email": "gadmezhuveli@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=481 (e-DROP institution 21319, Mezhuvely(G03047): GOVT AYURVEDA DISPENSARY,MEZHUVELI)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=481 (e-DROP institution 21319, contact person: DR ANJU G S)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=481 (e-DROP institution 21319: GOVT AYURVEDA DISPENSARY,MEZHUVELI,NEDIYAKALA,ELAVUMTHITTA (PO),PATHANAMTHITTA,PIN-689625)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 7, Sl No 234, GAD Mezhuveli, Mezhuveli GP, 0468 2259252)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-mezhuveli"
     },
     {
       "practiceName": "Madhavbaug Ayurvedic Clinic, Bhayandar East",
@@ -41836,6 +42822,45 @@
       "id": "arogyam-piles-clinic-and-research-centre"
     },
     {
+      "practiceName": "Calmvida Ayurvedic Clinic",
+      "practitioners": [
+        {
+          "name": "Dr Arvinder Singh Bali",
+          "qualification": "BAMS",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "1st Floor, E-251, Industrial Area, Phase 8B, Sector 74",
+        "locality": "Sector 74",
+        "city": "Mohali",
+        "pin": "140307",
+        "state": "Punjab"
+      },
+      "phone": [
+        "+91 98306 99000"
+      ],
+      "website": "https://www.calm-vida.com/",
+      "email": "care@calm-vida.com",
+      "hours": "Monday to Saturday 10:00 AM to 6:00 PM",
+      "services": [
+        "In-clinic consultation",
+        "Online consultation",
+        "Nadi examination",
+        "Diet and lifestyle guidance"
+      ],
+      "sources": {
+        "practiceName": "https://www.calm-vida.com/contact",
+        "practitioners": "https://www.calm-vida.com/about-dr-arvinder-bali",
+        "address": "https://www.calm-vida.com/contact",
+        "phone": "https://www.calm-vida.com/contact"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "calmvida-ayurvedic-clinic"
+    },
+    {
       "practiceName": "Planet Ayurveda OPD",
       "practitioners": [
         {
@@ -42230,6 +43255,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "kmct-ayurveda-medical-college-hospital-manassery"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Mulakuzha",
+      "practitioners": [
+        {
+          "name": "Dr Sreejan SD",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Mulakuzha Karakkad PO Alappuzha District Pin 689504",
+        "locality": "Mulakuzha",
+        "city": "Mulakuzha",
+        "pin": "689504",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 479 242 2652"
+      ],
+      "website": null,
+      "email": "gadmulkza@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=476 (e-DROP institution 35038, Mulakkuzha(G04045): GOVT AYURVEDA DISPENSARY MULAKUZHA)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=476 (e-DROP institution 35038, contact person: Dr SREEJAN SD)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=476 (e-DROP institution 35038: GOVT AYURVEDA DISPENSARY MULAKUZHA KARAKKAD PO ALAPPUZHA DISTRICT PIN 689504)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 8, Sl No 308, GAD Mulakuzha, Mulakuzha GP, 0479 2422652)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-mulakuzha"
     },
     {
       "practiceName": "Karma Ayurveda Clinic, Andheri East",
@@ -46365,6 +47424,40 @@
       "id": "government-ayurveda-dispensary-munderi"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Mundur",
+      "practitioners": [
+        {
+          "name": "Dr Ushakumari PK",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Government Ayurveda Dispensary Mundur Mundur Post-678592 Palakkad, Kerala",
+        "locality": "Mundur",
+        "city": "Mundur",
+        "pin": "678592",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 491 283 2372"
+      ],
+      "website": null,
+      "email": "gadmundur678592@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=454 (e-DROP institution 19365, Mundur(G09044): GOVERNMENT AURVEDA DISPENSARY MUNDUR)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=454 (e-DROP institution 19365, contact person: Dr Ushakumari PK)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=454 (e-DROP institution 19365: Government Ayurveda Dispensary Mundur Mundur post-678592 Palakkad, Kerala)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 20, Sl No 767, GAD Mundur, Mundur GP, 0491 2832372)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-mundur"
+    },
+    {
       "practiceName": "Government Ayurveda Dispensary, Muttil",
       "practitioners": [
         {
@@ -47012,6 +48105,47 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "aarohi-ayurveda-vijayanagar-centre"
+    },
+    {
+      "practiceName": "Charak Ayurveda Bhawan & Panchakarma Centre",
+      "practitioners": [
+        {
+          "name": "Dr Balaram Patra",
+          "qualification": "BAMS, PG Diploma in Panchakarma",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Near Gayatri Mandir, Sai Vinayak Nagar, Vigilance Office",
+        "locality": "Sai Vinayak Nagar",
+        "city": "Nabarangapur",
+        "pin": "764059",
+        "state": "Odisha"
+      },
+      "phone": [
+        "+91 94374 74413"
+      ],
+      "website": "https://www.charaka-ayurveda-bhawan-and-panchakarma.com/",
+      "email": "charakapanchakarma@gmail.com",
+      "hours": "Mon to Sat 9:00 AM to 7:00 PM",
+      "services": [
+        "Ayurvedic consultation",
+        "Vamana",
+        "Virechana",
+        "Basti",
+        "Shirodhara",
+        "Abhyanga"
+      ],
+      "sources": {
+        "practiceName": "https://www.charaka-ayurveda-bhawan-and-panchakarma.com/",
+        "practitioners": "https://www.charaka-ayurveda-bhawan-and-panchakarma.com/",
+        "address": "https://www.charaka-ayurveda-bhawan-and-panchakarma.com/",
+        "phone": "https://www.charaka-ayurveda-bhawan-and-panchakarma.com/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "charak-ayurveda-bhawan-and-panchakarma-centre"
     },
     {
       "practiceName": "P. D. Patel Ayurveda Hospital (J. S. Ayurveda Mahavidyalaya), Nadiad",
@@ -49771,6 +50905,40 @@
       "id": "ayur-avani-multi-speciality-ayurveda-hospital"
     },
     {
+      "practiceName": "Government Ayurveda Hospital, Nochad",
+      "practitioners": [
+        {
+          "name": "Dr E P Sindhu",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Hospital Nochad Nochad P O Kozhikode Pin 673614",
+        "locality": "Nochad",
+        "city": "Nochad",
+        "pin": "673614",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 94466 54811"
+      ],
+      "website": null,
+      "email": "nochad1@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=482 (e-DROP institution 17115, Nochad(G11029): Govt Ayurveda Hospital Nochad)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=482 (e-DROP institution 17115, contact person: DR E P SINDHU)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=482 (e-DROP institution 17115: Govt Ayurveda Hospital Nochad Nochad P O Kozhikode PIN 673614)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 25, Sl No 950, GAH Nochad, Nochad GP, 9446654811)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-hospital-nochad"
+    },
+    {
       "practiceName": "Ayuquo Centrum, Noida",
       "practitioners": [
         {
@@ -50467,6 +51635,40 @@
       "id": "vedic-suttra-wellness-center"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Padiyur",
+      "practitioners": [
+        {
+          "name": "Dr Radhika Menon",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Padiyur, Edathirinji P O, Thrissur-680122",
+        "locality": "Padiyur",
+        "city": "Padiyur",
+        "pin": "680122",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 480 284 4141"
+      ],
+      "website": null,
+      "email": "gadpadiyur122@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=477 (e-DROP institution 3927, Padiyoor (G08073): GOVT.AYURVEDA DISPENSARY)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=477 (e-DROP institution 3927, contact person: Dr Radhika Menon)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=477 (e-DROP institution 3927: Govt Ayurveda Dispensary Padiyur, Edathirinji P O, Thrissur-680122)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 18, Sl No 669, GAD Padiyur, Padiyur GP, 0480 2844141)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-padiyur"
+    },
+    {
       "practiceName": "Sant Eknath Ayurvedic Hospital (Kai. Digambar Bhanudasrao Lolge Ayurveda College)",
       "practitioners": [
         {
@@ -50677,6 +51879,49 @@
       "id": "sreedhareeyam-ayurvedic-eye-clinic-and-panchakarma-centre"
     },
     {
+      "practiceName": "Amrut Ayurved Kendra & Panchakarma Hospital",
+      "practitioners": [
+        {
+          "name": "Vaidya Parashar M. Akhani",
+          "qualification": "MD (Ayu), Kayachikitsa",
+          "registration": null
+        },
+        {
+          "name": "Vaidya Mahesh A. Akhani",
+          "qualification": "BAMS, Ayurvedacharya",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Ayurveda Sankul, Near Hanuman Temple & Shree Arcade, Hanuman Tekari, Abu Highway",
+        "locality": "Hanuman Tekari",
+        "city": "Palanpur",
+        "pin": "385001",
+        "state": "Gujarat"
+      },
+      "phone": [
+        "+91 94283 71155"
+      ],
+      "website": "https://amrutayurvedkendra.com/",
+      "email": "amrutayurvedakendra@gmail.com",
+      "hours": "Mon to Sat 9:00 AM to 1:00 PM and 4:00 PM to 7:00 PM; Sunday closed",
+      "services": [
+        "Panchakarma (day care and in-patient)",
+        "Ayurveda consultation",
+        "Dental care"
+      ],
+      "sources": {
+        "practiceName": "https://amrutayurvedkendra.com/",
+        "practitioners": "https://amrutayurvedkendra.com/",
+        "address": "https://amrutayurvedkendra.com/",
+        "phone": "https://amrutayurvedkendra.com/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "amrut-ayurved-kendra-and-panchakarma-hospital"
+    },
+    {
       "practiceName": "Himalaya Ayurvedic Medical College and Hospital",
       "practitioners": [
         {
@@ -50721,6 +51966,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "himalaya-ayurvedic-medical-college-and-hospital"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Kuttickal",
+      "practitioners": [
+        {
+          "name": "Dr Unnikrishnan P",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Government Ayurveda Dispensary Kuttickal,south Pampady P.o Kottayam Pin:686521",
+        "locality": "Kuttickal",
+        "city": "Pampady",
+        "pin": "686521",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 481 250 4242"
+      ],
+      "website": null,
+      "email": "gadkuttickal2015@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=451 (e-DROP institution 21909, Pampady(G05046): GOVERNMENT AYURVEDA DISPEMSARY, KUTTICKAL)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=451 (e-DROP institution 21909, contact person: DR UNNIKRISHNAN P)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=451 (e-DROP institution 21909: GOVERNMENT AYURVEDA DISPENSARY KUTTICKAL,SOUTH PAMPADY P.O KOTTAYAM PIN:686521)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 10, Sl No 380, GAD Kuttickal, Pampady GP, 0481 2504242)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-kuttickal"
     },
     {
       "practiceName": "Government Ayurveda Dispensary, Panavally",
@@ -51775,6 +53054,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "bhardwaj-ayurveda"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Othalur",
+      "practitioners": [
+        {
+          "name": "Dr Anil P",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Othalur PO Othalur Pin679534",
+        "locality": "Othalur",
+        "city": "Pattithara",
+        "pin": "679534",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 466 293 2090"
+      ],
+      "website": null,
+      "email": "gadothalur@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=477 (e-DROP institution 15948, Pattithara(G09005): GOVT AYURVEDA DISPENSARY OTHALUR)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=477 (e-DROP institution 15948, contact person: DR ANIL P)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=477 (e-DROP institution 15948: GOVT AYURVEDA DISPENSARY OTHALUR PO OTHALUR PIN679534)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 21, Sl No 777, GAD Othalur, Pattithara GP, 0466 2932090)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-othalur"
     },
     {
       "practiceName": "Government Ayurveda Dispensary, Pattuvam",
@@ -53439,6 +54752,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "government-ayurveda-dispensary-pookkottukavu"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Poomangalam",
+      "practitioners": [
+        {
+          "name": "Dr Rejitha T",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Poomangalam ,p O Aripalam Pin 680688",
+        "locality": "Poomangalam",
+        "city": "Poomangalam",
+        "pin": "680688",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 480 299 0939"
+      ],
+      "website": null,
+      "email": "poomangalamgad@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=478 (e-DROP institution 6362, Poomangalam (G08074): AYURVEDA DISPENSARY POOMANGALAM)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=478 (e-DROP institution 6362, contact person: Dr Rejitha T)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=478 (e-DROP institution 6362: Govt Ayurveda dispensary Poomangalam ,P O Aripalam Pin 680688)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 18, Sl No 679, GAD Poomangalam, Poomangalam GP, 0480 2990939)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-poomangalam"
     },
     {
       "practiceName": "Jeena Sikho HiiMS Hospital, Prayagraj",
@@ -57054,6 +58401,46 @@
       "id": "madhavbaug-ayurvedic-clinic-warje"
     },
     {
+      "practiceName": "Swaanubhutii",
+      "practitioners": [
+        {
+          "name": "Dr Dipti Deshpande",
+          "qualification": "BAMS",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Survey No 81/5, Runwal Arcade, Shop No.106, 107, near Bengaluru - Mumbai Highway",
+        "locality": "Warje",
+        "city": "Pune",
+        "pin": "411058",
+        "state": "Maharashtra"
+      },
+      "phone": [
+        "+91 90216 49935"
+      ],
+      "website": "https://www.swaanubhutii.com/",
+      "email": "swaanubhutii@gmail.com",
+      "hours": "Mon to Sat 10 AM to 8 PM",
+      "services": [
+        "Panchakarma",
+        "Abhyanga",
+        "Shirodhara",
+        "Nasya",
+        "Nadi Pariksha"
+      ],
+      "sources": {
+        "practiceName": "https://www.swaanubhutii.com/",
+        "practitioners": "https://www.swaanubhutii.com/",
+        "address": "https://www.swaanubhutii.com/",
+        "phone": "https://www.swaanubhutii.com/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "swaanubhutii"
+    },
+    {
       "practiceName": "Vedshruti Ayurveda & Panchakarma Center",
       "practitioners": [
         {
@@ -57229,6 +58616,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "government-ayurvedic-hospital-puthuppally"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Puthur",
+      "practitioners": [
+        {
+          "name": "Dr Roselin Jose",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Government Ayurveda Dispensary Puthur, Puthur P.o Thrissur-680014",
+        "locality": "Puthur",
+        "city": "Puthur",
+        "pin": "680014",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 487 252 6670"
+      ],
+      "website": null,
+      "email": "gadputhurtcr@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=454 (e-DROP institution 22864, Puthur (G08030): Government Ayurveda Dispensary Puthur)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=454 (e-DROP institution 22864, contact person: DR ROSELIN JOSE)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=454 (e-DROP institution 22864: Government Ayurveda Dispensary Puthur, Puthur P.O Thrissur-680014)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 18, Sl No 685, GAD Puthur, Puthur GP, 0487 2526670)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-puthur"
     },
     {
       "practiceName": "Sushruta Ayurveda Hospital, Bolwar",
@@ -59647,6 +61068,49 @@
       "id": "seth-chandanmal-mutha-aryangla-vaidyak-mahavidyalaya-and-dr"
     },
     {
+      "practiceName": "Dayasagar Ayurvedic Clinic",
+      "practitioners": [
+        {
+          "name": "Dr Dayanand Ghadge",
+          "qualification": "B.A.M.S. (Ayurvedacharya)",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Near Dr Pol Orthopaedic Hospital, New Radhika Road",
+        "locality": "New Radhika Road",
+        "city": "Satara",
+        "pin": "415002",
+        "state": "Maharashtra"
+      },
+      "phone": [
+        "+91 98223 94369"
+      ],
+      "website": "http://www.dayasagarayuclinic.vdfithub.com/",
+      "email": "dayanandghadge82@gmail.com",
+      "hours": null,
+      "services": [
+        "Vaman",
+        "Virechan",
+        "Basti",
+        "Nasya",
+        "Raktamokshan",
+        "Shirodhara",
+        "Katibasti",
+        "Janubasti"
+      ],
+      "sources": {
+        "practiceName": "http://www.dayasagarayuclinic.vdfithub.com/",
+        "practitioners": "http://www.dayasagarayuclinic.vdfithub.com/",
+        "address": "http://www.dayasagarayuclinic.vdfithub.com/",
+        "phone": "http://www.dayasagarayuclinic.vdfithub.com/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "dayasagar-ayurvedic-clinic"
+    },
+    {
       "practiceName": "Madhavbaug Ayurvedic Clinic, Sadar Bazar, Satara",
       "practitioners": [
         {
@@ -59683,6 +61147,43 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "madhavbaug-ayurvedic-clinic-sadar-bazar-satara"
+    },
+    {
+      "practiceName": "Chaitanya Ayurved Clinic",
+      "practitioners": [
+        {
+          "name": "Dr Santosh Mahadik",
+          "qualification": "M.D. (Ayurved-Panchkarma)",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Somwar Peth, Guruwar Peth",
+        "locality": "Somwar Peth",
+        "city": "Satara",
+        "pin": "415002",
+        "state": "Maharashtra"
+      },
+      "phone": [
+        "+91 88882 85707"
+      ],
+      "website": "http://chaitanyayuclinic.vdfithub.com/",
+      "email": "mahadiksantosh76@yahoo.com",
+      "hours": null,
+      "services": [
+        "Ayurvedic consultation",
+        "Panchakarma"
+      ],
+      "sources": {
+        "practiceName": "http://chaitanyayuclinic.vdfithub.com/",
+        "practitioners": "http://chaitanyayuclinic.vdfithub.com/",
+        "address": "http://chaitanyayuclinic.vdfithub.com/",
+        "phone": "http://chaitanyayuclinic.vdfithub.com/"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "chaitanya-ayurved-clinic"
     },
     {
       "practiceName": "Madhavbaug Ayurvedic Clinic, Rajwada, Satara",
@@ -61385,6 +62886,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "government-ayurveda-dispensary-muriyankanni-thachanattukara"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Andikkode",
+      "practitioners": [
+        {
+          "name": "Dr Praveen K",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary, Andikkode, Annassery Po, Thalakkualthur, Kozhikode 673317",
+        "locality": "Andikkode",
+        "city": "Thalakulathur",
+        "pin": "673317",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 495 285 2400"
+      ],
+      "website": null,
+      "email": "gadandikode2015@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=480 (e-DROP institution 22395, Thalakkulathur(G11052): GOVT AYURVEDA DISPENSARY ANDIKODE)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=480 (e-DROP institution 22395, contact person: DR PRAVEEN K)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=480 (e-DROP institution 22395: GOVT AYURVEDA DISPENSARY, ANDIKKODE, ANNASSERY PO, THALAKKUALTHUR, KOZHIKODE 673317)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 25, Sl No 954, GAD Andikkode, Thalakulathur GP, 0495 2852400)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-andikkode"
     },
     {
       "practiceName": "Madhavbaug Ayurvedic Clinic, Kalwa",
@@ -65100,6 +66635,40 @@
       "id": "subash-clinic-ayurveda-and-siddha"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Tirurangadi",
+      "practitioners": [
+        {
+          "name": "Dr Subin K J",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Tirurangadi,pin-676306",
+        "locality": "Tirurangadi",
+        "city": "Tirurangadi",
+        "pin": "676306",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 494 246 2700"
+      ],
+      "website": null,
+      "email": "gadtirurangadi18@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 15283, Tirurangadi(M10075): Govt. Ayurvedha Dispensary)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 15283, contact person: DR SUBIN K J)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 15283: Govt Ayurveda Dispensary Tirurangadi,PIN-676306)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 24, Sl No 900, GAD Tirurangadi, Tirurangadi Municipality, 0494 2462700)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-tirurangadi"
+    },
+    {
       "practiceName": "Global Ayurveda Hospital (Global Institute of Ayurveda)",
       "practitioners": [
         {
@@ -66646,6 +68215,40 @@
       "id": "amrita-ayurveda-hospital-amrita-school-of-ayurveda"
     },
     {
+      "practiceName": "Government Ayurveda Dispensary, Vandanmedu",
+      "practitioners": [
+        {
+          "name": "Dr Meeradevi R",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Government Ayurveda Dispensary Vandanmedu Vandanmedu P O Pin 685551",
+        "locality": "Vandanmedu",
+        "city": "Vandanmedu",
+        "pin": "685551",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 486 827 7772"
+      ],
+      "website": null,
+      "email": "gadvandanmedu@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=455 (e-DROP institution 15799, Vandanmedu(G06037): Government Ayurveda Dispensary Vandanmedu)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=455 (e-DROP institution 15799, contact person: DR MEERADEVI R)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=455 (e-DROP institution 15799: Government Ayurveda Dispensary Vandanmedu Vandanmedu P O PIN 685551)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 13, Sl No 473, GAD Vandanmedu, Vandanmedu GP, 04868 277772)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-vandanmedu"
+    },
+    {
       "practiceName": "Jiva Ayurveda Clinic, Bhojubeer",
       "practitioners": [
         {
@@ -66804,6 +68407,40 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "jiva-ayurveda-clinic-sigra"
+    },
+    {
+      "practiceName": "Government Ayurveda Dispensary, Varandarappilly",
+      "practitioners": [
+        {
+          "name": "Dr Abilash M J",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Govt Ayurveda Dispensary Varandarappilly Nandipulam Nandipulam P O,thrissur Pin:680312",
+        "locality": "Varandarappilly",
+        "city": "Varandarappilly",
+        "pin": "680312",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 480 276 1600"
+      ],
+      "website": null,
+      "email": "gadvarandarappilly@gmail.com",
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 30011, Varantharappilly (G08068): Govt Ayurveda Dispensary Varandarappilly)",
+        "practitioners": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 30011, contact person: DR ABILASH M J)",
+        "address": "https://edrop.sec.kerala.gov.in/institution/newlist?sort=i.institutionAddress&direction=asc&page=479 (e-DROP institution 30011: Govt Ayurveda Dispensary Varandarappilly Nandipulam Nandipulam P O,Thrissur PIN:680312)",
+        "phone": "https://ism.kerala.gov.in/images/pdf/institutions/List_Institutions_Data.pdf (page 19, Sl No 696, GAD Varandarappilly, Varandarappilly GP, 0480 2761600)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "government-ayurveda-dispensary-varandarappilly"
     },
     {
       "practiceName": "Sawkar Ayurvedic Medical College and Hospital, Satara",
@@ -68171,6 +69808,47 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "prakruti-ayurvedic-health-center-prakruti-ayurvedic-health"
+    },
+    {
+      "practiceName": "Pranoveda Ayurvedic Wellness Clinic",
+      "practitioners": [
+        {
+          "name": "Dr Prabhu Prakash",
+          "qualification": "BAMS",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Ground Floor, JMR Walk, Near MC Road, Unit No-1",
+        "locality": "MC Road",
+        "city": "Zirakpur",
+        "pin": "140603",
+        "state": "Punjab"
+      },
+      "phone": [
+        "+91 98768 86788"
+      ],
+      "website": "https://pranoveda.com/",
+      "email": "care@pranoveda.com",
+      "hours": "Daily 10:00 AM to 7:00 PM",
+      "services": [
+        "Consultation",
+        "Panchakarma",
+        "Abhyanga",
+        "Shirodhara",
+        "Pizhichil",
+        "Kizhi"
+      ],
+      "sources": {
+        "practiceName": "https://pranoveda.com/contact",
+        "practitioners": "https://pranoveda.com/about",
+        "address": "https://pranoveda.com/contact",
+        "phone": "https://pranoveda.com/contact"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-07",
+      "id": "pranoveda-ayurvedic-wellness-clinic"
     },
     {
       "practiceName": "Dirghayu Arogya Kendra",
