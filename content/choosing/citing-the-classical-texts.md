@@ -1,6 +1,7 @@
 ---
 title: "Why a free translation cannot cite Charaka in the standard form"
 slug: "citing-the-classical-texts"
+seoTitle: "Free Charaka Samhita translations and how to cite a verse"
 kind: "choosing"
 order: 5
 description: "The only public-domain English Charaka and Sushruta number their verses differently from the modern editions every paper cites, and the modern numbering is in copyright. Measured across 389 classical citations, with every equivalence this project can state."
@@ -12,6 +13,8 @@ grounding:
   - "The counts of how many citations mention a standard-numbering equivalent are keyword counts and are reported as a ceiling. That a citation mentions the standard numbering can be checked mechanically; that a citation has no standard equivalent anywhere cannot be, and is not claimed."
   - "The full dataset, including the equivalences that were rejected and the reasons, is at /verse-numbering.json and /verse-numbering.csv."
 faq:
+  - q: "How do you cite a Charaka Samhita verse in the standard form?"
+    a: "Give the section (sthana), the chapter and the verse in the Trikamji numbering that modern editions print, for example Ca. Su. 1.57 for Sutrasthana chapter 1, verse 57, or Ci. 15/3 for Chikitsasthana chapter 15, verse 3. If the number came from Kaviratna's translation, say so, because his numbers differ: the verse he prints as 56 in Sutrasthana 1 is 1.57 in the standard numbering."
   - q: "Is there a free English translation of the Charaka Samhita?"
     a: "Yes. Avinash Chandra Kaviratna's translation, published between 1896 and 1913, is in the public domain and freely available, as is Kunja Lal Bhishagratna's Sushruta Samhita of 1907 to 1916. Both are complete and both are usable. What they do not give you is the verse numbering that modern scholarship uses, because they number their own way."
   - q: "Why do Charaka verse numbers differ between editions?"
