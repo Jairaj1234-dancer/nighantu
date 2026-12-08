@@ -575,14 +575,14 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "25443fee3b0674cb",
+    "hash": "9f95553a30ab204c",
     "published": "2026-09-09",
-    "modified": "2026-12-07"
+    "modified": "2026-12-08"
   },
   "formulation/abhayarishta": {
-    "hash": "9f698e7b3d7e9fe4",
+    "hash": "382960740159ff08",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-08",
     "render": "9297c4f5e6b410dd"
   },
   "formulation/agastya-haritaki-rasayana": {
@@ -957,9 +957,9 @@
     "render": "3bbb500c92ced441"
   },
   "formulation/guggulutiktakam-ghritam": {
-    "hash": "cd68baef692172a9",
+    "hash": "f530972f25be301b",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-08",
     "render": "8582f6b9ae655b97"
   },
   "formulation/gulakanda": {
@@ -1023,9 +1023,9 @@
     "render": "3a63b6ee8cb719b4"
   },
   "formulation/jatyadi-taila": {
-    "hash": "8e223ee5a99f572b",
+    "hash": "f8ca207149a6e072",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-08",
     "render": "453164a29bd9bf69"
   },
   "formulation/jeerakarishtam": {
@@ -1053,9 +1053,9 @@
     "render": "fede5cf1ab079716"
   },
   "formulation/kanchanara-guggulu": {
-    "hash": "0fb54b200289cfe4",
+    "hash": "1636b8543fe84c4d",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-08",
     "render": "0f0a3f14a839ec33"
   },
   "formulation/kanthasudharak-vati": {
@@ -1272,9 +1272,9 @@
     "render": "4ce2ac304713372a"
   },
   "formulation/pippalyasava": {
-    "hash": "9dba5c7de544dbf3",
+    "hash": "5cb9ae7bcf2a7a3f",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-08",
     "render": "b4bd9ffa8af16550"
   },
   "formulation/pitta-shirodhara-taila": {
@@ -1308,15 +1308,15 @@
     "render": "f7a887236d58d7f4"
   },
   "formulation/rohitakarishta": {
-    "hash": "58a45cd0a232a2ba",
+    "hash": "e5d18a604bc6be95",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-08",
     "render": "189ff7138024761c"
   },
   "formulation/sahacharadi-thailam": {
-    "hash": "26e05e04c19dbfe4",
+    "hash": "f3bd0b6e336309fc",
     "published": "2026-09-09",
-    "modified": "2026-12-02",
+    "modified": "2026-12-08",
     "render": "f1b03433a7821d57"
   },
   "formulation/sanjivani-vati": {
