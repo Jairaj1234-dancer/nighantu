@@ -371,6 +371,28 @@ if (MIGRATE) {
   }
 }
 
+/** Frontmatter keys rendered by the choosing, practice and guide templates (see the main loop). */
+const AUTHORED = ['seoTitle', 'description', 'faq', 'grounding', 'ownMeasurement', 'products',
+  'cautions', 'classicalSource', 'citationNote', 'citationVerified', 'dravyas', 'level'];
+
+/**
+ * The raw frontmatter lines of the given top-level keys, each with the indented or list lines that
+ * belong to it, in file order. Trailing spaces are dropped so whitespace alone is not a revision.
+ */
+function rawFields(raw, keys) {
+  const m = /^---\r?\n([\s\S]*?)\r?\n---/.exec(raw);
+  if (!m) return '';
+  const want = new Set(keys);
+  const out = [];
+  let on = false;
+  for (const line of m[1].split(/\r?\n/)) {
+    const top = /^([A-Za-z_][A-Za-z0-9_]*):/.exec(line);
+    if (top) on = want.has(top[1]);
+    if (on) out.push(line.trimEnd());
+  }
+  return out.join('\n');
+}
+
 const previous = previousLedger;
 const next = {};
 let added = 0;
@@ -413,7 +435,22 @@ for (const { key, file, text, since, astro } of sources) {
      */
     const RENDERED = ['title', 'answer', 'botanical', 'family', 'sanskrit', 'ayurvedicCategory', 'whoStatus', 'partsUsed', 'sources'];
     const front = RENDERED.map((k) => `${k}=${stable(data[k] ?? '')}`).join(' ');
-    h = hash(`${front} ${body.trim()} ${dataFor(key, slug)}`);
+    /**
+     * THE HAND-AUTHORED PAGES' OWN FIELDS: the choosing, practice and guide templates also render
+     * the page title override, the description, the question list (also as FAQPage JSON-LD), the
+     * grounding notes and, on practice pages, the cautions, dravyas and classical source.
+     *
+     * None of those was in the list above, and two of them could not have been: parseFrontmatter
+     * reads one line per key, so a YAML list such as `faq:` comes back as an empty string. A new
+     * question added to /choosing/citing-the-classical-texts/ on 8 December, and four added to
+     * other choosing pages on 4 and 7 December, left the hash unchanged and the date unmoved.
+     *
+     * So these fields are hashed from their raw frontmatter lines, nested lines included. The
+     * segment is appended only when a page has at least one of them, so the hash of every other
+     * page is unchanged by this definition.
+     */
+    const extra = rawFields(raw, AUTHORED);
+    h = hash(`${front} ${body.trim()} ${dataFor(key, slug)}${extra ? ` ${extra}` : ''}`);
   } else {
     // A data-backed page: its record IS its content, already stably stringified. dataFor is still
     // consulted so a citation added to one of these pages counts as a revision, exactly as it does
