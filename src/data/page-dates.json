@@ -6653,7 +6653,7 @@
   "practitioners": {
     "hash": "f5703f7eb53ebe82",
     "published": "2026-10-26",
-    "modified": "2026-12-08",
+    "modified": "2026-12-09",
     "render": "14935a81d1095875"
   },
   "practitioners/abdu-rahiman-nagar": {
@@ -6771,9 +6771,9 @@
     "render": "9e6d22bf4dcbf431"
   },
   "practitioners/ahmedabad": {
-    "hash": "be3729452f3a9498",
+    "hash": "79a95ebdcbf3577f",
     "published": "2026-10-26",
-    "modified": "2026-11-10",
+    "modified": "2026-12-09",
     "render": "8e2d4a531891ddee"
   },
   "practitioners/ahmedabad/ambawadi": {
@@ -6787,6 +6787,16 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "f38d79bda5e14150"
+  },
+  "practitioners/ahmedabad/asarwa": {
+    "hash": "05b23b7ba63096d9",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/ahmedabad/asarwa/regional-ayurveda-research-institute-ccras-ahmedabad": {
+    "hash": "05b23b7ba63096d9",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/ahmedabad/bhadra": {
     "hash": "d3e61c7d4e4f2a95",
@@ -7481,6 +7491,21 @@
     "modified": "2026-10-28",
     "render": "c316cb6bae572da5"
   },
+  "practitioners/asamannoor": {
+    "hash": "39f1810e9ef252ad",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/asamannoor/odakkali": {
+    "hash": "39f1810e9ef252ad",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/asamannoor/odakkali/government-ayurveda-dispensary-asamannoor": {
+    "hash": "39f1810e9ef252ad",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
   "practitioners/ashta": {
     "hash": "c326e026fba7ca7b",
     "published": "2026-10-28",
@@ -7873,9 +7898,9 @@
     "render": "ba219e67761a84bd"
   },
   "practitioners/bengaluru": {
-    "hash": "8f4c2f72fdfee13c",
+    "hash": "cc3e7fe462ace06a",
     "published": "2026-10-26",
-    "modified": "2026-11-30",
+    "modified": "2026-12-09",
     "render": "73f48044915c42b6"
   },
   "practitioners/bengaluru/bagalur-road": {
@@ -8700,6 +8725,16 @@
     "modified": "2026-10-28",
     "render": "169cda04a57659a7"
   },
+  "practitioners/bengaluru/talaghattapura": {
+    "hash": "4b33ee2abed3ca1a",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/bengaluru/talaghattapura/central-ayurveda-research-institute-ccras-bengaluru": {
+    "hash": "4b33ee2abed3ca1a",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
   "practitioners/bengaluru/vidyaranyapura": {
     "hash": "34d0460a86345e42",
     "published": "2026-10-26",
@@ -9465,6 +9500,21 @@
     "modified": "2026-10-28",
     "render": "259765e77bf7957b"
   },
+  "practitioners/chazhur": {
+    "hash": "2ea4400bbfbe5921",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/chazhur/pullu": {
+    "hash": "2ea4400bbfbe5921",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/chazhur/pullu/government-ayurveda-dispensary-pullu-island": {
+    "hash": "2ea4400bbfbe5921",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
   "practitioners/chembilode": {
     "hash": "904c4caca8fabe42",
     "published": "2026-12-07",
@@ -9938,6 +9988,21 @@
     "hash": "72a9c3f6a8a12f5e",
     "published": "2026-12-07",
     "modified": "2026-12-07"
+  },
+  "practitioners/cheruthuruthy": {
+    "hash": "011c5ddd6a123635",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/cheruthuruthy/cheruthuruthy": {
+    "hash": "011c5ddd6a123635",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/cheruthuruthy/cheruthuruthy/national-ayurveda-research-institute-for-panchakarma-narip": {
+    "hash": "011c5ddd6a123635",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/chhatrapati-sambhajinagar": {
     "hash": "1df7f563a9b7a5e5",
@@ -11625,6 +11690,21 @@
     "modified": "2026-10-28",
     "render": "01f6c4f0f52cd00f"
   },
+  "practitioners/gangtok": {
+    "hash": "9a0fdb471c30139c",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/gangtok/tadung": {
+    "hash": "9a0fdb471c30139c",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/gangtok/tadung/regional-ayurveda-research-institute-ccras-gangtok": {
+    "hash": "9a0fdb471c30139c",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
   "practitioners/ghataprabha": {
     "hash": "8bb73b63156cdee2",
     "published": "2026-10-28",
@@ -11698,9 +11778,9 @@
     "render": "87e43de4e43bd72c"
   },
   "practitioners/goa": {
-    "hash": "4682b318c2f6293f",
+    "hash": "81289c1df302a2c1",
     "published": "2026-10-27",
-    "modified": "2026-10-28",
+    "modified": "2026-12-09",
     "render": "3ac1ab9d5ab7c0d1"
   },
   "practitioners/goa/agarwada": {
@@ -12578,6 +12658,16 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "59a185f6c5135bba"
+  },
+  "practitioners/goa/ribandar": {
+    "hash": "500be3dbc13d5a15",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/goa/ribandar/regional-ayurveda-research-institute-for-mineral-and-marine": {
+    "hash": "500be3dbc13d5a15",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/goa/sancoale": {
     "hash": "80f8450b59e9a188",
@@ -14373,6 +14463,21 @@
     "modified": "2026-10-28",
     "render": "c203e3999baeaffe"
   },
+  "practitioners/jammu": {
+    "hash": "afb7f1f510d6c4b9",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/jammu/ban-talab": {
+    "hash": "afb7f1f510d6c4b9",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/jammu/ban-talab/regional-ayurveda-research-institute-ccras-jammu": {
+    "hash": "afb7f1f510d6c4b9",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
   "practitioners/jamnagar": {
     "hash": "fb27a94445ee24d6",
     "published": "2026-10-28",
@@ -14550,6 +14655,21 @@
     "published": "2026-10-28",
     "modified": "2026-10-28",
     "render": "5467b913a8fef213"
+  },
+  "practitioners/kaipamangalam": {
+    "hash": "5212ce48e9480e90",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/kaipamangalam/kaipamangalam": {
+    "hash": "5212ce48e9480e90",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/kaipamangalam/kaipamangalam/government-ayurveda-dispensary-kaipamangalam": {
+    "hash": "5212ce48e9480e90",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/kakkanchery": {
     "hash": "5a7f06870a0cfe89",
@@ -14971,6 +15091,21 @@
     "modified": "2026-10-28",
     "render": "94cf29b0433aaca2"
   },
+  "practitioners/karimpuzha": {
+    "hash": "2595d4b88cf27e18",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/karimpuzha/pombra": {
+    "hash": "2595d4b88cf27e18",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/karimpuzha/pombra/government-ayurveda-dispensary-pombra": {
+    "hash": "2595d4b88cf27e18",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
   "practitioners/karnal": {
     "hash": "549be562a871eda8",
     "published": "2026-10-28",
@@ -15105,6 +15240,21 @@
     "published": "2026-10-28",
     "modified": "2026-10-28",
     "render": "b106e833f92d9d16"
+  },
+  "practitioners/kattippara": {
+    "hash": "c9108e29cf01a5a5",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/kattippara/kattippara": {
+    "hash": "c9108e29cf01a5a5",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/kattippara/kattippara/government-ayurveda-dispensary-kattippara": {
+    "hash": "c9108e29cf01a5a5",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/kayamkulam": {
     "hash": "937498051a844903",
@@ -15656,9 +15806,9 @@
     "render": "ec46946153872d85"
   },
   "practitioners/kolkata": {
-    "hash": "d9ebd217874bc7e4",
+    "hash": "546e37a9d1c235ab",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-09",
     "render": "15377421477f3e30"
   },
   "practitioners/kolkata/baranagar": {
@@ -15728,15 +15878,15 @@
     "render": "7d030d2a140b3e80"
   },
   "practitioners/kolkata/salt-lake-sector-v": {
-    "hash": "a9027b7b923b2f01",
+    "hash": "68fdabfde105051c",
     "published": "2026-10-26",
-    "modified": "2026-10-26",
+    "modified": "2026-12-09",
     "render": "e07115df0e18fcad"
   },
   "practitioners/kolkata/salt-lake-sector-v/central-ayurveda-research-institute-ccras-kolkata": {
-    "hash": "788cda3b4fe76a9e",
+    "hash": "101c945f2591fa97",
     "published": "2026-10-26",
-    "modified": "2026-10-28",
+    "modified": "2026-12-09",
     "render": "5f18b4926d008d5a"
   },
   "practitioners/kolkata/salt-lake-sector-v/prasida-ayurveda-clinic": {
@@ -16274,9 +16424,9 @@
     "render": "57746088fd81f030"
   },
   "practitioners/lucknow": {
-    "hash": "ab8c37ad9aa72569",
+    "hash": "a11394eabdc48161",
     "published": "2026-10-27",
-    "modified": "2026-12-08",
+    "modified": "2026-12-09",
     "render": "1b6c6aff6f8d9d9a"
   },
   "practitioners/lucknow/alambagh": {
@@ -16413,6 +16563,16 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "05f0adac61392331"
+  },
+  "practitioners/lucknow/indira-nagar": {
+    "hash": "6283e074459b5370",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/lucknow/indira-nagar/regional-ayurveda-research-institute-ccras-lucknow": {
+    "hash": "6283e074459b5370",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/lucknow/jankipuram": {
     "hash": "ab0e759933688207",
@@ -17424,9 +17584,9 @@
     "render": "ec0012217558386f"
   },
   "practitioners/mukkam": {
-    "hash": "1414e34a63af0c62",
+    "hash": "407c664692c13a64",
     "published": "2026-10-27",
-    "modified": "2026-11-10",
+    "modified": "2026-12-09",
     "render": "b43f9e5a397c2982"
   },
   "practitioners/mukkam/karassery": {
@@ -17452,6 +17612,16 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "2b48e844c86127a2"
+  },
+  "practitioners/mukkam/vennakkode": {
+    "hash": "2d1713eefcb928ae",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/mukkam/vennakkode/government-ayurveda-dispensary-vennakkode": {
+    "hash": "2d1713eefcb928ae",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/mulakuzha": {
     "hash": "22c6b797e60e4ae1",
@@ -18743,6 +18913,21 @@
     "modified": "2026-10-28",
     "render": "6cf27d359aa38ffb"
   },
+  "practitioners/nanminda": {
+    "hash": "1499a453706308e1",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/nanminda/nanminda": {
+    "hash": "1499a453706308e1",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/nanminda/nanminda/government-ayurveda-dispensary-nanminda": {
+    "hash": "1499a453706308e1",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
   "practitioners/narimogru": {
     "hash": "24e075b9986e3b87",
     "published": "2026-10-27",
@@ -19114,6 +19299,21 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "2ec5106607b71c6d"
+  },
+  "practitioners/nayarambalam": {
+    "hash": "4ce4ece97ba2ba1d",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/nayarambalam/nayarambalam": {
+    "hash": "4ce4ece97ba2ba1d",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/nayarambalam/nayarambalam/government-ayurveda-hospital-nayarambalam": {
+    "hash": "4ce4ece97ba2ba1d",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/nellaya": {
     "hash": "051f4c57d1071e6d",
@@ -19721,11 +19921,36 @@
     "modified": "2026-10-28",
     "render": "e7d5b22f577d5ad6"
   },
+  "practitioners/patiala": {
+    "hash": "ab74194af82a39f5",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/patiala/moti-bagh-road": {
+    "hash": "ab74194af82a39f5",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/patiala/moti-bagh-road/central-ayurveda-research-institute-ccras-patiala": {
+    "hash": "ab74194af82a39f5",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
   "practitioners/patna": {
-    "hash": "a8d63c75dfc46308",
+    "hash": "62ba6aff87fe6edd",
     "published": "2026-10-27",
-    "modified": "2026-10-28",
+    "modified": "2026-12-09",
     "render": "d8131ed5bfa51954"
+  },
+  "practitioners/patna/agam-kuan": {
+    "hash": "ac3ccc9a1dc23662",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/patna/agam-kuan/regional-ayurveda-research-institute-ccras-patna": {
+    "hash": "ac3ccc9a1dc23662",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/patna/ashiana-nagar": {
     "hash": "fa0120169cd0513c",
@@ -19807,6 +20032,21 @@
     "published": "2026-10-28",
     "modified": "2026-10-28",
     "render": "b204f301decfdcd8"
+  },
+  "practitioners/pazhayannur": {
+    "hash": "05a4a4a81b2fb959",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/pazhayannur/pazhayannur": {
+    "hash": "05a4a4a81b2fb959",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/pazhayannur/pazhayannur/government-ayurveda-dispensary-pazhayannur": {
+    "hash": "05a4a4a81b2fb959",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/peravoor": {
     "hash": "9d0f1fca9756089f",
@@ -20932,6 +21172,21 @@
     "modified": "2026-10-28",
     "render": "ece5ae2caa95af32"
   },
+  "practitioners/puramattom": {
+    "hash": "63c0f34953b64d1c",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/puramattom/puramattom": {
+    "hash": "63c0f34953b64d1c",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/puramattom/puramattom/government-ayurveda-dispensary-puramattom": {
+    "hash": "63c0f34953b64d1c",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
   "practitioners/purna": {
     "hash": "eb166cb36890f911",
     "published": "2026-10-28",
@@ -21360,6 +21615,21 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "9791e9f7d0c8f83b"
+  },
+  "practitioners/ranikhet": {
+    "hash": "21dc9370df55a8ba",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/ranikhet/thapla": {
+    "hash": "21dc9370df55a8ba",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/ranikhet/thapla/regional-ayurveda-research-institute-ccras-ranikhet": {
+    "hash": "21dc9370df55a8ba",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/rewa": {
     "hash": "5553ce9fda19f538",
@@ -22167,9 +22437,9 @@
     "modified": "2026-10-27"
   },
   "practitioners/state/bihar": {
-    "hash": "4130f15397d45c44",
+    "hash": "98d9347d2bb1668f",
     "published": "2026-10-27",
-    "modified": "2026-10-28"
+    "modified": "2026-12-09"
   },
   "practitioners/state/chandigarh": {
     "hash": "25f0eb4980b1fe32",
@@ -22187,14 +22457,14 @@
     "modified": "2026-11-12"
   },
   "practitioners/state/goa": {
-    "hash": "749b075c11271d80",
+    "hash": "753b2a26f40d67d8",
     "published": "2026-10-27",
-    "modified": "2026-10-28"
+    "modified": "2026-12-09"
   },
   "practitioners/state/gujarat": {
-    "hash": "b23308791302e97a",
+    "hash": "782bd83ba0013589",
     "published": "2026-10-26",
-    "modified": "2026-12-07"
+    "modified": "2026-12-09"
   },
   "practitioners/state/haryana": {
     "hash": "508edfa038745755",
@@ -22206,20 +22476,25 @@
     "published": "2026-10-28",
     "modified": "2026-12-08"
   },
+  "practitioners/state/jammu-and-kashmir": {
+    "hash": "c4f67d2efcbb82e1",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
   "practitioners/state/jharkhand": {
     "hash": "28bfe11f894e90e7",
     "published": "2026-10-27",
     "modified": "2026-10-27"
   },
   "practitioners/state/karnataka": {
-    "hash": "41de877a0106633e",
+    "hash": "1928214bba92c023",
     "published": "2026-10-26",
-    "modified": "2026-11-30"
+    "modified": "2026-12-09"
   },
   "practitioners/state/kerala": {
-    "hash": "c7e63903e1d1f8f8",
+    "hash": "b09cf43800368739",
     "published": "2026-10-26",
-    "modified": "2026-12-07"
+    "modified": "2026-12-09"
   },
   "practitioners/state/madhya-pradesh": {
     "hash": "cb4ca9bc322e7868",
@@ -22237,7 +22512,7 @@
     "modified": "2026-12-07"
   },
   "practitioners/state/punjab": {
-    "hash": "e9c2a4b12bd5a1e0",
+    "hash": "e5a1b13a7ee68610",
     "published": "2026-10-27",
     "modified": "2026-12-08"
   },
@@ -22245,6 +22520,11 @@
     "hash": "d421724cd91ee386",
     "published": "2026-10-27",
     "modified": "2026-12-02"
+  },
+  "practitioners/state/sikkim": {
+    "hash": "257a90fefd578868",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/state/tamil-nadu": {
     "hash": "5872f6711f1bf084",
@@ -22257,19 +22537,19 @@
     "modified": "2026-12-08"
   },
   "practitioners/state/uttar-pradesh": {
-    "hash": "cda1ef6f26c6f578",
+    "hash": "dd4b1d24525daaf2",
     "published": "2026-10-26",
-    "modified": "2026-12-08"
+    "modified": "2026-12-09"
   },
   "practitioners/state/uttarakhand": {
-    "hash": "49712c37844a0b7f",
+    "hash": "b8298e3689ca87e6",
     "published": "2026-10-27",
-    "modified": "2026-10-27"
+    "modified": "2026-12-08"
   },
   "practitioners/state/west-bengal": {
-    "hash": "59a298445a435b3b",
+    "hash": "2ec9952e05819e9e",
     "published": "2026-10-26",
-    "modified": "2026-10-27"
+    "modified": "2026-12-09"
   },
   "practitioners/submit": {
     "hash": "d91965a7e5e9e3ef",
@@ -22696,6 +22976,21 @@
     "published": "2026-10-28",
     "modified": "2026-10-28",
     "render": "3bd9b716aeec4041"
+  },
+  "practitioners/thillenkery": {
+    "hash": "40e48a8dde53bfed",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/thillenkery/thillenkery": {
+    "hash": "40e48a8dde53bfed",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
+  },
+  "practitioners/thillenkery/thillenkery/government-ayurveda-dispensary-thillenkery": {
+    "hash": "40e48a8dde53bfed",
+    "published": "2026-12-08",
+    "modified": "2026-12-08"
   },
   "practitioners/thirumalayampalayam": {
     "hash": "15a17044e94a2f23",
