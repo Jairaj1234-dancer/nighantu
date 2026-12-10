@@ -2612,10 +2612,10 @@
       "https://nighantu.ageayurveda.com/practitioners/ghataprabha/": "5a9bda67d7e74961",
       "https://nighantu.ageayurveda.com/practitioners/ghataprabha/ghataprabha/": "ee0e889f27bc5969",
       "https://nighantu.ageayurveda.com/practitioners/ghataprabha/ghataprabha/shri-j-g-co-operative-hospital-society-s-ayurvedic-medical/": "f17b6e5b3e5dad0c",
-      "https://nighantu.ageayurveda.com/practitioners/ghaziabad/": "a0a78c528c32c8cc",
-      "https://nighantu.ageayurveda.com/practitioners/ghaziabad/indirapuram/": "c13bed67827100db",
+      "https://nighantu.ageayurveda.com/practitioners/ghaziabad/": "795bdea3faaf7e04",
+      "https://nighantu.ageayurveda.com/practitioners/ghaziabad/indirapuram/": "5160a1cccadeb0e2",
       "https://nighantu.ageayurveda.com/practitioners/ghaziabad/indirapuram/jiva-ayurveda-clinic-and-panchakarma-centre-indirapuram/": "428c6c8ac1c90ac3",
-      "https://nighantu.ageayurveda.com/practitioners/ghaziabad/indirapuram/samhita-ayurved-and-wellness-centre/": "aabf928a3a029f35",
+      "https://nighantu.ageayurveda.com/practitioners/ghaziabad/indirapuram/samhita-ayurved-and-wellness-centre/": "0c93a00b4db9509a",
       "https://nighantu.ageayurveda.com/practitioners/ghaziabad/raj-nagar/": "9e4ee0172554ad72",
       "https://nighantu.ageayurveda.com/practitioners/ghaziabad/raj-nagar/healing-at-ayurveda-healing-ayurveda-clinic/": "32b12c8d4bea3973",
       "https://nighantu.ageayurveda.com/practitioners/ghaziabad/raj-nagar/jiva-ayurveda-clinic-and-panchakarma-centre-raj-nagar/": "eda881d275cb9d8d",
@@ -4439,7 +4439,7 @@
       "https://nighantu.ageayurveda.com/practitioners/state/sikkim/": "a09ad799077b92a4",
       "https://nighantu.ageayurveda.com/practitioners/state/tamil-nadu/": "246b21b9de602085",
       "https://nighantu.ageayurveda.com/practitioners/state/telangana/": "60d40a51db54ad68",
-      "https://nighantu.ageayurveda.com/practitioners/state/uttar-pradesh/": "54150288a121a909",
+      "https://nighantu.ageayurveda.com/practitioners/state/uttar-pradesh/": "58004a419a9c4de4",
       "https://nighantu.ageayurveda.com/practitioners/state/uttarakhand/": "fce0ec749fc3d979",
       "https://nighantu.ageayurveda.com/practitioners/state/west-bengal/": "d7773728b3960570",
       "https://nighantu.ageayurveda.com/practitioners/submit/": "c1a7397cc2b23f6d",
@@ -4905,8 +4905,8 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "f8313e4705a5f3a6",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "2757e369cdd1db31"
     },
-    "lastSubmittedAt": "2026-12-10T09:45:19.132Z",
-    "lastSubmittedCount": 4325,
+    "lastSubmittedAt": "2026-12-10T15:57:58.864Z",
+    "lastSubmittedCount": 4,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
       "https://nighantu.ageayurveda.com/about/",
@@ -10640,6 +10640,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-10T09:56:44.824Z",
+  "updatedAt": "2026-12-10T15:57:58.864Z",
   "version": 1
 }
