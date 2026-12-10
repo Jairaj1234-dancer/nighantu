@@ -608,7 +608,7 @@
       "https://nighantu.ageayurveda.com/bhavaprakasha/vari-varga/": "49f866df2300ae51",
       "https://nighantu.ageayurveda.com/bhavaprakasha/vatadi-varga/": "804a2245621bc03a",
       "https://nighantu.ageayurveda.com/choosing/": "a436e13316609205",
-      "https://nighantu.ageayurveda.com/choosing/api-and-afi/": "7c81796103cc5fe5",
+      "https://nighantu.ageayurveda.com/choosing/api-and-afi/": "af39117f599778c7",
       "https://nighantu.ageayurveda.com/choosing/asava-and-arishta/": "55b2235c65f00576",
       "https://nighantu.ageayurveda.com/choosing/ayurvedic-drug-quality-tests/": "aeccaf52a6e7a930",
       "https://nighantu.ageayurveda.com/choosing/ayurvedic-herbs-and-liver-injury/": "7f97e2310e7b007d",
@@ -804,7 +804,7 @@
       "https://nighantu.ageayurveda.com/formulation/dadimadi-ghrita/": "0cc80560085b5297",
       "https://nighantu.ageayurveda.com/formulation/dadimashtaka-churna/": "f931adfbdabbbaa5",
       "https://nighantu.ageayurveda.com/formulation/dashamoola-katutraya-kashayam/": "837beb33d40c052b",
-      "https://nighantu.ageayurveda.com/formulation/dashamula/": "e8510a3f49430f67",
+      "https://nighantu.ageayurveda.com/formulation/dashamula/": "345ac32984351a2b",
       "https://nighantu.ageayurveda.com/formulation/dashamularishta/": "552465cfb7d5fb6f",
       "https://nighantu.ageayurveda.com/formulation/dashmool-dashmoolarishta/": "b1fe1d37a5613961",
       "https://nighantu.ageayurveda.com/formulation/dhanwantaram-gutika/": "41b3b1efa1f6d4d7",
@@ -1411,7 +1411,7 @@
       "https://nighantu.ageayurveda.com/herb/vetasa/": "56bad155829de18f",
       "https://nighantu.ageayurveda.com/herb/vida-lavana/": "2c2962fcb97a3e12",
       "https://nighantu.ageayurveda.com/herb/vidanga/": "917105803280e698",
-      "https://nighantu.ageayurveda.com/herb/vidari/": "396a8d3e22e962b4",
+      "https://nighantu.ageayurveda.com/herb/vidari/": "5bca1b050bb3fe08",
       "https://nighantu.ageayurveda.com/herb/vidarikand/": "be8ae851acfd3a46",
       "https://nighantu.ageayurveda.com/herb/vijaysar/": "eccb4b2af9217817",
       "https://nighantu.ageayurveda.com/herb/vriddhadaru/": "5fe48e6fca8dcd79",
@@ -4905,8 +4905,8 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "751df7b4356228c4",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "9eb84c9b37830989"
     },
-    "lastSubmittedAt": "2026-12-09T04:16:31.728Z",
-    "lastSubmittedCount": 77,
+    "lastSubmittedAt": "2026-12-10T09:26:19.901Z",
+    "lastSubmittedCount": 3,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
       "https://nighantu.ageayurveda.com/about/",
@@ -10640,6 +10640,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-09T13:40:39.904Z",
+  "updatedAt": "2026-12-10T09:26:19.901Z",
   "version": 1
 }
