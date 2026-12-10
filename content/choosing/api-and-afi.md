@@ -9,7 +9,7 @@ answer: "The Ayurvedic Formulary of India (AFI) states the recipe of a classical
 grounding:
   - "First Schedule entries 54-A and 54-C, from the gazette notifications G.S.R. 735(E) of 1987 and G.S.R. 423(E) of 2002 published by CDSCO."
   - "Rule 168 of the Drugs and Cosmetics Rules, 1945, as amended by G.S.R. 422(E) of 11 June 2002, and rule 161B(3) as substituted by G.S.R. 789(E) of 12 August 2016."
-  - "What the API contains, from the General Notices and the monographs of API Part I, Volumes I to VI, as held by this project. What the AFI contains, from its own General Notices and group definitions in Parts I and II, as transcribed on this site."
+  - "What the API contains, from the General Notices and the monographs of API Part I, Volumes I to VI, as held by this project. What the AFI contains, from its own General Notices and group definitions in Parts I and II, as transcribed on this site. The AFI's formulation counts, groups, single-drug lists and appendices are from the Foreword and Contents of Part I (second edition, 2003) and Part II (English edition, 2000)."
   - "Pharmacopoeia and formulary text is government copyright and is not reproduced here; the facts are restated in our own words with their location."
 faq:
   - q: "What is the difference between the API and the AFI?"
@@ -22,6 +22,8 @@ faq:
     a: "Part I holds monographs on single drugs, mostly plant materials, published over several volumes. Each gives the botanical source and part, a description, identity tests, purity limits such as ash and extractive values, and the classical properties and dose. Part II holds monographs on compound formulations. A later volume of Part I carries the stability-study guidelines that rule 161B applies to shelf life."
   - q: "Who publishes the API and the AFI?"
     a: "The Pharmacopoeia Commission for Indian Medicine and Homoeopathy (PCIM&H), Ghaziabad, a body under the Ministry of Ayush. Both are sold in print; neither is published under an open licence."
+  - q: "What does the Ayurvedic Formulary of India contain?"
+    a: "Part I holds 444 classical formulations, those most commonly made and used in practice, arranged in 21 groups by preparation, from asava and arishta, arka and avaleha through churna, taila, vati and bhasma to rasa yoga and lauha. Part II adds 190 formulations, mainly those made in government pharmacies and used in teaching colleges and hospitals, in 17 of the same groups. Each part then lists its single drugs of animal, mineral and plant origin, the plant list with botanical names and approved substitutes, and ends with appendices: a glossary of technical terms (paribhasa), shodhana methods for raw drugs, indexes of the formulations, and metric equivalents of the classical weights and measures. Part I first appeared in 1978; the second edition is dated 2003, and the English edition of Part II 2000."
   - q: "What is the Ayurvedic Pharmacopoeia of India?"
     a: "The Ayurvedic Pharmacopoeia of India (API) is India's official book of quality standards for Ayurvedic drugs, published by the Pharmacopoeia Commission for Indian Medicine and Homoeopathy. Part I gives monographs on single drugs, mostly plant materials, with the botanical source and part, identity tests and purity limits; Part II covers compound formulations. It is entry 54-C of the First Schedule, and rule 168 makes its standards binding on the drugs it covers."
 ---

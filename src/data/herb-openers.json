@@ -8115,8 +8115,16 @@
    ]
   },
   "vidari": {
-   "answer": "Vidari is the tuberous root of Pueraria tuberosa, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as sweet (Madhura rasa), unctuous and heavy (Snigdha, Guru guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Bhumikusmandah and Vidarikamda.",
+   "answer": "Vidari is the tuberous root of Pueraria tuberosa, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as sweet (Madhura rasa), unctuous and heavy (Snigdha, Guru guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Bhumikusmandah and Vidarikamda. The Ayurvedic Formulary of India, Part II names it as the substitute for Jivaka in its list of plant drugs.",
    "basis": "api-identity",
+   "afi": {
+    "part": "II",
+    "list": "List of drugs of plant origin used in the formulations, entry 107 (Jivaka), substitute column",
+    "quotes": [
+     "LIST OF DRUGS OF PLANT ORIGIN USED IN THE FORMULATIONS",
+     "107. Jivaka Microstylis. muscifera Pueraria Ridley tuberosa Dc."
+    ]
+   },
    "api": {
     "volume": "II",
     "heading": "VIDARI (Tuberous Root)",
