@@ -21,7 +21,8 @@
  *       by the parser below and must equal the recorded values, and each must appear in the text;
  *     - a WHO citation must match src/data/who-monographs.json;
  *     - a disagreement record must match identity.json `textsDiffer`;
- *     - an AFI-based record's quoted phrases must be in the AFI text;
+ *     - an AFI-based record's quoted phrases must be in the AFI text, and so must the quotes of any
+ *       other record that adds an AFI sentence;
  *     - the text must pass the answer-block rules audit.mjs enforces (no dose, no quantity, no
  *       disease claim, 10-75 words), contain no em dash, and none of "treat", "cure" or "safe".
  *
@@ -162,6 +163,11 @@ function gate(slug, rec) {
   } else if (rec.basis === 'afi') {
     for (const q of rec.afi?.quotes ?? []) if (!afi.includes(q)) out.push(`AFI text lacks "${q}"`);
   } else out.push(`unknown basis ${rec.basis}`);
+  // A record of any basis may add a sentence drawn from the AFI; its quoted phrases are checked too.
+  if (rec.basis !== 'afi') {
+    for (const q of rec.afi?.quotes ?? []) if (!afi.includes(q)) out.push(`AFI text lacks "${q}"`);
+    if (rec.afi && /Formulary of India/.test(a) === false) out.push('record carries AFI quotes but the text does not cite the AFI');
+  }
 
   if (/\bWHO\b/.test(a)) {
     const w = whoSentenceFor(slug);
