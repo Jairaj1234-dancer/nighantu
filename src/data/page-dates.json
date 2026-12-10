@@ -6653,7 +6653,7 @@
   "practitioners": {
     "hash": "f5703f7eb53ebe82",
     "published": "2026-10-26",
-    "modified": "2026-12-09",
+    "modified": "2026-12-10",
     "render": "14935a81d1095875"
   },
   "practitioners/abdu-rahiman-nagar": {
@@ -11724,15 +11724,15 @@
     "render": "4b27f4e589bbc3b1"
   },
   "practitioners/ghaziabad": {
-    "hash": "3881e32338783175",
+    "hash": "cb24cb27950b4b0b",
     "published": "2026-10-26",
-    "modified": "2026-10-26",
+    "modified": "2026-12-10",
     "render": "261fa4d5be5a978a"
   },
   "practitioners/ghaziabad/indirapuram": {
-    "hash": "06a42c438e51c423",
+    "hash": "b651c4f90c4140b1",
     "published": "2026-10-26",
-    "modified": "2026-10-26",
+    "modified": "2026-12-10",
     "render": "71eb6e47914107e6"
   },
   "practitioners/ghaziabad/indirapuram/jiva-ayurveda-clinic-and-panchakarma-centre-indirapuram": {
@@ -11742,9 +11742,9 @@
     "render": "bdfffaa060d879cf"
   },
   "practitioners/ghaziabad/indirapuram/samhita-ayurved-and-wellness-centre": {
-    "hash": "bf37270b960daf1f",
+    "hash": "a87dff28574255c3",
     "published": "2026-10-26",
-    "modified": "2026-10-28",
+    "modified": "2026-12-10",
     "render": "964315f801c49284"
   },
   "practitioners/ghaziabad/raj-nagar": {
@@ -22537,9 +22537,9 @@
     "modified": "2026-12-08"
   },
   "practitioners/state/uttar-pradesh": {
-    "hash": "dd4b1d24525daaf2",
+    "hash": "b5d9c0565de7ab79",
     "published": "2026-10-26",
-    "modified": "2026-12-09"
+    "modified": "2026-12-10"
   },
   "practitioners/state/uttarakhand": {
     "hash": "b8298e3689ca87e6",

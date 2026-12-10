@@ -21126,11 +21126,14 @@
         {
           "name": "Dr Rashmi Chaturvedi",
           "qualification": "BAMS, PGDEMS, YTTC, ACY",
-          "registration": null
+          "registration": {
+            "number": "DBCP/A/6050",
+            "source": null
+          }
         }
       ],
       "address": {
-        "line": "Lower Ground Floor, Shop No 45, Rajhans Plaza, Ahinsa Khand 1",
+        "line": "A-315, 3rd Floor, Rajhans Plaza, Kalapathar Road, opposite Aditya Mall",
         "locality": "Indirapuram",
         "city": "Ghaziabad",
         "pin": "201014"
@@ -21140,24 +21143,29 @@
       ],
       "website": "https://samhitaayurved.co.in/",
       "email": "samhitaayurvedawc@gmail.com",
-      "hours": "Monday to Saturday 11:30 am to 1:30 pm; Monday, Wednesday, Friday also 6:00 pm to 8:00 pm",
+      "hours": "11:30 am to 3:00 pm; evenings by appointment only",
       "services": [
         "Ayurvedic consultation",
         "Swarna Prashan",
         "Stress management",
         "Weight management",
         "Antenatal care",
-        "Child wellbeing"
+        "Child wellbeing",
+        "Panchakarma",
+        "Kshar Sutra",
+        "Kshar Karma"
       ],
       "sources": {
         "practiceName": "https://samhitaayurved.co.in/",
-        "practitioners": "https://samhitaayurved.co.in/about-us/",
-        "address": "https://samhitaayurved.co.in/contact-us/",
-        "phone": "https://samhitaayurved.co.in/contact-us/"
+        "practitioners": "https://samhitaayurved.co.in/about-us/; Practitioner correction by email to Age Ayurveda, 10 Dec 2026 (registration)",
+        "address": "https://samhitaayurved.co.in/contact-us/; Practitioner correction by email to Age Ayurveda, 10 Dec 2026",
+        "phone": "https://samhitaayurved.co.in/contact-us/",
+        "hours": "Practitioner correction by email to Age Ayurveda, 10 Dec 2026",
+        "services": "Practitioner correction by email to Age Ayurveda, 10 Dec 2026"
       },
       "testimonials": [],
       "reviewLinks": [],
-      "checkedOn": "2026-10-26",
+      "checkedOn": "2026-12-10",
       "id": "samhita-ayurved-and-wellness-centre"
     },
     {
