@@ -1438,7 +1438,7 @@
       "https://nighantu.ageayurveda.com/lexicon/adana-kala/": "a42cbaa6a27568cb",
       "https://nighantu.ageayurveda.com/lexicon/adharaniya-vega/": "ceadc4bdd79cbd1c",
       "https://nighantu.ageayurveda.com/lexicon/agantu-roga/": "0bc01593c6c5a937",
-      "https://nighantu.ageayurveda.com/lexicon/agni/": "0b45a8b67a41b1ad",
+      "https://nighantu.ageayurveda.com/lexicon/agni/": "4988841cb81d894b",
       "https://nighantu.ageayurveda.com/lexicon/agnimandya/": "0d5df497ccf82853",
       "https://nighantu.ageayurveda.com/lexicon/ahara-shakti/": "9a177dd9111e44bc",
       "https://nighantu.ageayurveda.com/lexicon/ahara-vidhi-vidhana/": "98d86849df50d203",
@@ -1487,7 +1487,7 @@
       "https://nighantu.ageayurveda.com/lexicon/dhatu-agni/": "7d78f20a0a6e760a",
       "https://nighantu.ageayurveda.com/lexicon/dhatu-poshana/": "0efff361298c3a5d",
       "https://nighantu.ageayurveda.com/lexicon/dhatu-sara/": "92052d050e7132c2",
-      "https://nighantu.ageayurveda.com/lexicon/dhatu/": "cfff8148321e173e",
+      "https://nighantu.ageayurveda.com/lexicon/dhatu/": "fffeb2e40f8082ba",
       "https://nighantu.ageayurveda.com/lexicon/dhatvagni/": "6b2d98c3bf4109bb",
       "https://nighantu.ageayurveda.com/lexicon/dinacharya/": "8348ffcf3f7624af",
       "https://nighantu.ageayurveda.com/lexicon/dosha-dushya-sammurchana/": "85959c7cf5a2d596",
@@ -1586,7 +1586,7 @@
       "https://nighantu.ageayurveda.com/lexicon/pradhanakarma/": "c41d1d4322d50467",
       "https://nighantu.ageayurveda.com/lexicon/prajnaparadha/": "3e04a425e9facd6d",
       "https://nighantu.ageayurveda.com/lexicon/prakopa/": "b3097bc3693f844c",
-      "https://nighantu.ageayurveda.com/lexicon/prakriti/": "23fa506a2d18e8f3",
+      "https://nighantu.ageayurveda.com/lexicon/prakriti/": "59f193ce12b618b2",
       "https://nighantu.ageayurveda.com/lexicon/pramana/": "847e8f2ba15f7af2",
       "https://nighantu.ageayurveda.com/lexicon/prana-vata/": "81fd55a464f01f81",
       "https://nighantu.ageayurveda.com/lexicon/pranavaha-srotas/": "c0be17be571bf0dd",
@@ -1635,7 +1635,7 @@
       "https://nighantu.ageayurveda.com/lexicon/sandra/": "9ded29f93e240b7c",
       "https://nighantu.ageayurveda.com/lexicon/sanga/": "503ea299137da586",
       "https://nighantu.ageayurveda.com/lexicon/saptadhatu/": "5de250f0af85c593",
-      "https://nighantu.ageayurveda.com/lexicon/sara/": "3a20efdc75875a8b",
+      "https://nighantu.ageayurveda.com/lexicon/sara/": "ef930b28cabb0324",
       "https://nighantu.ageayurveda.com/lexicon/satmya/": "e367a286d8e635de",
       "https://nighantu.ageayurveda.com/lexicon/sattva/": "6cfce84cc31a1734",
       "https://nighantu.ageayurveda.com/lexicon/sattvavajaya/": "bd8e3ca70c9aae8b",
@@ -1680,7 +1680,7 @@
       "https://nighantu.ageayurveda.com/lexicon/tikshna/": "74833067b81f35c7",
       "https://nighantu.ageayurveda.com/lexicon/tikta/": "ded463bb4d7bf126",
       "https://nighantu.ageayurveda.com/lexicon/trayopasthambha/": "6dea2c601a7afa5c",
-      "https://nighantu.ageayurveda.com/lexicon/tridosha/": "45584a3514cb1ed9",
+      "https://nighantu.ageayurveda.com/lexicon/tridosha/": "9865134c038b3eac",
       "https://nighantu.ageayurveda.com/lexicon/trisutra/": "a258bc68241f0283",
       "https://nighantu.ageayurveda.com/lexicon/trividha-pariksha/": "93f920521db13e90",
       "https://nighantu.ageayurveda.com/lexicon/udakavaha-srotas/": "7ad4c80d3962b18a",
@@ -4909,8 +4909,8 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "f8313e4705a5f3a6",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "2757e369cdd1db31"
     },
-    "lastSubmittedAt": "2026-12-11T04:23:12.326Z",
-    "lastSubmittedCount": 24,
+    "lastSubmittedAt": "2026-12-11T10:48:52.628Z",
+    "lastSubmittedCount": 5,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
       "https://nighantu.ageayurveda.com/about/",
@@ -10649,6 +10649,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-11T04:23:12.326Z",
+  "updatedAt": "2026-12-11T10:48:52.629Z",
   "version": 1
 }
