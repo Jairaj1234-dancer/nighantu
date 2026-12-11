@@ -6653,7 +6653,7 @@
   "practitioners": {
     "hash": "f5703f7eb53ebe82",
     "published": "2026-10-26",
-    "modified": "2026-12-10",
+    "modified": "2026-12-11",
     "render": "14935a81d1095875"
   },
   "practitioners/abdu-rahiman-nagar": {
@@ -10456,9 +10456,9 @@
     "render": "b54a69252331bc96"
   },
   "practitioners/delhi": {
-    "hash": "1479a86daafac373",
+    "hash": "19b2288933502afa",
     "published": "2026-10-26",
-    "modified": "2026-11-12",
+    "modified": "2026-12-11",
     "render": "6e69f82063a328d6"
   },
   "practitioners/delhi/anand-vihar": {
@@ -10486,9 +10486,9 @@
     "render": "0b0939020d652443"
   },
   "practitioners/delhi/dwarka": {
-    "hash": "2e5988e3ae92bae8",
+    "hash": "890536cd2fd39965",
     "published": "2026-10-26",
-    "modified": "2026-10-27",
+    "modified": "2026-12-11",
     "render": "436f528e04dd4b57"
   },
   "practitioners/delhi/dwarka/ayurvedic-vaidya-shala-kerala-ayurvedic-vaidyashala-dwarka": {
@@ -10508,6 +10508,11 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "d9f76fb96c090c36"
+  },
+  "practitioners/delhi/dwarka/nisarg-ayurveda": {
+    "hash": "7b0a594a661ff7d3",
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
   },
   "practitioners/delhi/dwarka/sanjeevani-ayurveda-dwarka": {
     "hash": "3676115c4f7711b6",
@@ -10737,6 +10742,16 @@
     "modified": "2026-10-28",
     "render": "c82b965747a7b494"
   },
+  "practitioners/delhi/nangloi": {
+    "hash": "d06e369ca2aca6ca",
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
+  },
+  "practitioners/delhi/nangloi/jiyana-panchkarma-hospital": {
+    "hash": "d06e369ca2aca6ca",
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
+  },
   "practitioners/delhi/new-rajinder-nagar": {
     "hash": "1aa0b05e0f8c9810",
     "published": "2026-10-26",
@@ -10946,6 +10961,16 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "f18440cdb8bb85aa"
+  },
+  "practitioners/delhi/saraswati-vihar": {
+    "hash": "b10aa6a16d6f00ff",
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
+  },
+  "practitioners/delhi/saraswati-vihar/tulsi-ayurvedic-and-yoga-centre": {
+    "hash": "b10aa6a16d6f00ff",
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
   },
   "practitioners/delhi/shahdara": {
     "hash": "91d103c4a43dbf0a",
@@ -11778,9 +11803,9 @@
     "render": "87e43de4e43bd72c"
   },
   "practitioners/goa": {
-    "hash": "81289c1df302a2c1",
+    "hash": "ba3bcde41cabcc87",
     "published": "2026-10-27",
-    "modified": "2026-12-09",
+    "modified": "2026-12-11",
     "render": "3ac1ab9d5ab7c0d1"
   },
   "practitioners/goa/agarwada": {
@@ -12838,9 +12863,9 @@
     "render": "dc754d7d6fb79c1e"
   },
   "practitioners/goa/vasco-da-gama": {
-    "hash": "55feb43f10ac2924",
+    "hash": "5f2cee80aaeb7fb8",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-11",
     "render": "4abf850f34fa2f21"
   },
   "practitioners/goa/vasco-da-gama/advaya-holistics": {
@@ -12866,12 +12891,6 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "51c5103378125fa1"
-  },
-  "practitioners/goa/vasco-da-gama/panacea-clinic": {
-    "hash": "f92539e881191677",
-    "published": "2026-10-27",
-    "modified": "2026-10-28",
-    "render": "c8f68da9117b5bc5"
   },
   "practitioners/goa/vasco-da-gama/shubham-clinic-baina": {
     "hash": "61ccdcae4c829e22",
@@ -16028,21 +16047,21 @@
     "render": "5edddf235ca0aa77"
   },
   "practitioners/kothala": {
-    "hash": "1f78696f8f8af411",
+    "hash": "a5db1ff6ef5c51f9",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-11",
     "render": "748448c7ca955dfa"
   },
   "practitioners/kothala/kothala": {
-    "hash": "1f78696f8f8af411",
+    "hash": "a5db1ff6ef5c51f9",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-11",
     "render": "1eebbdfbe49ef89e"
   },
   "practitioners/kothala/kothala/govt-ayurveda-hospital-kothala": {
-    "hash": "1f78696f8f8af411",
+    "hash": "a5db1ff6ef5c51f9",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-11",
     "render": "b1ec4ea1f78d1a97"
   },
   "practitioners/kothamangalam": {
@@ -22452,14 +22471,14 @@
     "modified": "2026-11-10"
   },
   "practitioners/state/delhi": {
-    "hash": "7b5710e355830c00",
+    "hash": "ac27fb14a95694d8",
     "published": "2026-10-26",
-    "modified": "2026-11-12"
+    "modified": "2026-12-11"
   },
   "practitioners/state/goa": {
-    "hash": "753b2a26f40d67d8",
+    "hash": "73eba249aae0d11b",
     "published": "2026-10-27",
-    "modified": "2026-12-09"
+    "modified": "2026-12-11"
   },
   "practitioners/state/gujarat": {
     "hash": "782bd83ba0013589",
@@ -22492,9 +22511,9 @@
     "modified": "2026-12-09"
   },
   "practitioners/state/kerala": {
-    "hash": "b09cf43800368739",
+    "hash": "9d8d7dec9d8b683a",
     "published": "2026-10-26",
-    "modified": "2026-12-09"
+    "modified": "2026-12-11"
   },
   "practitioners/state/madhya-pradesh": {
     "hash": "cb4ca9bc322e7868",
