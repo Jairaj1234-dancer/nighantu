@@ -1,6 +1,6 @@
 {
   "note": "Ayurvedic practices admitted to the directory: each has a named practitioner, a practice name, a full address and a business phone published by the practice itself or an official list, with the source URL of each field. Built from measurement/practitioners/ by scripts/build-practitioners.mjs.",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-10",
   "practices": [
     {
       "practiceName": "Government Ayurveda Dispensary, Mampuram (Abdu Rahiman Nagar Grama Panchayat)",
@@ -15780,6 +15780,43 @@
       "id": "karma-ayurveda-hospital-ayurvedic-day-care-clinic-dwarka"
     },
     {
+      "practiceName": "NISARG Ayurveda",
+      "practitioners": [
+        {
+          "name": "Dr Ajay Kumar Saxena",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "298, DDA MIG Flat, Kautiyla Apartment, Sector-14",
+        "locality": "Dwarka",
+        "city": "Delhi",
+        "pin": "110078",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 80105 17819",
+        "+91 88512 00811"
+      ],
+      "website": null,
+      "email": "nisargayurvedadwarka@gmail.com",
+      "hours": null,
+      "services": [
+        "Ayurveda and Panchakarma (day care, CGHS empanelled)"
+      ],
+      "sources": {
+        "practiceName": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf",
+        "practitioners": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf",
+        "address": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf",
+        "phone": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-09",
+      "id": "nisarg-ayurveda"
+    },
+    {
       "practiceName": "Sanjeevani Ayurveda, Dwarka",
       "practitioners": [
         {
@@ -17229,6 +17266,42 @@
       "id": "chaudhary-brahm-prakash-ayurved-charak-sansthan-government"
     },
     {
+      "practiceName": "Jiyana Panchkarma Hospital",
+      "practitioners": [
+        {
+          "name": "Dr Vivek Bhardwaj",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Plot No. 3, Naresh Park, Najafgarh Road",
+        "locality": "Nangloi",
+        "city": "Delhi",
+        "pin": "110041",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 93505 17007"
+      ],
+      "website": null,
+      "email": "jiyanapanchkarmahospital@gmail.com",
+      "hours": null,
+      "services": [
+        "Ayurveda and Panchakarma (IPD, CGHS empanelled)"
+      ],
+      "sources": {
+        "practiceName": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf",
+        "practitioners": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf",
+        "address": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf",
+        "phone": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-09",
+      "id": "jiyana-panchkarma-hospital"
+    },
+    {
       "practiceName": "Sri Sri Ayurveda Panchkarma",
       "practitioners": [
         {
@@ -18446,6 +18519,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-26",
       "id": "dr-sudha-s-ayurveda-kendra-safdarjung-enclave"
+    },
+    {
+      "practiceName": "Tulsi Ayurvedic and Yoga Centre",
+      "practitioners": [
+        {
+          "name": "Dr Veena Arora",
+          "qualification": null,
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "D-826, Saraswati Vihar",
+        "locality": "Saraswati Vihar",
+        "city": "Delhi",
+        "pin": "110034",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 91360 70810"
+      ],
+      "website": null,
+      "email": "tulsiayurvedic123@gmail.com",
+      "hours": null,
+      "services": [
+        "Ayurveda and Panchakarma (day care, CGHS empanelled)"
+      ],
+      "sources": {
+        "practiceName": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf",
+        "practitioners": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf",
+        "address": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf",
+        "phone": "https://www.bis.gov.in/wp-content/uploads/2026/08/circular-217-cghs-cashless-consolidated-list-05-Aug-2026_compressed-1.pdf"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-09",
+      "id": "tulsi-ayurvedic-and-yoga-centre"
     },
     {
       "practiceName": "Jiva Ayurveda Clinic, Shahdara",
@@ -25829,40 +25938,6 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "dr-dileep-senan-vasco-veda-wellness"
-    },
-    {
-      "practiceName": "Panacea Clinic",
-      "practitioners": [
-        {
-          "name": "Dr Pansy P. Saldanha",
-          "qualification": null,
-          "registration": null
-        }
-      ],
-      "address": {
-        "line": "G-8, Helena Apartments, opposite Axis Bank, Swatantra Path, Vasco",
-        "locality": "Vasco da Gama",
-        "city": "Goa",
-        "pin": "403802",
-        "state": "Goa"
-      },
-      "phone": [
-        "+91 96375 14400"
-      ],
-      "website": null,
-      "email": "ayurpanacea@gmail.com",
-      "hours": null,
-      "services": [],
-      "sources": {
-        "practiceName": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/2026-10/goa1_goa2_merged_removed.pdf",
-        "practitioners": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/2026-10/goa1_goa2_merged_removed.pdf",
-        "address": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/2026-10/goa1_goa2_merged_removed.pdf",
-        "phone": "https://clinicalestablishments.mohfw.gov.in/sites/default/files/2026-10/goa1_goa2_merged_removed.pdf"
-      },
-      "testimonials": [],
-      "reviewLinks": [],
-      "checkedOn": "2026-10-27",
-      "id": "panacea-clinic"
     },
     {
       "practiceName": "Shubham Clinic, Baina",
@@ -38027,7 +38102,7 @@
         "state": "Kerala"
       },
       "phone": [
-        "+91 94461 95630"
+        "+91 82899 07161"
       ],
       "website": null,
       "email": null,
@@ -38036,8 +38111,7 @@
       "sources": {
         "practiceName": "https://kooroppadapanchayat.lsgkerala.gov.in/en/page/implementing-officers",
         "practitioners": "https://kooroppadapanchayat.lsgkerala.gov.in/en/page/implementing-officers",
-        "address": "https://kooroppadapanchayat.lsgkerala.gov.in/en/page/addresses-and-details-institutions-associated-kooroppada-grama-panchayat",
-        "phone": "https://kooroppadapanchayat.lsgkerala.gov.in/en/page/implementing-officers"
+        "address": "https://kooroppadapanchayat.lsgkerala.gov.in/en/page/addresses-and-details-institutions-associated-kooroppada-grama-panchayat"
       },
       "testimonials": [],
       "reviewLinks": [],
