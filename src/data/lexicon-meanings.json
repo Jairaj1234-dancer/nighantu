@@ -454,6 +454,26 @@
     "samprapti-ghataka": {
       "meaning": "Samprapti ghataka are the components into which modern Ayurvedic teaching breaks down the pathogenesis (samprapti) of a disease: the dosha involved, the affected tissue (dushya), the channel (srotas) and its kind of disturbance, the sites of origin and of manifestation, and the state of the digestive fire (agni).",
       "cite": null
+    },
+    "tridosha": {
+      "meaning": "Tridosha means the three doshas, vata, pitta and kapha, which Charaka names together as the body's collection of doshas (sharira dosha-sangraha); his verse uses that phrase, and the compound tridosha is the later and more common name for the same triad.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "agni": {
+      "meaning": "Agni is the Ayurvedic term for the digestive fire of the body, which Charaka calls the root of life: lifespan, complexion, strength, ojas and the life-breaths all depend on it, a person dies when it goes out, and disease follows when it is disturbed.",
+      "cite": "Charaka Samhita, Chikitsasthana 15"
+    },
+    "dhatu": {
+      "meaning": "Dhatu is the Ayurvedic term for the tissues that sustain the body; Charaka names seven, rasa (nutrient fluid), rakta (blood), mamsa (muscle), medas (fat), asthi (bone), majja (marrow) and shukra (reproductive tissue), each transformed by its own fire (dhatvagni).",
+      "cite": "Charaka Samhita, Chikitsasthana 15"
+    },
+    "sara": {
+      "meaning": "Sara (literally 'essence') is the Ayurvedic term for the quality of a person's tissues and mind, examined to judge the measure of their strength; Charaka counts eight saras: skin (tvak), blood (rakta), muscle (mamsa), fat (medas), bone (asthi), marrow (majja), reproductive tissue (shukra) and mind (sattva).",
+      "cite": "Charaka Samhita, Vimanasthana 8"
+    },
+    "prakriti": {
+      "meaning": "Prakriti is a person's inherent constitution, which Charaka says is set from conception (dosha-prakriti) and sorts into kapha, pitta and vata types, mixed types and a balanced type (samadhatu); it is the first of the ten points on which he has the physician examine a patient.",
+      "cite": "Charaka Samhita, Vimanasthana 8"
     }
   }
 }
