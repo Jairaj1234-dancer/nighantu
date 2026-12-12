@@ -1,0 +1,49 @@
+---
+/**
+ * Selected studies for a herb or formulation page, each with what kind of study it is and one line,
+ * in our own words, on what it did. The kind is a badge on every row because the difference
+ * between a trial in people and a result in mice or in a dish is the first thing a reader needs,
+ * and it must not depend on reading a heading above the row.
+ *
+ * The line describes what the study did and reported. It is never a claim that the plant treats
+ * anything, and animal and laboratory rows say outright that they do not show an effect in people.
+ */
+import { STUDIES } from '../lib/texts';
+
+interface Props { kind: string; slug: string }
+const { kind, slug } = Astro.props;
+const block = STUDIES[`${kind}/${slug}`] ?? null;
+
+const TYPE: Record<string, { label: string; note?: string; order: number }> = {
+  review: { label: 'Review', order: 1 },
+  human: { label: 'Human trial', order: 2 },
+  animal: { label: 'Animal study', note: 'An animal result. It does not show an effect in people.', order: 3 },
+  invitro: { label: 'Laboratory (in vitro)', note: 'A cell or test-tube result. It does not show an effect in people.', order: 4 },
+};
+const rows = block ? [...block.studies].sort((a: any, b: any) => TYPE[a.type].order - TYPE[b.type].order || b.year - a.year) : [];
+---
+{block && (
+  <section class="studies" aria-labelledby="studies-heading">
+    <h2 id="studies-heading">Selected studies</h2>
+    <p class="refs-note">
+      A short, mixed selection, each with the kind of study it is and one line in our words on what it did. PubMed
+      returns {block.pubmedHits.toLocaleString('en')} papers for {block.query} ({block.reviewHits} of them reviews), counted
+      on {block.countedOn}. A study listed here is a record of research, not evidence that the plant works for anything.
+    </p>
+    <ol class="study-list">
+      {rows.map((s: any) => (
+        <li class={`study study-${s.type}`}>
+          <span class={`study-type type-${s.type}`}>{TYPE[s.type].label}</span>
+          <span class="study-year">{s.year}</span>
+          <p class="study-finding">{s.finding}{TYPE[s.type].note && <> <strong>{TYPE[s.type].note}</strong></>}</p>
+          <p class="study-cite">
+            {s.authors && <span class="refauthors">{s.authors}. </span>}
+            <a href={`https://pubmed.ncbi.nlm.nih.gov/${s.pmid}/`} rel="noopener">{s.title}</a>.
+            <span class="refjournal"> {s.journal}</span>, {s.year}.
+            <span class="refids"> PMID {s.pmid}{s.doi && <> · <a href={`https://doi.org/${s.doi}`} rel="noopener">doi:{s.doi}</a></>}</span>
+          </p>
+        </li>
+      ))}
+    </ol>
+  </section>
+)}
