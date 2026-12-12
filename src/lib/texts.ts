@@ -7,6 +7,7 @@
  * scripts/raja.mjs. The templates read only through this module.
  */
 import raja from '../data/texts/raja-nighantu.json';
+import madanapala from '../data/texts/madanapala-nighantu.json';
 import charaka from '../data/texts/charaka-samhita.json';
 import chronology from '../data/texts/chronology.json';
 import nighantus from '../data/texts/nighantus.json';
@@ -19,6 +20,7 @@ import guduchi from '../data/texts/studies-guduchi.json';
  */
 export const TEXTS: Record<string, { kind: 'nighantu' | 'samhita'; data: any }> = {
   'raja-nighantu': { kind: 'nighantu', data: raja },
+  'madanapala-nighantu': { kind: 'nighantu', data: madanapala },
   'charaka-samhita': { kind: 'samhita', data: charaka },
 };
 

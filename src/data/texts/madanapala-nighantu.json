@@ -1,0 +1,3118 @@
+{
+ "slug": "madanapala-nighantu",
+ "title": "Madanapala Nighantu",
+ "iast": "Madanapālanighaṇṭu",
+ "devanagari": "मदनपालनिघण्टु",
+ "altTitle": "Madanavinoda",
+ "author": "King Madanapāla",
+ "authorNote": "Each varga closes by naming the work Madanavinoda and its maker as King Madana (DCS colophons of vargas 1 and 4). Whether the king or a court scholar wrote it is debated.",
+ "genre": "nighantu",
+ "description": "A late 14th-century lexicon dated in its own colophon, arranged in 13 chapters that move from Haritaki and other herbs to fruits, vegetables, waters, grains, cooked foods and meats. Its chapters open with devotional verses, and later works including the Bhavaprakasha drew on it.",
+ "lead": "The Madanapala Nighantu (Madanapālanighaṇṭu, also called the Madanavinoda) is a Sanskrit lexicon of drugs, foods and minerals attributed to King Madanapāla. Meulenbeld's History of Indian Medical Literature dates it to 1375 CE. It is arranged in 13 vargas. The Digital Corpus of Sanskrit holds three of them, and this page lists their 161 entries that the text confirms, with links to this site's page for the same dravya.",
+ "date": {
+  "display": "1375 CE",
+  "start": 1375,
+  "end": 1375,
+  "sources": [
+   {
+    "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (Groningen: Egbert Forsten, 2000), p. 195",
+    "url": "https://archive.org/details/Meulenbeld-HIML",
+    "basis": "The Raja Nighantu names it as a source and is therefore later (same volume, p. 269)."
+   }
+  ],
+  "disagreement": [
+   {
+    "view": "authorship",
+    "held": "debated",
+    "source": null,
+    "note": "Whether King Madanapāla himself or a scholar at his court composed it is debated."
+   }
+  ]
+ },
+ "structure": {
+  "vargas": 13,
+  "versesDcs": 461,
+  "dcsNote": "3 of the 13 vargas are in the DCS copy",
+  "entriesParsed": 205,
+  "entriesConfirmed": 161,
+  "dravyaVargasParsed": 3,
+  "secondaryTotal": {
+   "value": 577,
+   "source": "historyofayurveda.org, \"An Overview of Madanpala, Raj and Sodhala Nighantus\" (secondary, unverified; 510 plant, 56 metal or mineral, 11 animal)"
+  }
+ },
+ "vargaNote": "Varga numbers and names follow the table of contents of the NIIMH e-Nighantu edition; for the three vargas the Digital Corpus of Sanskrit holds, the closing verse of each chapter agrees. Only those three have an entry list here.",
+ "editionCheck": "The Venkateshwar Press print of 1902 is out of copyright (two scans on archive.org) and is the edition the numbers will be checked against.",
+ "citeEdition": "Venkateshwar Press, Bombay, 1902",
+ "editions": [
+  {
+   "editor": null,
+   "title": null,
+   "publisher": "Venkateshwar Press, Bombay",
+   "year": "1902",
+   "licence": "PD",
+   "verified": "archive.org (DLI) scan"
+  },
+  {
+   "editor": "Upendranath Sen Gupta (Bengali tr.)",
+   "title": null,
+   "publisher": "Kolkata",
+   "year": "1913",
+   "licence": "PD",
+   "verified": "archive.org (DLI Bengal) metadata"
+  },
+  {
+   "editor": "Ram Prasad Vaidya Upadhyay",
+   "title": null,
+   "publisher": "Gangavishnu Shrikrishnadas, Bombay",
+   "year": "1954",
+   "licence": "copyright status not yet checked",
+   "verified": "archive.org scan title"
+  },
+  {
+   "editor": "J.L.N. Sastry",
+   "title": null,
+   "publisher": "Chaukhambha Orientalia, Varanasi",
+   "year": "2010",
+   "licence": "MODERN-CITE",
+   "verified": "cited in Alandi Ashram overview"
+  }
+ ],
+ "openCopies": [
+  {
+   "where": "NIIMH e-Nighantu",
+   "url": "https://niimh.nic.in/ebooks/e-Nighantu/madanapalanighantu/?mod=read",
+   "label": "full text online, CCRAS copyright (linked for reading, not copied)",
+   "licence": "GOVT-CITE",
+   "checked": "opened 12 Dec 2026"
+  },
+  {
+   "where": "archive.org",
+   "url": "https://archive.org/details/in.ernet.dli.2015.405954",
+   "label": "1902 print (DLI)",
+   "licence": "PD",
+   "checked": "archive.org metadata API, 12 Dec 2026"
+  },
+  {
+   "where": "archive.org",
+   "url": "https://archive.org/details/in.ernet.dli.2015.312371",
+   "label": "1902 print, second DLI scan",
+   "licence": "PD",
+   "checked": "archive.org metadata API, 12 Dec 2026"
+  },
+  {
+   "where": "archive.org",
+   "url": "https://archive.org/details/dli.bengal.10689.7475",
+   "label": "Bengali tr. Sen Gupta, Kolkata 1913",
+   "licence": "PD",
+   "checked": "archive.org metadata API, 12 Dec 2026"
+  },
+  {
+   "where": "DCS (Digital Corpus of Sanskrit)",
+   "label": "lemmatised text of vargas 1, 2 and 4",
+   "licence": "CC BY 4.0",
+   "url": "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Madanap%C4%81lanigha%E1%B9%87%E1%B9%ADu"
+  }
+ ],
+ "source": {
+  "name": "Digital Corpus of Sanskrit (DCS), Oliver Hellwig, CoNLL-U files",
+  "licence": "CC BY 4.0",
+  "repo": "https://github.com/OliverHellwig/sanskrit",
+  "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+  "local": "sources-private/dcs/Madanapālanighaṇṭu/*.conllu",
+  "numbering": "Verse numbers are the DCS sent_counter values and may differ from printed editions. Varga numbers are the ordinals stated in each chapter colophon."
+ },
+ "gaps": [
+  "The DCS holds three of the thirteen vargas (Abhayādi, Śuṇṭhyādi, Suvarṇādi); the other ten are not in the corpus.",
+  "Verse numbers are Digital Corpus of Sanskrit numbering and have not yet been checked against a printed edition (Venkateshwar Press, Bombay, 1902, public domain on archive.org).",
+  "The opening verses of the Abhayādi varga (9-15) name the seven kinds of harītakī; they are part of the harītakī entry and are not listed as entries of their own."
+ ],
+ "vargas": [
+  {
+   "number": 1,
+   "name": "Abhayādi varga",
+   "slug": "abhayadi",
+   "kind": "dravya",
+   "kindLabel": "substances (dravya)",
+   "verses": 324,
+   "numberBasis": "colophon names the Abhayādi varga; first in the 13-varga list",
+   "dcsUrl": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Madanap%C4%81lanigha%E1%B9%87%E1%B9%ADu/Madanap%C4%81lanigha%E1%B9%87%E1%B9%ADu-0000-MP%C4%81lNigh%2C%20Abhay%C4%81divarga-2430.conllu",
+   "eNighantuSections": 171,
+   "enumerated": true,
+   "gap": null,
+   "entries": [
+    {
+     "sanskrit": "śivā",
+     "synonyms": 23,
+     "statedCount": 5,
+     "verses": "19-24",
+     "synonymVerses": "19-21",
+     "parse": "count",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "haritaki",
+       "title": "Haritaki",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "adhvan",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "25-29",
+     "synonymVerses": "25-26",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "vibhītaka",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "30-31",
+     "synonymVerses": "30",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "bibhitaki",
+       "title": "Bibhitaki",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "triphalā",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "32-33",
+     "synonymVerses": "32",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "triphala",
+       "title": "Triphala",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "bhūdhātrī",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "34",
+     "synonymVerses": "34",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "prācīnāmalaka",
+     "synonyms": 13,
+     "statedCount": null,
+     "verses": "35-37",
+     "synonymVerses": "35-37",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "guḍūcī",
+     "synonyms": 13,
+     "statedCount": null,
+     "verses": "38-41",
+     "synonymVerses": "38-39",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "guduchi",
+       "title": "Guduchi",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "bilva",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "42-44",
+     "synonymVerses": "42",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "bilva",
+       "title": "Bilva",
+       "confidence": "high"
+      },
+      {
+       "slug": "kapittha",
+       "title": "Kapittha",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "agnimantha",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "45",
+     "synonymVerses": "45",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "agnimantha",
+       "title": "Agnimantha",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "pāṭalā",
+     "synonyms": 12,
+     "statedCount": null,
+     "verses": "46-47",
+     "synonymVerses": "46-47",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "patala",
+       "title": "Patala",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "kāśmarī",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "48-49",
+     "synonymVerses": "48",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "gambhari",
+       "title": "Gambhari",
+       "confidence": "high"
+      },
+      {
+       "slug": "gambhari-phala",
+       "title": "Gambhari Phala",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "rasāyana",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "50-51",
+     "synonymVerses": "50",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "śyonāka",
+     "synonyms": 12,
+     "statedCount": null,
+     "verses": "52-54",
+     "synonymVerses": "52-53",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "shyonaka",
+       "title": "Shyonaka",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "pañcamūla",
+     "synonyms": 3,
+     "statedCount": 5,
+     "verses": "55",
+     "synonymVerses": "55",
+     "parse": "count",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "gokṣura",
+     "synonyms": 13,
+     "statedCount": null,
+     "verses": "56-57",
+     "synonymVerses": "56-57",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "gokshura",
+       "title": "Gokshura",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "śāliparṇī",
+     "synonyms": 20,
+     "statedCount": null,
+     "verses": "58-60",
+     "synonymVerses": "58-60",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "shalparni",
+       "title": "Shalparni",
+       "confidence": "high"
+      },
+      {
+       "slug": "prishniparni",
+       "title": "Prishniparni",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "bṛhatī",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "61-62",
+     "synonymVerses": "61",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "brihati",
+       "title": "Brihati",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "kaṇṭakārī",
+     "synonyms": 13,
+     "statedCount": null,
+     "verses": "63-65",
+     "synonymVerses": "63-64",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "kantakari",
+       "title": "Kantakari",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "sitakṣudrā",
+     "synonyms": 3,
+     "statedCount": 5,
+     "verses": "66-67",
+     "synonymVerses": "66-67",
+     "parse": "count",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "kākolī",
+     "synonyms": 29,
+     "statedCount": null,
+     "verses": "67-71",
+     "synonymVerses": "67-71",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "kakoli",
+       "title": "Kakoli",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "medā",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "72",
+     "synonymVerses": "72",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "meda",
+       "title": "Meda",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "jīvaka",
+     "synonyms": 12,
+     "statedCount": null,
+     "verses": "73-75",
+     "synonymVerses": "73-74",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "jivaka",
+       "title": "Jivaka",
+       "confidence": "medium"
+      },
+      {
+       "slug": "rishabhaka",
+       "title": "Rishabhaka",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "aṣṭavarga",
+     "synonyms": 2,
+     "statedCount": 8,
+     "verses": "76",
+     "synonymVerses": "76",
+     "parse": "count",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "jīvantī",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "77-78",
+     "synonymVerses": "77",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "jivanti",
+       "title": "Jivanti",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "madhuyaṣṭī",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "79",
+     "synonymVerses": "79",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "licorice-herb",
+       "title": "Licorice Herb",
+       "confidence": "high"
+      },
+      {
+       "slug": "yashtimadhu",
+       "title": "Yashtimadhu",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "māṣaparṇī",
+     "synonyms": 17,
+     "statedCount": null,
+     "verses": "80-82",
+     "synonymVerses": "80-81",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "mashaparni",
+       "title": "Mashaparni",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "jīvantī",
+     "synonyms": 6,
+     "statedCount": null,
+     "verses": "83-84",
+     "synonymVerses": "83",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "jivanti",
+       "title": "Jivanti",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "eraṇḍa",
+     "synonyms": 15,
+     "statedCount": null,
+     "verses": "85-88",
+     "synonymVerses": "85-86",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "eranda",
+       "title": "Eranda",
+       "confidence": "high"
+      },
+      {
+       "slug": "eranda-moola",
+       "title": "Eranda Moola",
+       "confidence": "high"
+      },
+      {
+       "slug": "eranda-patra",
+       "title": "Eranda Patra",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "sārivā",
+     "synonyms": 13,
+     "statedCount": null,
+     "verses": "89-90",
+     "synonymVerses": "89-90",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "ananta-mool",
+       "title": "Ananta Mool",
+       "confidence": "high"
+      },
+      {
+       "slug": "sariva",
+       "title": "Sariva",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "yāsa",
+     "synonyms": 17,
+     "statedCount": null,
+     "verses": "91-93",
+     "synonymVerses": "91-92",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "muṇḍī",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "94-95",
+     "synonymVerses": "94",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "gorakhmundi",
+       "title": "Gorakhmundi",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "apāmārga",
+     "synonyms": 15,
+     "statedCount": null,
+     "verses": "96-98",
+     "synonymVerses": "96-98",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "apamarga",
+       "title": "Apamarga",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "vṛttaphala",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "99",
+     "synonymVerses": "99",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "recin",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "100-101",
+     "synonymVerses": "100-101",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "kampillaka",
+       "title": "Kampillaka",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "dantī",
+     "synonyms": 16,
+     "statedCount": null,
+     "verses": "102-104",
+     "synonymVerses": "102-103",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "danti",
+       "title": "Danti",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "jayapāla",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "105",
+     "synonymVerses": "105",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "jayapala",
+       "title": "Jayapala",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "mūrvā",
+     "synonyms": 21,
+     "statedCount": null,
+     "verses": "106-108",
+     "synonymVerses": "106-108",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "murva",
+       "title": "Murva",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "trivṛt",
+     "synonyms": 11,
+     "statedCount": null,
+     "verses": "109-110",
+     "synonymVerses": "109",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "trivrit",
+       "title": "Trivrit",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "indravāru",
+     "synonyms": 34,
+     "statedCount": null,
+     "verses": "111-116",
+     "synonymVerses": "111-115",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "trivrit",
+       "title": "Trivrit",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "āragvadha",
+     "synonyms": 11,
+     "statedCount": null,
+     "verses": "117-119",
+     "synonymVerses": "117",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "aragwadha",
+       "title": "Aragwadha",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "nīlinī",
+     "synonyms": 11,
+     "statedCount": null,
+     "verses": "120-121",
+     "synonymVerses": "120",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "nili",
+       "title": "Nili",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "kaṭukā",
+     "synonyms": 12,
+     "statedCount": null,
+     "verses": "122-123",
+     "synonymVerses": "122-123",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "katuki",
+       "title": "Katuki",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "aṅkollaka",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "124-125",
+     "synonymVerses": "124",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "sehuṇḍa",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "126-127",
+     "synonymVerses": "126",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "nimba",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "128-129",
+     "synonymVerses": "128",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "neem",
+       "title": "Neem",
+       "confidence": "high"
+      },
+      {
+       "slug": "nimba",
+       "title": "Nimba",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "nimbapattra",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "130-131",
+     "synonymVerses": "130",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "mahānimba",
+     "synonyms": 11,
+     "statedCount": null,
+     "verses": "132-133",
+     "synonymVerses": "132-133",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "mahanimba",
+       "title": "Mahanimba",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "kirātatikta",
+     "synonyms": 14,
+     "statedCount": null,
+     "verses": "134-137",
+     "synonymVerses": "134-137",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "chirayata",
+       "title": "Chirayata",
+       "confidence": "high"
+      },
+      {
+       "slug": "kiratatikta",
+       "title": "Kiratatikta",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "kuṭaja",
+     "synonyms": 17,
+     "statedCount": null,
+     "verses": "138-140",
+     "synonymVerses": "138-139",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "kutaj",
+       "title": "Kutaj",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "indrayava",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "141-142",
+     "synonymVerses": "141",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "indrayava",
+       "title": "Indrayava",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "madana",
+     "synonyms": 22,
+     "statedCount": null,
+     "verses": "143-147",
+     "synonymVerses": "143-146",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "madanaphala",
+       "title": "Madanaphala",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "hemāhvā",
+     "synonyms": 20,
+     "statedCount": null,
+     "verses": "148-150",
+     "synonymVerses": "148-150",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "sātalā",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "151-152",
+     "synonymVerses": "151",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "aśmantaka",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "153-154",
+     "synonymVerses": "153-154",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "kāñcanāra",
+     "synonyms": 15,
+     "statedCount": null,
+     "verses": "155-159",
+     "synonymVerses": "155-157",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "kachnar",
+       "title": "Kachnar",
+       "confidence": "medium"
+      },
+      {
+       "slug": "kanchanar",
+       "title": "Kanchanar",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "nirguṇḍī",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "160-161",
+     "synonymVerses": "160",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "nirgundi",
+       "title": "Nirgundi",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "ajaśṛṅgī",
+     "synonyms": 34,
+     "statedCount": null,
+     "verses": "162-167",
+     "synonymVerses": "162-166",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "punarnavā",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "168-169",
+     "synonymVerses": "168",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "punarnava",
+       "title": "Punarnava",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "punarnavā",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "170-171",
+     "synonymVerses": "170",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "punarnava",
+       "title": "Punarnava",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "rāsnā",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "172-173",
+     "synonymVerses": "172",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "rasna",
+       "title": "Rasna",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "aśvagandhā",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "174-175",
+     "synonymVerses": "174",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "ashwagandha",
+       "title": "Ashwagandha",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "prasāriṇī",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "176-177",
+     "synonymVerses": "176",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "prasarini",
+       "title": "Prasarini",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "śatāvarī",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "178-179",
+     "synonymVerses": "178",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "shatavari",
+       "title": "Shatavari",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "balā",
+     "synonyms": 39,
+     "statedCount": null,
+     "verses": "180-186",
+     "synonymVerses": "180-184",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "bala",
+       "title": "Bala",
+       "confidence": "high"
+      },
+      {
+       "slug": "bala-mool",
+       "title": "Bala Mool",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "puṃstvavardhin",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "187",
+     "synonymVerses": "187",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "tejasvinī",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "187-189",
+     "synonymVerses": "187-188",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "jyotiṣmatī",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "190",
+     "synonymVerses": "190",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "jyotishmati",
+       "title": "Jyotishmati",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "devadāru",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "191-192",
+     "synonymVerses": "191",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "devadaru",
+       "title": "Devadaru",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "sarala",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "193-194",
+     "synonymVerses": "193",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "pauṣkara",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "195-196",
+     "synonymVerses": "195",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "kuṣṭha",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "197-198",
+     "synonymVerses": "197",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "śṛṅgī",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "199-200",
+     "synonymVerses": "199",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "rohiṣa",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "201-202",
+     "synonymVerses": "201",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "rohisha",
+       "title": "Rohisha",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "kaṭphala",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "203-204",
+     "synonymVerses": "203",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "katphala",
+       "title": "Katphala",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "bhārṅgī",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "205-206",
+     "synonymVerses": "205",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "bharangi",
+       "title": "Bharangi",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "pāṣāṇa",
+     "synonyms": 6,
+     "statedCount": null,
+     "verses": "207-208",
+     "synonymVerses": "207-208",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "mustā",
+     "synonyms": 12,
+     "statedCount": null,
+     "verses": "209-210",
+     "synonymVerses": "209-210",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "dhātakī",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "211-212",
+     "synonymVerses": "211",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "dhataki",
+       "title": "Dhataki",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "mācikā",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "213-214",
+     "synonymVerses": "213",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "vidārikā",
+     "synonyms": 16,
+     "statedCount": null,
+     "verses": "215-217",
+     "synonymVerses": "215-216",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "vārāhī",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "218-219",
+     "synonymVerses": "218",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "pāṭhā",
+     "synonyms": 11,
+     "statedCount": null,
+     "verses": "220-221",
+     "synonymVerses": "220",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "patha",
+       "title": "Patha",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "mūrvā",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "222-223",
+     "synonymVerses": "222",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "murva",
+       "title": "Murva",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "mañjiṣṭhā",
+     "synonyms": 14,
+     "statedCount": null,
+     "verses": "224-227",
+     "synonymVerses": "224-225",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "manjishtha",
+       "title": "Manjishtha",
+       "confidence": "high"
+      },
+      {
+       "slug": "manjistha",
+       "title": "Manjistha",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "haridrā",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "228-229",
+     "synonymVerses": "228",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "haridra",
+       "title": "Haridra",
+       "confidence": "high"
+      },
+      {
+       "slug": "turmeric",
+       "title": "Turmeric",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "prapunnāṭa",
+     "synonyms": 17,
+     "statedCount": null,
+     "verses": "230-234",
+     "synonymVerses": "230-232",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "daruharidra",
+       "title": "Daruharidra",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "vākucī",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "235-237",
+     "synonymVerses": "235",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "bhṛṅgarāja",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "238",
+     "synonymVerses": "238",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "bhringraj",
+       "title": "Bhringraj",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "parpaṭa",
+     "synonyms": 12,
+     "statedCount": null,
+     "verses": "239-241",
+     "synonymVerses": "239-240",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "śaṇapuṣpī",
+     "synonyms": 6,
+     "statedCount": null,
+     "verses": "242",
+     "synonymVerses": "242",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "trāyamāṇā",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "243",
+     "synonymVerses": "243",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "mahājālinikā",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "244-245",
+     "synonymVerses": "244",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "viṣā",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "246-247",
+     "synonymVerses": "246",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "kākamācī",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "248-249",
+     "synonymVerses": "248",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "kakamachi",
+       "title": "Kakamachi",
+       "confidence": "high"
+      },
+      {
+       "slug": "makoy",
+       "title": "Makoy",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "kākajaṅghā",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "250",
+     "synonymVerses": "250",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "lodhra",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "251-252",
+     "synonymVerses": "251",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "lodhra",
+       "title": "Lodhra",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "vṛddhadāru",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "253-254",
+     "synonymVerses": "253",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "vriddhadaru",
+       "title": "Vriddhadaru",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "devadālī",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "255-256",
+     "synonymVerses": "255",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "devadali",
+       "title": "Devadali",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "haṃsapādī",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "257",
+     "synonymVerses": "257",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "nākulī",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "258-260",
+     "synonymVerses": "258-259",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "vaṭapattrī",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "261",
+     "synonymVerses": "261",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "lajjālu",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "262-263",
+     "synonymVerses": "262",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "lajjalu",
+       "title": "Lajjalu",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "somavallī",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "264",
+     "synonymVerses": "264",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "somavalli",
+       "title": "Somavalli",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "musalī",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "265-266",
+     "synonymVerses": "265",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "talamuli",
+       "title": "Talamuli",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "kapikacchu",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "267-268",
+     "synonymVerses": "267",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "kapikachhu",
+       "title": "Kapikachhu",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "putrajīva",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "269",
+     "synonymVerses": "269",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "putranjivaka",
+       "title": "Putranjivaka",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "vandhyākarkoṭikā",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "270-271",
+     "synonymVerses": "270",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "viṣṇukrāntā",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "272",
+     "synonymVerses": "272",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "śaṅkhapuṣpī",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "273",
+     "synonymVerses": "273",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "shankhpushpi",
+       "title": "Shankhpushpi",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "dugdhikā",
+     "synonyms": 11,
+     "statedCount": null,
+     "verses": "274-275",
+     "synonymVerses": "274",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "dugdhika",
+       "title": "Dugdhika",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "bhallātaka",
+     "synonyms": 16,
+     "statedCount": null,
+     "verses": "276-278",
+     "synonymVerses": "276-277",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "cirapoṭā",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "279",
+     "synonymVerses": "279",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "droṇapuṣpī",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "280-281",
+     "synonymVerses": "280",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "dronapushpi",
+       "title": "Dronapushpi",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "brāhmī",
+     "synonyms": 14,
+     "statedCount": null,
+     "verses": "282-283",
+     "synonymVerses": "282-283",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "brahmi",
+       "title": "Brahmi",
+       "confidence": "high"
+      },
+      {
+       "slug": "water-hyssop",
+       "title": "Water Hyssop",
+       "confidence": "high"
+      },
+      {
+       "slug": "mandukparni",
+       "title": "Mandukparni",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "suvarcalā",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "284-286",
+     "synonymVerses": "284-285",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "matsyākṣī",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "287",
+     "synonymVerses": "287",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "matsyakshi",
+       "title": "Matsyakshi",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "jalapippalī",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "288",
+     "synonymVerses": "288",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "gojihvā",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "289",
+     "synonymVerses": "289",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "gojihva",
+       "title": "Gojihva",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "guñjā",
+     "synonyms": 16,
+     "statedCount": null,
+     "verses": "290-292",
+     "synonymVerses": "290-291",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "vellantara",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "293",
+     "synonymVerses": "293",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "vandāka",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "294",
+     "synonymVerses": "294",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "piṇḍāra",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "295",
+     "synonymVerses": "295",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "chikkikā",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "296",
+     "synonymVerses": "296",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "mocaka",
+     "synonyms": 17,
+     "statedCount": null,
+     "verses": "297-299",
+     "synonymVerses": "297-298",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "rohitaka",
+       "title": "Rohitaka",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "ajagandhā",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "300",
+     "synonymVerses": "300",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "saireya",
+     "synonyms": 14,
+     "statedCount": null,
+     "verses": "301-303",
+     "synonymVerses": "301-302",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "śvetaspandā",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "304-305",
+     "synonymVerses": "304-305",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "kṣuraka",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "306",
+     "synonymVerses": "306",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "kokilaksha",
+       "title": "Kokilaksha",
+       "confidence": "high"
+      },
+      {
+       "slug": "gokshura",
+       "title": "Gokshura",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "kārpāsa",
+     "synonyms": 6,
+     "statedCount": null,
+     "verses": "307",
+     "synonymVerses": "307",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "karpasa",
+       "title": "Karpasa",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "ārāmaśītalā",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "308",
+     "synonymVerses": "308",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "kukkuradru",
+     "synonyms": 22,
+     "statedCount": null,
+     "verses": "309-313",
+     "synonymVerses": "309-313",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "sharapunkha",
+       "title": "Sharapunkha",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "lakṣmaṇā",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "314-315",
+     "synonymVerses": "314-315",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "māṃsarohiṇī",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "316",
+     "synonymVerses": "316",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "mamsarohini",
+       "title": "Mamsarohini",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "asthisaṃhāraka",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "317",
+     "synonymVerses": "317",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "arka",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "318-319",
+     "synonymVerses": "318",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "arka",
+       "title": "Arka",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "yāvānī",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "320",
+     "synonymVerses": "320",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "yavani",
+       "title": "Yavani",
+       "confidence": "medium"
+      },
+      {
+       "slug": "ajwain",
+       "title": "Ajwain",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "khasatila",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "321",
+     "synonymVerses": "321",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "aphūka",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "322",
+     "synonymVerses": "322",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "chilihiṇṭa",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "323-324",
+     "synonymVerses": "323-324",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Śuṇṭhyādi varga",
+   "slug": "sunthyadi",
+   "kind": "dravya",
+   "kindLabel": "substances (dravya)",
+   "verses": 69,
+   "numberBasis": "colophon: dvitīyaḥ (second)",
+   "dcsUrl": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Madanap%C4%81lanigha%E1%B9%87%E1%B9%ADu/Madanap%C4%81lanigha%E1%B9%87%E1%B9%ADu-0001-MP%C4%81lNigh%2C%202-4587.conllu",
+   "eNighantuSections": 40,
+   "enumerated": true,
+   "gap": null,
+   "entries": [
+    {
+     "sanskrit": "śuṇṭhī",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "2-4",
+     "synonymVerses": "2",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "ārdraka",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "5",
+     "synonymVerses": "5",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "marica",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "6-8",
+     "synonymVerses": "6",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "black-pepper",
+       "title": "Black Pepper",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "pippalī",
+     "synonyms": 11,
+     "statedCount": null,
+     "verses": "9-11",
+     "synonymVerses": "9",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "pippali",
+       "title": "Pippali",
+       "confidence": "high"
+      },
+      {
+       "slug": "ashwattha",
+       "title": "Ashwattha",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "vyoṣa",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "12-13",
+     "synonymVerses": "12",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "kaṇāmūla",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "14-15",
+     "synonymVerses": "14",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "pippali-moola",
+       "title": "Pippali Moola",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "cavya",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "16-18",
+     "synonymVerses": "16-17",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "chavika",
+       "title": "Chavika",
+       "confidence": "high"
+      },
+      {
+       "slug": "chavya",
+       "title": "Chavya",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "citraka",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "19-20",
+     "synonymVerses": "19",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "chitrak",
+       "title": "Chitrak",
+       "confidence": "high"
+      },
+      {
+       "slug": "chitraka-moola",
+       "title": "Chitraka Moola",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "śatapuṣpā",
+     "synonyms": 12,
+     "statedCount": null,
+     "verses": "21-22",
+     "synonymVerses": "21-22",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "fennel-herb",
+       "title": "Fennel Herb",
+       "confidence": "low"
+      },
+      {
+       "slug": "fennel",
+       "title": "Fennel",
+       "confidence": "low"
+      },
+      {
+       "slug": "mishreya",
+       "title": "Mishreya",
+       "confidence": "low"
+      }
+     ]
+    },
+    {
+     "sanskrit": "miśreyā",
+     "synonyms": 6,
+     "statedCount": null,
+     "verses": "23-24",
+     "synonymVerses": "23-24",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "fennel-herb",
+       "title": "Fennel Herb",
+       "confidence": "medium"
+      },
+      {
+       "slug": "fennel",
+       "title": "Fennel",
+       "confidence": "medium"
+      },
+      {
+       "slug": "mishreya",
+       "title": "Mishreya",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "ajamodā",
+     "synonyms": 16,
+     "statedCount": null,
+     "verses": "25-27",
+     "synonymVerses": "25-26",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "ajmoda",
+       "title": "Ajmoda",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "jīraka",
+     "synonyms": 18,
+     "statedCount": null,
+     "verses": "28-30",
+     "synonymVerses": "28-29",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "jeeraka",
+       "title": "Jeeraka",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "yavānī",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "31-32",
+     "synonymVerses": "31",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "ajwain",
+       "title": "Ajwain",
+       "confidence": "high"
+      },
+      {
+       "slug": "yavani",
+       "title": "Yavani",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "ajagandhā",
+     "synonyms": 14,
+     "statedCount": null,
+     "verses": "33-35",
+     "synonymVerses": "33-34",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "vacā",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "36-37",
+     "synonymVerses": "36",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "vacha",
+       "title": "Vacha",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "hapuṣā",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "38-39",
+     "synonymVerses": "38",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "hapusa",
+       "title": "Hapusa",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "viḍaṅga",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "40-41",
+     "synonymVerses": "40",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "vidanga",
+       "title": "Vidanga",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "dhānyāka",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "42-44",
+     "synonymVerses": "42",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "coriander",
+       "title": "Coriander",
+       "confidence": "high"
+      },
+      {
+       "slug": "dhanyaka",
+       "title": "Dhanyaka",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "hiṅgupattrī",
+     "synonyms": 18,
+     "statedCount": null,
+     "verses": "45-47",
+     "synonymVerses": "45-46",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "hingupatri",
+       "title": "Hingupatri",
+       "confidence": "medium"
+      }
+     ]
+    },
+    {
+     "sanskrit": "hiṅgu",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "48-49",
+     "synonymVerses": "48",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "hingu",
+       "title": "Hingu",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "vaṃśaja",
+     "synonyms": 11,
+     "statedCount": null,
+     "verses": "50-51",
+     "synonymVerses": "50",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "saindhava",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "52",
+     "synonymVerses": "52",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "sauvarcala",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "53-54",
+     "synonymVerses": "53",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "viḍa",
+     "synonyms": 6,
+     "statedCount": null,
+     "verses": "55",
+     "synonymVerses": "55",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "sāmudra",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "56",
+     "synonymVerses": "56",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "audbhida",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "57",
+     "synonymVerses": "57",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "romalavaṇa",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "58",
+     "synonymVerses": "58",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "kṣāra",
+     "synonyms": 6,
+     "statedCount": null,
+     "verses": "59",
+     "synonymVerses": "59",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "kāca",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "60",
+     "synonymVerses": "60",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "yavakṣāra",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "61-62",
+     "synonymVerses": "61",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": [
+      {
+       "slug": "yavakshara",
+       "title": "Yavakshara",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "ṭaṅkaṇa",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "63-64",
+     "synonymVerses": "63-64",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "sudhā",
+     "synonyms": 12,
+     "statedCount": null,
+     "verses": "65-69",
+     "synonymVerses": "65-67",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Karpūrādi varga",
+   "slug": "karpuradi",
+   "kind": "other",
+   "kindLabel": "camphor and other aromatics",
+   "verses": null,
+   "numberBasis": "NIIMH e-Nighantu table of contents",
+   "dcsUrl": null,
+   "eNighantuSections": 85,
+   "enumerated": false,
+   "gap": null,
+   "page": false,
+   "entries": []
+  },
+  {
+   "number": 4,
+   "name": "Suvarṇādi varga",
+   "slug": "suvarnadi",
+   "kind": "dravya",
+   "kindLabel": "substances (dravya)",
+   "verses": 68,
+   "numberBasis": "colophon names the Suvarṇa varga; DCS chapter label 4",
+   "dcsUrl": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Madanap%C4%81lanigha%E1%B9%87%E1%B9%ADu/Madanap%C4%81lanigha%E1%B9%87%E1%B9%ADu-0002-MP%C4%81lNigh%2C%204-5141.conllu",
+   "eNighantuSections": 48,
+   "enumerated": true,
+   "gap": null,
+   "entries": [
+    {
+     "sanskrit": "suvarṇa",
+     "synonyms": 13,
+     "statedCount": null,
+     "verses": "2-4",
+     "synonymVerses": "2",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "rūpya",
+     "synonyms": 6,
+     "statedCount": null,
+     "verses": "5",
+     "synonymVerses": "5",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "tāmra",
+     "synonyms": 11,
+     "statedCount": null,
+     "verses": "6-7",
+     "synonymVerses": "6-7",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "kāṃsya",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "8-9",
+     "synonymVerses": "8-9",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "pītaloha",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "10",
+     "synonymVerses": "10",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "raṅkaka",
+     "synonyms": 6,
+     "statedCount": null,
+     "verses": "11",
+     "synonymVerses": "11",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "jasada",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "12",
+     "synonymVerses": "12",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "sīsa",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "13",
+     "synonymVerses": "13",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "loha",
+     "synonyms": 16,
+     "statedCount": null,
+     "verses": "13-15",
+     "synonymVerses": "13-14",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "pārada",
+     "synonyms": 15,
+     "statedCount": null,
+     "verses": "16-18",
+     "synonymVerses": "16-18",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "abhraka",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "19-20",
+     "synonymVerses": "19",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "gandhaka",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "21-22",
+     "synonymVerses": "21",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "mākṣika",
+     "synonyms": 4,
+     "statedCount": null,
+     "verses": "23-24",
+     "synonymVerses": "23",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "manaḥśilā",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "25-26",
+     "synonymVerses": "25",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "haritāla",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "27",
+     "synonymVerses": "27",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "gairika",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "28",
+     "synonymVerses": "28",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "kāsīsa",
+     "synonyms": 18,
+     "statedCount": null,
+     "verses": "29-33",
+     "synonymVerses": "29-32",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "hiṅgula",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "34",
+     "synonymVerses": "34",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "sindūra",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "35",
+     "synonymVerses": "35",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "sauvīra",
+     "synonyms": 12,
+     "statedCount": null,
+     "verses": "36-37",
+     "synonymVerses": "36-37",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "rasāñjana",
+     "synonyms": 12,
+     "statedCount": null,
+     "verses": "38-40",
+     "synonymVerses": "38-39",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "puṣpāñjana",
+     "synonyms": 3,
+     "statedCount": null,
+     "verses": "41",
+     "synonymVerses": "41",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "śilājatu",
+     "synonyms": 7,
+     "statedCount": null,
+     "verses": "42-43",
+     "synonymVerses": "42",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": [
+      {
+       "slug": "shilajit",
+       "title": "Shilajit",
+       "confidence": "high"
+      }
+     ]
+    },
+    {
+     "sanskrit": "bola",
+     "synonyms": 10,
+     "statedCount": null,
+     "verses": "44",
+     "synonymVerses": "44",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "mṛtā",
+     "synonyms": 9,
+     "statedCount": null,
+     "verses": "45-47",
+     "synonymVerses": "45-46",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "samudraphena",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "48",
+     "synonymVerses": "48",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "pravāla",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "49",
+     "synonymVerses": "49",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "mauktika",
+     "synonyms": 5,
+     "statedCount": null,
+     "verses": "50",
+     "synonymVerses": "50",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "māṇikya",
+     "synonyms": 35,
+     "statedCount": null,
+     "verses": "51-59",
+     "synonymVerses": "51-58",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "śaṅkha",
+     "synonyms": 6,
+     "statedCount": null,
+     "verses": "60-62",
+     "synonymVerses": "60-61",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "śaṅkha",
+     "synonyms": 8,
+     "statedCount": null,
+     "verses": "63",
+     "synonymVerses": "63",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    },
+    {
+     "sanskrit": "paṅka",
+     "synonyms": 12,
+     "statedCount": null,
+     "verses": "64-65",
+     "synonymVerses": "64-65",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "cumbaka",
+     "synonyms": 6,
+     "statedCount": null,
+     "verses": "65-66",
+     "synonymVerses": "65-66",
+     "parse": "properties",
+     "confirmed": true,
+     "pages": []
+    },
+    {
+     "sanskrit": "kāca",
+     "synonyms": 11,
+     "statedCount": null,
+     "verses": "67-68",
+     "synonymVerses": "67-68",
+     "parse": "unconfirmed",
+     "confirmed": false,
+     "pages": []
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "name": "Vaṭādi varga",
+   "slug": "vatadi",
+   "kind": "other",
+   "kindLabel": "trees, from the banyan (vaṭa)",
+   "verses": null,
+   "numberBasis": "NIIMH e-Nighantu table of contents",
+   "dcsUrl": null,
+   "eNighantuSections": 53,
+   "enumerated": false,
+   "gap": null,
+   "page": false,
+   "entries": []
+  },
+  {
+   "number": 6,
+   "name": "Phalādi varga",
+   "slug": "phaladi",
+   "kind": "other",
+   "kindLabel": "fruits",
+   "verses": null,
+   "numberBasis": "NIIMH e-Nighantu table of contents",
+   "dcsUrl": null,
+   "eNighantuSections": 57,
+   "enumerated": false,
+   "gap": null,
+   "page": false,
+   "entries": []
+  },
+  {
+   "number": 7,
+   "name": "Śāka varga",
+   "slug": "saka",
+   "kind": "other",
+   "kindLabel": "vegetables (śāka)",
+   "verses": null,
+   "numberBasis": "NIIMH e-Nighantu table of contents",
+   "dcsUrl": null,
+   "eNighantuSections": 64,
+   "enumerated": false,
+   "gap": null,
+   "page": false,
+   "entries": []
+  },
+  {
+   "number": 8,
+   "name": "Pānīyādi varga",
+   "slug": "paniyadi",
+   "kind": "other",
+   "kindLabel": "waters, milks and other liquids",
+   "verses": null,
+   "numberBasis": "NIIMH e-Nighantu table of contents",
+   "dcsUrl": null,
+   "eNighantuSections": 88,
+   "enumerated": false,
+   "gap": null,
+   "page": false,
+   "entries": []
+  },
+  {
+   "number": 9,
+   "name": "Ikṣukādi varga",
+   "slug": "iksukadi",
+   "kind": "other",
+   "kindLabel": "sugarcane and its products",
+   "verses": null,
+   "numberBasis": "NIIMH e-Nighantu table of contents",
+   "dcsUrl": null,
+   "eNighantuSections": 16,
+   "enumerated": false,
+   "gap": null,
+   "page": false,
+   "entries": []
+  },
+  {
+   "number": 10,
+   "name": "Dhānya varga",
+   "slug": "dhanya",
+   "kind": "other",
+   "kindLabel": "grains",
+   "verses": null,
+   "numberBasis": "NIIMH e-Nighantu table of contents",
+   "dcsUrl": null,
+   "eNighantuSections": 33,
+   "enumerated": false,
+   "gap": null,
+   "page": false,
+   "entries": []
+  },
+  {
+   "number": 11,
+   "name": "Dhānyakṛtānnādi varga",
+   "slug": "dhanyakrtannadi",
+   "kind": "other",
+   "kindLabel": "cooked foods made from grains",
+   "verses": null,
+   "numberBasis": "NIIMH e-Nighantu table of contents",
+   "dcsUrl": null,
+   "eNighantuSections": 82,
+   "enumerated": false,
+   "gap": null,
+   "page": false,
+   "entries": []
+  },
+  {
+   "number": 12,
+   "name": "Māṃsa varga",
+   "slug": "mamsa",
+   "kind": "other",
+   "kindLabel": "meats",
+   "verses": null,
+   "numberBasis": "NIIMH e-Nighantu table of contents",
+   "dcsUrl": null,
+   "eNighantuSections": 76,
+   "enumerated": false,
+   "gap": null,
+   "page": false,
+   "entries": []
+  },
+  {
+   "number": 13,
+   "name": "Miśraka varga",
+   "slug": "misraka",
+   "kind": "other",
+   "kindLabel": "mixed groups (miśraka)",
+   "verses": null,
+   "numberBasis": "NIIMH e-Nighantu table of contents",
+   "dcsUrl": null,
+   "eNighantuSections": 59,
+   "enumerated": false,
+   "gap": null,
+   "page": false,
+   "entries": []
+  }
+ ],
+ "builtAt": "2026-12-12"
+}

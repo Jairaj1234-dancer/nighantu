@@ -11,7 +11,7 @@ import { SITE_NAME, abs, rel } from '../../../lib/site';
 export function getStaticPaths() {
   return Object.values(TEXTS)
     .filter((r) => r.kind === 'nighantu')
-    .flatMap((r) => r.data.vargas.map((v: any, i: number, all: any[]) => ({
+    .flatMap((r) => r.data.vargas.filter((v: any) => v.page !== false).map((v: any, i: number, all: any[]) => ({
       params: { slug: r.data.slug, varga: v.slug },
       props: { t: r.data, v, prev: all[i - 1] ?? null, next: all[i + 1] ?? null },
     })));

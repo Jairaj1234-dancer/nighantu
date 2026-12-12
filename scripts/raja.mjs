@@ -1,12 +1,15 @@
 #!/usr/bin/env node
 // Build measurement/raja/{toc,entries}.json from the DCS CoNLL-U text of the Rajanighantu.
 // Run from a checkout that holds sources-private/dcs and measurement/: node scripts/raja.mjs
+// TEXT=madanapala builds measurement/madanapala/ from the Madanapalanighantu files the same way.
 // Parser core copied from scripts/paryaya.mjs.
 import fs from 'node:fs';
 import path from 'node:path';
 import { asciiKey } from './lib/devanagari.mjs';
-const DCS = path.join('sources-private', 'dcs');
-const OUT = process.env.OUT || path.join('measurement', 'raja');
+const MAIN = process.env.ATLAS_MAIN || '.';
+const DCS = path.join(MAIN, 'sources-private', 'dcs');
+const MPN = process.env.TEXT === 'madanapala';
+const OUT = process.env.OUT || path.join(MAIN, 'measurement', MPN ? 'madanapala' : 'raja');
 
 // ------------------------------------------------------------------ vocabulary
 /**
@@ -206,11 +209,12 @@ function runsOf(lines, meta) {
 
 
 // ------------------------------------------------------------------ chapters
-const F = (s) => `Rājanighaṇṭu-${s}.conllu`;
+const F = (s) => (MPN ? `Madanapālanighaṇṭu-${s}.conllu` : `Rājanighaṇṭu-${s}.conllu`);
 const DCS_COMMIT = '8aeed5a1343d0e48b64eb32af8c00e8c6eb29359';
-const DCS_URL = (file) => `https://github.com/OliverHellwig/sanskrit/blob/${DCS_COMMIT}/dcs/data/conllu/files/R%C4%81janigha%E1%B9%87%E1%B9%ADu/${encodeURIComponent(file)}`;
+const DCS_DIR = MPN ? 'Madanap%C4%81lanigha%E1%B9%87%E1%B9%ADu' : 'R%C4%81janigha%E1%B9%87%E1%B9%ADu';
+const DCS_URL = (file) => `https://github.com/OliverHellwig/sanskrit/blob/${DCS_COMMIT}/dcs/data/conllu/files/${DCS_DIR}/${encodeURIComponent(file)}`;
 // number = the ordinal the chapter's own closing verse (colophon) states, where DCS has it.
-const VARGAS = [
+let VARGAS = [
   [0, 'Maṅgalācaraṇa (opening benediction)', ['0000-RājNigh, 0-214'], 'front', 'front matter, no colophon ordinal'],
   [0, 'Granthārambha (introduction, method)', ['0001-RājNigh, Gr.-59'], 'front', 'front matter, no colophon ordinal'],
   [1, 'Ānūpādi varga', ['0002-RājNigh, 2-215'], 'lands', 'colophon: ādimaḥ (first)'],
@@ -237,6 +241,14 @@ const VARGAS = [
   [22, 'Miśrakādi varga', ['0023-RājNigh, Miśrakādivarga-1998'], 'groups', 'colophon: dvāviṃśaḥ (twenty-second)'],
   [23, 'Ekārthādi varga', ['0024-RājNigh, Ekārthādivarga, Ekārthavarga-2011', '0025-RājNigh, Ekārthādivarga, Dvyarthāḥ-2012', '0026-RājNigh, Ekārthādivarga, Tryarthāḥ-2016', '0027-RājNigh, Ekārthādivarga, Caturarthāḥ-2022', '0028-RājNigh, Ekārthādivarga, Pañcārthāḥ-2023', '0029-RājNigh, Ekārthādivarga, Ṣaḍarthāḥ-2024', '0030-RājNigh, Ekārthādivarga, Saptārthāḥ-2025', '0031-RājNigh, Ekārthādivarga, Aṣṭārthāḥ-2026', '0032-RājNigh, Ekārthādivarga, Navārthāḥ-2027', '0033-RājNigh, Ekārthādivarga, Daśārthāḥ-2028', '0034-RājNigh, Ekārthādivarga, Ekādaśārthāḥ-2029'], 'homonyms', 'no colophon in DCS; the last varga in secondary 23-varga lists'],
 ];
+// Madanapalanighantu: DCS holds three of its thirteen vargas. Numbers are the ordinals the
+// colophons state (vargas 1 and 4 name the chapter in the closing verse, varga 2 states dvitiya).
+if (MPN) VARGAS = [
+  [1, 'Abhayādi varga', ['0000-MPālNigh, Abhayādivarga-2430'], 'dravya', 'colophon names the Abhayādi varga; first in the 13-varga list'],
+  [2, 'Śuṇṭhyādi varga', ['0001-MPālNigh, 2-4587'], 'dravya', 'colophon: dvitīyaḥ (second)'],
+  [4, 'Suvarṇādi varga', ['0002-MPālNigh, 4-5141'], 'dravya', 'colophon names the Suvarṇa varga; DCS chapter label 4'],
+];
+const TEXT_NAME = MPN ? 'Madanapala Nighantu' : 'Raja Nighantu';
 
 // ------------------------------------------------------------------ site pages
 const herbs = new Map();
@@ -261,7 +273,7 @@ for (const [slug, h] of herbs) {
   if (!/-(bhasma|patra|ksheera|taila|churna|kwath)$/.test(slug)) { add(byTitle, pk(h.title), slug); add(byTitle, pk2(h.title), slug); }
   for (const n of h.sk) { add(bySk, pk(n), slug); add(bySk, pk2(n), slug); }
 }
-for (const m of JSON.parse(fs.readFileSync(path.join('measurement', 'bhavaprakasha', 'map.json'), 'utf8'))) {
+for (const m of JSON.parse(fs.readFileSync(path.join(MAIN, 'measurement', 'bhavaprakasha', 'map.json'), 'utf8'))) {
   if (m.confidence !== 'high') continue;
   for (const e of m.entry.split(/,\s*/)) { add(byBp, lk(toIastBp(e)), m.slug); if (!bpExact.has(m.slug)) bpExact.set(m.slug, []); bpExact.get(m.slug).push(toIastBp(e)); }
 }
@@ -269,20 +281,20 @@ for (const m of JSON.parse(fs.readFileSync(path.join('measurement', 'bhavaprakas
 const par = JSON.parse(fs.readFileSync(path.join('src', 'data', 'paryaya.json'), 'utf8'));
 const parW = new Map(); const parNames = new Map();
 for (const [slug, list] of Object.entries(par.pages)) for (const n of list) for (const w of n.witnesses) {
-  if (w.text !== 'Raja Nighantu') continue;
+  if (w.text !== TEXT_NAME) continue;
   for (const v of String(w.verse).split(/[-,]/)) add(parW, `${w.varga}|${v.trim()}`, slug);
   if (!parNames.has(slug)) parNames.set(slug, []);
   for (const v of String(w.verse).split(/[-,]/)) parNames.get(slug).push({ k: lk(n.name), varga: w.varga, verse: v.trim() });
 }
 
 // ------------------------------------------------------------------ build
-const toc = { builtAt: new Date().toISOString().slice(0, 10), text: 'Rājanighaṇṭu (Abhidhānacūḍāmaṇi) of Narahari', source: { name: 'Digital Corpus of Sanskrit (DCS), Oliver Hellwig, CoNLL-U files', licence: 'CC BY 4.0', repo: 'https://github.com/OliverHellwig/sanskrit', commit: DCS_COMMIT, local: 'sources-private/dcs/Rājanighaṇṭu-*.conllu', numbering: 'Verse numbers are the DCS sent_counter values and may differ from printed editions (Anandashram ASS 33, 1896; Tripathi 1982). Varga numbers are the ordinals stated in each chapter colophon.' }, vargas: [] };
+const toc = MPN ? { builtAt: new Date().toISOString().slice(0, 10), text: 'Madanapālanighaṇṭu (Madanavinoda) of Madanapāla', source: { name: 'Digital Corpus of Sanskrit (DCS), Oliver Hellwig, CoNLL-U files', licence: 'CC BY 4.0', repo: 'https://github.com/OliverHellwig/sanskrit', commit: DCS_COMMIT, local: 'sources-private/dcs/Madanapālanighaṇṭu/*.conllu', numbering: 'Verse numbers are the DCS sent_counter values and may differ from printed editions. Varga numbers are the ordinals stated in each chapter colophon.' }, vargas: [] } : { builtAt: new Date().toISOString().slice(0, 10), text: 'Rājanighaṇṭu (Abhidhānacūḍāmaṇi) of Narahari', source: { name: 'Digital Corpus of Sanskrit (DCS), Oliver Hellwig, CoNLL-U files', licence: 'CC BY 4.0', repo: 'https://github.com/OliverHellwig/sanskrit', commit: DCS_COMMIT, local: 'sources-private/dcs/Rājanighaṇṭu-*.conllu', numbering: 'Verse numbers are the DCS sent_counter values and may differ from printed editions (Anandashram ASS 33, 1896; Tripathi 1982). Varga numbers are the ordinals stated in each chapter colophon.' }, vargas: [] };
 const entries = [];
 const verseNum = (v) => Number(v);
 for (const [number, name, files, kind, numberBasis] of VARGAS) {
   const lines = []; const locs = [];
   for (const f of files) {
-    const p = path.join(DCS, F(f));
+    const p = MPN ? path.join(DCS, 'Madanapālanighaṇṭu', F(f)) : path.join(DCS, F(f));
     const L = fs.existsSync(p) ? parseFile(p) : [];
     lines.push(...L.map((l) => ({ ...l, file: F(f) })));
     const vs = L.map((l) => verseNum(l.verse)).filter((n) => !Number.isNaN(n));
@@ -340,7 +352,7 @@ for (const [number, name, files, kind, numberBasis] of VARGAS) {
       for (const s of parHits) {
         const named = (parNames.get(s) ?? []).some((x) => x.k === hk && x.varga === name && Number(x.verse) >= start && Number(x.verse) <= synEnd);
         const titled = lk(herbs.get(s).title) === hk || (bpExact.get(s) ?? []).some((e) => lk(e) === hk);
-        if (named || titled) put(s, 'high', 'site paryaya index cites this Raja Nighantu list for the page and the headword is one of its names');
+        if (named || titled) put(s, 'high', `site paryaya index cites this ${TEXT_NAME} list for the page and the headword is one of its names`);
         else put(s, 'low', 'paryaya index cites a verse in this range for the page, but the parsed headword differs; check');
       }
       // lk() sets a final a/ā/ī aside (palāśa = palāśī); an exact fold() match is required for medium
@@ -365,7 +377,10 @@ for (const [number, name, files, kind, numberBasis] of VARGAS) {
   toc.vargas.push(row);
 }
 toc.method = 'Entries are synonym lists found by the parser core of scripts/paryaya.mjs (half-verses of nominative names, cut at property verses). Each entry is checked against the count the text states ("X names") and against the next verse opening with the headword; parse = count+properties, count, properties or unconfirmed. Unconfirmed lists with fewer than three names are dropped (droppedFragments). Headword = the word the properties verse opens with, else the first list word named in the varga contents list, else the first name. verses = the list start up to the verse before the next entry (includes the properties verses). Only lemmas and locators are stored, no verse text. Site-page matches: high = the site paryaya index already cites this list for the page and the headword is one of its names, or the headword equals the page title or its checked Bhavaprakasha headword with that citation; medium = exact headword match to the page title or checked Bhavaprakasha headword; low = loose or partial match, needs a human check. Vargas 1-2 and 18-23 (lands, earth terms, people, animals, diseases, qualities, groups, homonyms) are counted but not enumerated.';
-toc.gaps = [
+toc.gaps = MPN ? [
+  'The DCS holds three of the thirteen vargas (Abhayādi, Śuṇṭhyādi, Suvarṇādi); the other ten are not in the corpus.',
+  'Verse numbers are Digital Corpus of Sanskrit numbering and have not yet been checked against a printed edition (Venkateshwar Press, Bombay, 1902, public domain on archive.org).',
+] : [
   'Dharaṇyādi varga: DCS copy has 30 verses and no colophon; may be incomplete.',
   'Ekārthādi varga: DCS sub-files for 5, 6, 9 and 11 meanings are empty; the 3-meanings file holds only verses 52-53; the 4-meanings file holds 5 verses.',
   'Candanādi varga: colophon ordinal word is cut off in the DCS line; number 12 taken from the DCS chapter label.',
@@ -378,7 +393,7 @@ toc.summary = {
   entries: entries.length, entriesConfirmed: n((e) => e.parse !== 'unconfirmed'),
   linkedAny: n((e) => e.pages.length), linkedHigh: n((e) => e.pages.some((p) => p.confidence === 'high')), linkedMedium: n((e) => e.pages.some((p) => p.confidence === 'medium') && !e.pages.some((p) => p.confidence === 'high')),
   distinctPagesLinked: new Set(entries.flatMap((e) => e.pages.filter((p) => p.confidence !== 'low').map((p) => p.slug))).size,
-  secondaryDravyaTotal: { value: 1483, source: 'historyofayurveda.org, "An Overview of Madanpala, Raj and Sodhala Nighantus" (secondary, unverified; includes non-plant vargas)' },
+  secondaryDravyaTotal: MPN ? { value: 577, source: 'historyofayurveda.org, "An Overview of Madanpala, Raj and Sodhala Nighantus" (secondary, unverified; 510 plant, 56 metal or mineral, 11 animal)' } : { value: 1483, source: 'historyofayurveda.org, "An Overview of Madanpala, Raj and Sodhala Nighantus" (secondary, unverified; includes non-plant vargas)' },
 };
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'toc.json'), `${JSON.stringify(toc, null, 1)}\n`);

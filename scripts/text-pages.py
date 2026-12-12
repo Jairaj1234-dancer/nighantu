@@ -166,6 +166,112 @@ raja = {
 }
 write('raja-nighantu.json', raja)
 
+# ----------------------------------------------------------------------------- 2b. Madanapala Nighantu
+# The DCS holds three of its thirteen vargas; those three are indexed entry by entry from
+# measurement/madanapala/ (scripts/raja.mjs with TEXT=madanapala). The other ten are listed by
+# name from the NIIMH e-Nighantu table of contents and get no page of their own yet.
+mtoc = json.load(open(os.path.join(MEAS, 'madanapala/toc.json'), encoding='utf-8'))
+ments = json.load(open(os.path.join(MEAS, 'madanapala/entries.json'), encoding='utf-8'))
+mp_detail = by_rank[3]
+# Abhayadi verses 9-15 name the seven kinds of haritaki; they are not separate substances.
+MP_SKIP = lambda e: e['varga'] == 1 and int(e['verses'].split('-')[0]) < 19
+# Name matches checked by hand and found to point at a different plant.
+MP_DEMOTE = {('bilva', 'kapittha'), ('jīvaka', 'rishabhaka'), ('śatapuṣpā', 'fennel'), ('śatapuṣpā', 'fennel-herb'),
+             ('śatapuṣpā', 'mishreya'), ('brāhmī', 'mandukparni')}
+MP_CONTENTS = {
+    3: 'camphor and other aromatics', 5: 'trees, from the banyan (vaṭa)', 6: 'fruits', 7: 'vegetables (śāka)',
+    8: 'waters, milks and other liquids', 9: 'sugarcane and its products', 10: 'grains', 11: 'cooked foods made from grains',
+    12: 'meats', 13: 'mixed groups (miśraka)',
+}
+mdcs = {v['number']: v for v in mtoc['vargas']}
+mvargas = []
+for ev in mp_detail['vargas']:
+    num = ev['number']
+    name = ev['name'].replace('varga', ' varga').replace('ādi ', 'ādi ').strip()
+    name = name[0].upper() + name[1:]
+    d = mdcs.get(num)
+    if d:
+        ents = []
+        for e in ments:
+            if e['varga'] != num or MP_SKIP(e):
+                continue
+            pages = []
+            for pg in e.get('pages', []):
+                if pg['slug'] not in HERBS:
+                    continue
+                conf = 'low' if (e['sanskrit'], pg['slug']) in MP_DEMOTE else pg['confidence']
+                pages.append({'slug': pg['slug'], 'title': HERBS[pg['slug']], 'confidence': conf})
+            ents.append({
+                'sanskrit': e['sanskrit'], 'synonyms': e['synonymsListed'], 'statedCount': e['statedCount'],
+                'verses': e['verses'], 'synonymVerses': e['synonymVerses'], 'parse': e['parse'],
+                'confirmed': e['parse'] != 'unconfirmed', 'pages': pages,
+            })
+        mvargas.append({
+            'number': num, 'name': d['name'], 'slug': slugify(d['name'].replace(' varga', '')),
+            'kind': 'dravya', 'kindLabel': 'substances (dravya)', 'verses': d['verses'], 'numberBasis': d['numberBasis'],
+            'dcsUrl': d['dcs'][0]['url'], 'eNighantuSections': ev.get('e_nighantu_sections'),
+            'enumerated': True, 'gap': None, 'entries': ents,
+        })
+    else:
+        mvargas.append({
+            'number': num, 'name': name, 'slug': slugify(name.replace(' varga', '')), 'kind': 'other',
+            'kindLabel': MP_CONTENTS.get(num, ''), 'verses': None, 'numberBasis': 'NIIMH e-Nighantu table of contents',
+            'dcsUrl': None, 'eNighantuSections': ev.get('e_nighantu_sections'), 'enumerated': False, 'gap': None,
+            'page': False, 'entries': [],
+        })
+mconf = sum(1 for v in mvargas for e in v['entries'] if e['confirmed'])
+madanapala = {
+    'slug': 'madanapala-nighantu',
+    'title': 'Madanapala Nighantu',
+    'iast': 'Madanapālanighaṇṭu',
+    'devanagari': 'मदनपालनिघण्टु',
+    'altTitle': 'Madanavinoda',
+    'author': 'King Madanapāla',
+    'authorNote': 'Each varga closes by naming the work Madanavinoda and its maker as King Madana (DCS colophons of vargas 1 and 4). Whether the king or a court scholar wrote it is debated.',
+    'genre': 'nighantu',
+    'description': mp_detail['description'],
+    'lead': ('The Madanapala Nighantu (Madanapālanighaṇṭu, also called the Madanavinoda) is a Sanskrit lexicon of drugs, '
+             'foods and minerals attributed to King Madanapāla. Meulenbeld\'s History of Indian Medical Literature dates it to 1375 CE. '
+             'It is arranged in 13 vargas. The Digital Corpus of Sanskrit holds three of them, and this page lists their '
+             f'{mconf} entries that the text confirms, with links to this site\'s page for the same dravya.'),
+    'date': {
+        'display': '1375 CE',
+        'start': 1375, 'end': 1375,
+        'sources': [{
+            'cite': f'{HIML_IIA}, p. 195', 'url': HIML,
+            'basis': 'The Raja Nighantu names it as a source and is therefore later (same volume, p. 269).',
+        }],
+        'disagreement': [
+            {'view': 'authorship', 'held': 'debated', 'source': None,
+             'note': 'Whether King Madanapāla himself or a scholar at his court composed it is debated.'},
+        ],
+    },
+    'structure': {
+        'vargas': 13,
+        'versesDcs': sum(v['verses'] for v in mtoc['vargas']),
+        'dcsNote': '3 of the 13 vargas are in the DCS copy',
+        'entriesParsed': sum(len(v['entries']) for v in mvargas),
+        'entriesConfirmed': mconf,
+        'dravyaVargasParsed': len(mtoc['vargas']),
+        'secondaryTotal': mtoc['summary']['secondaryDravyaTotal'],
+    },
+    'vargaNote': ('Varga numbers and names follow the table of contents of the NIIMH e-Nighantu edition; for the three vargas the '
+                  'Digital Corpus of Sanskrit holds, the closing verse of each chapter agrees. Only those three have an entry list here.'),
+    'editionCheck': ('The Venkateshwar Press print of 1902 is out of copyright (two scans on archive.org) and is the edition the '
+                     'numbers will be checked against.'),
+    'citeEdition': 'Venkateshwar Press, Bombay, 1902',
+    'editions': [{**e, 'editor': None if (e['editor'] or '').startswith('not given') else e['editor'],
+                  'licence': 'copyright status not yet checked' if e['licence'] == 'check' else e['licence']} for e in editions(mp_detail)],
+    'openCopies': [o for o in open_copies(mp_detail) if o.get('url') and o['licence'] in ('PD', 'GOVT-CITE')] + [{
+        'where': 'DCS (Digital Corpus of Sanskrit)', 'label': 'lemmatised text of vargas 1, 2 and 4', 'licence': 'CC BY 4.0',
+        'url': 'https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Madanap%C4%81lanigha%E1%B9%87%E1%B9%ADu'}],
+    'source': mtoc['source'],
+    'gaps': mtoc['gaps'] + ['The opening verses of the Abhayādi varga (9-15) name the seven kinds of harītakī; they are part of the harītakī entry and are not listed as entries of their own.'],
+    'vargas': mvargas,
+    'builtAt': mtoc['builtAt'],
+}
+write('madanapala-nighantu.json', madanapala)
+
 # ----------------------------------------------------------------------------- 3. chronology
 ver = list(csv.DictReader(open(os.path.join(MEAS, 'coverage/ext/12-chronology-verified.tsv'), encoding='utf-8'), delimiter='\t'))
 
@@ -221,7 +327,7 @@ P = {
                                  layer=dict(s=1800, e=1900, label='chapters 2, 4 and 76-106 added in the 19th c.')),
     'Ashtanga Nighantu': dict(s=800, e=1000, g='nighantu'),
     'Dhanvantari Nighantu': dict(s=1000, e=1100, g='nighantu'),
-    'Madanapala Nighantu (Madanavinoda)': dict(s=1374, e=1376, g='nighantu'),
+    'Madanapala Nighantu (Madanavinoda)': dict(s=1374, e=1376, g='nighantu', link='/text/madanapala-nighantu/'),
     'Kaiyadeva Nighantu (Pathyapathyavibodhaka)': dict(s=1400, e=1450, g='nighantu'),
     'Raja Nighantu (Abhidhanacudamani)': dict(s=1400, e=1600, g='nighantu', link='/text/raja-nighantu/'),
     'Rasahridayatantra': dict(s=900, e=1100, g='rasa',
@@ -275,7 +381,7 @@ VERIFIED = {r['text']: r for r in ver}
 NMAP = {
     1: ('Bhavaprakasha Nighantu', '/bhavaprakasha/'),
     2: ('Raja Nighantu (Abhidhanacudamani)', '/text/raja-nighantu/'),
-    3: ('Madanapala Nighantu (Madanavinoda)', None),
+    3: ('Madanapala Nighantu (Madanavinoda)', '/text/madanapala-nighantu/'),
     4: ('Dhanvantari Nighantu', None),
     5: ('Kaiyadeva Nighantu (Pathyapathyavibodhaka)', None),
     12: ('Shodhala Nighantu', None),
