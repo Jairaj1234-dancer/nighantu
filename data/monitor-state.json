@@ -975,7 +975,7 @@
       "https://nighantu.ageayurveda.com/herb/badara/": "5f2160ac6708c1bf",
       "https://nighantu.ageayurveda.com/herb/bakuchi/": "8fd8ac8ca1dca908",
       "https://nighantu.ageayurveda.com/herb/bakula/": "887565781a4ebc43",
-      "https://nighantu.ageayurveda.com/herb/bala-mool/": "2971951983864115",
+      "https://nighantu.ageayurveda.com/herb/bala-mool/": "37937213ae2b3a0c",
       "https://nighantu.ageayurveda.com/herb/bala/": "9ef5a848dd17d8ae",
       "https://nighantu.ageayurveda.com/herb/bandhuka/": "3f7a5afcd67e7c81",
       "https://nighantu.ageayurveda.com/herb/bhadra/": "a3e87dc8a870fcbf",
@@ -1115,7 +1115,7 @@
       "https://nighantu.ageayurveda.com/herb/kadali/": "a521527eb8e023ed",
       "https://nighantu.ageayurveda.com/herb/kadamba/": "ba590f76d24aa32d",
       "https://nighantu.ageayurveda.com/herb/kadara/": "331ce9410c3c1db9",
-      "https://nighantu.ageayurveda.com/herb/kaharuba-pishti/": "ee83ccf4ec3542d3",
+      "https://nighantu.ageayurveda.com/herb/kaharuba-pishti/": "b39cae293fd4dd63",
       "https://nighantu.ageayurveda.com/herb/kakamachi/": "e11491edab889b01",
       "https://nighantu.ageayurveda.com/herb/kakatikta/": "05c195b6bd7034f8",
       "https://nighantu.ageayurveda.com/herb/kakoli/": "e5425e09143ca183",
@@ -1278,7 +1278,7 @@
       "https://nighantu.ageayurveda.com/herb/pradarantak-lauh/": "c2f6ce0b07e564e9",
       "https://nighantu.ageayurveda.com/herb/prapunnada/": "b626bba8de1cc687",
       "https://nighantu.ageayurveda.com/herb/prasarini/": "a7a7cdb435917332",
-      "https://nighantu.ageayurveda.com/herb/pravala-pishti/": "364d1b2979b017cc",
+      "https://nighantu.ageayurveda.com/herb/pravala-pishti/": "ab497168636517a3",
       "https://nighantu.ageayurveda.com/herb/prishniparni/": "3f656561469ab679",
       "https://nighantu.ageayurveda.com/herb/priyala/": "7482d1c69384c987",
       "https://nighantu.ageayurveda.com/herb/priyangu/": "1c662e66bfd079e4",
@@ -1332,7 +1332,7 @@
       "https://nighantu.ageayurveda.com/herb/shigru-patra/": "34dbe6d2eff56ad3",
       "https://nighantu.ageayurveda.com/herb/shilajit/": "b197ce21821c10ca",
       "https://nighantu.ageayurveda.com/herb/shirisha/": "3e704d7f852bebc8",
-      "https://nighantu.ageayurveda.com/herb/shothari-loha/": "0746bb50bf69af51",
+      "https://nighantu.ageayurveda.com/herb/shothari-loha/": "6964480544afb795",
       "https://nighantu.ageayurveda.com/herb/shrigataka/": "dab1817c9bcec916",
       "https://nighantu.ageayurveda.com/herb/shukti-bhasma/": "abd94c635a427b0d",
       "https://nighantu.ageayurveda.com/herb/shvet-musli/": "55724a1386edc127",
@@ -1344,7 +1344,7 @@
       "https://nighantu.ageayurveda.com/herb/somavalli/": "247a3231d3d0d091",
       "https://nighantu.ageayurveda.com/herb/soubhagya-shunthi/": "3a315a8c8f4dd0ef",
       "https://nighantu.ageayurveda.com/herb/souvarchala-lavana/": "4ff8a8aeb1972049",
-      "https://nighantu.ageayurveda.com/herb/sphatika-bhasma/": "e5f92911f16b0a3a",
+      "https://nighantu.ageayurveda.com/herb/sphatika-bhasma/": "64970e4f39b713be",
       "https://nighantu.ageayurveda.com/herb/sthneyaka/": "f1b573f8a64f834b",
       "https://nighantu.ageayurveda.com/herb/sthuneyaka/": "693d6c2540ee6cdd",
       "https://nighantu.ageayurveda.com/herb/surana/": "c80a64991030936c",
@@ -4909,8 +4909,8 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "f8313e4705a5f3a6",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "2757e369cdd1db31"
     },
-    "lastSubmittedAt": "2026-12-12T03:51:01.803Z",
-    "lastSubmittedCount": 1,
+    "lastSubmittedAt": "2026-12-12T04:34:29.991Z",
+    "lastSubmittedCount": 5,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
       "https://nighantu.ageayurveda.com/about/",
@@ -10644,6 +10644,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-12T03:51:01.803Z",
+  "updatedAt": "2026-12-12T04:34:29.991Z",
   "version": 1
 }
