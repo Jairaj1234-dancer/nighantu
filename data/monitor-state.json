@@ -1191,7 +1191,7 @@
       "https://nighantu.ageayurveda.com/herb/licorice-herb/": "900502438c14fb3e",
       "https://nighantu.ageayurveda.com/herb/lodhra/": "c08b1ca849ee44ad",
       "https://nighantu.ageayurveda.com/herb/lodhrasva/": "29f10aa2365cf1ad",
-      "https://nighantu.ageayurveda.com/herb/loha-bhasma/": "97b6125de4cf8cd3",
+      "https://nighantu.ageayurveda.com/herb/loha-bhasma/": "aa7078098deda8b4",
       "https://nighantu.ageayurveda.com/herb/lohasava/": "3ba9129d5ba9c3fe",
       "https://nighantu.ageayurveda.com/herb/madanaphala/": "a352489dc0f04332",
       "https://nighantu.ageayurveda.com/herb/madayantika/": "867c81d680aeaf74",
@@ -4909,8 +4909,8 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "f8313e4705a5f3a6",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "2757e369cdd1db31"
     },
-    "lastSubmittedAt": "2026-12-12T05:54:29.109Z",
-    "lastSubmittedCount": 2,
+    "lastSubmittedAt": "2026-12-12T06:13:55.170Z",
+    "lastSubmittedCount": 1,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
       "https://nighantu.ageayurveda.com/about/",
@@ -10644,6 +10644,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-12T05:54:29.109Z",
+  "updatedAt": "2026-12-12T06:13:55.171Z",
   "version": 1
 }
