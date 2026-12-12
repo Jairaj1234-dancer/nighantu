@@ -55,8 +55,6 @@ srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Bhasmas/Sphatika-Bhasma/meta
 ## Recent safety updates
 
 - ALUMINIUM EXPOSURE CONCERN: Chronic aluminium exposure linked to neurotoxicity and possible Alzheimer's disease association (debated). Use at therapeutic doses for limited duration recommended.
-- REDUCED CORROSIVENESS: Phullana (calcination) process significantly reduces the corrosive nature of raw alum, making Bhasma form safer than crude alum
-- TOPICAL VS INTERNAL: Safer for external/topical use; internal use requires careful dosing to avoid GI irritation and aluminium accumulation
 - RENAL PATIENTS: Aluminium-containing preparations contraindicated in patients with impaired renal function due to reduced aluminium excretion capacity
 
 ## What is it made of?

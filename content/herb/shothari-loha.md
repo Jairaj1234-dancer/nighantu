@@ -53,7 +53,6 @@ Bhaishajya Ratnavali, Shotharoga Adhikara (Inflammation/Edema Chapter), Verse 42
 
 ## Recent safety updates
 
-- Contains primarily iron and herbal ingredients without mercury or arsenic - relatively safer mineral profile
 - [Yavakshara](/herb/yavakshara/) (potassium carbonate) may cause gastric irritation at high doses; should be taken with food or as directed
 - Iron overload risk with prolonged unsupervised use; periodic serum ferritin and TIBC monitoring recommended beyond 6-8 weeks
 - Contraindicated in hemochromatosis, hyperkalemia, and active peptic ulcer disease
