@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Lakshadi Thailam is a classical Ayurvedic taila, a medicated oil. Referenced in Ashtanga Hridayam (Uttarasthana - Balopacharaneeya / Paediatric chapter). One of the most important classical formulations for paediatric care (Bala Chikitsa) in Ayurveda, specifically mentioned for infant massage and child development."
+answer: "Lakshadi Thailam is a classical Ayurvedic taila, a medicated oil. Referenced in Ashtanga Hridayam, Uttarasthana 2 (Balamayapratishedha, the chapter on disorders of children). One of the most important classical formulations for paediatric care (Bala Chikitsa) in Ayurveda, specifically mentioned for infant massage and child development."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Referenced in Ashtanga Hridayam (Uttarasthana). Listed in Ayurvedic Formulary of India. One of the most widely recommended Ayurvedic paediatric oils in South Indian tradition. Manufactured by licensed pharmacies under AYUSH GMP standards."
+whoStatus: "Referenced in Ashtanga Hridayam (Uttarasthana 2). One of the most widely recommended Ayurvedic paediatric oils in South Indian tradition. Manufactured by licensed pharmacies under AYUSH GMP standards."
 aliases: ["Lakshadi Thailam", "LakshadiThailam"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Lakshadi-Th
 
 ## Where is it described in the classical texts?
 
-Ashtanga Hridayam (Uttarasthana - Balopacharaneeya / Paediatric chapter). One of the most important classical formulations for paediatric care (Bala Chikitsa) in Ayurveda, specifically mentioned for infant massage and child development.
+Ashtanga Hridayam, Uttarasthana 2 (Balamayapratishedha, the chapter on disorders of children), where the oil is named lakshadika taila (verses 54-56 in the Digital Corpus of Sanskrit numbering). One of the most important classical formulations for paediatric care (Bala Chikitsa) in Ayurveda, specifically mentioned for infant massage and child development.
 
 ## How does it work?
 
@@ -57,7 +57,7 @@ Ashtanga Hridayam (Uttarasthana - Balopacharaneeya / Paediatric chapter). One of
 
 ## What is it made of?
 
-The Ayurvedic Formulary of India recipe, every ingredient with its part and quantity, is in the composition table near the top of this page.
+The composition table near the top of this page is the Ayurvedic Formulary of India's Laksadi Taila (Part I, entry 8:49), which the formulary attributes to Bhaisajyaratnavali, Jvaradhikara 346. It is a different, shorter formula from the Ashtanga Hridayam oil described above.
 
 ## Dosage forms and preparation
 
