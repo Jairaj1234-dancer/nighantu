@@ -580,9 +580,9 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "2fd1fdfbb61a1df0",
+    "hash": "d04e2e56ac918ba7",
     "published": "2026-09-09",
-    "modified": "2026-12-10"
+    "modified": "2026-12-12"
   },
   "formulation/abhayarishta": {
     "hash": "382960740159ff08",
@@ -591,9 +591,9 @@
     "render": "9297c4f5e6b410dd"
   },
   "formulation/agastya-haritaki-rasayana": {
-    "hash": "afc127e35aaa112a",
+    "hash": "d2f9ec902077e8ea",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-12",
     "render": "1cbc09a9246ba12e"
   },
   "formulation/agnitundi-vati": {
@@ -723,9 +723,9 @@
     "render": "0288c6df629b5504"
   },
   "formulation/avipattikar-churna": {
-    "hash": "b6a173a62e583ba8",
+    "hash": "e29cd8475158b225",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-12",
     "render": "94f443aee92c4de4"
   },
   "formulation/badama-taila": {
@@ -818,9 +818,9 @@
     "render": "d97a08fc53ab2690"
   },
   "formulation/chitrakadi-vati": {
-    "hash": "aa4122a0ddcc7ebd",
+    "hash": "1ace3f0af55a6f9d",
     "published": "2026-09-09",
-    "modified": "2026-12-02",
+    "modified": "2026-12-12",
     "render": "3e90017ceee8f282"
   },
   "formulation/chyawanprash": {
@@ -878,9 +878,9 @@
     "render": "1ef8b481302f93fc"
   },
   "formulation/dhanwantaram-kashayam": {
-    "hash": "344399d51fb58fd2",
+    "hash": "fc6728867b23a9e3",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "bd5a16168b0f4848"
   },
   "formulation/dhanwantaram-thailam": {
@@ -908,9 +908,9 @@
     "render": "e558086b424a13ad"
   },
   "formulation/eladi-thailam": {
-    "hash": "25098bba2bf33471",
+    "hash": "137f4addd5f40ca6",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "e14adc054b21df22"
   },
   "formulation/eladi-vati": {
@@ -980,9 +980,9 @@
     "render": "08d510335f8904e1"
   },
   "formulation/haridra-khanda": {
-    "hash": "aa9212297e3f3e5d",
+    "hash": "3002082a29d7ec6e",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-12",
     "render": "f8a1f8c8e89f976a"
   },
   "formulation/himasagara-thailam": {
@@ -1052,9 +1052,9 @@
     "render": "716bce19b35cb945"
   },
   "formulation/kalyanaka-ghritam": {
-    "hash": "d588b2e74125469a",
+    "hash": "5fb47bd538a2a553",
     "published": "2026-09-09",
-    "modified": "2026-12-07",
+    "modified": "2026-12-12",
     "render": "fede5cf1ab079716"
   },
   "formulation/kanchanara-guggulu": {
@@ -1064,9 +1064,9 @@
     "render": "0f0a3f14a839ec33"
   },
   "formulation/kanthasudharak-vati": {
-    "hash": "f31ee1c746b1504f",
+    "hash": "f9df4eca0ca33f07",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "262ce7b59c0beb37"
   },
   "formulation/kapha-shirodhara-taila": {
@@ -1094,9 +1094,9 @@
     "render": "f15fb7f558780e19"
   },
   "formulation/karpooradi-thailam": {
-    "hash": "446eb999c9d62169",
+    "hash": "1625a8e46640ade6",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "546bb0a52e094faa"
   },
   "formulation/khadiradi-vati": {
@@ -1160,9 +1160,9 @@
     "render": "390c1d6f3d826d7e"
   },
   "formulation/lakshadi-thailam": {
-    "hash": "06482c782f82d8b3",
+    "hash": "3c602169bfc1e235",
     "published": "2026-09-09",
-    "modified": "2026-12-02",
+    "modified": "2026-12-12",
     "render": "399a1e976a3c5564"
   },
   "formulation/lavangadi-vati": {
@@ -1190,9 +1190,9 @@
     "render": "8ea32ca314b262c7"
   },
   "formulation/mahayograj-guggul": {
-    "hash": "3bbc2f8e74839bae",
+    "hash": "e1ee48a33b651ebc",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-12",
     "render": "eb771828bedb775e"
   },
   "formulation/mishraka-sneha": {
@@ -1660,7 +1660,7 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "272fa316b3dbeb92",
+    "hash": "ba6d152b394f62df",
     "published": "2026-09-09",
     "modified": "2026-12-12"
   },
@@ -1851,9 +1851,9 @@
     "render": "a8346f77e0055bfa"
   },
   "herb/aragwadha": {
-    "hash": "71102379ba286044",
+    "hash": "c216845199141864",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "4c11f76121eac5bc"
   },
   "herb/aranya-jeeraka": {
