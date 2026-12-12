@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Guggulus-Resin-Based"
-answer: "Mahayograj Guggul is a classical Ayurvedic guggulu, a resin-based preparation. It is listed in the Ayurvedic Formulary of India (AFI) Part I. CCRAS has set quality standards for it, and validated UHPLC/HPTLC quality control methods have been published."
+answer: "Mahayograj Guggul is a classical Ayurvedic guggulu, a resin-based preparation. It is listed in the Ayurvedic Formulary of India (AFI) Part I as Maha Yogaraja Guggulu (entry 5:6). CCRAS has set quality standards for it, and validated UHPLC/HPTLC quality control methods have been published."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Formulary of India (AFI) Part I. CCRAS has set quality standards for it, and validated UHPLC/HPTLC quality control methods have been published."
+whoStatus: "Listed in the Ayurvedic Formulary of India (AFI) Part I as Maha Yogaraja Guggulu (entry 5:6). CCRAS has set quality standards for it, and validated UHPLC/HPTLC quality control methods have been published."
 aliases: ["Mahayograj Guggul", "MahayograjGuggul"]
 tags: ["ayurveda", "formulation", "guggulu", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Guggulus-Resin-Based/Mahayograj-G
 
 ## Where is it described in the classical texts?
 
-Bhaishajya Ratnavali (Amavata Chikitsa); also referenced in Sharangdhara Samhita and Yoga Ratnakara
+Sharangadhara Samhita, Madhyama Khanda 7, verses 56-60, the source the Ayurvedic Formulary of India (Part I, entry 5:6) gives. The Bhaishajya Ratnavali (Amavata Chikitsa) formula the formulary cites belongs to its Yogaraja Guggulu (entry 5:7), a different formula. Also referenced in Yoga Ratnakara
 
 ## How does it work?
 
