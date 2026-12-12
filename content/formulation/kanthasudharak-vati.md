@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Vatis-Tablets"
-answer: "Kanthasudharak Vati is a classical Ayurvedic vati, a herbal tablet or pill. Listed in Ayurvedic Formulary of India (AFI)."
+answer: "Kanthasudharak Vati is an Ayurvedic vati, a herbal tablet or pill. It is not listed in the Ayurvedic Formulary of India, Parts I and II, and no classical text source for it could be traced."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI); individual ingredients (Glycyrrhiza glabra, Elettaria cardamomum, Syzygium aromaticum) monographed in Ayurvedic Pharmacopoeia of India (API) Part I"
+whoStatus: "Not listed in the Ayurvedic Formulary of India, Parts I and II; individual ingredients (Glycyrrhiza glabra, Elettaria cardamomum, Syzygium aromaticum) monographed in Ayurvedic Pharmacopoeia of India (API) Part I"
 aliases: ["Kanthasudharak Vati", "KanthasudharakVati"]
 tags: ["ayurveda", "formulation", "vati", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -38,7 +38,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Vatis-Tablets/Kanthasudharak-Vati
 
 ## Where is it described in the classical texts?
 
-Referenced in Bhaishajya Ratnavali and Yoga Ratnakara (Kasa/Swarabheda Chikitsa - cough and voice disorder treatment sections); later elaborated in regional Ayurvedic formularies
+No classical text source for this formula could be traced, and it is not in the Ayurvedic Formulary of India, Parts I and II.
 
 ## How does it work?
 
