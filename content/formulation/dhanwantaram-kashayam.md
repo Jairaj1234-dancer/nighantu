@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Kashayams-Decoctions"
-answer: "Dhanwantaram Kashayam is a classical Ayurvedic kashaya, a water decoction. Listed in the Ayurvedic Formulary of India (AFI). Referenced in Ashtanga Hridayam and Yogaratnakara. Described as a premier postpartum tonic and Vata-balancing formulation with 42 herbs."
+answer: "Dhanwantaram Kashayam is a classical Ayurvedic kashaya, a water decoction. Referenced in Ashtanga Hridayam and Yogaratnakara. Described as a premier postpartum tonic and Vata-balancing formulation with 42 herbs."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Formulary of India (AFI). Referenced in Ashtanga Hridayam and Yogaratnakara. Widely manufactured by licensed Ayurvedic pharmacies under GMP standards."
+whoStatus: "Referenced in Ashtanga Hridayam and Yogaratnakara. Widely manufactured by licensed Ayurvedic pharmacies under GMP standards."
 aliases: ["Dhanwantaram Kashayam", "DhanwantaramKashayam"]
 tags: ["ayurveda", "formulation", "kashayam", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
