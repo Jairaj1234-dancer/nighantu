@@ -6,15 +6,15 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Lehams-Avalehas-Pastes"
-answer: "Haridra Khanda is a classical Ayurvedic khanda, a granular herbal confection. Referenced in Ayurvedic Pharmacopoeia of India (API)."
+answer: "Haridra Khanda is a classical Ayurvedic khanda, a granular herbal confection. Listed in the Ayurvedic Formulary of India (AFI), Part I, entry 3:31."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Referenced in Ayurvedic Pharmacopoeia of India (API) published by Ministry of Health and Family Welfare, Department of AYUSH; standard physicochemical parameters established; used in Indian government Ayurvedic hospitals"
+whoStatus: "Listed in the Ayurvedic Formulary of India (AFI), Part I, entry 3:31, which attributes it to Bhaisajyaratnavali, Sitapittodardakothadhikara, 12-14; standard physicochemical parameters established"
 aliases: ["Haridra Khanda", "HaridraKhanda"]
 tags: ["ayurveda", "formulation", "leham", "rasayana", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part I, entry 3:31"]
 productHints: []
 words: 454
 srcRel: "Ayurveda/Herbs/Classical-Formulations/Lehams-Avalehas-Pastes/Haridra-Khanda/meta-analysis.md"
