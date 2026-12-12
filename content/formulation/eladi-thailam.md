@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Eladi Thailam is a classical Ayurvedic taila, a medicated oil. Listed in Ayurvedic Formulary of India (AFI). Available in both sesame oil and coconut oil (Eladi Kera Thailam) bases."
+answer: "Eladi Thailam is a classical Ayurvedic taila, a medicated oil. Available in both sesame oil and coconut oil (Eladi Kera Thailam) bases."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI). Primary reference in Sahasrayogam (Taila Prakarana). Both sesame oil and coconut oil variants are officially recognized. Manufactured under GMP standards by licensed Kerala Ayurvedic pharmacies."
+whoStatus: "Primary reference in Sahasrayogam (Taila Prakarana). Not in the Ayurvedic Formulary of India, Parts I and II, which list Eladi Ghrta, Curna and Gutika but no Eladi Taila. Manufactured under GMP standards by licensed Kerala Ayurvedic pharmacies."
 aliases: ["Eladi Thailam", "EladiThailam"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
