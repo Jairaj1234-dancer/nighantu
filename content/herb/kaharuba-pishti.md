@@ -48,7 +48,6 @@ srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Pishtis/Kaharuba-Pishti/meta
 ## Recent safety updates
 
 - Amber is fossilized tree resin; tested heavy metals (As, Hg, Cd, Pb) were below permissible limits
-- Possibly safe for most people with no reported side effects at therapeutic doses; maximum daily dose should not exceed 1500 mg to avoid headache
 - Microbial contamination and total microbial count found within permissible limits in analytical studies
 
 ## What is it made of?

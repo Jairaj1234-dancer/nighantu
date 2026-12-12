@@ -47,7 +47,6 @@ srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Pishtis/Pravala-Pishti/meta-
 
 ## Recent safety updates
 
-- GENERALLY SAFE: Like [Mukta Pishti](/herb/mukta-pishti/), [Pravala Pishti](/herb/pravala-pishti/) is essentially a natural coral calcium supplement; heavy-metal content depends on sourcing and should be tested
 - Dose-dependent side effects: Excess intake (>2500 mg/day) can cause abdominal distension, flatulence, loss of appetite, and risk of kidney stone formation due to hypercalcemia
 - Environmental concern: Coral harvesting raises ecological sustainability questions; sourcing from sustainable or cultivated coral stocks is recommended
 - Quality control: Marine-derived products should be tested for marine pollutants, microbiological contamination, and heavy metal residues; GMP-certified sourcing essential
