@@ -11,7 +11,7 @@ botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI); standardized with physicochemical parameters including ash value, acid insoluble ash, solid content, loss on drying, fat content, and HPTLC analysis"
+whoStatus: "Listed in Ayurvedic Formulary of India (AFI), Part I, entry 3:1; standardized with physicochemical parameters including ash value, acid insoluble ash, solid content, loss on drying, fat content, and HPTLC analysis"
 aliases: ["Agastya Haritaki Rasayana", "AgastyaHaritakiRasayana"]
 tags: ["ayurveda", "formulation", "rasayana", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Rasayanas-Rejuvenatives/Agastya-H
 
 ## Where is it described in the classical texts?
 
-Charaka Samhita, Chikitsa Sthana 17th chapter (Kasa Chikitsa: 57-62); Ashtanga Hridayam; attributed to sage Agastya; Rasatarangini (17th century CE)
+Charaka Samhita, Chikitsa Sthana 18th chapter (Kasa Chikitsa: 57-62); Ashtanga Hridayam; attributed to sage Agastya; Rasatarangini (17th century CE)
 
 ## How does it work?
 
