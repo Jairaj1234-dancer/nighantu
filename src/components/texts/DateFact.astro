@@ -1,0 +1,28 @@
+---
+/**
+ * A dated fact as a key-facts cell: the date in the source's own terms, the source with volume and
+ * page, and every other view on record. A view with no named source is described, never dated, so
+ * the cell cannot carry a date nobody stands behind.
+ */
+interface Source { cite: string; url?: string | null; basis?: string }
+interface View { view: string; held?: string; source?: string | null; note?: string }
+interface Props { display: string; sources: Source[]; disagreement?: View[]; agreement?: string }
+const { display, sources, disagreement = [], agreement } = Astro.props;
+---
+<span class="date-display">{display}</span>
+{sources.map((s) => (
+  <span class="date-src">
+    {s.url ? <a href={s.url} rel="noopener">{s.cite}</a> : s.cite}{s.basis && <>. {s.basis}</>}
+  </span>
+))}
+{agreement === 'unverifiable' && <span class="date-src"><em>No dated passage found in the source yet.</em></span>}
+{disagreement.length > 0 && (
+  <ul class="date-views">
+    {disagreement.map((d) => (
+      <li>
+        <strong>Other view:</strong> {d.view}{d.held && <>, {d.held}</>}{d.source && <> ({d.source})</>}.
+        {d.note && <> {d.note}</>}
+      </li>
+    ))}
+  </ul>
+)}

@@ -1,0 +1,104 @@
+---
+/**
+ * Page for one samhita: dated layers, sthanas and chapters, commentaries, editions and open
+ * copies. Chapters are listed in native <details> so the 120 rows do not need a script to fold.
+ */
+import DateFact from './DateFact.astro';
+import { abs } from '../../lib/site';
+
+interface Props { t: any; canonical: string; built: string }
+const { t, canonical, built } = Astro.props;
+const total = t.sthanas.reduce((n: number, s: any) => n + s.chapters.length, 0);
+const held = t.sthanas.reduce((n: number, s: any) => n + s.dcsHeld, 0);
+---
+
+<p class="answer">
+  The {t.title} (<span lang="sa-Latn">{t.iast}</span>) is one of the three great compendia of Ayurveda. It records
+  {t.author}. It has {t.sthanas.length} sections (sthana) and {total} chapters. Meulenbeld places Caraka's
+  redaction between about 100 BCE and 150-200 CE and Dṛḍhabala's completion in 300-500 CE.
+</p>
+
+<table class="facts">
+  <caption>Key facts</caption>
+  <tbody>
+    <tr><th scope="row">Sanskrit title</th><td><span lang="sa-Latn">{t.iast}</span> <span class="deva" lang="sa">{t.devanagari}</span></td></tr>
+    <tr><th scope="row">Authorship</th><td>{t.author}</td></tr>
+    {t.dates.map((d: any) => (
+      <tr>
+        <th scope="row">Date: {d.layer}</th>
+        <td><DateFact display={d.display} sources={[{ cite: d.cite, url: 'https://archive.org/details/Meulenbeld-HIML' }]} /></td>
+      </tr>
+    ))}
+    <tr><th scope="row">Genre</th><td>{t.genre}</td></tr>
+    <tr><th scope="row">Structure</th><td>{t.sthanas.length} sthanas, {total} chapters. {t.structureNote}</td></tr>
+    <tr><th scope="row">Legal status</th><td>{t.schedule}</td></tr>
+  </tbody>
+</table>
+
+<p class="meta">Only Meulenbeld's ranges are shown so far. Other scholars date these layers differently; their views will be added here once each is checked on the page it is cited from.</p>
+
+<h2 id="sthanas">Sthanas and chapters</h2>
+<p>{t.chapterNameBasis} The Digital Corpus of Sanskrit holds {held} of the {total} chapters.</p>
+<div class="sthanas">
+  {t.sthanas.map((s: any, i: number) => (
+    <details class="sthana" open={i === 0}>
+      <summary>
+        <span class="sthana-name" lang="sa-Latn">{s.name}</span>
+        <span class="sthana-meta">{s.chapters.length} chapters · {s.dcsHeld} in DCS</span>
+      </summary>
+      <ol class="chapters">
+        {s.chapters.map((c: any) => (
+          <li value={c.n}>
+            <span class="loc">{s.abbr} {c.n}</span>
+            {c.name ? <span lang="sa-Latn">{c.name}</span> : <span class="muted">name to be checked in a printed edition</span>}
+            {c.dcs && <span class="pill">DCS</span>}
+          </li>
+        ))}
+      </ol>
+    </details>
+  ))}
+</div>
+
+<h2 id="commentaries">Commentaries</h2>
+<p>Dates are Meulenbeld's, with volume and page. Where the pages read so far give no date, the row says so instead of supplying one.</p>
+<div class="tablewrap">
+  <table class="data">
+    <caption class="vh">Commentaries on the {t.title}</caption>
+    <thead><tr><th scope="col">Commentary</th><th scope="col">Author</th><th scope="col">Date</th><th scope="col">Open copy</th></tr></thead>
+    <tbody>
+      {t.commentaries.map((c: any) => (
+        <tr>
+          <td lang="sa-Latn">{c.name}</td>
+          <td lang="sa-Latn">{c.author}</td>
+          <td>
+            {c.agreement === 'unverifiable'
+              ? <span class="muted">not dated in the HIML pages read so far</span>
+              : <>{c.display}<span class="date-src">{c.cite}</span></>}
+          </td>
+          <td>{c.openCopy ? <a href={c.openCopy.url} rel="noopener">{c.openCopy.label}</a> : <span class="muted">none found</span>}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<h2 id="editions">Editions and open copies</h2>
+<h3>Printed editions</h3>
+<ul>
+  {t.editions.map((e: any) => (
+    <li>{e.editor}, <i>{e.title}</i>, {e.publisher}, {e.year}. <a href={e.url} rel="noopener">Scan</a> <span class="muted">({e.licence})</span></li>
+  ))}
+</ul>
+<h3>Digital texts</h3>
+<ul>
+  {t.openCopies.map((o: any) => (
+    <li><a href={o.url} rel="noopener">{o.where}</a>: {o.label} <span class="muted">({o.licence})</span></li>
+  ))}
+</ul>
+
+<aside class="cite" id="cite">
+  <strong>How to cite</strong>
+  Cite by sthana, chapter and verse, for example Ca Sū 1.41, and name the edition, because verse numbers differ
+  between printings. For this page: Age Ayurveda. &ldquo;{t.title}.&rdquo; <i>Age Ayurveda Nighantu</i>.
+  <code>{abs(canonical)}</code>
+</aside>

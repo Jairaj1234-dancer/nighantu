@@ -1,0 +1,116 @@
+---
+/**
+ * One varga of a nighantu: every entry with its count of names, verse locators and a link to the
+ * site's page for the same dravya. Same table as /bhavaprakasha/<varga>/, plus the count check.
+ */
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { TEXTS, confirmedEntries } from '../../../lib/texts';
+import { SITE_NAME, abs, rel } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return Object.values(TEXTS)
+    .filter((r) => r.kind === 'nighantu')
+    .flatMap((r) => r.data.vargas.map((v: any, i: number, all: any[]) => ({
+      params: { slug: r.data.slug, varga: v.slug },
+      props: { t: r.data, v, prev: all[i - 1] ?? null, next: all[i + 1] ?? null },
+    })));
+}
+
+const { t, v, prev, next } = Astro.props as any;
+const canonical = `/text/${t.slug}/${v.slug}/`;
+/** Only entries the text confirms are published; the rest stay in the data file, flagged. */
+const entries = confirmedEntries(v);
+const isLink = (p: any) => p.confidence === 'high' || p.confidence === 'medium';
+const linked = entries.filter((e: any) => e.pages.some(isLink));
+const description = v.enumerated
+  ? `${v.name}, varga ${v.number} of the ${t.title}: ${entries.length} entries with their verse numbers and count of names${linked.length ? `, ${linked.length} linked to a herb page` : ''}.`
+  : `${v.name}, varga ${v.number} of the ${t.title}, on ${v.kindLabel}: ${v.verses} verses.`;
+
+const PARSE: Record<string, string> = {
+  'count+properties': 'count and next verse',
+  count: 'text states a count',
+  properties: 'next verse',
+  unconfirmed: 'unchecked',
+};
+
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Nighantu', item: abs('/') },
+      { '@type': 'ListItem', position: 2, name: 'Classical texts', item: abs('/chronology/') },
+      { '@type': 'ListItem', position: 3, name: t.title, item: abs(`/text/${t.slug}/`) },
+      { '@type': 'ListItem', position: 4, name: v.name, item: abs(canonical) },
+    ],
+  },
+];
+---
+<Base title={`${v.name} (${t.title} ${v.number}): entries and verses · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+  <Crumbs trail={[{ label: 'Classical texts', href: '/chronology/' }, { label: t.title, href: `/text/${t.slug}/` }, { label: v.name }]} />
+  <h1 lang="sa-Latn">{v.name}</h1>
+  <p class="binomial">{t.title}, varga {v.number} of {t.structure.vargas}</p>
+
+  {v.enumerated ? (
+    <p class="answer">
+      The <span lang="sa-Latn">{v.name}</span> is varga {v.number} of the {t.title}. It holds {entries.length} entries confirmed by the text
+      across {v.verses} verses{linked.length > 0 && <>, of which {`${linked.length} ${linked.length === 1 ? 'is' : 'are'}`} linked to a page on this site</>}.
+      Each entry is one substance with its list of names.
+    </p>
+  ) : (
+    <p class="answer">
+      The <span lang="sa-Latn">{v.name}</span> is varga {v.number} of the {t.title}. It covers {v.kindLabel} in
+      {v.verses} verses. It is counted in this index but not yet broken into entries.
+    </p>
+  )}
+
+  {v.gap && <p class="safety-gap"><strong>Gap in the source.</strong> {v.gap}</p>}
+
+  {v.enumerated && (
+    <div class="tablewrap">
+      <table class="data">
+        <caption class="vh">Entries of the {v.name}, with names, verses and links</caption>
+        <thead>
+          <tr>
+            <th scope="col">Entry</th>
+            <th scope="col" class="num">Names</th>
+            <th scope="col">Verses</th>
+            <th scope="col">Check</th>
+            <th scope="col">Page on this site</th>
+          </tr>
+        </thead>
+        <tbody>
+          {entries.map((e: any) => (
+            <tr>
+              <td lang="sa-Latn">{e.sanskrit}</td>
+              <td class="num">{e.synonyms}{e.statedCount && e.statedCount !== e.synonyms && <span class="muted" title="the count the text itself states"> of {e.statedCount}</span>}</td>
+              <td class="nowrap"><span title="names">{e.synonymVerses}</span>{e.verses !== e.synonymVerses && <span class="muted"> (entry {e.verses})</span>}</td>
+              <td><span class="check check-ok">{PARSE[e.parse] ?? e.parse}</span>{e.statedCount && e.statedCount !== e.synonyms && <span class="gap-flag"> counts differ</span>}</td>
+              <td>
+                {e.pages.map((p: any, i: number) => (
+                  <>{i > 0 && ', '}{isLink(p) ? <a href={rel(`/herb/${p.slug}/`)}>{p.title}</a> : <span>{p.title}</span>}{p.confidence === 'medium' && <span class="muted"> (name match)</span>}{p.confidence === 'low' && <span class="muted"> (possible match, not checked)</span>}</>
+                ))}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )}
+
+  <p class="meta">
+    Verse numbers are Digital Corpus of Sanskrit numbering{v.dcsUrl && <> (<a href={v.dcsUrl} rel="noopener">source file</a>)</>},
+    not yet checked against a printed edition; cite the printed edition alongside them. Only entries the text itself
+    confirms, by stating its count of names or by opening the next verse with the headword, are listed.
+    A page is linked only where the match is checked or the name matches exactly; a possible match is named without a link. Names gives how many names the entry lists, and where the text states its own
+    count and it differs, that count too. Verses give the list of names, then the whole entry with its properties.
+  </p>
+
+  <p>
+    {prev && <a href={rel(`/text/${t.slug}/${prev.slug}/`)}>Previous: {prev.number}. {prev.name}</a>}
+    {prev && next && ' · '}
+    {next && <a href={rel(`/text/${t.slug}/${next.slug}/`)}>Next: {next.number}. {next.name}</a>}
+  </p>
+  <p><a href={rel(`/text/${t.slug}/`)}>All vargas of the {t.title}, and how the index is made</a>.</p>
+</Base>

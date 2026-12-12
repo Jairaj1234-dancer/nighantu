@@ -1,0 +1,150 @@
+---
+/**
+ * Chronology of the classical texts, each placed by the date range its cited source gives.
+ *
+ * Built to work without JavaScript. Each row states its date in words with volume and page, so the
+ * bars are a picture of the text beside them, hidden from screen readers. The genre filter is a set
+ * of radio buttons and a CSS :has() rule; a browser without :has() simply shows every row.
+ *
+ * A range drawn faded at one end is open there ("before 850", "not earlier than 1200"). Other views
+ * that the same source reports are drawn as thin hatched bars under the main one and named in text.
+ */
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { getCollection } from 'astro:content';
+import { CHRONOLOGY, TEXTS, fmtYear } from '../../lib/texts';
+import { SITE_NAME, abs, rel } from '../../lib/site';
+
+const { axis, genres, rows, unplaced } = CHRONOLOGY;
+
+/** Every classical-text page, linked once above the chart: the data-built hubs and the Markdown text collection. */
+const TEXT_PAGES = [
+  ...Object.values(TEXTS).map((r) => ({ title: r.data.title, href: `/text/${r.data.slug}/` })),
+  ...(await getCollection('text')).map((e) => ({ title: e.data.title, href: `/text/${e.data.slug}/` })),
+].sort((a, b) => a.title.localeCompare(b.title, 'en'));
+const span = axis.end - axis.start;
+const pos = (y: number) => ((y - axis.start) / span) * 100;
+const bar = (s: number, e: number) => {
+  const w = Math.max(pos(e) - pos(s), 0.6);
+  return `left:${pos(s).toFixed(2)}%;width:${w.toFixed(2)}%`;
+};
+const ticks: number[] = [];
+for (let y = 0; y <= axis.end; y += 300) ticks.push(y);
+ticks.unshift(axis.start);
+
+const genreKeys = Object.keys(genres).filter((g) => rows.some((r: any) => r.genre === g));
+const filterCss = genreKeys
+  .map((g) => `.chrono:has(#g-${g}:checked) .chrono-row:not([data-genre="${g}"]){display:none}`)
+  .join('\n');
+
+const canonical = '/chronology/';
+const description = `${rows.length} classical Ayurvedic texts placed by date range, each date cited to volume and page of Meulenbeld's History of Indian Medical Literature, with the other views it reports.`;
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Nighantu', item: abs('/') },
+      { '@type': 'ListItem', position: 2, name: 'Chronology', item: abs(canonical) },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Chronology of classical Ayurvedic texts',
+    numberOfItems: rows.length,
+    itemListElement: rows.map((r: any, i: number) => ({ '@type': 'ListItem', position: i + 1, name: r.text })),
+  },
+];
+---
+<Base title={`Chronology of the classical Ayurvedic texts, with cited dates · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+  <style is:inline set:html={filterCss}></style>
+  <Crumbs trail={[{ label: 'Chronology' }]} />
+  <h1>Chronology of the classical texts</h1>
+
+  <p class="answer">
+    Most classical Ayurvedic texts cannot be dated to a year. This page places {rows.length} of them by the range their
+    source gives, cited to volume and page of G.J. Meulenbeld's <i>A History of Indian Medical Literature</i>
+    (1999-2002). Where scholars disagree, the other views that work reports are shown beside the main range,
+    attributed as Meulenbeld attributes them, with his page.
+  </p>
+
+  <nav class="text-links" aria-label="Classical text pages">
+    <p>
+      Text pages: <a href={rel('/nighantus/')}>the nighantus (classical lexicons)</a>
+      {TEXT_PAGES.map((p) => <> · <a href={rel(p.href)}>{p.title}</a></>)}
+    </p>
+  </nav>
+
+  <section class="chrono" aria-labelledby="chrono-h">
+    <h2 id="chrono-h" class="vh">Texts by date</h2>
+    <fieldset class="chrono-filter">
+      <legend>Show</legend>
+      <label><input type="radio" name="genre" id="g-all" checked /> All</label>
+      {genreKeys.map((g) => (
+        <label><input type="radio" name="genre" id={`g-${g}`} /> {genres[g]}</label>
+      ))}
+    </fieldset>
+
+    <div class="chrono-axis" aria-hidden="true">
+      <span class="chrono-label-col"></span>
+      <div class="chrono-track">
+        {ticks.map((y) => <span class="tick" style={`left:${pos(y).toFixed(2)}%`}>{fmtYear(y).replace(' CE', '')}</span>)}
+      </div>
+    </div>
+
+    <ol class="chrono-list">
+      {rows.map((r: any) => (
+        <li class="chrono-row" data-genre={r.genre}>
+          <div class="chrono-label-col">
+            <span class="chrono-title">{r.link ? <a href={rel(r.link)}>{r.text}</a> : r.text}</span>
+            <span class="chrono-author">{r.author}</span>
+            <span class="chrono-date">{r.display}</span>
+            <span class="chrono-cite">{r.url ? <a href={r.url} rel="noopener">{r.cite}</a> : r.cite}</span>
+            {r.alt.length > 0 && (
+              <ul class="chrono-alt">
+                {r.alt.map((a: any) => <li>Other view: {a.who}. <span class="muted">Drawn as roughly {fmtYear(a.s)} to {fmtYear(a.e)}.</span></li>)}
+              </ul>
+            )}
+            {r.layer && <span class="chrono-alt-one">Later layer: {r.layer.label.replace(/\.$/, "")}.</span>}
+          </div>
+          <div class="chrono-track" aria-hidden="true">
+            {ticks.map((y) => <span class="gridline" style={`left:${pos(y).toFixed(2)}%`}></span>)}
+            <span class={`bar g-${r.genre}${r.startOpen ? ' open-start' : ''}${r.endOpen ? ' open-end' : ''}`} style={bar(r.start, r.end)}></span>
+            {r.layer && <span class={`bar layer g-${r.genre}`} style={bar(r.layer.s, r.layer.e)}></span>}
+            {r.alt.map((a: any) => <span class="bar alt" style={bar(a.s, a.e)}></span>)}
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <h2 id="key">Reading the bars</h2>
+  <ul class="chrono-key">
+    <li><span class="swatch"></span> The range the cited source gives.</li>
+    <li><span class="swatch open-end"></span> Faded at one end: the source gives only a limit there ("before", "not earlier than").</li>
+    <li><span class="swatch alt"></span> Hatched: another scholar's view, as the same source reports it.</li>
+    <li><span class="swatch layer"></span> Lighter segment: a later layer of the same work.</li>
+  </ul>
+  <p>
+    The bars are drawn from our reading of each cited range and are a picture of the words beside them, not extra
+    precision. "c. 7th century" is drawn as 600 to 700. A date that is common in textbooks but not yet traced to a named
+    source is not drawn at all.
+  </p>
+
+  {unplaced.length > 0 && (
+    <>
+      <h2 id="unplaced">Not yet placed</h2>
+      <p>No dated passage has been found for these yet, so they are listed without a date rather than given one. Each line says what has been looked at.</p>
+      <ul>
+        {unplaced.map((u: any) => <li>{u.text}, {u.author}. <span class="muted">{u.cite}</span></li>)}
+      </ul>
+    </>
+  )}
+
+  <aside class="cite" id="cite">
+    <strong>How to cite</strong>
+    Cite the source given for each date, not this page. For the page itself: Age Ayurveda. &ldquo;Chronology of the
+    classical texts.&rdquo; <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
+  </aside>
+</Base>

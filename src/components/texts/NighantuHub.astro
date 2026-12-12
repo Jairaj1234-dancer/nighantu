@@ -1,0 +1,126 @@
+---
+/**
+ * Hub page for one nighantu: key facts with a cited date range, its vargas, editions, open copies
+ * and how to cite. Modelled on /bhavaprakasha/, so the two read as one family of pages.
+ */
+import DateFact from './DateFact.astro';
+import { abs, rel } from '../../lib/site';
+import { confirmedEntries } from '../../lib/texts';
+
+interface Props { t: any; canonical: string }
+const { t, canonical } = Astro.props;
+const copies = t.openCopies.filter((o: any) => o.url);
+const enumerated = t.vargas.filter((v: any) => v.enumerated);
+const isLink = (p: any) => p.confidence === 'high' || p.confidence === 'medium';
+const linkedIn = (v: any) => confirmedEntries(v).filter((e: any) => e.pages.some(isLink)).length;
+const linked = enumerated.reduce((n: number, v: any) => n + linkedIn(v), 0);
+const confirmed = enumerated.reduce((n: number, v: any) => n + confirmedEntries(v).length, 0);
+const licenceLabel = (l: string) => ({
+  PD: 'public domain', 'MODERN-CITE': 'in copyright: cite verse numbers, do not copy', 'GOVT-CITE': 'government copyright: cite, do not copy',
+} as Record<string, string>)[l] ?? l;
+---
+
+<p class="answer">
+  The {t.title} (<span lang="sa-Latn">{t.iast}</span>, also called the <span lang="sa-Latn">{t.altTitle}</span>) is a
+  Sanskrit lexicon of medicinal substances by {t.author}. Meulenbeld's <i>History of Indian Medical Literature</i> places it in the {t.date.display}. It is arranged in
+  {t.structure.vargas} chapters (varga), {enumerated.length} of which describe drugs, foods, waters and minerals
+  entry by entry. This page lists every varga and links {linked} entries to this site's own page for the same dravya.
+</p>
+
+<table class="facts">
+  <caption>Key facts</caption>
+  <tbody>
+    <tr><th scope="row">Sanskrit title</th><td><span lang="sa-Latn">{t.iast}</span> <span class="deva" lang="sa">{t.devanagari}</span></td></tr>
+    <tr><th scope="row">Also called</th><td lang="sa-Latn">{t.altTitle}</td></tr>
+    <tr><th scope="row">Author</th><td>{t.author}</td></tr>
+    <tr><th scope="row">Date</th><td><DateFact display={t.date.display} sources={t.date.sources} disagreement={t.date.disagreement} /></td></tr>
+    <tr><th scope="row">Genre</th><td>Nighantu (lexicon of drug names and properties)</td></tr>
+    <tr><th scope="row">Structure</th><td>{t.structure.vargas} vargas; {t.structure.versesDcs.toLocaleString('en')} verses in the DCS copy</td></tr>
+    <tr>
+      <th scope="row">Entries indexed here</th>
+      <td>
+        {confirmed} entries in {t.structure.dravyaVargasParsed} vargas, each confirmed by the text's own count of names or by the next verse opening with the headword. Entries that could not be confirmed this way are not listed yet.
+        <span class="date-src">A secondary overview gives about {t.structure.secondaryTotal.value.toLocaleString('en')} dravyas for the whole work ({t.structure.secondaryTotal.source}).</span>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">Editions</th>
+      <td>
+        <ul class="facts-list">
+          {t.editions.map((e: any) => (
+            <li>
+              {e.editor && e.editor !== 'not given (scan title)' && <>{e.editor}, </>}{e.title && <i>{e.title}</i>}{e.title && ', '}{e.publisher}, {e.year}
+              <span class="date-src">{licenceLabel(e.licence)}{e.verified === false && '; details not yet checked against a copy'}</span>
+            </li>
+          ))}
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row">Open copies</th>
+      <td>
+        <ul class="facts-list">
+          {copies.map((o: any) => (
+            <li><a href={o.url} rel="noopener">{o.where}</a>: {o.label}</li>
+          ))}
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="vargas">The {t.structure.vargas} vargas</h2>
+<p>
+  Varga numbers follow each chapter's own closing verse, which states its place in the work. The
+  Digital Corpus of Sanskrit stores some chapters in a different order. Verse counts are DCS counts, and entries are
+  those the text confirms.
+</p>
+<div class="tablewrap">
+  <table class="data">
+    <caption class="vh">The vargas of the {t.title}</caption>
+    <thead>
+      <tr>
+        <th scope="col">No.</th><th scope="col">Varga</th><th scope="col">Contents</th>
+        <th scope="col" class="num">Verses</th><th scope="col" class="num">Entries</th><th scope="col" class="num">With a page here</th>
+      </tr>
+    </thead>
+    <tbody>
+      {t.vargas.map((v: any) => (
+        <tr>
+          <td class="num">{v.number}</td>
+          <td><a href={rel(`/text/${t.slug}/${v.slug}/`)} lang="sa-Latn">{v.name}</a>{v.gap && <span class="gap-flag" title={v.gap}> incomplete in DCS</span>}</td>
+          <td>{v.kindLabel}</td>
+          <td class="num">{v.verses}</td>
+          <td class="num">{v.enumerated ? confirmedEntries(v).length : <span class="muted">not yet listed</span>}</td>
+          <td class="num">{v.enumerated ? linkedIn(v) : ''}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<h2 id="method">Source and method</h2>
+<p>
+  The text is read from the <a href={t.source.repo} rel="noopener">Digital Corpus of Sanskrit</a> (Oliver Hellwig,
+  {t.source.licence}), pinned at commit <code>{t.source.commit.slice(0, 8)}</code>. An entry is a list of names for one
+  substance. Its headword is the word the following properties verse opens with, or failing that the first name the
+  varga's opening list of contents also gives. Only headwords, counts and verse numbers are published here, never
+  verse text. A dravya is linked to a page on this site only where the site's synonym index already cites this text
+  for that page, or the headword matches the page's checked name exactly.
+</p>
+<p>
+  Verse numbers are Digital Corpus of Sanskrit numbering. Printed editions number differently, so cite the edition alongside the number.
+  The Anandashram edition of 1896 (Anandashram Sanskrit Series 33) is out of copyright and is the edition the
+  numbers will be checked against.
+</p>
+
+<h3>Known gaps in the source</h3>
+<ul>{t.gaps.map((g: string) => <li>{g}</li>)}</ul>
+
+<aside class="cite" id="cite">
+  <strong>How to cite</strong>
+  Cite the verse in the text first, then this index. For the text: <i>{t.iast}</i> of {t.author}, varga and verse,
+  naming the edition (for example Anandashram Sanskrit Series 33, 1896). For this index:
+  Age Ayurveda. &ldquo;{t.title}.&rdquo; <i>Age Ayurveda Nighantu</i>.
+  <code>{abs(canonical)}</code>
+</aside>
