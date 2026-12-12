@@ -1055,7 +1055,7 @@
       "https://nighantu.ageayurveda.com/herb/gajapippali/": "53ebe82a144b0f15",
       "https://nighantu.ageayurveda.com/herb/gambhari-phala/": "786e5ec036d57e06",
       "https://nighantu.ageayurveda.com/herb/gambhari/": "fa83ee6d9d9a1297",
-      "https://nighantu.ageayurveda.com/herb/gandhak-rasayan/": "018487e9ad81caf0",
+      "https://nighantu.ageayurveda.com/herb/gandhak-rasayan/": "40b591784e9974d9",
       "https://nighantu.ageayurveda.com/herb/gangeruki/": "ff16502fb34e6ebd",
       "https://nighantu.ageayurveda.com/herb/gavedhuka/": "6810d2dd55ad24cd",
       "https://nighantu.ageayurveda.com/herb/ghrita/": "ac7a78594e9fef78",
@@ -1362,7 +1362,7 @@
       "https://nighantu.ageayurveda.com/herb/talisapatra/": "73d85cbf6c21a119",
       "https://nighantu.ageayurveda.com/herb/tamalaki/": "a2179bbd6e91120d",
       "https://nighantu.ageayurveda.com/herb/tamalpatra/": "d1360218370f95ce",
-      "https://nighantu.ageayurveda.com/herb/tamra-bhasma/": "bb2b6a056a1dcad2",
+      "https://nighantu.ageayurveda.com/herb/tamra-bhasma/": "606a116e2dc21372",
       "https://nighantu.ageayurveda.com/herb/tanduliyaka/": "de767a4cc943fb79",
       "https://nighantu.ageayurveda.com/herb/tankana-bhasma/": "a7fee39727fcb39f",
       "https://nighantu.ageayurveda.com/herb/tapyadi-loha/": "57165fb1046cabfb",
@@ -4909,8 +4909,8 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "f8313e4705a5f3a6",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "2757e369cdd1db31"
     },
-    "lastSubmittedAt": "2026-12-12T04:34:29.991Z",
-    "lastSubmittedCount": 5,
+    "lastSubmittedAt": "2026-12-12T05:54:29.109Z",
+    "lastSubmittedCount": 2,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
       "https://nighantu.ageayurveda.com/about/",
@@ -10644,6 +10644,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-12T04:34:29.991Z",
+  "updatedAt": "2026-12-12T05:54:29.109Z",
   "version": 1
 }
