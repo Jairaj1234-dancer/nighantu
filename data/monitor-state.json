@@ -1432,7 +1432,7 @@
       "https://nighantu.ageayurveda.com/how-we-source/": "f4f6c922cdf4cd7b",
       "https://nighantu.ageayurveda.com/icd-tm2/": "bb5a6983e66e8fe6",
       "https://nighantu.ageayurveda.com/image-credits/": "c7b1bd1a78e3cbd8",
-      "https://nighantu.ageayurveda.com/label-check/": "d5f66f98c8c5ac0b",
+      "https://nighantu.ageayurveda.com/label-check/": "e57502adb7c29f70",
       "https://nighantu.ageayurveda.com/lexicon/": "701e0c1a4e746f66",
       "https://nighantu.ageayurveda.com/lexicon/achara-rasayana/": "b0fd74ab07bf37f0",
       "https://nighantu.ageayurveda.com/lexicon/adana-kala/": "a42cbaa6a27568cb",
@@ -4909,8 +4909,8 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "f8313e4705a5f3a6",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "2757e369cdd1db31"
     },
-    "lastSubmittedAt": "2026-12-11T10:48:52.628Z",
-    "lastSubmittedCount": 5,
+    "lastSubmittedAt": "2026-12-12T03:51:01.803Z",
+    "lastSubmittedCount": 1,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
       "https://nighantu.ageayurveda.com/about/",
@@ -10644,6 +10644,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-11T17:11:02.236Z",
+  "updatedAt": "2026-12-12T03:51:01.803Z",
   "version": 1
 }
