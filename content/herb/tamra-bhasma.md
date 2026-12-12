@@ -51,9 +51,9 @@ srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Bhasmas/Tamra-Bhasma/meta-an
 ## What do recent studies show?
 
 - Chaudhari SY, Nariya MB, Galib R and others 2016. [Acute and subchronic toxicity study of Tamra Bhasma (incinerated copper) prepared with and without Amritikarana](https://pubmed.ncbi.nlm.nih.gov/27297506/). *Journal of Ayurveda and integrative medicine*. PMID [27297506](https://pubmed.ncbi.nlm.nih.gov/27297506/) · [doi:10.1016/j.jaim.2015.11.001](https://doi.org/10.1016/j.jaim.2015.11.001)  
-  [Tamra Bhasma](/herb/tamra-bhasma/) with Amritikarana showed improved safety profile. Without Amritikarana, higher doses showed hepatotoxic and nephrotoxic potential. The additional purification step significantly reduces residual toxicity.
+  Without Amritikarana, higher doses showed hepatotoxic and nephrotoxic potential. The additional purification step significantly reduces residual toxicity.
 - Jagtap CY, Ashok BK, Patgiri BJ and others 2013. [Acute and Subchronic Toxicity Study of Tamra Bhasma (Incinerated Copper) prepared from Ashodhita (Unpurified) and Shodhita (Purified) Tamra in Rats](https://pubmed.ncbi.nlm.nih.gov/24082351/). *Indian journal of pharmaceutical sciences*. PMID [24082351](https://pubmed.ncbi.nlm.nih.gov/24082351/) · [doi:10.4103/0250-474X.117433](https://doi.org/10.4103/0250-474X.117433)  
-  CRITICAL: [Tamra Bhasma](/herb/tamra-bhasma/) prepared from unpurified copper is toxic even at therapeutic equivalent dose. Properly purified copper Bhasma is safe at up to 5x therapeutic dose. At 10x dose, even purified form causes hepatotoxicity, nephrotoxicity, and gastric mucosal damage.
+  CRITICAL: [Tamra Bhasma](/herb/tamra-bhasma/) prepared from unpurified copper is toxic even at therapeutic equivalent dose. At 10x dose, even purified form causes hepatotoxicity, nephrotoxicity, and gastric mucosal damage.
 - Chaudhari SY, Ruknuddin G, Biswajyoti JP and others 2014. [Effect of tamra bhasma (calcined copper) on ponderal and biochemical parameters](https://pubmed.ncbi.nlm.nih.gov/25253924/). *Toxicology international*. PMID [25253924](https://pubmed.ncbi.nlm.nih.gov/25253924/) · [doi:10.4103/0971-6580.139796](https://doi.org/10.4103/0971-6580.139796)  
   At therapeutic doses, Tamra Bhasma showed no significant adverse effects on body weight, organ weight, or biochemical parameters in experimental animals.
 
@@ -62,8 +62,7 @@ srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Bhasmas/Tamra-Bhasma/meta-an
 ## Recent safety updates
 
 - CRITICAL PREPARATION DEPENDENCY: Unpurified (Ashodhita) copper Bhasma is TOXIC even at therapeutic doses, causing hepatotoxicity, nephrotoxicity, and gastric mucosal damage. Only properly purified (Shodhita) preparations should be used.
-- AMRITIKARANA ESSENTIAL: The additional Amritikarana process after Marana significantly improves safety profile by removing residual impurities. Products without this step carry higher risk.
-- DOSE-DEPENDENT TOXICITY: Safe at 1x and 5x therapeutic doses when properly prepared. At 10x therapeutic dose, even properly prepared Tamra Bhasma causes organ damage. Strict dose adherence essential.
+- DOSE-DEPENDENT TOXICITY: At 10x therapeutic dose, even properly prepared Tamra Bhasma causes organ damage. Strict dose adherence essential.
 - COPPER TOXICITY RISK: Excess copper can cause Wilson disease-like symptoms (hepatolenticular degeneration). Liver function monitoring recommended during prolonged use.
 - HEAVY METAL CONTENT: Properly prepared Tamra Bhasma converts metallic copper to oxide form, reducing free copper ion toxicity. However, batch-to-batch variability in commercial products remains a concern.
 

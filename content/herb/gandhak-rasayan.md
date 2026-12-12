@@ -51,14 +51,13 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Gandhak-Rasayan/meta-analysis
 
 ## What do recent studies show?
 
-- Mundugaru R, Ballal SR, Bhat S and others 2021. [Chronic toxicity studies of gandhaka rasayana - A herbo-mineral preparation used in Ayurvedic practice](https://pubmed.ncbi.nlm.nih.gov/34736857/). *Journal of Ayurveda and integrative medicine*. PMID [34736857](https://pubmed.ncbi.nlm.nih.gov/34736857/) · [doi:10.1016/j.jaim.2021.05.011](https://doi.org/10.1016/j.jaim.2021.05.011)  
-  180-day chronic toxicity study in animal models showed the formulation is safe at traditional therapeutic doses; no significant toxic effects on hematological, biochemical, or histopathological parameters.
+- Mundugaru R, Ballal SR, Bhat S and others 2021. [Chronic toxicity studies of gandhaka rasayana - A herbo-mineral preparation used in Ayurvedic practice](https://pubmed.ncbi.nlm.nih.gov/34736857/). *Journal of Ayurveda and integrative medicine*. PMID [34736857](https://pubmed.ncbi.nlm.nih.gov/34736857/) · [doi:10.1016/j.jaim.2021.05.011](https://doi.org/10.1016/j.jaim.2021.05.011)
 
 *Only studies that could be traced to a published paper are listed here. An absence here means we could not identify the source, not that no work exists.*
 
 ## Recent safety updates
 
-- 180-day chronic toxicity study supports safety at traditional doses; however, unpurified (Ashuddha) Gandhak may contain toxic levels of arsenic, lead, and mercury - only Shodhana-purified sulfur (minimum 3 purification cycles) should be used medicinally
+- Unpurified (Ashuddha) Gandhak may contain toxic levels of arsenic, lead, and mercury - only Shodhana-purified sulfur (minimum 3 purification cycles) should be used medicinally
 - Potential side effects include GI discomfort (nausea, diarrhea) and allergic reactions in sulfur-sensitive individuals; contraindicated in severe liver/kidney disease; should be sourced only from GMP-certified Ayurvedic manufacturers
 
 ## What is it made of?

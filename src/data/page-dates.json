@@ -1655,7 +1655,7 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "f139688be2e832e9",
+    "hash": "3cabde6e0e20a436",
     "published": "2026-09-09",
     "modified": "2026-12-12"
   },
@@ -2446,9 +2446,9 @@
     "render": "876e12fac27a975d"
   },
   "herb/gandhak-rasayan": {
-    "hash": "9c13d1a8d3ba7290",
+    "hash": "1c30a7f3518bccb1",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "051ac2d3ed6ec6a0"
   },
   "herb/gangeruki": {
@@ -4288,9 +4288,9 @@
     "render": "b402f183622f08d9"
   },
   "herb/tamra-bhasma": {
-    "hash": "4a1ffab03dc422a9",
+    "hash": "aa5b8eb0d41a8614",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "17959db01e92fd67"
   },
   "herb/tanduliyaka": {
