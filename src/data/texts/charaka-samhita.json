@@ -1,0 +1,775 @@
+{
+ "slug": "charaka-samhita",
+ "title": "Charaka Samhita",
+ "iast": "Carakasaṃhitā",
+ "devanagari": "चरकसंहिता",
+ "author": "Agniveśa's teaching of Ātreya Punarvasu, redacted by Caraka and completed by Dṛḍhabala",
+ "genre": "samhita (one of the brihat trayi)",
+ "dates": [
+  {
+   "layer": "Caraka's redaction",
+   "display": "c.100 BCE to c.150-200 CE",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IA (1999), p. 114 (ch. 'Caraka, his identity and date', pp.105-115)",
+   "agreement": "agrees"
+  },
+  {
+   "layer": "Dridhabala's completion",
+   "display": "c.300-500 CE",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IA (1999), p. 349 and 351",
+   "agreement": "agrees"
+  }
+ ],
+ "structureNote": "The printed vulgate has eight sthanas and 120 chapters. Dṛḍhabala's supplement is stated in the closing colophon of Siddhisthāna 12 (DCS file Ca, Si., 12), which says the work was completed by him where it had not come down.",
+ "chapterNameBasis": "Chapter names are taken from each chapter's opening formula in the DCS files (\"athāto ... vyākhyāsyāmaḥ\"). Chapters not held in DCS show only their number until a printed edition is checked.",
+ "sthanas": [
+  {
+   "name": "Sūtrasthāna",
+   "abbr": "Sū",
+   "chapters": [
+    {
+     "n": 1,
+     "name": "Dīrghaṃjīvitīya",
+     "dcs": true
+    },
+    {
+     "n": 2,
+     "name": "Apāmārgataṇḍulīya",
+     "dcs": true
+    },
+    {
+     "n": 3,
+     "name": "Āragvadhīya",
+     "dcs": true
+    },
+    {
+     "n": 4,
+     "name": "Ṣaḍvirecanaśatāśritīya",
+     "dcs": true
+    },
+    {
+     "n": 5,
+     "name": "Mātrāśitīya",
+     "dcs": true
+    },
+    {
+     "n": 6,
+     "name": "Tasyāśitīya",
+     "dcs": true
+    },
+    {
+     "n": 7,
+     "name": "Navegāndhāraṇīya",
+     "dcs": true
+    },
+    {
+     "n": 8,
+     "name": "Indriyopakramaṇīya",
+     "dcs": true
+    },
+    {
+     "n": 9,
+     "name": "Khuḍḍākacatuṣpāda",
+     "dcs": true
+    },
+    {
+     "n": 10,
+     "name": "Mahācatuṣpāda",
+     "dcs": true
+    },
+    {
+     "n": 11,
+     "name": "Tisraiṣaṇīya",
+     "dcs": true
+    },
+    {
+     "n": 12,
+     "name": "Vātakalākalīya",
+     "dcs": true
+    },
+    {
+     "n": 13,
+     "name": "Sneha",
+     "dcs": true
+    },
+    {
+     "n": 14,
+     "name": "Sveda",
+     "dcs": true
+    },
+    {
+     "n": 15,
+     "name": "Upakalpanīya",
+     "dcs": true
+    },
+    {
+     "n": 16,
+     "name": "Cikitsāprābhṛtīya",
+     "dcs": true
+    },
+    {
+     "n": 17,
+     "name": "Kiyantaḥśirasīya",
+     "dcs": true
+    },
+    {
+     "n": 18,
+     "name": "Triśothīya",
+     "dcs": true
+    },
+    {
+     "n": 19,
+     "name": "Aṣṭodarīya",
+     "dcs": true
+    },
+    {
+     "n": 20,
+     "name": "Mahāroga",
+     "dcs": true
+    },
+    {
+     "n": 21,
+     "name": "Aṣṭauninditīya",
+     "dcs": true
+    },
+    {
+     "n": 22,
+     "name": "Laṅghanabṛṃhaṇīya",
+     "dcs": true
+    },
+    {
+     "n": 23,
+     "name": "Saṃtarpaṇīya",
+     "dcs": true
+    },
+    {
+     "n": 24,
+     "name": "Vidhiśoṇitīya",
+     "dcs": true
+    },
+    {
+     "n": 25,
+     "name": "Yajjaḥpuruṣīya",
+     "dcs": true
+    },
+    {
+     "n": 26,
+     "name": "Ātreyabhadrakāpyīya",
+     "dcs": true
+    },
+    {
+     "n": 27,
+     "name": "Annapānavidhi",
+     "dcs": true
+    },
+    {
+     "n": 28,
+     "name": "Vividhāśitapītīya",
+     "dcs": true
+    },
+    {
+     "n": 29,
+     "name": "Daśaprāṇāyatanīya",
+     "dcs": true
+    },
+    {
+     "n": 30,
+     "name": "Arthedaśamahāmūlīya",
+     "dcs": true
+    }
+   ],
+   "dcsHeld": 30
+  },
+  {
+   "name": "Nidānasthāna",
+   "abbr": "Ni",
+   "chapters": [
+    {
+     "n": 1,
+     "name": "Jvara",
+     "dcs": true
+    },
+    {
+     "n": 2,
+     "name": "Raktapitta",
+     "dcs": true
+    },
+    {
+     "n": 3,
+     "name": "Gulma",
+     "dcs": true
+    },
+    {
+     "n": 4,
+     "name": "Prameha",
+     "dcs": true
+    },
+    {
+     "n": 5,
+     "name": "Kuṣṭha",
+     "dcs": true
+    },
+    {
+     "n": 6,
+     "name": "Śoṣa",
+     "dcs": true
+    },
+    {
+     "n": 7,
+     "name": "Unmāda",
+     "dcs": true
+    },
+    {
+     "n": 8,
+     "name": "Apasmāra",
+     "dcs": true
+    }
+   ],
+   "dcsHeld": 8
+  },
+  {
+   "name": "Vimānasthāna",
+   "abbr": "Vi",
+   "chapters": [
+    {
+     "n": 1,
+     "name": "Rasa",
+     "dcs": true
+    },
+    {
+     "n": 2,
+     "name": "Trividhakukṣīya",
+     "dcs": true
+    },
+    {
+     "n": 3,
+     "name": "Janapadoddhvaṃsanīya",
+     "dcs": true
+    },
+    {
+     "n": 4,
+     "name": "Trividharogaviśeṣavijñānīya",
+     "dcs": true
+    },
+    {
+     "n": 5,
+     "name": "Srotas",
+     "dcs": true
+    },
+    {
+     "n": 6,
+     "name": "Rogānīka",
+     "dcs": true
+    },
+    {
+     "n": 7,
+     "name": "Vyādhitarūpīya",
+     "dcs": true
+    },
+    {
+     "n": 8,
+     "name": "Rogabhiṣagjitīya",
+     "dcs": true
+    }
+   ],
+   "dcsHeld": 8
+  },
+  {
+   "name": "Śārīrasthāna",
+   "abbr": "Śā",
+   "chapters": [
+    {
+     "n": 1,
+     "name": "Katidhāpuruṣīya",
+     "dcs": true
+    },
+    {
+     "n": 2,
+     "name": "Atulyagotrīya",
+     "dcs": true
+    },
+    {
+     "n": 3,
+     "name": "Khuḍḍikā Garbhāvakrānti",
+     "dcs": true
+    },
+    {
+     "n": 4,
+     "name": "Mahatī Garbhāvakrānti",
+     "dcs": true
+    },
+    {
+     "n": 5,
+     "name": "Puruṣavicaya",
+     "dcs": true
+    },
+    {
+     "n": 6,
+     "name": "Śarīravicaya",
+     "dcs": true
+    },
+    {
+     "n": 7,
+     "name": "Śarīrasaṃkhyā",
+     "dcs": true
+    },
+    {
+     "n": 8,
+     "name": "Jātisūtrīya",
+     "dcs": true
+    }
+   ],
+   "dcsHeld": 8
+  },
+  {
+   "name": "Indriyasthāna",
+   "abbr": "In",
+   "chapters": [
+    {
+     "n": 1,
+     "name": "Varṇasvarīya",
+     "dcs": true
+    },
+    {
+     "n": 2,
+     "name": "Puṣpitaka",
+     "dcs": true
+    },
+    {
+     "n": 3,
+     "name": "Parimarśanīya",
+     "dcs": true
+    },
+    {
+     "n": 4,
+     "name": "Indriyānīka",
+     "dcs": true
+    },
+    {
+     "n": 5,
+     "name": "Pūrvarūpīya",
+     "dcs": true
+    },
+    {
+     "n": 6,
+     "name": "Katamāniśarīrīya",
+     "dcs": true
+    },
+    {
+     "n": 7,
+     "name": "Pannarūpīya",
+     "dcs": true
+    },
+    {
+     "n": 8,
+     "name": "Avākśirasīya",
+     "dcs": true
+    },
+    {
+     "n": 9,
+     "name": "Yasyaśyāvanimittīya",
+     "dcs": true
+    },
+    {
+     "n": 10,
+     "name": "Sadyomaraṇīya",
+     "dcs": true
+    },
+    {
+     "n": 11,
+     "name": "Aṇujyotīya",
+     "dcs": true
+    },
+    {
+     "n": 12,
+     "name": "Gomayacūrṇīya",
+     "dcs": true
+    }
+   ],
+   "dcsHeld": 12
+  },
+  {
+   "name": "Cikitsāsthāna",
+   "abbr": "Ci",
+   "chapters": [
+    {
+     "n": 1,
+     "name": "Rasāyana (four pādas: Abhayāmalakīya, Prāṇakāmīya, Karapracitīya, Āyurvedasamutthānīya)",
+     "dcs": true
+    },
+    {
+     "n": 2,
+     "name": "Vājīkaraṇa (four pādas: Saṃyogaśaramūlīya, Āsiktakṣīrika, Māṣaparṇabhṛtīya, Pumāñjātabalādika)",
+     "dcs": true
+    },
+    {
+     "n": 3,
+     "name": "Jvara",
+     "dcs": true
+    },
+    {
+     "n": 4,
+     "name": "Raktapitta",
+     "dcs": true
+    },
+    {
+     "n": 5,
+     "name": "Gulma",
+     "dcs": true
+    },
+    {
+     "n": 6,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 7,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 8,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 9,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 10,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 11,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 12,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 13,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 14,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 15,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 16,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 17,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 18,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 19,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 20,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 21,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 22,
+     "name": "Tṛṣṇā",
+     "dcs": true
+    },
+    {
+     "n": 23,
+     "name": null,
+     "dcs": true
+    },
+    {
+     "n": 24,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 25,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 26,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 27,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 28,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 29,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 30,
+     "name": null,
+     "dcs": true
+    }
+   ],
+   "dcsHeld": 8
+  },
+  {
+   "name": "Kalpasthāna",
+   "abbr": "Ka",
+   "chapters": [
+    {
+     "n": 1,
+     "name": null,
+     "dcs": true
+    },
+    {
+     "n": 2,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 3,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 4,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 5,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 6,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 7,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 8,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 9,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 10,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 11,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 12,
+     "name": null,
+     "dcs": false
+    }
+   ],
+   "dcsHeld": 1
+  },
+  {
+   "name": "Siddhisthāna",
+   "abbr": "Si",
+   "chapters": [
+    {
+     "n": 1,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 2,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 3,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 4,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 5,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 6,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 7,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 8,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 9,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 10,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 11,
+     "name": null,
+     "dcs": false
+    },
+    {
+     "n": 12,
+     "name": "Uttarabastisiddhi",
+     "dcs": true
+    }
+   ],
+   "dcsHeld": 1
+  }
+ ],
+ "dcsFiles": 82,
+ "commentaries": [
+  {
+   "name": "Nirantarapadavyākhyā",
+   "author": "Jejjaṭa",
+   "display": "7th or at the latest 8th c. CE",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IA (1999), p. 193-194",
+   "agreement": "differs"
+  },
+  {
+   "name": "Āyurvedadīpikā",
+   "author": "Cakrapāṇidatta",
+   "display": "c.3rd quarter of the 11th c. CE",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 93",
+   "agreement": "agrees",
+   "openCopy": {
+    "label": "DCS (CC BY 4.0)",
+    "url": "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/%C4%80yurvedad%C4%ABpik%C4%81"
+   }
+  },
+  {
+   "name": "Carakatattvapradīpikā",
+   "author": "Śivadāsasena",
+   "display": "last quarter of the 15th c. CE",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IA (1999), p. 198",
+   "agreement": "agrees",
+   "openCopy": {
+    "label": "DCS (CC BY 4.0)",
+    "url": "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Carakatattvaprad%C4%ABpik%C4%81"
+   }
+  },
+  {
+   "name": "Carakanyāsa",
+   "author": "Bhaṭṭāra Hariścandra",
+   "display": "unverifiable",
+   "cite": "Meulenbeld, HIML vol. IA (1999), p. 189 mentions it but gives no date range",
+   "agreement": "unverifiable"
+  },
+  {
+   "name": "Jalpakalpataru",
+   "author": "Gaṅgādhara Kaviratna Rāya",
+   "display": "unverifiable",
+   "cite": "Meulenbeld, HIML vol. IA (1999), pp. 180-200 read; no dated passage found there",
+   "agreement": "unverifiable"
+  }
+ ],
+ "editions": [
+  {
+   "editor": "Jādavji Trikamji Ācārya",
+   "title": "Carakasaṃhitā with Cakrapāṇidatta's Āyurvedadīpikā",
+   "publisher": "Nirnaya Sagar Press, Bombay",
+   "year": "1941",
+   "licence": "probably public domain in India; not yet confirmed",
+   "url": "https://archive.org/details/jTZt_charaka-samhita-sanskrit-of-agnivesha-with-ayurveda-dipika-commentary-ed.-by-vai",
+   "verified": "archive.org metadata, 12 Dec 2026"
+  },
+  {
+   "editor": "Avinash Chandra Kaviratna (tr.)",
+   "title": "Charaka-Samhita, translated into English",
+   "publisher": "Calcutta, issued in parts",
+   "year": "1890 onward",
+   "licence": "PD",
+   "url": "https://archive.org/details/BIUSante_47357",
+   "verified": "archive.org metadata (BIU Sante copy), 12 Dec 2026"
+  }
+ ],
+ "openCopies": [
+  {
+   "where": "DCS (Digital Corpus of Sanskrit)",
+   "label": "lemmatised text, partial",
+   "licence": "CC BY 4.0",
+   "url": "https://github.com/OliverHellwig/sanskrit/tree/master/dcs/data/conllu/files/Carakasa%E1%B9%83hit%C4%81"
+  },
+  {
+   "where": "GRETIL",
+   "label": "e-text",
+   "licence": "see GRETIL terms",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agniveza-carakasaMhitA-parts-comm.htm"
+  },
+  {
+   "where": "SARIT",
+   "label": "TEI e-text",
+   "licence": "CC BY-SA",
+   "url": "https://sarit.indology.info/"
+  },
+  {
+   "where": "NIIMH e-Caraka",
+   "label": "text with translation online",
+   "licence": "government copyright: linked for reading, not copied",
+   "url": "https://niimh.nic.in/ebooks/ecaraka/"
+  }
+ ],
+ "schedule": "Drugs and Cosmetics Act 1940, First Schedule, entry 13 (to be checked against the gazette text)"
+}

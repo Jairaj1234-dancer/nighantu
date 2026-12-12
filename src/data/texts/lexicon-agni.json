@@ -1,0 +1,309 @@
+{
+ "slug": "agni",
+ "iast": "agni",
+ "devanagari": "अग्नि",
+ "dcsLemmaId": "5705",
+ "pos": "NOUN",
+ "meanings": [
+  {
+   "dict": "Monier-Williams, A Sanskrit-English Dictionary (1899)",
+   "locator": "p. 5, col. 1",
+   "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/indexcaller.php",
+   "senses": [
+    "fire, including the three sacrificial fires",
+    "the fire god",
+    "the fire of the stomach: digestive power, gastric juice",
+    "bile (marked as a lexicographers' sense)",
+    "gold (lexicographers)",
+    "a name for several plants, among them Semecarpus anacardium and Plumbago zeylanica",
+    "the number three"
+   ]
+  },
+  {
+   "dict": "Apte, The Practical Sanskrit-English Dictionary (1890)",
+   "locator": "p. 10, col. c",
+   "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/AP90Scan/2020/web/webtc/indexcaller.php",
+   "senses": [
+    "fire",
+    "the fire god",
+    "sacrificial fire of three kinds",
+    "the fire of the stomach: digestive power, gastric juice",
+    "bile",
+    "cauterisation (agnikarman)",
+    "gold",
+    "the number three",
+    "a name for several plants: citraka (Plumbago zeylanica), raktacitraka, bhallātaka (Semecarpus anacardium), nimbaka"
+   ]
+  }
+ ],
+ "meaningsNote": "Senses are summarised in our words from the printed entries, which are out of copyright, and keep their order. Read through the Cologne Digital Sanskrit Dictionaries scans.",
+ "occurrences": [
+  {
+   "abbr": "Su",
+   "count": 325,
+   "text": "Suśrutasaṃhitā"
+  },
+  {
+   "abbr": "AHS",
+   "count": 308,
+   "text": "Aṣṭāṅgahṛdayasaṃhitā"
+  },
+  {
+   "abbr": "Ca",
+   "count": 224,
+   "text": "Carakasaṃhitā"
+  },
+  {
+   "abbr": "ĀK",
+   "count": 187,
+   "text": "Ānandakanda"
+  },
+  {
+   "abbr": "RRĀ",
+   "count": 159,
+   "text": "Rasaratnākara"
+  },
+  {
+   "abbr": "RRS",
+   "count": 86,
+   "text": "Rasaratnasamuccaya"
+  },
+  {
+   "abbr": "RArṇ",
+   "count": 69,
+   "text": "Rasārṇava"
+  },
+  {
+   "abbr": "RPSudh",
+   "count": 49,
+   "text": "Rasaprakāśasudhākara"
+  },
+  {
+   "abbr": "RRSṬīkā",
+   "count": 49,
+   "text": "Rasaratnasamuccayaṭīkā"
+  },
+  {
+   "abbr": "RAdhyṬ",
+   "count": 47,
+   "text": "Rasādhyāyaṭīkā"
+  },
+  {
+   "abbr": "ĀVDīp",
+   "count": 46,
+   "text": "Āyurvedadīpikā"
+  },
+  {
+   "abbr": "RCūM",
+   "count": 43,
+   "text": "Rasendracūḍāmaṇi"
+  },
+  {
+   "abbr": "RAdhy",
+   "count": 42,
+   "text": "Rasādhyāya"
+  },
+  {
+   "abbr": "MuA",
+   "count": 40,
+   "text": "Mugdhāvabodhinī"
+  },
+  {
+   "abbr": "RCint",
+   "count": 39,
+   "text": "Rasendracintāmaṇi"
+  },
+  {
+   "abbr": "ŚSDīp",
+   "count": 39,
+   "text": "Śārṅgadharasaṃhitādīpikā"
+  },
+  {
+   "abbr": "RMañj",
+   "count": 37,
+   "text": "Rasamañjarī"
+  },
+  {
+   "abbr": "RājNigh",
+   "count": 35,
+   "text": "Rājanighaṇṭu"
+  },
+  {
+   "abbr": "BhPr",
+   "count": 33,
+   "text": "Bhāvaprakāśa"
+  },
+  {
+   "abbr": "YRā",
+   "count": 33,
+   "text": "Yogaratnākara"
+  },
+  {
+   "abbr": "SarvSund",
+   "count": 28,
+   "text": "Sarvāṅgasundarā"
+  },
+  {
+   "abbr": "RKDh",
+   "count": 26,
+   "text": "Rasakāmadhenu"
+  },
+  {
+   "abbr": "RSK",
+   "count": 22,
+   "text": "Rasasaṃketakalikā"
+  },
+  {
+   "abbr": "RSS",
+   "count": 19,
+   "text": "Rasendrasārasaṃgraha"
+  },
+  {
+   "abbr": "RRSBoṬ",
+   "count": 18,
+   "text": "Rasaratnasamuccayabodhinī"
+  },
+  {
+   "abbr": "ŚdhSaṃh",
+   "count": 17,
+   "text": "Śārṅgadharasaṃhitā"
+  },
+  {
+   "abbr": "RHT",
+   "count": 13,
+   "text": "Rasahṛdayatantra"
+  },
+  {
+   "abbr": "NiSaṃ",
+   "count": 12,
+   "text": "Nibandhasaṃgraha"
+  },
+  {
+   "abbr": "AKośa",
+   "count": 9,
+   "text": "Amarakośa"
+  },
+  {
+   "abbr": "Ayurvedarasāyana",
+   "count": 9,
+   "text": "Ayurvedarasāyana"
+  },
+  {
+   "abbr": "MPālNigh",
+   "count": 9,
+   "text": "Madanapālanighaṇṭu"
+  },
+  {
+   "abbr": "GarbhOp",
+   "count": 8,
+   "text": "Garbhopaniṣat"
+  },
+  {
+   "abbr": "RTar",
+   "count": 8,
+   "text": "Rasataraṅgiṇī"
+  },
+  {
+   "abbr": "RAK",
+   "count": 7,
+   "text": "Rasārṇavakalpa"
+  },
+  {
+   "abbr": "DhanvNigh",
+   "count": 6,
+   "text": "Dhanvantarinighaṇṭu"
+  },
+  {
+   "abbr": "ACint",
+   "count": 5,
+   "text": "Abhinavacintāmaṇi"
+  },
+  {
+   "abbr": "ŚGDīp",
+   "count": 5,
+   "text": "Gūḍhārthadīpikā"
+  },
+  {
+   "abbr": "AṣṭNigh",
+   "count": 3,
+   "text": "Aṣṭāṅganighaṇṭu"
+  },
+  {
+   "abbr": "ASaṃ",
+   "count": 3,
+   "text": "Aṣṭāṅgasaṃgraha"
+  },
+  {
+   "abbr": "Nāḍīparīkṣā",
+   "count": 3,
+   "text": "Nāḍīparīkṣā"
+  },
+  {
+   "abbr": "AgRPar",
+   "count": 2,
+   "text": "Agastīyaratnaparīkṣā"
+  },
+  {
+   "abbr": "Ratnadīpikā",
+   "count": 2,
+   "text": "Ratnadīpikā"
+  },
+  {
+   "abbr": "KaiNigh",
+   "count": 1,
+   "text": "Kaiyadevanighaṇṭu"
+  },
+  {
+   "abbr": "NighŚeṣa",
+   "count": 1,
+   "text": "Nighaṇṭuśeṣa"
+  },
+  {
+   "abbr": "GaṇaKārṬīkā",
+   "count": 1,
+   "text": "Ratnaṭīkā"
+  }
+ ],
+ "occurrenceTotal": 2127,
+ "occurrenceNote": "Every occurrence of the lemma agni, including as part of a compound, in the 50 Ayurvedic, rasa and lexicon texts taken from the Digital Corpus of Sanskrit (2,351 files; Oliver Hellwig, CC BY 4.0). A text the DCS holds only in part is counted for the part it holds: the Carakasaṃhitā there lacks most of its Cikitsā, Kalpa and Siddhi chapters.",
+ "paryaya": {
+  "source": "Amarakośa, kāṇḍa 1, verses 62-66 in DCS numbering (DCS file AKośa, 1)",
+  "basis": "The words DCS tags as one synonym set (WordSem 42956) with agni. The Amarakośa lists names of fire in general, not of the digestive fire; it is given here because later Ayurvedic texts draw on these names.",
+  "words": [
+   "agni",
+   "vaiśvānara",
+   "vahni",
+   "vītihotra",
+   "dhanaṃjaya",
+   "kṛpīṭayoni",
+   "jvalana",
+   "jātavedas",
+   "tanūnapāt",
+   "barhis",
+   "śuṣman",
+   "kṛṣṇavartman",
+   "śociṣkeśa",
+   "uṣarbudha",
+   "āśrayāśa",
+   "bṛhadbhānu",
+   "kṛśānu",
+   "pāvaka",
+   "anala",
+   "rohitāśva",
+   "vāyusakha",
+   "śikhāvant",
+   "āśuśukṣaṇi",
+   "hiraṇyaretas",
+   "hutabhuj",
+   "dahana",
+   "havyavāhana",
+   "saptārcis",
+   "damunas",
+   "śukra",
+   "citrabhānu",
+   "vibhāvasu",
+   "śuci",
+   "appitta"
+  ]
+ }
+}
