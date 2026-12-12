@@ -4,6 +4,7 @@ import KeyFacts from '../components/KeyFacts.astro';
 import ProductModule from '../components/ProductModule.astro';
 import AskOnWhatsApp from '../components/AskOnWhatsApp.astro';
 import References from '../components/References.astro';
+import Studies from '../components/Studies.astro';
 import Safety from '../components/Safety.astro';
 import ReviewCredit from '../components/ReviewCredit.astro';
 import NameForms from '../components/NameForms.astro';
@@ -277,6 +278,7 @@ const breadcrumbs = {
 
     <Safety kind={d.kind} slug={d.slug} />
 
+    <Studies kind={d.kind} slug={d.slug} />
     <References kind={d.kind} slug={d.slug} />
 
     <Related collection={entry.collection} data={d} />

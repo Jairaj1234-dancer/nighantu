@@ -22,6 +22,8 @@ import { conceptLinksFor } from '../../lib/concept-links';
 import { termSlug, familyMembers } from '../../lib/lexicon-links';
 import { whoLead } from '../../lib/who-lead';
 import meanings from '../../data/lexicon-meanings.json';
+import LexiconCorpus from '../../components/LexiconCorpus.astro';
+import { LEXICON_CORPUS } from '../../lib/texts';
 
 export function getStaticPaths() {
   return ((lexicon as any).records as any[]).map((r) => ({ params: { slug: r.slug }, props: { r } }));
@@ -111,6 +113,7 @@ const address = (c: any) => [c.sthana, [c.chapter, c.verse].filter(Boolean).join
  * src/lib/concept-links.ts for why the two are kept apart and how each is established.
  */
 const termSlugs = new Set(((lexicon as any).records as any[]).map((x) => x.slug));
+const corpus = LEXICON_CORPUS[r.slug] ?? null;
 const { subject: subjectConcepts, components: usedInConcepts } =
   conceptLinksFor(r.slug, (conceptsData as any).records as any[], termSlugs);
 
@@ -158,6 +161,8 @@ const jsonld = [
       {r.verifiedOn && <tr><th scope="row">Citations checked</th><td>{r.verifiedOn}</td></tr>}
     </tbody>
   </table>
+
+  {corpus && <LexiconCorpus c={corpus} termSlugs={termSlugs} />}
 
   {r.nameAttestation && (
     <>

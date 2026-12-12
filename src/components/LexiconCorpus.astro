@@ -1,0 +1,59 @@
+---
+/**
+ * The lexicon upgrade: what the standard Sanskrit dictionaries give for a word, how often the
+ * word occurs in each text of the Digital Corpus of Sanskrit, and its synonym set (paryaya).
+ *
+ * Dictionary senses are our summary of out-of-copyright entries, each with page and column, so a
+ * reader can open the printed page. Occurrence counts say what part of the corpus they come from:
+ * a count from a sample presented as a total would be a false fact about the text.
+ */
+import { rel } from '../lib/site';
+
+interface Props { c: any; termSlugs: Set<string> }
+const { c, termSlugs } = Astro.props;
+const max = Math.max(...c.occurrences.map((o: any) => o.count));
+const asSlug = (w: string) => w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]+/g, '-');
+---
+<section class="lexcorpus" aria-labelledby="lex-dict">
+  <h2 id="lex-dict">What the dictionaries give</h2>
+  {c.meanings.map((m: any) => (
+    <div class="rendering">
+      <p class="english"><strong>{m.dict}</strong></p>
+      <p class="src">{m.locator} · <a href={m.url} rel="noopener">Cologne scan</a></p>
+      <ol class="senses">{m.senses.map((s: string) => <li>{s}</li>)}</ol>
+    </div>
+  ))}
+  <p class="meta">{c.meaningsNote}</p>
+
+  <h2 id="lex-occ">Where the word occurs</h2>
+  <p>{c.occurrenceNote}</p>
+  <div class="tablewrap">
+    <table class="data occ">
+      <caption class="vh">Occurrences of {c.iast} by text</caption>
+      <thead><tr><th scope="col">Text</th><th scope="col" class="num">Occurrences</th><th scope="col"><span class="vh">Share</span></th></tr></thead>
+      <tbody>
+        {c.occurrences.map((o: any) => (
+          <tr>
+            <td lang="sa-Latn">{o.text}{o.abbr && o.abbr !== o.text && <span class="muted"> ({o.abbr})</span>}</td>
+            <td class="num">{o.count}</td>
+            <td class="occ-bar" aria-hidden="true"><span style={`width:${((o.count / max) * 100).toFixed(1)}%`}></span></td>
+          </tr>
+        ))}
+      </tbody>
+      <tfoot><tr><th scope="row">All {c.occurrences.length} texts</th><td class="num">{c.occurrenceTotal}</td><td></td></tr></tfoot>
+    </table>
+  </div>
+  <p class="meta">DCS lemma {c.dcsLemmaId}, {c.pos.toLowerCase()}.</p>
+
+  {c.paryaya && (
+    <>
+      <h2 id="lex-paryaya">Synonyms (paryaya)</h2>
+      <p>{c.paryaya.source}. {c.paryaya.basis}</p>
+      <ul class="paryaya-list" lang="sa-Latn">
+        {c.paryaya.words.map((w: string) => (
+          <li>{termSlugs.has(asSlug(w)) ? <a href={rel(`/lexicon/${asSlug(w)}/`)}>{w}</a> : w}</li>
+        ))}
+      </ul>
+    </>
+  )}
+</section>
