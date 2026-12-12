@@ -1,0 +1,84 @@
+---
+/**
+ * Every nighantu as a card: date range with its source, how many vargas, and the best open copy.
+ * Cards whose date has not been checked against a page of the cited source say so on the card.
+ */
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { NIGHANTUS } from '../../lib/texts';
+import { SITE_NAME, abs, rel } from '../../lib/site';
+
+const { cards, countNote } = NIGHANTUS;
+const canonical = '/nighantus/';
+const withCopy = cards.filter((c: any) => c.openCopy).length;
+const description = `${cards.length} nighantus, the classical Ayurvedic lexicons of drugs, with cited date ranges, chapter counts and links to open copies of ${withCopy} of them.`;
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Nighantu', item: abs('/') },
+      { '@type': 'ListItem', position: 2, name: 'Nighantus', item: abs(canonical) },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Classical nighantus',
+    numberOfItems: cards.length,
+    itemListElement: cards.map((c: any, i: number) => ({ '@type': 'ListItem', position: i + 1, name: c.name })),
+  },
+];
+---
+<Base title={`The nighantus: classical Ayurvedic lexicons, dated and with open copies · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+  <Crumbs trail={[{ label: 'Nighantus' }]} />
+  <h1>The nighantus</h1>
+
+  <p class="answer">
+    A nighantu is a classical lexicon of medicinal substances: each entry gives a drug's names and, in most, its
+    properties. This index lists {cards.length} of them in rough date order, each with the date range its source gives,
+    the number of chapters (varga) and a link to a free copy where one exists. {withCopy} have an open copy.
+  </p>
+
+  <ul class="grid nighantu-grid">
+    {cards.map((c: any) => (
+      <li class="card nighantu-card">
+        <h2 class="card-title">{c.link ? <a href={rel(c.link)}>{c.name}</a> : c.name}</h2>
+        <p class="card-iast" lang="sa-Latn">{c.iast}</p>
+        <p class="card-author">{c.author}</p>
+        <dl class="card-facts">
+          <dt>Date</dt>
+          <dd>
+            {c.date.display}
+            <span class="date-src">{c.date.cite}</span>
+            {c.date.checked === false && <span class="pill pill-warn">page not yet checked</span>}
+            {c.date.checked === 'imprint' && <span class="pill">date of printing</span>}
+          </dd>
+          {c.disagreement && <><dt>Other views</dt><dd>{c.disagreement}</dd></>}
+          <dt>Vargas</dt>
+          <dd>{c.vargas ?? <span class="muted">{c.vargasNote ?? 'not established'}</span>}</dd>
+          <dt>Open copy</dt>
+          <dd>
+            {c.openCopy
+              ? <><a href={c.openCopy.url} rel="noopener">{c.openCopy.where}</a>: {c.openCopy.label}{c.openCopies > 1 && <span class="muted"> (and {c.openCopies - 1} more)</span>}</>
+              : <span class="muted">none found</span>}
+          </dd>
+        </dl>
+        <p class="card-desc">{c.description}</p>
+      </li>
+    ))}
+  </ul>
+
+  <h2 id="method">How these are dated and counted</h2>
+  <p>
+    A date marked <span class="pill">date of printing</span> is a 19th-century compilation dated by its first printing.
+    A date marked <span class="pill pill-warn">page not yet checked</span> comes from the cited work but has not yet
+    been read on its page; it stays marked until it has. Every other date has been read on the page cited.
+  </p>
+  <p>{countNote} Free online copies on the NIIMH e-Nighantu site are government copyright: they are linked for reading and cited, never copied.</p>
+
+  <aside class="cite" id="cite">
+    <strong>How to cite</strong>
+    Age Ayurveda. &ldquo;The nighantus.&rdquo; <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
+  </aside>
+</Base>

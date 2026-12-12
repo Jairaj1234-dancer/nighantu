@@ -474,3 +474,131 @@ footer.site nav { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: .75r
   .toc a { color: var(--ink-soft); text-decoration: none; }
   .toc a:hover { color: var(--green-deep); text-decoration: underline; }
 }
+
+/* ------------------------------------------------------------ text hubs, chronology, studies
+   New templates for the classical-text domains. Everything here reuses the existing tokens:
+   the facts table, cards, pills, tier badge and refs-note are the visual vocabulary, and nothing
+   introduces a new colour except the genre tints on the chronology bars, which are mixes of
+   the brand green, gold and ink. */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.muted { color: var(--ink-soft); font-size: .92em; }
+.meta { font-size: .84rem; color: var(--ink-soft); }
+.deva { font-family: "Tiro Devanagari Sanskrit", var(--serif); }
+
+/* Dated facts: the date first, the source in note colour under it, other views as a short list. */
+.date-display { display: block; }
+.date-src { display: block; font-size: .84rem; color: var(--ink-soft); margin-top: .15rem; }
+.date-src a { color: var(--ink-soft); }
+.date-views { margin: .4rem 0 0; padding-left: 1rem; font-size: .86rem; color: var(--ink-soft); }
+.date-views li { margin: .15rem 0; font-size: .86rem; }
+.facts-list { margin: 0; padding-left: 1rem; }
+.facts-list li { margin: 0 0 .35rem; font-size: .92rem; }
+
+/* Data tables on hub pages: the same hairlines as the facts table, numbers right-aligned. */
+table.data { font-size: .92rem; border: 1px solid var(--rule); }
+table.data th, table.data td { text-align: left; padding: .45rem .7rem; border-top: 1px solid var(--rule); vertical-align: top; }
+table.data thead th { background: var(--accent-bg); font-weight: 600; font-size: .82rem; color: var(--ink-soft); border-top: 0; }
+table.data .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.data tfoot th, table.data tfoot td { font-weight: 600; }
+.gap-flag { font-size: .74rem; color: var(--sev-mid); margin-left: .35rem; white-space: nowrap; }
+.check { font-size: .8rem; }
+.check-ok { color: var(--green); }
+.check-open { color: var(--ink-soft); font-style: italic; }
+
+/* Samhita sthanas: native disclosure, one per sthana. */
+.sthanas { border-top: 1px solid var(--rule); }
+.sthana { border-bottom: 1px solid var(--rule); }
+.sthana summary {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem;
+  padding: .7rem .2rem; cursor: pointer; list-style-position: inside;
+}
+.sthana-name { font: 600 1.08rem/1.3 var(--serif); }
+.sthana-meta { font-size: .82rem; color: var(--ink-soft); }
+.chapters { margin: 0 0 1rem; padding-left: 0; list-style: none; columns: 2 18rem; column-gap: 2rem; }
+.chapters li { margin: 0 0 .3rem; font-size: .92rem; break-inside: avoid; display: flex; gap: .5rem; align-items: baseline; }
+.chapters .loc { flex: none; width: 3.4rem; font-size: .8rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.chapters .pill { font-size: .62rem; padding: .05rem .4rem; }
+.pill-warn { color: var(--sev-mid); border-color: var(--sev-mid); }
+
+/* Nighantus index cards: the site card, with a small definition list for the three facts. */
+.nighantu-grid { grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); }
+.nighantu-card { display: flex; flex-direction: column; }
+.nighantu-card .card-title { font: 600 1.15rem/1.3 var(--serif); margin: 0; padding: 0; border: 0; }
+.nighantu-card .card-iast { font-style: italic; margin: .1rem 0 0; }
+.nighantu-card .card-author { margin: .2rem 0 .6rem; }
+.card-facts { margin: 0; display: grid; grid-template-columns: 5.5rem 1fr; gap: .35rem .6rem; font-size: .86rem; border-top: 1px solid var(--rule); padding-top: .6rem; }
+.card-facts dt { color: var(--ink-soft); font-weight: 600; font-size: .76rem; letter-spacing: .05em; text-transform: uppercase; padding-top: .15rem; }
+.card-facts dd { margin: 0; }
+.card-facts .pill { margin-top: .3rem; font-size: .64rem; }
+.nighantu-card .card-desc { margin-top: .7rem; padding-top: .6rem; border-top: 1px solid var(--rule); }
+.card-facts a, .nighantu-card .card-desc a { font-weight: 400; }
+
+/* Chronology: label column and a shared time track. */
+.chrono { margin: 1.5rem 0 0; }
+.chrono-filter { border: 1px solid var(--rule); border-radius: 4px; padding: .5rem .9rem .6rem; margin: 0 0 1.2rem; display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; background: var(--paper); }
+.chrono-filter legend { font: 600 .74rem/1 var(--sans); letter-spacing: .09em; text-transform: uppercase; color: var(--ink-soft); padding: 0 .3rem; }
+.chrono-filter label { font-size: .9rem; display: inline-flex; gap: .35rem; align-items: center; cursor: pointer; }
+.chrono-list { list-style: none; margin: 0; padding: 0; }
+.chrono-row, .chrono-axis { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: 1.2rem; }
+.chrono-row { padding: .65rem 0; border-top: 1px solid var(--rule); margin: 0; }
+.chrono-axis { position: sticky; top: 0; z-index: 1; background: var(--cream); padding: .3rem 0; }
+.chrono-label-col > span { display: block; }
+.chrono-title { font-weight: 600; font-size: .95rem; }
+.chrono-author { font-size: .84rem; color: var(--ink-soft); }
+.chrono-date { font-size: .9rem; margin-top: .15rem; }
+.chrono-cite, .chrono-alt-one { font-size: .78rem; color: var(--ink-soft); }
+.chrono-cite a { color: var(--ink-soft); }
+.chrono-alt { margin: .2rem 0 0; padding-left: .9rem; }
+.chrono-alt li { font-size: .78rem; color: var(--ink-soft); margin: .1rem 0; }
+.chrono-track { position: relative; min-height: 2.2rem; }
+.chrono-axis .chrono-track { min-height: 1.2rem; }
+.chrono-track .tick { position: absolute; top: 0; transform: translateX(-50%); font-size: .7rem; color: var(--ink-soft); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.chrono-track .gridline { position: absolute; top: 0; bottom: 0; border-left: 1px dotted var(--rule); }
+.chrono-track .bar { position: absolute; top: .5rem; height: .7rem; border-radius: 2px; background: var(--green); }
+.chrono-track .bar.layer { opacity: .45; }
+.chrono-track .bar.alt { top: 1.45rem; height: .35rem; background: repeating-linear-gradient(45deg, var(--gold-rule) 0 3px, transparent 3px 6px); border: 1px solid var(--gold-rule); }
+.chrono-track .bar.open-start { background: linear-gradient(to right, transparent, var(--bar, var(--green)) 70%); }
+.chrono-track .bar.open-end { background: linear-gradient(to left, transparent, var(--bar, var(--green)) 70%); }
+.bar.g-samhita { --bar: var(--green-deep); background-color: var(--green-deep); }
+.bar.g-commentary { --bar: var(--green); background-color: var(--green); }
+.bar.g-compendium { --bar: color-mix(in srgb, var(--green) 55%, var(--gold)); background-color: var(--bar); }
+.bar.g-nighantu { --bar: var(--gold); background-color: var(--gold); }
+.bar.g-rasa { --bar: var(--sev-high); background-color: var(--sev-high); }
+.bar.g-manuscript { --bar: var(--ink-soft); background-color: var(--ink-soft); }
+.chrono-key { list-style: none; padding: 0; }
+.chrono-key li { display: flex; gap: .6rem; align-items: center; }
+.chrono-key .swatch { flex: none; width: 2.6rem; height: .7rem; border-radius: 2px; background: var(--green); }
+.chrono-key .swatch.open-end { background: linear-gradient(to left, transparent, var(--green) 70%); }
+.chrono-key .swatch.alt { height: .35rem; background: repeating-linear-gradient(45deg, var(--gold-rule) 0 3px, transparent 3px 6px); border: 1px solid var(--gold-rule); }
+.chrono-key .swatch.layer { opacity: .45; }
+@media (max-width: 44rem) {
+  .chrono-row, .chrono-axis { grid-template-columns: 1fr; gap: .4rem; }
+  .chrono-axis .chrono-label-col { display: none; }
+}
+@media print { .chrono-filter { display: none; } }
+
+/* Lexicon upgrade. */
+.senses { margin: .2rem 0 0; padding-left: 1.3rem; font-size: .95rem; }
+.senses li { margin: .1rem 0; }
+.occ-bar { width: 40%; }
+.occ-bar span { display: block; height: .55rem; margin-top: .45rem; background: var(--green); opacity: .7; border-radius: 2px; }
+.paryaya-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .35rem .5rem; }
+.paryaya-list li { margin: 0; font-style: italic; border: 1px solid var(--rule); border-radius: 3px; padding: .1rem .5rem; font-size: .92rem; background: var(--paper); }
+
+/* Studies block: sits directly above Published research and borrows its measurements. */
+.studies { margin: 3rem 0 0; }
+.studies h2 { border-top: 1px solid var(--rule); padding-top: 1.2rem; margin: 0 0 .5rem; font: 600 1.28rem/1.3 var(--serif); }
+.study-list { list-style: none; margin: 0; padding: 0; }
+.study { padding: .8rem 0; border-bottom: 1px solid var(--rule); margin: 0; }
+.study:last-child { border-bottom: 0; }
+.study-type {
+  display: inline-block; font: 600 .66rem/1 var(--sans); letter-spacing: .08em; text-transform: uppercase;
+  border-radius: 3px; padding: .28rem .45rem; vertical-align: .1em; border: 1px solid var(--gold-rule); color: var(--green-deep);
+}
+.type-human { background: var(--accent-bg); }
+.type-review { background: transparent; }
+.type-animal, .type-invitro { color: var(--sev-high); background: var(--sev-high-bg); border-color: transparent; }
+.study-year { font-size: .82rem; color: var(--ink-soft); margin-left: .5rem; }
+.study-finding { margin: .4rem 0 .25rem; font-size: .96rem; }
+.study-cite { margin: 0; font-size: .84rem; color: var(--ink-soft); }
+table.data .nowrap { white-space: nowrap; }

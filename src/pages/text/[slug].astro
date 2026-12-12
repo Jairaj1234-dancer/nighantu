@@ -1,15 +1,33 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Monograph from '../../layouts/Monograph.astro';
+import TextHub from '../../components/texts/TextHub.astro';
+import { TEXTS } from '../../lib/texts';
 
+/**
+ * Two sources share /text/<slug>/: the Markdown `text` collection (on the Monograph layout) and
+ * the data-built hubs in src/lib/texts.ts (a nighantu or a samhita). A slug in both would make two
+ * pages at one URL, so the build stops instead of letting one silently replace the other.
+ */
 export async function getStaticPaths() {
   const entries = await getCollection('text');
-  return entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+  const taken = new Set(entries.map((e) => e.data.slug));
+  const clash = Object.keys(TEXTS).filter((s) => taken.has(s));
+  if (clash.length) throw new Error(`/text/ slug used by both the text collection and src/lib/texts.ts: ${clash.join(', ')}`);
+  return [
+    ...entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry, rec: null } })),
+    ...Object.entries(TEXTS).map(([slug, rec]) => ({ params: { slug }, props: { entry: null, rec } })),
+  ];
 }
 
-const { entry } = Astro.props;
-const { Content, headings } = await render(entry);
+const { entry, rec } = Astro.props as any;
+const rendered = entry ? await render(entry) : null;
+const Content = rendered?.Content;
 ---
-<Monograph entry={entry} headings={headings} sectionLabel="Classical texts" sectionHref="/text/">
-  <Content />
-</Monograph>
+{entry ? (
+  <Monograph entry={entry} headings={rendered!.headings} sectionLabel="Classical texts" sectionHref="/text/">
+    <Content />
+  </Monograph>
+) : (
+  <TextHub rec={rec} />
+)}
