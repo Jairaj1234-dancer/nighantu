@@ -1655,9 +1655,9 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "0bd391d414214a4f",
+    "hash": "f139688be2e832e9",
     "published": "2026-09-09",
-    "modified": "2026-12-10"
+    "modified": "2026-12-12"
   },
   "herb/abhraka-bhasma": {
     "hash": "53a10afbec501924",
@@ -1972,9 +1972,9 @@
     "render": "51747ff7efa80af0"
   },
   "herb/bala-mool": {
-    "hash": "83f756e32818d4c7",
+    "hash": "aae675f3146be80e",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "6ba4cb7469336dd3"
   },
   "herb/bandhuka": {
@@ -2806,9 +2806,9 @@
     "render": "1234f3bfb22d388f"
   },
   "herb/kaharuba-pishti": {
-    "hash": "2686c145d1854cb4",
+    "hash": "b644650dca62994a",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "14bca77535de407d"
   },
   "herb/kakamachi": {
@@ -3784,9 +3784,9 @@
     "render": "4f4cec16732772d7"
   },
   "herb/pravala-pishti": {
-    "hash": "cdefeb2b363a28ec",
+    "hash": "df5ae8a63cd76a3b",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "4c7a9966f7d87182"
   },
   "herb/prishniparni": {
@@ -4108,9 +4108,9 @@
     "render": "aca4d98257580bb6"
   },
   "herb/shothari-loha": {
-    "hash": "ea49089ac0aa1061",
+    "hash": "b4197223e613d3ad",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "be985539f14dc468"
   },
   "herb/shrigataka": {
@@ -4180,9 +4180,9 @@
     "render": "2fc7ede9553252ec"
   },
   "herb/sphatika-bhasma": {
-    "hash": "d0311ab40eeeed7c",
+    "hash": "04666e0cfc587080",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-12",
     "render": "f35a3f4e50d04e45"
   },
   "herb/sthneyaka": {
