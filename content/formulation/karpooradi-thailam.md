@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Karpooradi Thailam is a classical Ayurvedic taila, a medicated oil. Listed in Ayurvedic Formulary of India (AFI). Its ingredients are Karpoora (Cinnamomum camphora, camphor) as the primary ingredient, Ajamoda (Apium graveolens, celery) and a coconut oil (Narikela taila) base, or sesame oil in some preparations. It is described in Sahasrayogam (Taila Prakarana)."
+answer: "Karpooradi Thailam is a classical Ayurvedic taila, a medicated oil. Its ingredients are Karpoora (Cinnamomum camphora, camphor) as the primary ingredient, Ajamoda (Apium graveolens, celery) and a coconut oil (Narikela taila) base, or sesame oil in some preparations. It is described in Sahasrayogam (Taila Prakarana)."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI). Primary reference in Sahasrayogam. Camphor monograph available in Indian Pharmacopoeia. Manufactured by licensed Ayurvedic pharmacies under GMP standards. Strict quality control for camphor content required."
+whoStatus: "Primary reference in Sahasrayogam. Camphor monograph available in Indian Pharmacopoeia. Manufactured by licensed Ayurvedic pharmacies under GMP standards. Strict quality control for camphor content required."
 aliases: ["Karpooradi Thailam", "KarpooradiThailam"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
