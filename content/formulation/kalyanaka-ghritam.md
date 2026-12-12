@@ -6,7 +6,7 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Ghritams-Medicated-Ghee"
-answer: "Kalyanaka Ghritam is a classical Ayurvedic ghrita, a medicated ghee. Listed in Ayurvedic Pharmacopoeia of India (API)."
+answer: "Kalyanaka Ghritam is a classical Ayurvedic ghrita, a medicated ghee. Listed in the Ayurvedic Formulary of India (AFI), Part I, entry 6:7."
 botanical: ""
 family: ""
 sanskrit: ""
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Ghritams-Medicated-Ghee/Kalyanaka
 
 ## Where is it described in the classical texts?
 
-Ashtanga Hrudayam Uttarasthana 6/26-33 ([Mahakalyanaka Ghritam](/glossary/concepts-a-m/#mahakalyanaka-ghritam)); Charaka Samhita ([Kalyanaka Ghrita](/formulation/kalyanaka-ghrita/)); Chakradatta (Ksheerakalyanaka [Ghrita](/herb/ghrita/)); Bhaisajya Ratnavali; Sharangadhara Samhita; Sahasrayoga
+Ashtanga Hrudayam Uttarasthana 6, verses 26-28½, the source the Ayurvedic Formulary of India (Part I, entry 6:7) gives. [Mahakalyanaka Ghritam](/glossary/concepts-a-m/#mahakalyanaka-ghritam) is a separate formula (AFI Part I, entry 6:9). Also described in Charaka Samhita ([Kalyanaka Ghrita](/formulation/kalyanaka-ghrita/)); Chakradatta (Ksheerakalyanaka [Ghrita](/herb/ghrita/)); Bhaisajya Ratnavali; Sharangadhara Samhita; Sahasrayoga
 
 ## How does it work?
 
