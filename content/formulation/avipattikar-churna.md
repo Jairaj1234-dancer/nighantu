@@ -11,7 +11,7 @@ botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Formulary of India (AFI) Part I."
+whoStatus: "Listed in the Ayurvedic Formulary of India (AFI) Part I, entry 7:2 (Avipattikara Curna)."
 aliases: ["Avipattikar Churna", "AvipattikarChurna"]
 tags: ["ayurveda", "formulation", "churna", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -59,7 +59,7 @@ Bhaishajya Ratnavali (Amlapitta Rogadhikara). Also referenced in Sharangdhara Sa
 
 **Dosage Forms:** Churna (fine powder), Tablets (modern), Capsules (modern)
 
-**Standard Dosage:** 3-6 g twice daily, as given in the Ayurvedic Formulary of India, Part I, entry 7:2. The formulary's anupana: honey, water, milk. The formulary attributes this formula to Bhaisajyaratnavali, Amlapittadhikara; 24-25.
+**Standard Dosage:** 3-6 g twice daily, as given in the Ayurvedic Formulary of India, Part I, entry 7:2. The formulary's anupana: honey, water, milk. The formulary attributes this formula to Bhaisajyaratnavali, Amlapittadhikara; 24-25. Its own reference table of sources gives verses 25-29 for the same entry, so the verse numbers differ within the formulary.
 
 **Optimal Timing:** After meals or at bedtime, especially for Amlapitta (hyperacidity)
 
