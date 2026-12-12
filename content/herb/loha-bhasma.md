@@ -35,7 +35,7 @@ srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Bhasmas/Loha-Bhasma/meta-ana
 
 ## How does it work?
 
-- Iron supplementation via bioavailable nano-iron oxide particles that enhance intestinal absorption through smaller particle size and increased surface area, bypassing typical ferrous iron GI side effects
+- Iron supplementation via bioavailable nano-iron oxide particles that enhance intestinal absorption through smaller particle size and increased surface area
 - Hematopoietic stimulation through provision of elemental iron in oxide form, supporting hemoglobin synthesis and red blood cell production in iron-deficiency states
 - Digestive fire (Agni) enhancement through iron-mediated stimulation of metabolic [enzymes](/glossary/compounds-d-g/#enzymes) and improvement of nutrient absorption in the gastrointestinal tract
 
@@ -50,7 +50,7 @@ srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Bhasmas/Loha-Bhasma/meta-ana
 ## What do recent studies show?
 
 - Tiwari MK, Singh A, Khooha A and others 2023. [Structural investigation of Ayurveda Lauha (Iron) Bhasma](https://pubmed.ncbi.nlm.nih.gov/36822148/). *Journal of Ayurveda and integrative medicine*. PMID [36822148](https://pubmed.ncbi.nlm.nih.gov/36822148/) · [doi:10.1016/j.jaim.2023.100690](https://doi.org/10.1016/j.jaim.2023.100690)  
-  Medicinal grade Lauha Bhasma comprises slightly modified magnetite structure with Fe2+/Fe3+ ratio of approximately 40:60. SEM/XRD studies reveal nanocrystalline iron oxide with potential for targeted cancer cell killing via alternating external magnetic field.
+  Medicinal grade Lauha Bhasma comprises slightly modified magnetite structure with Fe2+/Fe3+ ratio of approximately 40:60. SEM/XRD studies show a nanocrystalline iron oxide.
 - Srikanth N, Rao BC, Yadav B and others 2021. [Dhatri Lauha in the management of iron deficiency anemia: A prospective open-label single-arm multi-center trial](https://pubmed.ncbi.nlm.nih.gov/37153071/). *Ayu*. PMID [37153071](https://pubmed.ncbi.nlm.nih.gov/37153071/) · [doi:10.4103/ayu.ayu_379_21](https://doi.org/10.4103/ayu.ayu_379_21)  
   Multi-center clinical trial at 12 centers assessed clinical safety and efficacy of Lauha-based formulation in iron-deficiency anemia patients.
 - Joshi N, Dash MK, Dwivedi L and others 2016. [Toxicity study of Lauha Bhasma (calcined iron) in albino rats](https://pubmed.ncbi.nlm.nih.gov/27143800/). *Ancient science of life*. PMID [27143800](https://pubmed.ncbi.nlm.nih.gov/27143800/) · [doi:10.4103/0257-7941.179870](https://doi.org/10.4103/0257-7941.179870)  
@@ -60,7 +60,6 @@ srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Bhasmas/Loha-Bhasma/meta-ana
 
 ## Recent safety updates
 
-- FEWER GI SIDE EFFECTS: Clinical trials showed significantly fewer gastrointestinal complaints (constipation, nausea) compared to conventional ferrous sulfate, likely due to nano-particulate oxide form
 - DOSE-DEPENDENT CAUTION: At 10x therapeutic dose, some biochemical and histopathological alterations observed. Strict therapeutic dose adherence recommended.
 - IRON OVERLOAD RISK: Prolonged unsupervised use may lead to iron overload (hemochromatosis-like symptoms). Periodic hemoglobin and serum ferritin monitoring advised.
 - STANDARDIZATION CONCERN: Different preparation methods yield different particle sizes and iron oxide phases, affecting bioavailability and safety. Only classically prepared products recommended.
