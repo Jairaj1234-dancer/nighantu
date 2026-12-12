@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Vatis-Tablets"
-answer: "Chitrakadi Vati is a classical Ayurvedic vati, a herbal tablet or pill. Listed in Ayurvedic Formulary of India (AFI) Part I; HPTLC-validated quality standards published; individual ingredients monographed in Ayurvedic Pharmacopoeia of India (API) Part I."
+answer: "Chitrakadi Vati is a classical Ayurvedic vati, a herbal tablet or pill. Listed in Ayurvedic Formulary of India (AFI) Part I as Citrakadi Gutika (entry 12:11), which attributes it to Charaka Samhita, Cikitsasthana 15; HPTLC-validated quality standards published; individual ingredients monographed in Ayurvedic Pharmacopoeia of India (API) Part I."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI) Part I; HPTLC-validated quality standards published; individual ingredients monographed in Ayurvedic Pharmacopoeia of India (API) Part I"
+whoStatus: "Listed in Ayurvedic Formulary of India (AFI) Part I as Citrakadi Gutika (entry 12:11); HPTLC-validated quality standards published; individual ingredients monographed in Ayurvedic Pharmacopoeia of India (API) Part I"
 aliases: ["Chitrakadi Vati", "ChitrakadiVati"]
 tags: ["ayurveda", "formulation", "vati", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Vatis-Tablets/Chitrakadi-Vati/met
 
 ## Where is it described in the classical texts?
 
-Chakradatta (Agnimandya/Ajirna Chikitsa); also described in Yoga Ratnakara, Bhaishajya Ratnavali, and Sharangdhara Samhita
+Charaka Samhita, Cikitsasthana 15 (Grahani Chikitsa), verses 96-96½, the source the Ayurvedic Formulary of India (Part I, entry 12:11) gives. Also described in Chakradatta (Agnimandya/Ajirna Chikitsa), Yoga Ratnakara, Bhaishajya Ratnavali, and Sharangdhara Samhita
 
 ## How does it work?
 
