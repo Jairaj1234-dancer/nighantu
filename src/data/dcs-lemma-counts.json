@@ -1,0 +1,499 @@
+{
+ "source": {
+  "name": "Digital Corpus of Sanskrit (DCS), Oliver Hellwig",
+  "licence": "CC BY 4.0",
+  "repo": "https://github.com/OliverHellwig/sanskrit",
+  "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359"
+ },
+ "corpus": {
+  "texts": 50,
+  "files": 2351
+ },
+ "texts": [
+  {
+   "text": "Abhinavacintāmaṇi",
+   "abbr": "ACint",
+   "files": 2
+  },
+  {
+   "text": "Agastīyaratnaparīkṣā",
+   "abbr": "AgRPar",
+   "files": 1
+  },
+  {
+   "text": "Amarakośa",
+   "abbr": "AKośa",
+   "files": 2
+  },
+  {
+   "text": "Ānandakanda",
+   "abbr": "ĀK",
+   "files": 35
+  },
+  {
+   "text": "Aṣṭāṅgahṛdayasaṃhitā",
+   "abbr": "AHS",
+   "files": 120
+  },
+  {
+   "text": "Aṣṭāṅganighaṇṭu",
+   "abbr": "AṣṭNigh",
+   "files": 1
+  },
+  {
+   "text": "Aṣṭāṅgasaṃgraha",
+   "abbr": "ASaṃ",
+   "files": 3
+  },
+  {
+   "text": "Āyurvedadīpikā",
+   "abbr": "ĀVDīp",
+   "files": 400
+  },
+  {
+   "text": "Ayurvedarasāyana",
+   "abbr": "Ayurvedarasāyana",
+   "files": 68
+  },
+  {
+   "text": "Bhāvaprakāśa",
+   "abbr": "BhPr",
+   "files": 5
+  },
+  {
+   "text": "Carakasaṃhitā",
+   "abbr": "Ca",
+   "files": 82
+  },
+  {
+   "text": "Carakatattvapradīpikā",
+   "abbr": "CaTPra",
+   "files": 1
+  },
+  {
+   "text": "Dhanvantarinighaṇṭu",
+   "abbr": "DhanvNigh",
+   "files": 4
+  },
+  {
+   "text": "Garbhopaniṣat",
+   "abbr": "GarbhOp",
+   "files": 1
+  },
+  {
+   "text": "Gūḍhārthadīpikā",
+   "abbr": "ŚGDīp",
+   "files": 95
+  },
+  {
+   "text": "Indu (ad AHS)",
+   "abbr": "Indu (ad AHS)",
+   "files": 1
+  },
+  {
+   "text": "Kaiyadevanighaṇṭu",
+   "abbr": "KaiNigh",
+   "files": 1
+  },
+  {
+   "text": "Madanapālanighaṇṭu",
+   "abbr": "MPālNigh",
+   "files": 3
+  },
+  {
+   "text": "Maṇimāhātmya",
+   "abbr": "MaṇiMāh",
+   "files": 1
+  },
+  {
+   "text": "Mugdhāvabodhinī",
+   "abbr": "MuA",
+   "files": 368
+  },
+  {
+   "text": "Nāḍīparīkṣā",
+   "abbr": "Nāḍīparīkṣā",
+   "files": 1
+  },
+  {
+   "text": "Nibandhasaṃgraha",
+   "abbr": "NiSaṃ",
+   "files": 71
+  },
+  {
+   "text": "Nighaṇṭuśeṣa",
+   "abbr": "NighŚeṣa",
+   "files": 1
+  },
+  {
+   "text": "Padārthacandrikā",
+   "abbr": "PadCandr",
+   "files": 1
+  },
+  {
+   "text": "Rājanighaṇṭu",
+   "abbr": "RājNigh",
+   "files": 35
+  },
+  {
+   "text": "Rasādhyāya",
+   "abbr": "RAdhy",
+   "files": 1
+  },
+  {
+   "text": "Rasādhyāyaṭīkā",
+   "abbr": "RAdhyṬ",
+   "files": 81
+  },
+  {
+   "text": "Rasahṛdayatantra",
+   "abbr": "RHT",
+   "files": 19
+  },
+  {
+   "text": "Rasakāmadhenu",
+   "abbr": "RKDh",
+   "files": 3
+  },
+  {
+   "text": "Rasamañjarī",
+   "abbr": "RMañj",
+   "files": 10
+  },
+  {
+   "text": "Rasaprakāśasudhākara",
+   "abbr": "RPSudh",
+   "files": 13
+  },
+  {
+   "text": "Rasaratnākara",
+   "abbr": "RRĀ",
+   "files": 39
+  },
+  {
+   "text": "Rasaratnasamuccaya",
+   "abbr": "RRS",
+   "files": 18
+  },
+  {
+   "text": "Rasaratnasamuccayabodhinī",
+   "abbr": "RRSBoṬ",
+   "files": 188
+  },
+  {
+   "text": "Rasaratnasamuccayadīpikā",
+   "abbr": "RRSDīp",
+   "files": 1
+  },
+  {
+   "text": "Rasaratnasamuccayaṭīkā",
+   "abbr": "RRSṬīkā",
+   "files": 190
+  },
+  {
+   "text": "Rasārṇava",
+   "abbr": "RArṇ",
+   "files": 18
+  },
+  {
+   "text": "Rasārṇavakalpa",
+   "abbr": "RAK",
+   "files": 1
+  },
+  {
+   "text": "Rasasaṃketakalikā",
+   "abbr": "RSK",
+   "files": 5
+  },
+  {
+   "text": "Rasataraṅgiṇī",
+   "abbr": "RTar",
+   "files": 3
+  },
+  {
+   "text": "Rasendracintāmaṇi",
+   "abbr": "RCint",
+   "files": 8
+  },
+  {
+   "text": "Rasendracūḍāmaṇi",
+   "abbr": "RCūM",
+   "files": 13
+  },
+  {
+   "text": "Rasendrasārasaṃgraha",
+   "abbr": "RSS",
+   "files": 1
+  },
+  {
+   "text": "Ratnadīpikā",
+   "abbr": "Ratnadīpikā",
+   "files": 4
+  },
+  {
+   "text": "Ratnaṭīkā",
+   "abbr": "GaṇaKārṬīkā",
+   "files": 11
+  },
+  {
+   "text": "Śārṅgadharasaṃhitā",
+   "abbr": "ŚdhSaṃh",
+   "files": 3
+  },
+  {
+   "text": "Śārṅgadharasaṃhitādīpikā",
+   "abbr": "ŚSDīp",
+   "files": 108
+  },
+  {
+   "text": "Sarvāṅgasundarā",
+   "abbr": "SarvSund",
+   "files": 123
+  },
+  {
+   "text": "Suśrutasaṃhitā",
+   "abbr": "Su",
+   "files": 186
+  },
+  {
+   "text": "Yogaratnākara",
+   "abbr": "YRā",
+   "files": 1
+  }
+ ],
+ "lemmas": {
+  "agni": {
+   "lemma": "agni",
+   "lemmaId": "5705",
+   "total": 2127,
+   "textsWithLemma": 45,
+   "occurrences": [
+    {
+     "text": "Suśrutasaṃhitā",
+     "abbr": "Su",
+     "count": 325
+    },
+    {
+     "text": "Aṣṭāṅgahṛdayasaṃhitā",
+     "abbr": "AHS",
+     "count": 308
+    },
+    {
+     "text": "Carakasaṃhitā",
+     "abbr": "Ca",
+     "count": 224
+    },
+    {
+     "text": "Ānandakanda",
+     "abbr": "ĀK",
+     "count": 187
+    },
+    {
+     "text": "Rasaratnākara",
+     "abbr": "RRĀ",
+     "count": 159
+    },
+    {
+     "text": "Rasaratnasamuccaya",
+     "abbr": "RRS",
+     "count": 86
+    },
+    {
+     "text": "Rasārṇava",
+     "abbr": "RArṇ",
+     "count": 69
+    },
+    {
+     "text": "Rasaprakāśasudhākara",
+     "abbr": "RPSudh",
+     "count": 49
+    },
+    {
+     "text": "Rasaratnasamuccayaṭīkā",
+     "abbr": "RRSṬīkā",
+     "count": 49
+    },
+    {
+     "text": "Rasādhyāyaṭīkā",
+     "abbr": "RAdhyṬ",
+     "count": 47
+    },
+    {
+     "text": "Āyurvedadīpikā",
+     "abbr": "ĀVDīp",
+     "count": 46
+    },
+    {
+     "text": "Rasendracūḍāmaṇi",
+     "abbr": "RCūM",
+     "count": 43
+    },
+    {
+     "text": "Rasādhyāya",
+     "abbr": "RAdhy",
+     "count": 42
+    },
+    {
+     "text": "Mugdhāvabodhinī",
+     "abbr": "MuA",
+     "count": 40
+    },
+    {
+     "text": "Rasendracintāmaṇi",
+     "abbr": "RCint",
+     "count": 39
+    },
+    {
+     "text": "Śārṅgadharasaṃhitādīpikā",
+     "abbr": "ŚSDīp",
+     "count": 39
+    },
+    {
+     "text": "Rasamañjarī",
+     "abbr": "RMañj",
+     "count": 37
+    },
+    {
+     "text": "Rājanighaṇṭu",
+     "abbr": "RājNigh",
+     "count": 35
+    },
+    {
+     "text": "Bhāvaprakāśa",
+     "abbr": "BhPr",
+     "count": 33
+    },
+    {
+     "text": "Yogaratnākara",
+     "abbr": "YRā",
+     "count": 33
+    },
+    {
+     "text": "Sarvāṅgasundarā",
+     "abbr": "SarvSund",
+     "count": 28
+    },
+    {
+     "text": "Rasakāmadhenu",
+     "abbr": "RKDh",
+     "count": 26
+    },
+    {
+     "text": "Rasasaṃketakalikā",
+     "abbr": "RSK",
+     "count": 22
+    },
+    {
+     "text": "Rasendrasārasaṃgraha",
+     "abbr": "RSS",
+     "count": 19
+    },
+    {
+     "text": "Rasaratnasamuccayabodhinī",
+     "abbr": "RRSBoṬ",
+     "count": 18
+    },
+    {
+     "text": "Śārṅgadharasaṃhitā",
+     "abbr": "ŚdhSaṃh",
+     "count": 17
+    },
+    {
+     "text": "Rasahṛdayatantra",
+     "abbr": "RHT",
+     "count": 13
+    },
+    {
+     "text": "Nibandhasaṃgraha",
+     "abbr": "NiSaṃ",
+     "count": 12
+    },
+    {
+     "text": "Amarakośa",
+     "abbr": "AKośa",
+     "count": 9
+    },
+    {
+     "text": "Ayurvedarasāyana",
+     "abbr": "Ayurvedarasāyana",
+     "count": 9
+    },
+    {
+     "text": "Madanapālanighaṇṭu",
+     "abbr": "MPālNigh",
+     "count": 9
+    },
+    {
+     "text": "Garbhopaniṣat",
+     "abbr": "GarbhOp",
+     "count": 8
+    },
+    {
+     "text": "Rasataraṅgiṇī",
+     "abbr": "RTar",
+     "count": 8
+    },
+    {
+     "text": "Rasārṇavakalpa",
+     "abbr": "RAK",
+     "count": 7
+    },
+    {
+     "text": "Dhanvantarinighaṇṭu",
+     "abbr": "DhanvNigh",
+     "count": 6
+    },
+    {
+     "text": "Abhinavacintāmaṇi",
+     "abbr": "ACint",
+     "count": 5
+    },
+    {
+     "text": "Gūḍhārthadīpikā",
+     "abbr": "ŚGDīp",
+     "count": 5
+    },
+    {
+     "text": "Aṣṭāṅganighaṇṭu",
+     "abbr": "AṣṭNigh",
+     "count": 3
+    },
+    {
+     "text": "Aṣṭāṅgasaṃgraha",
+     "abbr": "ASaṃ",
+     "count": 3
+    },
+    {
+     "text": "Nāḍīparīkṣā",
+     "abbr": "Nāḍīparīkṣā",
+     "count": 3
+    },
+    {
+     "text": "Agastīyaratnaparīkṣā",
+     "abbr": "AgRPar",
+     "count": 2
+    },
+    {
+     "text": "Ratnadīpikā",
+     "abbr": "Ratnadīpikā",
+     "count": 2
+    },
+    {
+     "text": "Kaiyadevanighaṇṭu",
+     "abbr": "KaiNigh",
+     "count": 1
+    },
+    {
+     "text": "Nighaṇṭuśeṣa",
+     "abbr": "NighŚeṣa",
+     "count": 1
+    },
+    {
+     "text": "Ratnaṭīkā",
+     "abbr": "GaṇaKārṬīkā",
+     "count": 1
+    }
+   ]
+  }
+ }
+}

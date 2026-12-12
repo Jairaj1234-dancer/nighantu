@@ -1,0 +1,316 @@
+{
+ "cards": [
+  {
+   "rank": 6,
+   "name": "Amarakosha (Vanaushadhi varga)",
+   "iast": "amarakośa",
+   "author": "Amarasimha",
+   "date": {
+    "display": "c. 5th-7th c. CE",
+    "cite": "Vogel C, Indian Lexicography (Wiesbaden: Harrassowitz, 1979); page not checked",
+    "checked": false
+   },
+   "disagreement": "Vogel (1979) prefers the 6th c. Other proposals are not yet traced to a page.",
+   "vargas": null,
+   "vargasNote": "3 kandas in the full work; e-Nighantu carries 7 vargas from kandas 1-2",
+   "openCopy": {
+    "where": "archive.org",
+    "url": "https://archive.org/details/amara-kosha-with-nama-chandrika-ed-mm-pandit-shiva-duttji-sharma-1910-khemraj-shri-krishnadas",
+    "label": "Khemraj 1910 with Nama Chandrika",
+    "licence": "PD",
+    "checked": "archive.org metadata API, 12 Dec 2026"
+   },
+   "openCopies": 5,
+   "noOpenCopy": [],
+   "description": "A general Sanskrit thesaurus rather than a medical text, whose second book includes a chapter of plant and herb names grouped as synonym sets. Later nighantus and commentators lean on it to settle what a plant name meant.",
+   "link": null,
+   "sortYear": 500
+  },
+  {
+   "rank": 4,
+   "name": "Dhanvantari Nighantu",
+   "iast": "dhanvantarinighaṇṭu",
+   "author": "anonymous (attributed to Dhanvantari)",
+   "date": {
+    "display": "c.1000-1100 CE, with possible later additions",
+    "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 172-173",
+    "checked": true
+   },
+   "disagreement": "Meulenbeld keeps it apart from a different work also called Dhanvantarinighantu, the Akaradinighantu of Amrtanandin (c. 1300; HIML IIA p. 157). Other ranges in review literature are not yet traced to a page.",
+   "vargas": 7,
+   "vargasNote": null,
+   "openCopy": {
+    "where": "archive.org",
+    "url": "https://archive.org/details/rajanighantuanddhanvantarinighantuvaidyanarayanasarmapurandareanandashram331896_936_v",
+    "label": "Anandashram Sanskrit Series 33, 1896",
+    "licence": "PD",
+    "checked": "archive.org metadata API, 12 Dec 2026"
+   },
+   "openCopies": 3,
+   "noOpenCopy": [],
+   "description": "An anonymous early nighantu in seven vargas, from Guduchyadi to Mishrakadi, that set the varga order several later lexicons follow. Its precise date is unsettled, but scholars agree it predates and underlies the Raja Nighantu.",
+   "link": null,
+   "sortYear": 1000
+  },
+  {
+   "rank": 9,
+   "name": "Dravyaguna Sangraha",
+   "iast": "dravyaguṇasaṃgraha",
+   "author": "Chakrapanidatta (commentary by Shivadasa Sena)",
+   "date": {
+    "display": "c.3rd quarter of the 11th c. CE (the date of its author, Cakrapanidatta)",
+    "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 93",
+    "checked": true
+   },
+   "disagreement": null,
+   "vargas": 15,
+   "vargasNote": null,
+   "openCopy": {
+    "where": "archive.org",
+    "url": "https://archive.org/details/yydi_dravya-guna-sangraha-tika-shivadasa-sena-by-chakrapani-datta-editor-jivanan",
+    "label": "Jivananda ed., Calcutta 1897",
+    "licence": "PD",
+    "checked": "archive.org metadata API, 12 Dec 2026"
+   },
+   "openCopies": 2,
+   "noOpenCopy": [],
+   "description": "A short diet-centred work by the author of the Chakradatta, setting out the qualities of grains, meats, vegetables, salts, fruits, waters, milks, oils, sugars and wines, then rules of eating and after-drinks. It is read with Shivadasa Sena's later commentary.",
+   "link": null,
+   "sortYear": 1050
+  },
+  {
+   "rank": 12,
+   "name": "Sodhala Nighantu",
+   "iast": "soḍhalanighaṇṭu",
+   "author": "Sodhala (Gujarat)",
+   "date": {
+    "display": "first half of the 13th c. CE",
+    "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 213-219",
+    "checked": true
+   },
+   "disagreement": "Placed after the Dhanvantari and before the Madanapala Nighantu. Soni (IJFMR 5(3), 2023) gives the 12th to 13th c.",
+   "vargas": null,
+   "vargasNote": "Namasangraha 9 vargas plus appendix; Gunasangraha 26 chapters",
+   "openCopy": {
+    "where": "NIIMH e-Nighantu",
+    "url": "https://niimh.nic.in/ebooks/e-Nighantu/shodhalanighantu/?mod=read",
+    "label": "full text online, CCRAS copyright (linked for reading, not copied)",
+    "licence": "GOVT-CITE",
+    "checked": "opened 12 Dec 2026"
+   },
+   "openCopies": 1,
+   "noOpenCopy": [
+    "none found (title search for sodhala/shodhala, 12 Dec 2026)"
+   ],
+   "description": "A Gujarati physician's nighantu in two parts, a name list (Namasangraha) and a list of properties (Gunasangraha), keeping the Dhanvantari varga order but adding a Lakshmanadi varga of lesser-known plants. The Gunasangraha extends to waters, dairy, oils, grains, cooked food and meats.",
+   "link": null,
+   "sortYear": 1200
+  },
+  {
+   "rank": 3,
+   "name": "Madanapala Nighantu (Madanavinoda)",
+   "iast": "madanapālanighaṇṭu",
+   "author": "attributed to King Madanapala (Taka dynasty); authorship by a court scholar is suggested",
+   "date": {
+    "display": "1375 CE",
+    "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 195, 269",
+    "checked": true
+   },
+   "disagreement": "Whether the king himself or a court scholar wrote it is debated.",
+   "vargas": 13,
+   "vargasNote": null,
+   "openCopy": {
+    "where": "archive.org",
+    "url": "https://archive.org/details/in.ernet.dli.2015.405954",
+    "label": "1902 print (DLI)",
+    "licence": "PD",
+    "checked": "archive.org metadata API, 12 Dec 2026"
+   },
+   "openCopies": 6,
+   "noOpenCopy": [],
+   "description": "A late 14th-century lexicon dated in its own colophon, arranged in 13 chapters that move from Haritaki and other herbs to fruits, vegetables, waters, grains, cooked foods and meats. Its chapters open with devotional verses, and later works including the Bhavaprakasha drew on it.",
+   "link": null,
+   "sortYear": 1374
+  },
+  {
+   "rank": 2,
+   "name": "Raja Nighantu (Abhidhanacudamani)",
+   "iast": "rājanighaṇṭu",
+   "author": "Narahari Pandita (Kashmir)",
+   "date": {
+    "display": "15th or 16th c. CE; not earlier than the 15th c.",
+    "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 269-270",
+    "checked": true
+   },
+   "disagreement": "Some Indian textbooks give an earlier date; it is not stated here until it is traced to a named scholarly source. An overview on historyofayurveda.org (Alandi Ashram, 2018, secondary) gives the late 15th or early 16th c.",
+   "vargas": 23,
+   "vargasNote": null,
+   "openCopy": {
+    "where": "archive.org",
+    "url": "https://archive.org/details/rajanighantuanddhanvantarinighantuvaidyanarayanasarmapurandareanandashram331896_936_v",
+    "label": "Anandashram Sanskrit Series 33, 1896",
+    "licence": "PD",
+    "checked": "archive.org metadata API, 12 Dec 2026"
+   },
+   "openCopies": 4,
+   "noOpenCopy": [],
+   "description": "Narahari's lexicon builds on the Dhanvantari Nighantu and widens it to 23 vargas, adding chapters on lands, the human body and its states, diseases and the three gunas. It gives regional synonyms for many drugs, which makes it the richest single synonym witness on the site.",
+   "link": "/text/raja-nighantu/",
+   "sortYear": 1400
+  },
+  {
+   "rank": 5,
+   "name": "Kaiyadeva Nighantu (Pathyapathyavibodhaka)",
+   "iast": "kaiyadevanighaṇṭu",
+   "author": "Kaiyadeva",
+   "date": {
+    "display": "c.1400-1450 CE",
+    "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 182",
+    "checked": true
+   },
+   "disagreement": "A 2022 review (IJSRA-2022-0168) gives 1425-1450.",
+   "vargas": 8,
+   "vargasNote": null,
+   "openCopy": {
+    "where": "archive.org",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a",
+    "label": "Surendra Mohan ed., part 1, Lahore 1928",
+    "licence": "PD-likely",
+    "checked": "archive.org metadata API, 12 Dec 2026"
+   },
+   "openCopies": 3,
+   "noOpenCopy": [],
+   "description": "A 15th-century lexicon whose subtitle signals its aim of explaining what is wholesome and unwholesome, with long chapters on liquids, cooked foods and meats and a chapter on daily conduct. Its plant chapter is among the largest in any nighantu.",
+   "link": null,
+   "sortYear": 1400
+  },
+  {
+   "rank": 1,
+   "name": "Bhavaprakasha Nighantu",
+   "iast": "bhāvaprakāśanighaṇṭu",
+   "author": "Bhavamishra",
+   "date": {
+    "display": "roughly 1550-1590 CE",
+    "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 246",
+    "checked": true
+   },
+   "disagreement": null,
+   "vargas": 24,
+   "vargasNote": null,
+   "openCopy": {
+    "where": "archive.org",
+    "url": "https://archive.org/details/b30096029",
+    "label": "Bhavaprakasanighantah, Bombay, Wellcome Library copy",
+    "licence": "PD",
+    "checked": "archive.org metadata API, 12 Dec 2026"
+   },
+   "openCopies": 5,
+   "noOpenCopy": [],
+   "description": "The materia medica section of Bhavamishra's Bhavaprakasha, arranged in vargas that open with Haritaki and run through plants, minerals and every class of food and drink. It is the nighantu most used in present-day BAMS teaching and the first in the classical line to take in drugs that reached India in the 16th century.",
+   "link": "/bhavaprakasha/",
+   "sortYear": 1550
+  },
+  {
+   "rank": 7,
+   "name": "Bhojanakutuhala",
+   "iast": "bhojanakutūhala",
+   "author": "Raghunatha Suri (Raghunatha Ganesha Navahasta)",
+   "date": {
+    "display": "c. 1675-1700 CE",
+    "cite": "P.K. Gode, Studies in Indian Cultural History; Meulenbeld GJ, A History of Indian Medical Literature, vol. IIA (Groningen: Egbert Forsten, 2000), entry for the work; page not yet checked",
+    "checked": false
+   },
+   "disagreement": null,
+   "vargas": null,
+   "vargasNote": null,
+   "openCopy": {
+    "where": "archive.org",
+    "url": "https://archive.org/details/in.ernet.dli.2015.405916",
+    "label": "1931 print (DLI)",
+    "licence": "check",
+    "checked": "archive.org metadata API, 12 Dec 2026"
+   },
+   "openCopies": 3,
+   "noOpenCopy": [],
+   "description": "A late 17th-century Sanskrit work on food and cookery that lists grains, dishes, drinks and their qualities rather than drugs. It is grouped with the nighantus because it describes foods in the same property-by-property way.",
+   "link": null,
+   "sortYear": 1675
+  },
+  {
+   "rank": 10,
+   "name": "Nighantu Ratnakara",
+   "iast": "nighaṇṭuratnākara",
+   "author": "Vishnu Vasudev Godbole (compiler)",
+   "date": {
+    "display": "1867 CE (first print)",
+    "cite": "Drugs and Cosmetics Act 1940, First Schedule, entry 17; Meulenbeld GJ, A History of Indian Medical Literature, vol. IIA (Groningen: Egbert Forsten, 2000), entry for the work; page not yet checked",
+    "checked": "imprint"
+   },
+   "disagreement": null,
+   "vargas": null,
+   "vargasNote": null,
+   "openCopy": null,
+   "openCopies": 0,
+   "noOpenCopy": [
+    "none found (advancedsearch for nighantu ratnakara excluding Brihat, and for Godbole, 12 Dec 2026)"
+   ],
+   "description": "A 19th-century Bombay compilation that gathers drug descriptions and treatment material into one reference volume. It is listed as an authoritative book in the First Schedule of the Drugs and Cosmetics Act 1940, though the site's First Schedule page does not yet mention it.",
+   "link": null,
+   "sortYear": 1867
+  },
+  {
+   "rank": 8,
+   "name": "Brihat Nighantu Ratnakara, incl. Shaligrama Nighantu (vols 7-8)",
+   "iast": "bṛhannighaṇṭuratnākara",
+   "author": "Dattarama Chaube (Mathura), vols 1-6; Lala Shaligrama Vaishya, vols 7-8",
+   "date": {
+    "display": "1889-1898 (Venkateshwar printings); Shaligrama Nighantu 1896",
+    "cite": "Drugs and Cosmetics Act 1940, First Schedule, entry 12; Meulenbeld GJ, A History of Indian Medical Literature, vol. IIA (Groningen: Egbert Forsten, 2000), entry for the work; page not yet checked for Shaligrama",
+    "checked": "imprint"
+   },
+   "disagreement": "Volume dates differ across printings (vol. 4 scan dated 1898, vol. 1 Kalyan reprint 1901).",
+   "vargas": null,
+   "vargasNote": null,
+   "openCopy": {
+    "where": "archive.org",
+    "url": "https://archive.org/details/bruhatnighanturatnakararatnakarabhashatikamathuradattaramavol2venkateswarasteampress_628_j",
+    "label": "vol. 2, Venkateshwar",
+    "licence": "PD-likely",
+    "checked": "archive.org metadata API, 12 Dec 2026"
+   },
+   "openCopies": 5,
+   "noOpenCopy": [],
+   "description": "A late 19th-century eight-volume Sanskrit and Hindi compendium printed in Bombay, whose first six volumes cover therapeutics and whose last two form the Shaligrama Nighantu. It is one of the authoritative books named in the First Schedule of the Drugs and Cosmetics Act 1940.",
+   "link": null,
+   "sortYear": 1889
+  },
+  {
+   "rank": 11,
+   "name": "Vaidyaka Shabda Sindhu",
+   "iast": "vaidyakaśabdasindhu",
+   "author": "Umeshachandra Gupta (Kaviraj)",
+   "date": {
+    "display": "1894 CE (first ed.; 2nd ed. 1914)",
+    "cite": "Drugs and Cosmetics Act 1940, First Schedule, entry 36; archive.org DLI Bengal record dated 1894",
+    "checked": "imprint"
+   },
+   "disagreement": null,
+   "vargas": null,
+   "vargasNote": null,
+   "openCopy": {
+    "where": "archive.org",
+    "url": "https://archive.org/details/dli.bengal.10689.6711",
+    "label": "vol. 1, Kolkata 1894",
+    "licence": "PD",
+    "checked": "archive.org metadata API, 12 Dec 2026"
+   },
+   "openCopies": 2,
+   "noOpenCopy": [],
+   "description": "An alphabetical dictionary of Ayurvedic technical vocabulary compiled in Calcutta at the end of the 19th century, giving meanings for drug names, disease terms and preparation words. It is named in the First Schedule of the Drugs and Cosmetics Act 1940 and suits definitions on lexicon pages.",
+   "link": null,
+   "sortYear": 1894
+  }
+ ],
+ "countNote": "Counts are e-Nighantu (NIIMH/CCRAS) sections per varga, read from each varga's section list on 12 Dec 2026. A section is usually one dravya headword but sometimes groups related items or is a prayer, list or summary verse, so treat counts as approximate dravya counts, not printed-edition totals.",
+ "built": "2026-12-12"
+}

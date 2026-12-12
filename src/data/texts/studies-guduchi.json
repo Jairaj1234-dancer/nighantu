@@ -1,0 +1,49 @@
+{
+ "page": "herb/guduchi",
+ "query": "Tinospora cordifolia",
+ "pubmedHits": 676,
+ "reviewHits": 77,
+ "countedOn": "2026-12-12",
+ "studies": [
+  {
+   "pmid": "33480818",
+   "doi": "10.1080/19390211.2021.1873214",
+   "year": 2022,
+   "type": "review",
+   "authors": "Yates CR, Bruno EJ, Yates MED",
+   "journal": "Journal of Dietary Supplements",
+   "title": "Tinospora cordifolia: a review of its immunomodulatory properties",
+   "finding": "Narrative review of the plant's chemistry, laboratory pharmacology and safety record as they bear on immune function. It notes that the active constituents of the different extracts have not yet been pinned down."
+  },
+  {
+   "pmid": "38049897",
+   "doi": "10.1186/s40001-023-01507-7",
+   "year": 2023,
+   "type": "human",
+   "authors": "Verma M, Rawat N, Rani R and others",
+   "journal": "European Journal of Medical Research",
+   "title": "Adhatoda vasica and Tinospora cordifolia extracts ameliorate clinical and molecular markers in mild COVID-19 patients: a randomized open-label three-armed study",
+   "finding": "Open-label trial in 150 adults who had tested positive for COVID-19 with mild or no symptoms, comparing 14 days of a Tinospora extract, an Adhatoda extract and the two together. There was no placebo arm. The authors report changes in some blood markers; a 14-day open-label trial of this size cannot settle whether the extract helps or harms."
+  },
+  {
+   "pmid": "37573808",
+   "doi": "10.1016/j.phymed.2023.154976",
+   "year": 2023,
+   "type": "animal",
+   "authors": "Tiwari P, Ali SA, Puri B, Kumar A, Datusalia AK",
+   "journal": "Phytomedicine",
+   "title": "Tinospora cordifolia Miers enhances the immune response in mice immunized with JEV-vaccine: a network pharmacology and experimental approach",
+   "finding": "Mice given an ethanolic extract daily for 56 days, with a Japanese encephalitis vaccine on day 28, were studied for immune-cell markers against vaccine alone."
+  },
+  {
+   "pmid": "42014374",
+   "doi": "10.1021/acs.jnatprod.6c00126",
+   "year": 2026,
+   "type": "invitro",
+   "authors": "Rani D, Saroch D, Bhushan A and others",
+   "journal": "Journal of Natural Products",
+   "title": "Structurally diverse secondary metabolites from the stem of Tinospora cordifolia and their anti-inflammatory potential on RAW264.7 macrophages",
+   "finding": "Compounds isolated from the stem were tested on a mouse macrophage cell line for markers of inflammation."
+  }
+ ]
+}
