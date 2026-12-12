@@ -54,13 +54,12 @@ srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Bhasmas/Loha-Bhasma/meta-ana
 - Srikanth N, Rao BC, Yadav B and others 2021. [Dhatri Lauha in the management of iron deficiency anemia: A prospective open-label single-arm multi-center trial](https://pubmed.ncbi.nlm.nih.gov/37153071/). *Ayu*. PMID [37153071](https://pubmed.ncbi.nlm.nih.gov/37153071/) · [doi:10.4103/ayu.ayu_379_21](https://doi.org/10.4103/ayu.ayu_379_21)  
   Multi-center clinical trial at 12 centers assessed clinical safety and efficacy of Lauha-based formulation in iron-deficiency anemia patients.
 - Joshi N, Dash MK, Dwivedi L and others 2016. [Toxicity study of Lauha Bhasma (calcined iron) in albino rats](https://pubmed.ncbi.nlm.nih.gov/27143800/). *Ancient science of life*. PMID [27143800](https://pubmed.ncbi.nlm.nih.gov/27143800/) · [doi:10.4103/0257-7941.179870](https://doi.org/10.4103/0257-7941.179870)  
-  No signs of toxicity or mortality observed up to 100x therapeutic dose in acute toxicity study. Safe at 1x and 5x therapeutic dose in subacute study. Some biochemical alterations at highest dose levels (10x) with histopathological changes.
+  No signs of toxicity or mortality observed up to 100x therapeutic dose in acute toxicity study. Some biochemical alterations at highest dose levels (10x) with histopathological changes.
 
 *Only studies that could be traced to a published paper are listed here. An absence here means we could not identify the source, not that no work exists.*
 
 ## Recent safety updates
 
-- SAFE AT HIGH DOSES: No mortality or toxicity signs up to 100x therapeutic dose in acute study; safe at 5x therapeutic dose for 60 days in subacute study
 - FEWER GI SIDE EFFECTS: Clinical trials showed significantly fewer gastrointestinal complaints (constipation, nausea) compared to conventional ferrous sulfate, likely due to nano-particulate oxide form
 - DOSE-DEPENDENT CAUTION: At 10x therapeutic dose, some biochemical and histopathological alterations observed. Strict therapeutic dose adherence recommended.
 - IRON OVERLOAD RISK: Prolonged unsupervised use may lead to iron overload (hemochromatosis-like symptoms). Periodic hemoglobin and serum ferritin monitoring advised.
