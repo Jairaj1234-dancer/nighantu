@@ -9,7 +9,7 @@ import { formularySentence } from '../../lib/lead';
 import { related } from '../../lib/related';
 import { identityRows } from '../../lib/identity-rows';
 import { genFormulations, fact, afiLocator, genAnswer, FORM_LABEL } from '../../lib/gen-formulation';
-import { genHerbs, rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, cautionText, afiPhrase, synNotShown, NO_DOSE_SHOWN, doseMore } from '../../lib/gen-herb';
+import { genHerbs, kaiEntry, kbEntry, kaiPhrase, kbPhrase, numberingLabel, rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, cautionText, afiPhrase, synNotShown, NO_DOSE_SHOWN, doseMore } from '../../lib/gen-herb';
 
 /**
  * Plain-Markdown twin of every monograph. Several crawlers and agents prefer a
@@ -54,11 +54,16 @@ function herbTwin(rec: any): string {
   const syn: string[] = valueOf(rec, 'sanskritSynonyms') ?? [];
   const afi = rowsOf(rec, 'afiPlantList');
   const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
+  const kai = kaiEntry(rec);
+  const kb = kbEntry(rec);
+  const kbSa: string[] = valueOf(rec, 'kbSanskrit') ?? [];
   const key = [
     d.names?.sa ? `- **Sanskrit name:** ${d.names.sa}` : '',
     `- **Accepted botanical name:** ${acc.withAuthor} (World Flora Online, ${wfo.url})`,
     acc.family ? `- **Family:** ${acc.family}` : '',
-    acc.printedAs ? `- **Name printed in the Pharmacopoeia:** ${acc.printedAs}; World Flora Online accepts the name ${acc.name}` : '',
+    kai ? `- **Identified in:** ${kaiPhrase(kai)}: the editor prints ${kai.printedName}` : '',
+    kb ? `- **Reference description:** ${kbPhrase(kb)}, as ${kb.printedName}` : '',
+    acc.printedAs && !kai ? `- **Name printed in the Pharmacopoeia:** ${acc.printedAs}; World Flora Online accepts the name ${acc.name}` : '',
     monographRows(rows).length ? `- **Pharmacopoeia monographs:** Ayurvedic Pharmacopoeia of India, Part I: ${monographRows(rows).map((r) => `${r.title} (${r.part}), Vol ${r.vol}`).join('; ')}` : '',
     syn.length ? `- **Sanskrit synonyms, as printed:** ${syn.join(', ')}${synNotShown(rec) ? ` (${synNotShown(rec)})` : ''}` : '',
     afi.length ? `- **Ayurvedic Formulary of India:** ${afi.map((a: any) => afiPhrase(a.value)).join('; ')}` : '',
@@ -89,8 +94,23 @@ function herbTwin(rec: any): string {
     ...(rows.some((r) => r.formulations?.length) ? ['## Formulations the Pharmacopoeia names', '', ...rows.filter((r) => r.formulations?.length).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.formulations!.map((f) => (f.href ? `[${f.name}](${abs(f.href)})` : f.name)).join(', ')}`), ''] : []),
     ...(rows.some((r) => r.dose || r.doseNotShown || r.cautions?.length) ? ['## Dose, as printed (not advice)', '', 'Where the monograph prints a caution or a processing note for the drug, it is quoted beside the figure in the monograph\'s own words.', '', ...rows.filter((r) => r.dose || r.doseNotShown || r.cautions?.length).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.dose ?? NO_DOSE_SHOWN}${doseMore(r) ? ` (${doseMore(r)})` : ''}${r.cautions?.length ? ` ${cautionText(r)} (Ayurvedic Pharmacopoeia of India, Part I, Vol ${r.vol}, ${r.title}, ${r.part})` : ''}`), ''] : []),
     ...(rows.some((r) => r.constituents) ? ['## Constituents named in the monograph', '', ...rows.filter((r) => r.constituents).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.constituents}`), ''] : []),
+    ...(kai ? ['## In the Kaiyadeva Nighaṇṭu', '', ...[
+      `- **Entry:** ${kai.entry}, ${kai.heading} (edition of 1928, Oṣadhivarga, page ${kai.page})`,
+      `- **Botanical name printed by the editor:** ${kai.printedName}${acc.name !== kai.printedName.replace(/\.$/, '') ? ` (World Flora Online accepts ${acc.name})` : ''}`,
+      kai.english?.length ? `- **How the editor describes the plant:** ${kai.english.join(' ')}` : '',
+      kai.synVerses ? `- **Verses giving its names:** ${kai.synVerses}` : '',
+      kai.propVerses ? `- **Verses giving its properties:** ${kai.propVerses}` : '',
+    ].filter(Boolean), ''] : []),
+    ...(kb ? ['## In Kirtikar and Basu, Indian Medicinal Plants (1918)', '', 'What the entry states, in our own words. The entry\'s account of uses is not reproduced here.', '', ...[
+      `- **Entry:** ${kbPhrase(kb)}, as ${kb.printedName}`,
+      kbSa.length ? `- **Sanskrit names, as printed:** ${kbSa.join(', ')}` : '',
+      valueOf(rec, 'kbHabitat') ? `- **Range:** ${valueOf(rec, 'kbHabitat')}` : '',
+      valueOf(rec, 'kbDescription') ? `- **Description:** ${valueOf(rec, 'kbDescription')}` : '',
+      valueOf(rec, 'kbParts') ? `- **Parts used:** ${valueOf(rec, 'kbParts')}` : '',
+      (valueOf(rec, 'kbVernacular') ?? []).length ? `- **Names in Indian languages, as printed:** ${valueOf(rec, 'kbVernacular').join('; ')}` : '',
+    ].filter(Boolean), ''] : []),
     ...((locs.length || sat.length) ? ['## Classical and official references', '',
-      ...locs.map((l) => `- ${l.value.text}, ${l.value.place}, verse${/-/.test(l.value.verses) ? 's' : ''} ${l.value.verses} (${l.value.numbering === 'DCS' ? 'Digital Corpus of Sanskrit numbering' : 'e-Nighantu numbering'})`),
+      ...locs.map((l) => `- ${l.value.text}, ${l.value.place}, verse${/-/.test(l.value.verses) ? 's' : ''} ${l.value.verses} (${numberingLabel(l.value.numbering)})`),
       ...sat.map((x) => `- NAMASTE Standard Ayurveda Terminology ${x.value.code}, ${x.value.term}: listed as ${x.value.listedAs}`), ''] : []),
     ...((d.sourceNotes ?? []).length ? ['## Notes on the sources', '', ...d.sourceNotes.map((n: string) => `- ${n}`), ''] : []),
     '---',

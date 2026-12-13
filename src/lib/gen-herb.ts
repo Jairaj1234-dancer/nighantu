@@ -5,6 +5,12 @@
  * name as World Flora Online gives it, and the classical nighantu verses that describe it. The templates read records only through
  * this module.
  *
+ * Plants with no Pharmacopoeia monograph rest instead on the Kaiyadeva Nighantu as edited in 1928, whose
+ * editor prints a botanical identification under each entry, and on Kirtikar and Basu's Indian
+ * Medicinal Plants (1918), a public-domain reference read for the plant's range, description, parts
+ * used and the Sanskrit names it lists (fields kaiEntry and kb*). Such a page says which reference it
+ * rests on.
+ *
  * Every printed fact is a row of `facts` naming its source and locator. Pharmacopoeia facts carry the
  * part the monograph covers (leaf, root ...), because the Pharmacopoeia describes each part in a
  * monograph of its own and can give the parts different properties.
@@ -125,11 +131,33 @@ export function partsPhrase(rows: PartRow[]): string {
 const lower = (xs: string[] = []) => xs.map((x) => x.toLowerCase());
 const and = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
 
+/** The Kaiyadeva Nighantu entry of a plant resting on the 1928 edition, or null. */
+export interface KaiEntry { entry: string; heading: string; printedName: string; page: string; english?: string[]; synVerses?: string; propVerses?: string }
+export const kaiEntry = (rec: GenRecord): KaiEntry | null => valueOf(rec, 'kaiEntry');
+
+/** Kirtikar and Basu entry of a plant: volume, page and entry number, with the name as printed. */
+export interface KbEntry { vol: string; page: string; no: string; printedName: string }
+export const kbEntry = (rec: GenRecord): KbEntry | null => valueOf(rec, 'kbEntry');
+
+/** "Kaiyadeva Nighantu, Osadhivarga, entry 13 (1928 edition, page 15)" */
+export const kaiPhrase = (k: KaiEntry): string => `Kaiyadeva Nighaṇṭu, Oṣadhivarga, entry ${k.entry} (edition of 1928, page ${k.page})`;
+/** "Kirtikar and Basu, Indian Medicinal Plants (1918), Vol I, page 229, entry 204" */
+export const kbPhrase = (k: KbEntry): string => `Kirtikar and Basu, Indian Medicinal Plants (1918), Vol ${k.vol}, page ${k.page}, entry ${k.no}`;
+
+/** Label for the numbering a classical locator follows. */
+export function numberingLabel(n: string): string {
+  if (n === 'DCS') return 'Digital Corpus of Sanskrit numbering';
+  if (n === 'kai-1928') return 'numbering of the 1928 Lahore edition';
+  return 'e-Nighantu numbering';
+}
+
 /** One-paragraph description used for the opener, the meta description and the twins. */
 export function herbAnswer(rec: GenRecord): string {
   const d = rec.data;
   const acc = valueOf(rec, 'acceptedName');
   const rows = partRows(rec);
+  const kai = kaiEntry(rec);
+  const kb = kbEntry(rec);
   const sa = d.names?.sa && d.names.sa !== d.title ? ` (Sanskrit ${d.names.sa})` : '';
   let s = `${d.title}${sa} is the plant ${acc.withAuthor}${acc.family ? `, of the family ${acc.family}` : ''}.`;
   if (rows.length) {
@@ -139,6 +167,9 @@ export function herbAnswer(rec: GenRecord): string {
     if (r) {
       s += ` For the ${r.sub?.part ?? r.part} it gives ${and(lower(r.rasa))} rasa, ${and(lower(r.virya))} virya and ${and(lower(r.vipaka))} vipaka.`;
     }
+  }
+  if (kai) {
+    s += ` This page rests on two references: entry ${kai.entry} of the Kaiyadeva Nighaṇṭu, whose editor of 1928 identifies the plant as ${kai.printedName}, and ${kb ? `Kirtikar and Basu's Indian Medicinal Plants (1918, Vol ${kb.vol}, page ${kb.page})` : 'the references listed below'}.`;
   }
   const locs = rowsOf(rec, 'locator');
   if (locs.length) {

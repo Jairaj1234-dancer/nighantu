@@ -20574,5 +20574,3902 @@
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
   "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-sinduvara",
+  "slug": "sinduvara",
+  "title": "Sinduvara",
+  "names": {
+   "sa": "Sinduvāra",
+   "alt": [
+    "Sinduvāra",
+    "Śvetapuṣpa"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "28",
+     "heading": "सिन्दुवारः (श्वेतपुष्पः)",
+     "printedName": "Vitex trifolia",
+     "page": "28",
+     "english": [
+      "A shrub or tree with three leaflets and white flowers."
+     ],
+     "synVerses": "114"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 28, page 28"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "114",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 114, page 28"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "998",
+     "no": "958",
+     "printedName": "Vitex trifolia, Linn. f."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 998, entry 958"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Sindhuvara",
+     "Sindhuka"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 998, entry 958"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Found here and there across tropical and subtropical India, from the Himalayan foothills to Ceylon, but common nowhere.",
+    "src": "kb",
+    "loc": "Vol II, page 998, entry 958"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A shrub or small tree. The leaves have three leaflets, sometimes one; the leaflets are aromatic and thickly matted with hairs beneath. Small tubular flowers, lavender to blue, stand in white-hairy panicles; the fruit is a small black drupe.",
+    "src": "kb",
+    "loc": "Vol II, page 998, entry 958"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Nishinda (Bengali)",
+     "Nirnochi (Tamil)",
+     "Vavilli (Telugu)",
+     "Lingoor (Marathi)",
+     "Nira-lakki-gida (Kannada)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 998, entry 958"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Śatāhvādi varga (4)",
+     "verses": "150-151",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/satahvadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Śatāhvādi varga, counters 150-151"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Vitex trifolia",
+     "withAuthor": "Vitex trifolia L.",
+     "family": "Lamiaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000333504, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000333504-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000333504"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000333504-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "nirgundi",
+     "title": "Nirgundi",
+     "note": "the Nirgundi page is Vitex negundo, whose Sanskrit names also include Sinduvāra"
+    },
+    {
+     "slug": "nirgundi-herb",
+     "title": "Nirgundi Herb",
+     "note": "also Vitex negundo, listed under the name Sinduvāra"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "The editor of the Kaiyadeva Nighaṇṭu describes white flowers; Kirtikar and Basu describe lavender to blue flowers. Both are shown as printed.",
+   "The Hindi gloss under verses 113 to 115 of the Kaiyadeva Nighaṇṭu gives verse 114 as the names of sinduvāra."
+  ]
+ },
+ {
+  "id": "h2-pracinamalaka",
+  "slug": "pracinamalaka",
+  "title": "Pracinamalaka",
+  "names": {
+   "sa": "Prācīnāmalaka",
+   "alt": [
+    "Prācīnāmalaka"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "46",
+     "heading": "प्राचीनामलकम्",
+     "printedName": "Flacourtia cataphracta",
+     "page": "51",
+     "english": [
+      "A small deciduous tree whose fruit is sour and eaten."
+     ],
+     "synVerses": "235"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 46, page 51"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "235",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 235, page 51"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "118",
+     "no": "105",
+     "printedName": "Flacourtia Cataphracta, Roxb."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 118, entry 105"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Prachin-amalaka"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 118, entry 105"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Nepal eastward through Bengal, Assam and Chittagong; also the Konkan, South India and Burma, and now and then near Saharanpur.",
+    "src": "kb",
+    "loc": "Vol I, page 118, entry 105"
+   },
+   {
+    "field": "kbDescription",
+    "value": "Brandis calls it a middle-sized deciduous tree and Kanjilal a small evergreen one; the stem carries branched spines while young. The leaves are ovate, long-pointed and scalloped, the flowers very small. The round fruit is purple when ripe and very acid, with ten to fourteen flat stones.",
+    "src": "kb",
+    "loc": "Vol I, page 118, entry 105"
+   },
+   {
+    "field": "kbParts",
+    "value": "Leaves, shoots, bark and fruit",
+    "src": "kb",
+    "loc": "Vol I, page 118, entry 105"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Paniyala (Bengali)",
+     "Talispatri (Hindi)",
+     "Tambat (Marathi)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 118, entry 105"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Guḍūcyādi varga",
+     "verses": "214",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Guḍūcyādi varga, counters 214"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Āmrādiphala varga (7)",
+     "verses": "66",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/amradiphala-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Āmrādiphala varga, 66"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Flacourtia jangomas",
+     "withAuthor": "Flacourtia jangomas (Lour.) Raeusch.",
+     "family": "Salicaceae",
+     "printedAs": "Flacourtia cataphracta"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000925661, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000925661-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000925661"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000925661-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "World Flora Online lists Flacourtia cataphracta Roxb. ex Willd. as a synonym of Flacourtia jangomas; Kirtikar and Basu print the name with the author Roxburgh."
+  ]
+ },
+ {
+  "id": "h2-parusaka",
+  "slug": "parusaka",
+  "title": "Parusaka",
+  "names": {
+   "sa": "Parūṣaka",
+   "alt": [
+    "Parūṣaka"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "73",
+     "heading": "परूषकः",
+     "printedName": "Grewia asiatica",
+     "page": "79",
+     "english": [
+      "A tree with grey bark."
+     ],
+     "synVerses": "360",
+     "propVerses": "361-362"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 73, page 79"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "360-362",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 360-362, page 79"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "214",
+     "no": "189",
+     "printedName": "G. asiatica, Linn."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 214, entry 189"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Purusha"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 214, entry 189"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Grown over most of India apart from the Gangetic plain and East Bengal; said to be wild in the Salt Range, Poonch, Oudh and Ceylon.",
+    "src": "kb",
+    "loc": "Vol I, page 214, entry 189"
+   },
+   {
+    "field": "kbDescription",
+    "value": "Quoting Kanjilal: a tree with grey bark; leaves slanting, ovate, finely toothed and softly downy beneath; yellow flowers crowded in clusters in the leaf axils; a round drupe that turns dark brown or black when ripe.",
+    "src": "kb",
+    "loc": "Vol I, page 214, entry 189"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Phalsa (Bengali and Hindi)",
+     "Phalna (Punjab)",
+     "Pharaho (Sind)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 214, entry 189"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Āmrādi varga (11)",
+     "verses": "110-111",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/amradi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Āmrādi varga, counters 110-111"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Āmrādiphala varga (7)",
+     "verses": "82",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/amradiphala-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Āmrādiphala varga, 82"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Grewia asiatica",
+     "withAuthor": "Grewia asiatica L.",
+     "family": "Malvaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000709742, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000709742-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000709742"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000709742-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-kakodumbarika",
+  "slug": "kakodumbarika",
+  "title": "Kakodumbarika",
+  "names": {
+   "sa": "Kākodumbarikā",
+   "alt": [
+    "Kākodumbarikā"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "88",
+     "heading": "काकोदुम्बरिका",
+     "printedName": "Ficus palmata",
+     "page": "92",
+     "english": [
+      "The editor calls it the well-known fig tree."
+     ],
+     "synVerses": "410-411"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 88, page 92"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "410-411",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 410-411, page 92"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1200",
+     "no": "1187",
+     "printedName": "F. palmata, Forsk."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1200, entry 1187"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "North-west India from the Indus east to Oudh, rising to 3,000 feet in the Himalaya; Mount Abu.",
+    "src": "kb",
+    "loc": "Vol II, page 1200, entry 1187"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A bush or middle-sized tree with smooth grey bark. The leaves are rough above, broadly ovate, toothed and at times deeply lobed. The pear-shaped figs grow in the leaf axils and are yellow and edible when ripe.",
+    "src": "kb",
+    "loc": "Vol II, page 1200, entry 1187"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Gular, anjiri, bedu (Hindi)",
+     "Phagwara (Punjab)",
+     "Anjir (Afghan)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1200, entry 1187"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Āmrādi varga (11)",
+     "verses": "134",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/amradi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Āmrādi varga, counters 134"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Ficus palmata",
+     "withAuthor": "Ficus palmata Forssk.",
+     "family": "Moraceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000689611, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000689611-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000689611"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000689611-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-rajakarkati",
+  "slug": "rajakarkati",
+  "title": "Rajakarkati",
+  "names": {
+   "sa": "Rājakarkaṭī",
+   "alt": [
+    "Rājakarkaṭī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "111",
+     "heading": "राजकर्कटी",
+     "printedName": "Cucurbita maxima",
+     "page": "114",
+     "english": [
+      "The red or sweet gourd, an annual climbing herb."
+     ],
+     "synVerses": "494",
+     "propVerses": "494-495"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 111, page 114"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "494-495",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 494-495, page 114"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "602",
+     "no": "547",
+     "printedName": "Cucurbita maxima, Duchesne"
+    },
+    "src": "kb",
+    "loc": "Vol I, page 602, entry 547"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Grown throughout India.",
+    "src": "kb",
+    "loc": "Vol I, page 602, entry 547"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A large, hairy, climbing annual with branched tendrils and leaves four to six inches across with five shallow lobes. The large white flowers grow singly, male and female on the same plant. The fleshy fruit is often very large, with yellow pulp.",
+    "src": "kb",
+    "loc": "Vol I, page 602, entry 547"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Mitha kaddu (Hindi)",
+     "Gummadi-kaya (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 602, entry 547"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Cucurbita maxima",
+     "withAuthor": "Cucurbita maxima Duchesne",
+     "family": "Cucurbitaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000629095, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000629095-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000629095"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000629095-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-mahakosataki",
+  "slug": "mahakosataki",
+  "title": "Mahakosataki",
+  "names": {
+   "sa": "Mahākośātakī",
+   "alt": [
+    "Mahākośātakī",
+    "Hastighoṣā"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "125",
+     "heading": "महाकोशातकी",
+     "printedName": "Luffa aegyptiaca",
+     "page": "122",
+     "english": [
+      "A luffa whose fruit has no ridges; a large hairy climber."
+     ],
+     "synVerses": "533"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 125, page 122"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "533",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 533, page 122"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "585",
+     "no": "531",
+     "printedName": "Luffa aegyptiaca, Mill."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 585, entry 531"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Very common throughout India and often grown.",
+    "src": "kb",
+    "loc": "Vol I, page 585, entry 531"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A hairy annual climber with branched tendrils and five-angled, somewhat five-lobed leaves. The flowers are yellow. The fruit is long and club-shaped, smooth and ten-ribbed; the black seeds have a narrow wing.",
+    "src": "kb",
+    "loc": "Vol I, page 585, entry 531"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Ghia-turai (Hindi)",
+     "Dhundhul (Bengali)",
+     "Palo (Nepali)",
+     "Turia (Gujarati)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 585, entry 531"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Guḍūcyādi varga",
+     "verses": "187",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Guḍūcyādi varga, counters 187"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Śāka varga (10)",
+     "verses": "53",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/saka-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Śāka varga, 53"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Luffa aegyptiaca",
+     "withAuthor": "Luffa aegyptiaca Mill.",
+     "family": "Cucurbitaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000358882, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000358882-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000358882"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000358882-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "The editor of the Kaiyadeva Nighaṇṭu describes the fruit as without ridges; Kirtikar and Basu describe it as ten-ribbed. Both are shown as printed."
+  ]
+ },
+ {
+  "id": "h2-vastuka",
+  "slug": "vastuka",
+  "title": "Vastuka",
+  "names": {
+   "sa": "Vāstuka",
+   "alt": [
+    "Vāstuka"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "138",
+     "heading": "वास्तुकः",
+     "printedName": "Chenopodium album",
+     "page": "131",
+     "english": [
+      "The white goose-foot, a small erect herb."
+     ],
+     "synVerses": "573",
+     "propVerses": "574"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 138, page 131"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "573-574",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 573-574, page 131"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1064",
+     "no": "1041",
+     "printedName": "Chenopodium album, Moq."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1064, entry 1041"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Vastuk"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1064, entry 1041"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Common throughout India.",
+    "src": "kb",
+    "loc": "Vol II, page 1064, entry 1041"
+   },
+   {
+    "field": "kbDescription",
+    "value": "Upright or rising herbs without scent, mealy or green, with angled stems often striped green, red or purple. The leaves vary a great deal in shape; the small flowers sit in clusters on spikes or panicles.",
+    "src": "kb",
+    "loc": "Vol II, page 1064, entry 1041"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Bathua (Hindi)",
+     "Bathu sag (Bengali)",
+     "Chakwat (Bombay)",
+     "Pappu kura (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1064, entry 1041"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Mūlakādi varga (7)",
+     "verses": "122-123",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/mulakadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Mūlakādi varga, counters 122-123"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Chenopodium album",
+     "withAuthor": "Chenopodium album L.",
+     "family": "Chenopodiaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000600897, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000600897-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000600897"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000600897-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-cancu",
+  "slug": "cancu",
+  "title": "Cancu",
+  "names": {
+   "sa": "Cañcu",
+   "alt": [
+    "Cañcu",
+    "Cuñcu"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "150",
+     "heading": "चञ्चुः",
+     "printedName": "Corchorus fascicularis",
+     "page": "138",
+     "english": [
+      "An erect annual herb."
+     ],
+     "synVerses": "598"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 150, page 138"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "598",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 598, page 138"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "222",
+     "no": "197",
+     "printedName": "C. fascicularis, Lam."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 222, entry 197"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Chunchu",
+     "Kshetra Chunchu"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 222, entry 197"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "The hotter parts of India, from Banda to Bengal and the western peninsula; Porbandar.",
+    "src": "kb",
+    "loc": "Vol I, page 222, entry 197"
+   },
+   {
+    "field": "kbDescription",
+    "value": "An erect, branching annual with oblong or lance-shaped toothed leaves. Small yellow flowers grow in clusters opposite the leaves. The capsules are long, nearly round in section and hairy, end in three points, and hold many seeds.",
+    "src": "kb",
+    "loc": "Vol I, page 222, entry 197"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Jangli pat, ban-pat (Bengali)",
+     "Chhunchhadi (Gujarat)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 222, entry 197"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Śatāhvādi varga (4)",
+     "verses": "143-144",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/satahvadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Śatāhvādi varga, counters 143-144"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Śāka varga (10)",
+     "verses": "21",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/saka-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Śāka varga, 21"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Corchorus fascicularis",
+     "withAuthor": "Corchorus fascicularis Lam.",
+     "family": "Malvaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000620057, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000620057-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000620057"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000620057-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-brhallonika",
+  "slug": "brhallonika",
+  "title": "Brhallonika",
+  "names": {
+   "sa": "Bṛhallonikā",
+   "alt": [
+    "Bṛhallonikā",
+    "Ghoṭī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "151 (ka)",
+     "heading": "बृहल्लोणिका",
+     "printedName": "Portulaca oleracea",
+     "page": "138",
+     "english": [
+      "A saltish annual herb."
+     ],
+     "propVerses": "599"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 151 (ka), page 138"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "599",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 599, page 138"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "135",
+     "no": "118",
+     "printedName": "Portulaca oleracea, Linn."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 135, entry 118"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Loni"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 135, entry 118"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Throughout India and all warm countries, reaching the Himalaya; in Ceylon an abundant weed of tilled ground.",
+    "src": "kb",
+    "loc": "Vol I, page 135, entry 118"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A short annual with stout, hairless, lying or rising, somewhat fleshy branches and thick, spoon-shaped, blunt leaves. Small yellow flowers in heads at the tips open for only a few hours in the morning. The capsule opens by a lid and holds many dark brown seeds.",
+    "src": "kb",
+    "loc": "Vol I, page 135, entry 118"
+   },
+   {
+    "field": "kbParts",
+    "value": "The plant, leaves and seeds",
+    "src": "kb",
+    "loc": "Vol I, page 135, entry 118"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Khurfa, kulfa, lonia (Hindi)",
+     "Baraloniya (Bengali)",
+     "Bhuigholi (Marathi)",
+     "Loni (Gujarati)",
+     "Pappu-kura (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 135, entry 118"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Portulaca oleracea",
+     "withAuthor": "Portulaca oleracea L.",
+     "family": "Portulacaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000484425, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000484425-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000484425"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000484425-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "Verse 599 of the Kaiyadeva Nighaṇṭu is about ghoṭī; the editor's Hindi gloss under verses 598 to 600 reads ghoṭī as the larger loni."
+  ]
+ },
+ {
+  "id": "h2-laghulonika",
+  "slug": "laghulonika",
+  "title": "Laghulonika",
+  "names": {
+   "sa": "Laghulonikā",
+   "alt": [
+    "Laghulonikā",
+    "Loṇikā"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "151 (kha)",
+     "heading": "लघुलोणिका",
+     "printedName": "Portulaca quadrifida",
+     "page": "138",
+     "english": [
+      "A fleshy annual herb."
+     ],
+     "propVerses": "600"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 151 (kha), page 138"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "600",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 600, page 138"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "137",
+     "no": "119",
+     "printedName": "P. quadrifida, Linn."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 137, entry 119"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Laghu Lonika"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 137, entry 119"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Throughout the warmer parts of India.",
+    "src": "kb",
+    "loc": "Vol I, page 137, entry 119"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A spreading, fleshy annual with thread-like stems that root at the nodes, the nodes bearing hairs. The small flat leaves are opposite. Single yellow flowers at the tips are ringed by four leaves and long silky hairs; the capsule opens across.",
+    "src": "kb",
+    "loc": "Vol I, page 137, entry 119"
+   },
+   {
+    "field": "kbParts",
+    "value": "Leaves and seeds",
+    "src": "kb",
+    "loc": "Vol I, page 137, entry 119"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Chhota lunia (Bengali)",
+     "Luni (Gujarati)",
+     "Ran ghol (Marathi)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 137, entry 119"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Portulaca quadrifida",
+     "withAuthor": "Portulaca quadrifida L.",
+     "family": "Portulacaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000489351, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000489351-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000489351"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000489351-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "The editor's Hindi gloss under verses 598 to 600 of the Kaiyadeva Nighaṇṭu reads loṇikā in verse 600 as the smaller loni."
+  ]
+ },
+ {
+  "id": "h2-hilamocika",
+  "slug": "hilamocika",
+  "title": "Hilamocika",
+  "names": {
+   "sa": "Hilamocikā",
+   "alt": [
+    "Hilamocikā"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "168",
+     "heading": "हिलमोचिका",
+     "printedName": "Enhydra fluctuans",
+     "page": "148",
+     "english": [
+      "A hairless herb of the water."
+     ],
+     "synVerses": "639"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 168, page 148"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "639",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 639, page 148"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "685",
+     "no": "648",
+     "printedName": "Enhydra fluctuans, Lour."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 685, entry 648"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Hilamochika"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 685, entry 648"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Eastern Bengal, Assam and Sylhet.",
+    "src": "kb",
+    "loc": "Vol I, page 685, entry 648"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A marsh herb, usually hairless, with stems one to two feet long that root at the nodes. The leaves are stalkless, narrow and oblong; the flower heads sit without stalks in the leaf axils and at the tips.",
+    "src": "kb",
+    "loc": "Vol I, page 685, entry 648"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Harhuch (Hindi)",
+     "Hingcha (Bengali)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 685, entry 648"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Śāka varga (10)",
+     "verses": "22",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/saka-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Śāka varga, 22"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Enydra fluctuans",
+     "withAuthor": "Enydra fluctuans Lour.",
+     "family": "Asteraceae",
+     "printedAs": "Enhydra fluctuans"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000009302, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000009302-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000009302"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000009302-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "World Flora Online spells the genus Enydra; both sources print Enhydra."
+  ]
+ },
+ {
+  "id": "h2-kanthari",
+  "slug": "kanthari",
+  "title": "Kanthari",
+  "names": {
+   "sa": "Kanthārī",
+   "alt": [
+    "Kanthārī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "217",
+     "heading": "कन्थारी",
+     "printedName": "Capparis sepiaria",
+     "page": "188",
+     "english": [
+      "A thorny shrub with wiry branches."
+     ],
+     "synVerses": "758"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 217, page 188"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "758",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 758, page 188"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "109",
+     "no": "96",
+     "printedName": "C. sepiaria, Linn."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 109, entry 96"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Kakadani",
+     "Gridhranakhi"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 109, entry 96"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Dry places throughout India, from the Punjab and Sindh to Burma and the Carnatic.",
+    "src": "kb",
+    "loc": "Vol I, page 109, entry 96"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A straggling, wiry-branched shrub or small tree with paired hooked thorns. The leaves are ovate to oblong and downy beneath. White flowers grow in many-flowered umbels; the fruit is the size of a pea and black when ripe.",
+    "src": "kb",
+    "loc": "Vol I, page 109, entry 96"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Kanthar (Gujarati)",
+     "Kantherrel (Marathi)",
+     "Nella-uppi (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 109, entry 96"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Śālmalyādi varga (8)",
+     "verses": "53-54",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/salmalyadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Śālmalyādi varga, counters 53-54"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Capparis sepiaria",
+     "withAuthor": "Capparis sepiaria L.",
+     "family": "Capparaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000585113, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000585113-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000585113"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000585113-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-vellantaru",
+  "slug": "vellantaru",
+  "title": "Vellantaru",
+  "names": {
+   "sa": "Vellantaru",
+   "alt": [
+    "Vellantaru",
+    "Vīrataru"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "224",
+     "heading": "वेल्लन्तरुः",
+     "printedName": "Dichrostachys cinerea or Mimosa Cinerea",
+     "page": "194",
+     "english": [
+      "A thorny shrub with many branches."
+     ],
+     "synVerses": "775",
+     "propVerses": "776"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 224, page 194"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "775-776",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 775-776, page 194"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "494",
+     "no": "441",
+     "printedName": "Dichrostachys cinerea, W. and A."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 494, entry 441"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Viravriksha"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 494, entry 441"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "The North-West Provinces and the Western Peninsula.",
+    "src": "kb",
+    "loc": "Vol I, page 494, entry 441"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A thorny, much-branched shrub or small tree with thin grey or light brown bark and strong straight spines. The leaves are twice pinnate with many tiny leaflets. Flowers stand in dense spikes, the upper ones yellow and fertile, the lower ones white or purple and sterile; the dark brown pods are twisted.",
+    "src": "kb",
+    "loc": "Vol I, page 494, entry 441"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Vurtuli (Hindi)",
+     "Khen (Rajasthan)",
+     "Vadatara (Tamil)",
+     "Veturu (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 494, entry 441"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Madanapāla Nighaṇṭu",
+     "place": "Abhayādi varga (1)",
+     "verses": "293",
+     "numbering": "DCS",
+     "href": "/text/madanapala-nighantu/abhayadi/"
+    },
+    "src": "dcs",
+    "loc": "MPālNigh, Abhayādi varga, counters 293"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Dichrostachys cinerea",
+     "withAuthor": "Dichrostachys cinerea (L.) Wight & Arn.",
+     "family": "Fabaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000176871, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000176871-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000176871"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000176871-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "The editor of the Kaiyadeva Nighaṇṭu prints two names, Dichrostachys cinerea or Mimosa cinerea; this page follows the first, which Kirtikar and Basu also print."
+  ]
+ },
+ {
+  "id": "h2-jingini",
+  "slug": "jingini",
+  "title": "Jingini",
+  "names": {
+   "sa": "Jiṅgiṇī",
+   "alt": [
+    "Jiṅgiṇī",
+    "Jiṅginī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "225",
+     "heading": "जिङ्गिणी",
+     "printedName": "Odina wodier",
+     "page": "195",
+     "english": [
+      "A large deciduous tree."
+     ],
+     "synVerses": "777-778",
+     "propVerses": "778-779"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 225, page 195"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "777-779",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 777-779, page 195"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "383",
+     "no": "330",
+     "printedName": "Odina wodier, Roxb."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 383, entry 330"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Jingini"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 383, entry 330"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "The hotter parts of India; Ceylon, Burma and the Andaman Islands.",
+    "src": "kb",
+    "loc": "Vol I, page 383, entry 330"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A middle-sized or large deciduous tree with smooth grey bark that flakes in small plates; the stem yields a gum. The pinnate leaves are pink when young. Small pinkish-yellow flowers open while the tree is bare; the drupe is small, flattened and kidney-shaped.",
+    "src": "kb",
+    "loc": "Vol I, page 383, entry 330"
+   },
+   {
+    "field": "kbParts",
+    "value": "Bark, gum and leaves",
+    "src": "kb",
+    "loc": "Vol I, page 383, entry 330"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Jingan (Hindi)",
+     "Jival (Bengali)",
+     "Odiya-maram (Tamil)",
+     "Shimti (Marathi)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 383, entry 330"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Vaṭādi varga (6)",
+     "verses": "35",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/vatadi-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Vaṭādi varga, 35"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Lannea coromandelica",
+     "withAuthor": "Lannea coromandelica (Houtt.) Merr.",
+     "family": "Anacardiaceae",
+     "printedAs": "Odina wodier"
+    },
+    "src": "wfo",
+    "loc": "wfo-0001050697, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0001050697-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0001050697"
+    },
+    "src": "wfo",
+    "loc": "wfo-0001050697-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-katabhi",
+  "slug": "katabhi",
+  "title": "Katabhi",
+  "names": {
+   "sa": "Kaṭabhī",
+   "alt": [
+    "Kaṭabhī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "228",
+     "heading": "कटभी",
+     "printedName": "Careya arborea",
+     "page": "197",
+     "english": [
+      "A large deciduous tree."
+     ]
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 228, page 197"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "558",
+     "no": "508",
+     "printedName": "Careya arborea, Roxb."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 558, entry 508"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Kumbhi"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 558, entry 508"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Throughout India, from the Himalaya to Travancore and Tenasserim.",
+    "src": "kb",
+    "loc": "Vol I, page 558, entry 508"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A large deciduous tree whose leaves turn red in the cold season, with dark grey bark that flakes in narrow strips. The leaves are obovate and scalloped. The large stalkless flowers have an unpleasant smell, white petals and purple filaments; the round green fleshy fruit is crowned by the old calyx.",
+    "src": "kb",
+    "loc": "Vol I, page 558, entry 508"
+   },
+   {
+    "field": "kbParts",
+    "value": "Bark, flowers, juice and fruit",
+    "src": "kb",
+    "loc": "Vol I, page 558, entry 508"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Kumbhi (Hindi and Punjab)",
+     "Kumbha (Marathi)",
+     "Kaval (Kannada)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 558, entry 508"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Vaṭādi varga (6)",
+     "verses": "55",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/vatadi-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Vaṭādi varga, 55"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Careya arborea",
+     "withAuthor": "Careya arborea Roxb.",
+     "family": "Lecythidaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000775038, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000775038-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000775038"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000775038-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "jyotishmati",
+     "title": "Jyotishmati",
+     "note": "the Jyotishmati page is Celastrus paniculatus, which lists Kaṭabhī among its Sanskrit names"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "The Kaiyadeva verses under this entry (786 to 788) are not given as a locator here, because they gather names of more than one kind of kaṭabhī."
+  ]
+ },
+ {
+  "id": "h2-punnaga",
+  "slug": "punnaga",
+  "title": "Punnaga",
+  "names": {
+   "sa": "Punnāga",
+   "alt": [
+    "Punnāga"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "332",
+     "heading": "पुन्नागः",
+     "printedName": "Callophyllum inophyllum",
+     "page": "290",
+     "english": [
+      "An evergreen, ornamental shade tree."
+     ],
+     "synVerses": "1081-1082",
+     "propVerses": "1083"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 332, page 290"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1081-1083",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1081-1083, page 290"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "151",
+     "no": "132",
+     "printedName": "Calophyllum inophyllum, Lin."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 151, entry 132"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Punnaga"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 151, entry 132"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "The Western Peninsula, Orissa and South India.",
+    "src": "kb",
+    "loc": "Vol I, page 151, entry 132"
+   },
+   {
+    "field": "kbDescription",
+    "value": "An evergreen, middle-sized ornamental tree or shrub, hairless. The leaves are leathery, shining and elliptic, with many fine veins. Scented pure white flowers grow in loose racemes in the upper leaf axils.",
+    "src": "kb",
+    "loc": "Vol I, page 151, entry 132"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Sultana champa, undi (Hindi)",
+     "Sultan champa, punnag (Bengali)",
+     "Undi, surangi (Marathi)",
+     "Ponna (Malayalam)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 151, entry 132"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Calophyllum inophyllum",
+     "withAuthor": "Calophyllum inophyllum L.",
+     "family": "Calophyllaceae",
+     "printedAs": "Callophyllum inophyllum"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000581184, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000581184-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000581184"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000581184-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-kunda",
+  "slug": "kunda",
+  "title": "Kunda",
+  "names": {
+   "sa": "Kunda",
+   "alt": [
+    "Kunda"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "339",
+     "heading": "कुन्दः",
+     "printedName": "Jasminum multiflorum",
+     "page": "295",
+     "english": [
+      "A short scrambling shrub."
+     ],
+     "synVerses": "1098"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 339, page 295"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1098",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1098, page 295"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "762",
+     "no": "733",
+     "printedName": "J. pubescens, Willd."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 762, entry 733"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Kunda"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 762, entry 733"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Common from the Himalaya throughout India.",
+    "src": "kb",
+    "loc": "Vol II, page 762, entry 733"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A short scrambling shrub whose stem twists like a rope. The leaves are opposite, ovate and softly hairy. Fragrant white stalkless flowers grow in dense heads at the tips, with large green leafy bracts; the small round fruits are black.",
+    "src": "kb",
+    "loc": "Vol II, page 762, entry 733"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Kundphul, kunda (Hindi)",
+     "Koonda (Bengali)",
+     "Mogra (Marathi)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 762, entry 733"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Karavīrādi varga (10)",
+     "verses": "110-112",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/karaviradi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Karavīrādi varga, counters 110-112"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Puṣpa varga (5)",
+     "verses": "43",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/puspa-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Puṣpa varga, 43"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Jasminum multiflorum",
+     "withAuthor": "Jasminum multiflorum (Burm.f.) Andrews",
+     "family": "Oleaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000813445, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000813445-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000813445"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000813445-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "Kirtikar and Basu print the plant as Jasminum pubescens Willd., which World Flora Online lists as a synonym of Jasminum multiflorum."
+  ]
+ },
+ {
+  "id": "h2-mucakunda",
+  "slug": "mucakunda",
+  "title": "Mucakunda",
+  "names": {
+   "sa": "Mucakunda",
+   "alt": [
+    "Mucakunda",
+    "Mucukunda"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "340",
+     "heading": "मुचकुन्दः",
+     "printedName": "Pterospermum suberfolium",
+     "page": "295",
+     "english": [
+      "A large evergreen tree."
+     ],
+     "synVerses": "1099"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 340, page 295"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1099",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1099, page 295"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "206",
+     "no": "182",
+     "printedName": "Pterospermum suberfolium, Lam."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 206, entry 182"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Moochukunda"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 206, entry 182"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "The Konkan and Kanara, the forests of Orissa, the Northern Circars, the Carnatic, Burma and the dry low country of Ceylon.",
+    "src": "kb",
+    "loc": "Vol I, page 206, entry 182"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A middle-sized tree with thick bark cracked lengthwise. The leaves stand in two rows, ovate-oblong, white or yellowish with fine star-shaped hairs beneath. The flowers are yellowish-white and sweet-scented; the brown velvety capsule holds many winged seeds.",
+    "src": "kb",
+    "loc": "Vol I, page 206, entry 182"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Muchukunda (Bengali)",
+     "Muchkund (Hindi and Marathi)",
+     "Lolagu (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 206, entry 182"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Karavīrādi varga (10)",
+     "verses": "102-103",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/karaviradi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Karavīrādi varga, counters 102-103"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Puṣpa varga (5)",
+     "verses": "44",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/puspa-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Puṣpa varga, 44"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Pterospermum suberifolium",
+     "withAuthor": "Pterospermum suberifolium (L.) Raeusch.",
+     "family": "Malvaceae",
+     "printedAs": "Pterospermum suberfolium"
+    },
+    "src": "wfo",
+    "loc": "wfo-1000065436, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-1000065436-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-1000065436"
+    },
+    "src": "wfo",
+    "loc": "wfo-1000065436-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "World Flora Online holds two accepted records under this name. This page follows the one to which Pterospermum canescens Roxb., the synonym Kirtikar and Basu print, is linked."
+  ]
+ },
+ {
+  "id": "h2-sinduri",
+  "slug": "sinduri",
+  "title": "Sinduri",
+  "names": {
+   "sa": "Sindūrī",
+   "alt": [
+    "Sindūrī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "343",
+     "heading": "सिन्दूरी",
+     "printedName": "Bixa Orellana",
+     "page": "296",
+     "english": [
+      "The arnatto, which gives an orange-red dye; a small evergreen tree."
+     ],
+     "synVerses": "1102"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 343, page 296"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1102",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1102, page 296"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "117",
+     "no": "104",
+     "printedName": "Bixa Orellana, Linn."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 117, entry 104"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Grown throughout India for the dye.",
+    "src": "kb",
+    "loc": "Vol I, page 117, entry 104"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A large evergreen shrub or small tree with heart-shaped, pointed leaves. Pink or white flowers grow in panicles at the tips. The reddish-brown capsule is covered with soft prickles and holds many seeds in a red pulp that yields the dye.",
+    "src": "kb",
+    "loc": "Vol I, page 117, entry 104"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Latkan (Hindi and Bengali)",
+     "Shendri, kesuri (Marathi)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 117, entry 104"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Bixa orellana",
+     "withAuthor": "Bixa orellana L.",
+     "family": "Bixaceae",
+     "printedAs": "Bixa Orellana"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000342565, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000342565-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000342565"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000342565-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-phanijjhaka",
+  "slug": "phanijjhaka",
+  "title": "Phanijjhaka",
+  "names": {
+   "sa": "Phaṇijjhaka",
+   "alt": [
+    "Phaṇijjhaka",
+    "Kharapatra"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "355",
+     "heading": "फणिज्झकः (खरपत्रः)",
+     "printedName": "Ocimum gratissimum",
+     "page": "306",
+     "english": [
+      "The shrubby basil, a strongly scented shrub."
+     ],
+     "synVerses": "1130",
+     "propVerses": "1131"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 355, page 306"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1130-1131",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1130-1131, page 306"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1012",
+     "no": "970",
+     "printedName": "O. gratissimum, Linn."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1012, entry 970"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Bengal, Chittagong, eastern Nepal and throughout the Deccan peninsula.",
+    "src": "kb",
+    "loc": "Vol II, page 1012, entry 970"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A strongly scented perennial shrub four to eight feet high, much branched and woody below, with ovate, toothed leaves and slender racemes of pale yellow flowers.",
+    "src": "kb",
+    "loc": "Vol II, page 1012, entry 970"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Ram-tulsi (Hindi and Bengali)",
+     "Ramatulas (Marathi)",
+     "Nimmatulasi (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1012, entry 970"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Ocimum gratissimum",
+     "withAuthor": "Ocimum gratissimum L.",
+     "family": "Lamiaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000253342, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000253342-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000253342"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000253342-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-arjaka",
+  "slug": "arjaka",
+  "title": "Arjaka",
+  "names": {
+   "sa": "Arjaka",
+   "alt": [
+    "Arjaka",
+    "Kuṭheraka"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "356",
+     "heading": "अर्जकः (कुठेरकः, क्षुद्रतुलसी)",
+     "printedName": "Ocimum canum",
+     "page": "307",
+     "english": [
+      "Rosary tulsi or basil, a small, strongly scented, erect herb."
+     ]
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 356, page 307"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1010",
+     "no": "968",
+     "printedName": "Ocimum canum, Sims"
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1010, entry 968"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "The plains and lower hills of India.",
+    "src": "kb",
+    "loc": "Vol II, page 1010, entry 968"
+   },
+   {
+    "field": "kbDescription",
+    "value": "Strongly scented, erect, downy herbs one to two feet high, branched from the base, with narrowly ovate leaves, spikes of small white flowers in close whorls, and narrow black nutlets.",
+    "src": "kb",
+    "loc": "Vol II, page 1010, entry 968"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Bharbhari (Santal)",
+     "Kukka tulasi (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1010, entry 968"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Ocimum americanum",
+     "withAuthor": "Ocimum americanum L.",
+     "family": "Lamiaceae",
+     "printedAs": "Ocimum canum"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000253211, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000253211-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000253211"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000253211-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "The Kaiyadeva verses under this entry (1132 to 1134) name three kinds of arjaka together, so none is given here as a locator for this one plant.",
+   "World Flora Online lists Ocimum canum Sims as a synonym of Ocimum americanum."
+  ]
+ },
+ {
+  "id": "h2-damanaka",
+  "slug": "damanaka",
+  "title": "Damanaka",
+  "names": {
+   "sa": "Damanaka",
+   "alt": [
+    "Damanaka"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "359",
+     "heading": "दमनकः",
+     "printedName": "Artemesia scoparia",
+     "page": "308",
+     "english": [
+      "A faintly scented, hairless annual herb."
+     ],
+     "synVerses": "1140",
+     "propVerses": "1141"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 359, page 308"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1140-1141",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1140-1141, page 308"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "698",
+     "no": "662",
+     "printedName": "Artemesia scoparia, Waldst and Kit."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 698, entry 662"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "The upper Gangetic plain west to Sind and the Punjab, and the western Himalaya from Kashmir to Lahaul.",
+    "src": "kb",
+    "loc": "Vol I, page 698, entry 662"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A faintly scented, very slender-branched annual or perennial herb one to two feet high or taller, with grooved stems often tinged purple, finely divided leaves and minute flower heads in slender panicles.",
+    "src": "kb",
+    "loc": "Vol I, page 698, entry 662"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Jhan, dona (Punjab)",
+     "Danti (bazaar name)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 698, entry 662"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Karavīrādi varga (10)",
+     "verses": "144-146",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/karaviradi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Karavīrādi varga, counters 144-146"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Puṣpa varga (5)",
+     "verses": "54-55",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/puspa-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Puṣpa varga, 54-55"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Artemisia scoparia",
+     "withAuthor": "Artemisia scoparia Waldst. & Kit.",
+     "family": "Asteraceae",
+     "printedAs": "Artemesia scoparia"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000747700, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000747700-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000747700"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000747700-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-marubaka",
+  "slug": "marubaka",
+  "title": "Marubaka",
+  "names": {
+   "sa": "Marubaka",
+   "alt": [
+    "Marubaka"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "360",
+     "heading": "मरुबकः",
+     "printedName": "Origanum marjorana",
+     "page": "308",
+     "english": [
+      "Sweet marjoram, a short aromatic herb."
+     ],
+     "synVerses": "1142"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 360, page 308"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1142",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1142, page 308"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1026",
+     "no": "988",
+     "printedName": "Origanum marjorana, Linn."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1026, entry 988"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Widely grown in India.",
+    "src": "kb",
+    "loc": "Vol II, page 1026, entry 988"
+   },
+   {
+    "field": "kbDescription",
+    "value": "An aromatic herb one to two feet high with stalked, ovate-oblong, grey-green leaves marked purple and white.",
+    "src": "kb",
+    "loc": "Vol II, page 1026, entry 988"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Murwa (Hindi)",
+     "Murwo (Sind)",
+     "Ban-tulsi (Kumaon)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1026, entry 988"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Origanum majorana",
+     "withAuthor": "Origanum majorana L.",
+     "family": "Lamiaceae",
+     "printedAs": "Origanum marjorana"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000260658, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000260658-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000260658"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000260658-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-akasavalli",
+  "slug": "akasavalli",
+  "title": "Akasavalli",
+  "names": {
+   "sa": "Ākāśavallī",
+   "alt": [
+    "Ākāśavallī",
+    "Amaravallī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "372",
+     "heading": "आकाशवल्ली (अमरवल्ली)",
+     "printedName": "Cassytha filiformis",
+     "page": "318",
+     "english": [
+      "A thread-like twining parasite."
+     ],
+     "synVerses": "1170"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 372, page 318"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1170",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1170, page 318"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1107",
+     "no": "1096",
+     "printedName": "Cassytha filiformis, Linn."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1107, entry 1096"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Akas Valli"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1107, entry 1096"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "From Banda to Bengal and Chittagong, and south to Travancore.",
+    "src": "kb",
+    "loc": "Vol II, page 1107, entry 1096"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A thread-like, twining, hairless parasite that holds its host by suckers; its many slender leafless stems form a web over bushes. Small flowers grow in short spikes; the fruit is smooth, round and the size of a pea.",
+    "src": "kb",
+    "loc": "Vol II, page 1107, entry 1096"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Amarbeli (Hindi)",
+     "Akasbel (Bengali)",
+     "Amarvel (Marathi)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1107, entry 1096"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Guḍūcyādi varga (3)",
+     "verses": "54-55",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/guducyadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Guḍūcyādi varga, counters 54-55"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Guḍūcyādi varga (4)",
+     "verses": "220",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/guducyadi-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Guḍūcyādi varga, 220"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Cassytha filiformis",
+     "withAuthor": "Cassytha filiformis L.",
+     "family": "Lauraceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000589782, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000589782-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000589782"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000589782-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-krsnasariva",
+  "slug": "krsnasariva",
+  "title": "Krsnasariva",
+  "names": {
+   "sa": "Kṛṣṇasārivā",
+   "alt": [
+    "Kṛṣṇasārivā",
+    "Śyāmālatā"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "374",
+     "heading": "कृष्णसारिवा (श्यामा लता)",
+     "printedName": "Ichnocarpus frutescens",
+     "page": "320",
+     "english": [
+      "A large climbing shrub."
+     ],
+     "synVerses": "1172"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 374, page 320"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1172",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1172, page 320"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "806",
+     "no": "767",
+     "printedName": "Ichnocarpus frutescens, Br."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 806, entry 767"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Sariva"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 806, entry 767"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "The western Himalaya from Sirmur to Nepal, the upper Gangetic plain from Delhi to Bengal, Assam, Sylhet, Chittagong and the Deccan peninsula.",
+    "src": "kb",
+    "loc": "Vol II, page 806, entry 767"
+   },
+   {
+    "field": "kbDescription",
+    "value": "An evergreen, much-branched climbing shrub with slender downy branchlets. The leaves are elliptic to lance-shaped, dark green and shining above. Small greenish-white flowers grow in cymes; the follicles spread apart and are two to five inches long.",
+    "src": "kb",
+    "loc": "Vol II, page 806, entry 767"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Syamlata (Bengali)",
+     "Kali dudhi (Saharanpur)",
+     "Krishna sarwa (Marathi)",
+     "Nalatiga (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 806, entry 767"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Ichnocarpus frutescens",
+     "withAuthor": "Ichnocarpus frutescens (L.) W.T.Aiton",
+     "family": "Apocynaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000217289, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000217289-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000217289"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000217289-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "Verse 1172 of the Kaiyadeva Nighaṇṭu gives the names of the second, dark sārivā; the verses on properties that follow cover both sārivās and are not given here."
+  ]
+ },
+ {
+  "id": "h2-sanapuspi",
+  "slug": "sanapuspi",
+  "title": "Sanapuspi",
+  "names": {
+   "sa": "Śaṇapuṣpī",
+   "alt": [
+    "Śaṇapuṣpī",
+    "Vanaśaṇa"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "377",
+     "heading": "शणपुष्पी (वनशणः)",
+     "printedName": "Crotalaria verrucosa",
+     "page": "322",
+     "english": [
+      "Wild hemp, a much-branched annual shrub."
+     ],
+     "synVerses": "1182",
+     "propVerses": "1183"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 377, page 322"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1182-1183",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1182-1183, page 322"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "402",
+     "no": "342",
+     "printedName": "C. verrucosa, Linn."
+    },
+    "src": "kb",
+    "loc": "Vol I, page 402, entry 342"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Tropical regions of the Himalaya, and Ceylon.",
+    "src": "kb",
+    "loc": "Vol I, page 402, entry 342"
+   },
+   {
+    "field": "kbDescription",
+    "value": "An erect, much-branched annual two to three feet high with sharply angled branches, simple ovate leaves and leafy crescent-shaped stipules. Racemes carry twelve to twenty flowers whose corolla is yellow, white and blue; the finely downy pod holds ten to twelve seeds.",
+    "src": "kb",
+    "loc": "Vol I, page 402, entry 342"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Ban-san (Bengali and Hindi)",
+     "Ghelegherinta (Telugu)",
+     "Tirat (Bombay)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 402, entry 342"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Śatāhvādi varga (4)",
+     "verses": "66-67",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/satahvadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Śatāhvādi varga, counters 66-67"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Guḍūcyādi varga",
+     "verses": "199",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Guḍūcyādi varga, counters 199"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Guḍūcyādi varga (4)",
+     "verses": "208",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/guducyadi-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Guḍūcyādi varga, 208"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Crotalaria verrucosa",
+     "withAuthor": "Crotalaria verrucosa L.",
+     "family": "Fabaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000210929, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000210929-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000210929"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000210929-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-mahasatavari",
+  "slug": "mahasatavari",
+  "title": "Mahasatavari",
+  "names": {
+   "sa": "Mahāśatāvarī",
+   "alt": [
+    "Mahāśatāvarī",
+    "Sahasramūlā"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "401",
+     "heading": "महाशतावरी (सहस्रमूला, वरी)",
+     "printedName": "Asparagus gonoclados",
+     "page": "345",
+     "english": [
+      "A spiny undershrub."
+     ],
+     "synVerses": "1236"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 401, page 345"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1236",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1236, page 345"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1289",
+     "no": "1276",
+     "printedName": "A. gonoclados, Baker"
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1289, entry 1276"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Upper India, the Konkan and the Deccan.",
+    "src": "kb",
+    "loc": "Vol II, page 1289, entry 1276"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A very much branched, half-climbing undershrub armed with short spines, with flat, narrow, straight or sickle-shaped cladodes in clusters, white flowers in short racemes and a round berry.",
+    "src": "kb",
+    "loc": "Vol II, page 1289, entry 1276"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Satamuli (Bengali)",
+     "Shatavari (Bombay and Gujarati)",
+     "Majjige-gadde (Kannada)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1289, entry 1276"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Śatāhvādi varga (4)",
+     "verses": "119-120",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/satahvadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Śatāhvādi varga, counters 119-120"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Madanapāla Nighaṇṭu",
+     "place": "Abhayādi varga (1)",
+     "verses": "181",
+     "numbering": "DCS",
+     "href": "/text/madanapala-nighantu/abhayadi/"
+    },
+    "src": "dcs",
+    "loc": "MPālNigh, Abhayādi varga, counters 181"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Asparagus gonoclados",
+     "withAuthor": "Asparagus gonoclados Baker",
+     "family": "Asparagaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000632809, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000632809-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000632809"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000632809-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-vanaharidra",
+  "slug": "vanaharidra",
+  "title": "Vanaharidra",
+  "names": {
+   "sa": "Vanaharidrā",
+   "alt": [
+    "Vanaharidrā",
+    "Araṇyarajanī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "413",
+     "heading": "वनहरिद्रा (अरण्यरजनी)",
+     "printedName": "Curcuma aromatica",
+     "page": "354",
+     "english": [
+      "Wild turmeric."
+     ],
+     "propVerses": "1265"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 413, page 354"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1265",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1265, page 354"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1246",
+     "no": "1232",
+     "printedName": "C. aromatica, Salisb."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1246, entry 1232"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Vana haridra"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1246, entry 1232"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Throughout India.",
+    "src": "kb",
+    "loc": "Vol II, page 1246, entry 1232"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A herb that grows each year from the tubers of the year before, with a rootstock about an inch across and stalkless tubers that are yellow and aromatic inside. The large oblong leaves are downy beneath. Dense flower spikes are topped by enlarged bracts tinged with pink; the flowers are pinkish-white with a yellow lip.",
+    "src": "kb",
+    "loc": "Vol II, page 1246, entry 1232"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Jangli-haldi, ban haldi (Hindi)",
+     "Banhalud (Bengali)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1246, entry 1232"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Curcuma aromatica",
+     "withAuthor": "Curcuma aromatica Salisb.",
+     "family": "Zingiberaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000365436, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000365436-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000365436"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000365436-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h2-bhargi",
+  "slug": "bhargi",
+  "title": "Bhargi",
+  "names": {
+   "sa": "Bhārgī",
+   "alt": [
+    "Bhārgī",
+    "Brāhmaṇayaṣṭikā"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "421",
+     "heading": "भार्गी (ब्राह्मणयष्टिका)",
+     "printedName": "Clerodendron siphonanthus",
+     "page": "361",
+     "english": [
+      "A hairless perennial shrub."
+     ],
+     "synVerses": "1279",
+     "propVerses": "1280"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 421, page 361"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1279-1280",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1279-1280, page 361"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1008",
+     "no": "966",
+     "printedName": "C. siphonanthus, Br."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1008, entry 966"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Brahma yastika"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1008, entry 966"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Frequent from Sikkim and Assam to Tenasserim; the mountains of the southern Deccan; wild in Kumaon.",
+    "src": "kb",
+    "loc": "Vol II, page 1008, entry 966"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A hairless shrub four to eight feet high with hollow, fluted stems and long, narrow leaves in whorls of three to five. White flowers that fade to yellow grow in stiff panicles at the tips; the dark blue drupe sits on the spreading red calyx.",
+    "src": "kb",
+    "loc": "Vol II, page 1008, entry 966"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Barangi, arni (Hindi)",
+     "Bamanhati (Bengali)",
+     "Bharangi (Bombay)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1008, entry 966"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Harītakyādi varga (2)",
+     "verses": "161",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/haritakyadi-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Harītakyādi varga, 161"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Clerodendrum indicum",
+     "withAuthor": "Clerodendrum indicum (L.) Kuntze",
+     "family": "Lamiaceae",
+     "printedAs": "Clerodendron siphonanthus"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000882771, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000882771-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000882771"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000882771-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "bharangi",
+     "title": "Bharangi",
+     "note": "the Bharangi page is Clerodendrum serratum, listed under the Sanskrit name Bhārṅgī"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-14"
  }
 ]
