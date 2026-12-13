@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Lehams-Avalehas-Pastes"
-answer: "Vasa Avaleha is a classical Ayurvedic avaleha, a semi-solid herbal confection. Included in Ayurvedic Pharmacopoeia of India Part II (Government of India, Ministry of Health and Family Welfare); officially standardized formulation with established quality parameters."
+answer: "Vasa Avaleha is a classical Ayurvedic avaleha, a semi-solid herbal confection. The Ayurvedic Formulary of India, Part I, entry 3:26, gives its recipe from the Bhaishajya Ratnavali, Rajayakshmadhikara 82-82½."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Included in Ayurvedic Pharmacopoeia of India Part II (Government of India, Ministry of Health and Family Welfare); officially standardized formulation with established quality parameters"
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 3:26"
 aliases: ["Vasa Avaleha", "VasaAvaleha"]
 tags: ["ayurveda", "formulation", "leham", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Lehams-Avalehas-Pastes/Vasa-Avale
 
 ## Where is it described in the classical texts?
 
-Bhaisajyaratnavali, Rajayaksmadhikara (per the Ayurvedic Formulary of India); various Nighantus (pharmaceutical texts); Ayurvedic Pharmacopoeia of India Part II
+Bhaisajyaratnavali, Rajayaksmadhikara 82-82½ (per the Ayurvedic Formulary of India, Part I, entry 3:26).
 
 ## How does it work?
 
@@ -56,7 +56,6 @@ Bhaisajyaratnavali, Rajayaksmadhikara (per the Ayurvedic Formulary of India); va
 
 - A multicenter clinical trial reported no adverse effects at indicated doses (6g twice daily for 28 days)
 - Excess amounts may cause stomach discomfort; recommended doses should not be exceeded without supervision
-- Included in Ayurvedic Pharmacopoeia of India Part II - manufacturing standards established by Government of India
 
 ## What is it made of?
 
@@ -74,7 +73,7 @@ The Ayurvedic Formulary of India recipe, every ingredient with its part and quan
 
 **Marker Compounds:** Vasicine, Vasicinone, [Deoxyvasicine](/glossary/compounds-c-d/#deoxyvasicine)
 
-**Vehicle (Anupana):** Honey in the source notes; the formulary gives milk or water
+**Vehicle (Anupana):** The formulary gives milk or water. Honey (madhu) is an ingredient of the recipe itself, added once the cooked confection has cooled.
 
 ### Synergistic Combinations
 
