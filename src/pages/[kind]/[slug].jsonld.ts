@@ -32,6 +32,7 @@ import safety from '../../data/safety.json';
 import { abs, SITE_NAME, PUBLISHER } from '../../lib/site';
 import { pageDates } from '../../lib/dates';
 import { identityRows } from '../../lib/identity-rows';
+import { genFormulations, fact, genAnswer } from '../../lib/gen-formulation';
 
 export async function getStaticPaths() {
   const out: any[] = [];
@@ -40,11 +41,47 @@ export async function getStaticPaths() {
       out.push({ params: { kind, slug: entry.data.slug }, props: { entry } });
     }
   }
+  for (const rec of await genFormulations()) {
+    out.push({ params: { kind: 'formulation', slug: rec.data.slug }, props: { entry: null, rec } });
+  }
   return out;
 }
 
+/** Record of a formulary-entry page: the same facts the page prints, each with its locator. */
+function genDoc(rec: any): Record<string, unknown> {
+  const d = rec.data;
+  const selfUrl = `/formulation/${d.slug}/`;
+  const { published, modified } = pageDates('formulation', d.slug);
+  const e = fact(rec, 'afiEntry');
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTerm',
+    '@id': `${abs(selfUrl)}#entity`,
+    name: d.title,
+    url: abs(selfUrl),
+    description: genAnswer(rec),
+    inDefinedTermSet: { '@type': 'DefinedTermSet', name: SITE_NAME, url: abs('/') },
+    identifier: [{ '@type': 'PropertyValue', propertyID: 'AFI', value: `Part ${e.part}, entry ${e.entry}` }],
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      url: abs(selfUrl),
+      ...(published ? { datePublished: published } : {}),
+      ...(modified ? { dateModified: modified } : {}),
+      license: 'https://creativecommons.org/licenses/by/4.0/',
+      publisher: { '@type': 'Organization', name: PUBLISHER, url: abs('/') },
+    },
+    'nighantu:facts': d.facts,
+    'nighantu:sources': d.sources,
+    isAccessibleForFree: true,
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+  };
+}
+
 export const GET: APIRoute = ({ props }) => {
-  const { entry } = props as { entry: any };
+  const { entry, rec: genRec } = props as { entry: any; rec?: any };
+  if (!entry && genRec) {
+    return new Response(`${JSON.stringify(genDoc(genRec), null, 2)}\n`, { headers: { 'content-type': 'application/ld+json; charset=utf-8' } });
+  }
   const d = entry.data;
   const selfUrl = `/${entry.collection}/${d.slug}/`;
   const { published, modified } = pageDates(entry.collection ?? d.kind, d.slug);

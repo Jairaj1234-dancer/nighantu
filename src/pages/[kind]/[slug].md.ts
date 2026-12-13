@@ -8,6 +8,7 @@ import { abs } from '../../lib/site';
 import { formularySentence } from '../../lib/lead';
 import { related } from '../../lib/related';
 import { identityRows } from '../../lib/identity-rows';
+import { genFormulations, fact, afiLocator, genAnswer, FORM_LABEL } from '../../lib/gen-formulation';
 
 /**
  * Plain-Markdown twin of every monograph. Several crawlers and agents prefer a
@@ -31,11 +32,69 @@ export async function getStaticPaths() {
       out.push({ params: { kind, slug: entry.data.slug }, props: { entry } });
     }
   }
+  // Formulary-entry pages built from data records have the same twin as the hand-written ones.
+  for (const rec of await genFormulations()) {
+    out.push({ params: { kind: 'formulation', slug: rec.data.slug }, props: { entry: null, rec } });
+  }
   return out;
 }
 
+/** Markdown twin of a formulary-entry page, from the same record and in the same order as the page. */
+function genTwin(rec: any): string {
+  const d = rec.data;
+  const canonical = abs(`/formulation/${d.slug}/`);
+  const e = fact(rec, 'afiEntry');
+  const form = FORM_LABEL[fact(rec, 'dosageForm')] ?? { name: fact(rec, 'dosageForm'), gloss: '' };
+  const rows: any[] = fact(rec, 'ingredients') ?? [];
+  const cell = (v: string) => String(v).replace(/\|/g, '\\|');
+  const hasPart = rows.some((r) => r.part);
+  const printed = [
+    ['Dosage', fact(rec, 'dose')],
+    ['Anupana', fact(rec, 'anupana')],
+    ['Praksepa (added after preparation)', fact(rec, 'praksepa')],
+    ['Direction', fact(rec, 'direction')],
+  ].filter(([, v]) => v);
+  return [
+    `# ${d.title}`,
+    '',
+    `Canonical version of this page: ${canonical}`,
+    '',
+    `> ${genAnswer(rec)}`,
+    '',
+    '## Key facts',
+    '',
+    `- **Formulary entry:** Ayurvedic Formulary of India, ${afiLocator(rec)} (heading as printed: ${e.heading})`,
+    `- **Dosage form:** ${form.name}${form.gloss ? `, ${form.gloss}` : ''}`,
+    `- **Classical source named:** ${fact(rec, 'classicalSource')}`,
+    `- **Ingredients:** ${rows.length}`,
+    '',
+    '## Composition',
+    '',
+    hasPart ? '| # | Ingredient | Part | Quantity |' : '| # | Ingredient | Quantity |',
+    hasPart ? '| --- | --- | --- | --- |' : '| --- | --- | --- |',
+    ...rows.map((r) => {
+      const name = `${r.herb ? `[${cell(r.name)}](${abs(`/herb/${r.herb}/`)})` : cell(r.name)}${r.gloss ? ` (${cell(r.gloss)})` : ''}`;
+      return hasPart ? `| ${r.n} | ${name} | ${r.part ? `${r.part} (${r.partLabel})` : 'none printed'} | ${cell(r.quantity)} |` : `| ${r.n} | ${name} | ${cell(r.quantity)} |`;
+    }),
+    '',
+    ...(printed.length ? ['## Dose and use, as the formulary prints them', '', ...printed.map(([k, v]) => `- **${k}:** ${v}`), ''] : []),
+    '---',
+    '',
+    `Canonical version of this page: ${canonical}`,
+    '',
+    '## Sources',
+    '',
+    `- ${d.sources['afi-1'].label}, ${d.sources['afi-1'].url}`,
+    '',
+    'Published by Age Ayurveda in the Nighantu. Educational reference only, not medical advice.',
+  ].join('\n');
+}
+
 export const GET: APIRoute = async ({ props }) => {
-  const { entry } = props as { entry: any };
+  const { entry, rec: genRec } = props as { entry: any; rec?: any };
+  if (!entry && genRec) {
+    return new Response(genTwin(genRec), { headers: { 'Content-Type': 'text/markdown; charset=utf-8' } });
+  }
   const d = entry.data;
   const facts = [
     ['Botanical name', d.botanical],

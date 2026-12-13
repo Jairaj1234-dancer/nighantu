@@ -580,7 +580,7 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "e7c78e6324cd4b68",
+    "hash": "74a0d7a4e59faecd",
     "published": "2026-09-09",
     "modified": "2026-12-13"
   },
@@ -1245,6 +1245,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-26",
     "render": "357fb0f010aee94c"
+  },
+  "formulation/patoladi-kvatha-churna": {
+    "hash": "ebd3f8620726c652",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "formulation/patrangasava": {
     "hash": "0cd5ec78e8329bfa",

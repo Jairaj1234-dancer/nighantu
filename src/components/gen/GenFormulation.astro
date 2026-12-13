@@ -1,0 +1,182 @@
+---
+/**
+ * Page for one formulation built from its entry in the Ayurvedic Formulary of India
+ * (src/data/gen/formulations-afi.json, read through src/lib/gen-formulation.ts).
+ *
+ * Every block comes from a row of the record's `facts`, each carrying the formulary part, entry and
+ * page where printed. The page reports what the formulary prints: the entry, the classical source it
+ * names, the ingredient table with parts and quantities, and the dose, vehicle (anupana) and
+ * direction for use where the entry states them, presented as the formulary's own text. It adds no
+ * statement of what the preparation is for. A block with nothing in it is not printed, so no empty
+ * row, cell or heading reaches the page.
+ */
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../Crumbs.astro';
+import LinksOut from '../LinksOut.astro';
+import { pageDates } from '../../lib/dates';
+import { SITE_NAME, abs, rel } from '../../lib/site';
+import { show } from '../../lib/show';
+import { FORM_LABEL, fact, afiLocator, genAnswer, type GenRecord } from '../../lib/gen-formulation';
+
+interface Props { rec: GenRecord; siblings: GenRecord[]; herbTitles: Record<string, string> }
+const { rec, siblings, herbTitles } = Astro.props;
+const d = rec.data;
+const canonical = `/formulation/${d.slug}/`;
+const { published: datePublished, modified } = pageDates('formulation', d.slug);
+const entry = fact(rec, 'afiEntry');
+const formKey = fact(rec, 'dosageForm');
+const form = FORM_LABEL[formKey] ?? { name: formKey, gloss: '' };
+const source = fact(rec, 'classicalSource');
+const rows: any[] = fact(rec, 'ingredients') ?? [];
+const dose = show(fact(rec, 'dose'));
+const anupana = show(fact(rec, 'anupana'));
+const direction = show(fact(rec, 'direction'));
+const praksepa = show(fact(rec, 'praksepa'));
+const loc = afiLocator(rec);
+const src = d.sources['afi-1'];
+const answer = genAnswer(rec);
+const hasPart = rows.some((r) => r.part);
+const readNotes = rows.filter((r) => r.read).map((r) => `row ${r.n}: ${r.read}`);
+const linked = rows.filter((r) => r.herb);
+const alt = (d.names?.alt ?? []).filter((n: string) => n !== d.title);
+
+const description = `${d.title}: Ayurvedic Formulary of India ${loc}. Source text ${source}; ${rows.length} ingredients with parts and quantities${dose ? ', and the dose' : ''} as the formulary prints them.`;
+
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTerm',
+    '@id': `${abs(canonical)}#entity`,
+    name: d.title,
+    ...(alt.length ? { alternateName: alt } : {}),
+    description: answer,
+    url: abs(canonical),
+    termCode: `AFI ${entry.part} ${entry.entry}`,
+    inDefinedTermSet: { '@type': 'DefinedTermSet', name: SITE_NAME, url: abs('/') },
+    identifier: [{ '@type': 'PropertyValue', propertyID: 'AFI', value: `Part ${entry.part}, entry ${entry.entry}` }],
+    citation: { '@type': 'Book', name: src.label, url: src.url },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Nighantu', item: abs('/') },
+      { '@type': 'ListItem', position: 2, name: 'Formulations', item: abs('/formulation/') },
+      { '@type': 'ListItem', position: 3, name: d.title, item: abs(canonical) },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    url: abs(canonical),
+    name: d.title,
+    ...(datePublished ? { datePublished } : {}),
+    ...(modified ? { dateModified: modified } : {}),
+    inLanguage: 'en',
+  },
+];
+
+const groups = [
+  {
+    id: 'herbs',
+    heading: 'Ingredients with a page on this site',
+    lead: 'Linked only where the name, or the formulary’s own gloss for it, is exactly the name of a page here.',
+    items: [...new Map(linked.map((r) => [r.herb, r])).values()].map((r) => ({
+      href: `/herb/${r.herb}/`, label: herbTitles[r.herb] ?? r.herb, note: `row ${r.n}, ${r.name}`,
+    })),
+  },
+  {
+    id: 'same-form',
+    heading: `Other ${form.name} entries from the formulary`,
+    items: siblings.map((s) => ({ href: `/formulation/${s.data.slug}/`, label: s.data.title, note: `AFI ${afiLocator(s).replace(/, page \d+$/, '')}` })),
+    more: { href: '/formulation/', label: 'All formulations' },
+  },
+];
+---
+<Base title={`${d.title} (AFI ${entry.part} ${entry.entry}): ingredients, source and dose · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} twins={`/formulation/${d.slug}`}>
+  <Crumbs trail={[{ label: 'Formulations', href: '/formulation/' }, { label: d.title }]} />
+  <div class="gen-formulation" data-gen="formulation">
+  <h1>{d.title}</h1>
+  <p class="binomial">Ayurvedic Formulary of India, {loc}{alt.length > 0 && <> · also printed as {alt.join(', ')}</>}</p>
+
+  <p class="answer">{answer}</p>
+
+  <table class="facts">
+    <caption>Key facts</caption>
+    <tbody>
+      <tr><th scope="row">Formulary entry</th><td>Ayurvedic Formulary of India, {loc}<span class="date-src">Heading as printed: {entry.heading}</span></td></tr>
+      <tr><th scope="row">Dosage form</th><td>{form.name}{form.gloss && `, ${form.gloss}`}</td></tr>
+      <tr><th scope="row">Classical source named</th><td>{source}</td></tr>
+      <tr><th scope="row">Ingredients</th><td>{rows.length}</td></tr>
+      {dose && <tr><th scope="row">Dose, as printed</th><td>{dose}</td></tr>}
+      {anupana && <tr><th scope="row">Anupana (vehicle), as printed</th><td>{anupana}</td></tr>}
+    </tbody>
+  </table>
+
+  <h2 id="composition">Composition</h2>
+  <p>
+    The ingredients in the formulary's order, with the plant part and the quantity as the entry prints them.
+    The source text the formulary names is {source}.
+  </p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th scope="col">#</th><th scope="col">Ingredient</th>{hasPart && <th scope="col">Part</th>}<th scope="col">Quantity</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr>
+            <td>{r.n}</td>
+            <td>{r.herb ? <a href={rel(`/herb/${r.herb}/`)}>{r.name}</a> : r.name}{r.gloss && <span class="muted"> ({r.gloss})</span>}</td>
+            {hasPart && <td>{r.part ? <abbr title={r.partLabel}>{r.part}</abbr> : <span class="muted">none printed</span>}</td>}
+            <td>{r.quantity}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  {hasPart && <p class="meta">Part abbreviations follow the formulary's own key; hover or tap one for its meaning. A row with no part is an ingredient the formulary prints without one, such as a salt, a mineral or a liquid.</p>}
+
+  {(dose || anupana || direction || praksepa) && (
+    <>
+      <h2 id="as-printed">Dose and use, as the formulary prints them</h2>
+      <p>These lines report the text of the entry. They are the formulary's figures, not advice.</p>
+      <dl class="facts-list">
+        {dose && <><dt>Dosage</dt><dd>{dose}</dd></>}
+        {anupana && <><dt>Anupana</dt><dd>{anupana}</dd></>}
+        {praksepa && <><dt>Praksepa (added after preparation)</dt><dd>{praksepa}</dd></>}
+        {direction && <><dt>Direction</dt><dd>{direction}</dd></>}
+      </dl>
+    </>
+  )}
+
+  <LinksOut groups={groups} />
+
+  <h2 id="source">Where this comes from</h2>
+  <p>
+    {src.label}, <a href={src.url} rel="noopener">{src.url.replace(/^https?:\/\//, '')}</a>. The entry was read from the
+    digitised text of the scan and checked line by line; a reading that differs from the characters of that text is listed
+    here so it can be checked against the page.{entry.page ? ' The page number is the one the formulary prints in its section table of contents.' : ' The page number is not given because the scan text does not show it reliably for this entry.'}
+  </p>
+  {(readNotes.length > 0 || (d.notes ?? []).length > 0) && (
+    <ul class="facts-list">
+      {(d.notes ?? []).filter((n: string) => !/^page from/.test(n)).map((n: string) => <li>Source line: {n}.</li>)}
+      {readNotes.map((n: string) => <li>{n}.</li>)}
+    </ul>
+  )}
+
+  <aside class="cite" id="cite">
+    <strong>How to cite</strong>
+    Cite the formulary entry: Ayurvedic Formulary of India, {loc}. For this page:
+    Age Ayurveda. &ldquo;{d.title}.&rdquo; <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
+  </aside>
+  </div>
+  <p class="disclaimer">
+    Educational reference only. This page reports a formulary entry. Manufacturers' products sold under this name can
+    differ from it, and nothing here is advice on using any preparation.
+  </p>
+</Base>
+
+<style>
+  .gen-formulation .table-scroll { overflow-x: auto; margin: 0 0 1rem; }
+  .gen-formulation dl.facts-list dt { font-weight: 600; margin-top: .5rem; }
+  .gen-formulation dl.facts-list dd { margin: 0 0 .35rem; }
+</style>

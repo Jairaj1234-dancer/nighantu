@@ -223,6 +223,20 @@ for (const { kind, file } of DATA_BACKED) {
 }
 
 /**
+ * PAGES BUILT FROM DATA RECORDS (src/data/gen/*.json): formulary-entry pages at /formulation/<slug>/.
+ * Same rule as the chapter pages below: each key is hashed on its own record and dated from the
+ * record's checkedOn, never from git, and only records marked publish have a page.
+ */
+const GEN_RECORDS = [{ kind: 'formulation', file: path.join('src', 'data', 'gen', 'formulations-afi.json') }];
+for (const { kind, file } of GEN_RECORDS) {
+  if (!fs.existsSync(file)) continue;
+  for (const rec of JSON.parse(fs.readFileSync(file, 'utf8'))) {
+    if (rec?.status !== 'publish' || !rec.slug) continue;
+    sources.push({ key: `${kind}/${rec.slug}`, text: stable(rec), since: String(rec.checkedOn ?? TODAY).slice(0, 10) });
+  }
+}
+
+/**
  * THE CLASSICAL-TEXT HUBS AND THEIR VARGA PAGES, rendered from src/data/texts/*.json through
  * src/lib/texts.ts with no file in content/, so /text/raja-nighantu/, /text/madanapala-nighantu/,
  * /text/charaka-samhita/ and every varga page under them shipped with no ledger entry and no

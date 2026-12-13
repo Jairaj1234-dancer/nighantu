@@ -1,1 +1,120 @@
-[]
+[
+ {
+  "id": "afi-1-4-17",
+  "slug": "patoladi-kvatha-churna",
+  "title": "Patoladi Kvatha Churna",
+  "names": {
+   "alt": [
+    "Patoladi Kvatha Curna"
+   ]
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "4:17",
+     "heading": "PATOLADI KVATHA CURNA"
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 4:17"
+   },
+   {
+    "field": "dosageForm",
+    "value": "kvatha churna",
+    "src": "afi-1",
+    "loc": "Part I, entry 4:17"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Astangahrdaya, Sutrasthana, Adhyaya 15; 15",
+    "src": "afi-1",
+    "loc": "Part I, entry 4:17"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Patola",
+      "quantity": "1 part",
+      "part": "Lf.",
+      "partLabel": "leaf",
+      "herb": "patola"
+     },
+     {
+      "n": 2,
+      "name": "Katurohini",
+      "quantity": "1 part",
+      "gloss": "katuka",
+      "part": "Rz.",
+      "partLabel": "rhizome"
+     },
+     {
+      "n": 3,
+      "name": "Candana",
+      "quantity": "1 part",
+      "gloss": "sveta candana",
+      "part": "Ht. Wd.",
+      "partLabel": "heart wood"
+     },
+     {
+      "n": 4,
+      "name": "Madhusrava",
+      "quantity": "1 part",
+      "gloss": "murva",
+      "part": "Rt.",
+      "partLabel": "root",
+      "herb": "murva"
+     },
+     {
+      "n": 5,
+      "name": "Guduci",
+      "quantity": "1 part",
+      "part": "St.",
+      "partLabel": "stem",
+      "read": "the scan text reads \"Gudtci\""
+     },
+     {
+      "n": 6,
+      "name": "Patha",
+      "quantity": "1 part",
+      "part": "Rt.",
+      "partLabel": "root",
+      "herb": "patha"
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 4:17"
+   },
+   {
+    "field": "dose",
+    "value": "48 g",
+    "src": "afi-1",
+    "loc": "Part I, entry 4:17"
+   },
+   {
+    "field": "praksepa",
+    "value": "Pippali curna; honey",
+    "src": "afi-1",
+    "loc": "Part I, entry 4:17"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "murva",
+    "patha",
+    "patola"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13"
+ }
+]

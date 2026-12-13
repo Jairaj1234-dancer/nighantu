@@ -1,0 +1,26 @@
+---
+/**
+ * Outgoing links of a data-built page, grouped under plain headings ("Ingredients with a page here",
+ * "Other formulary entries of this form"). Each group is capped so that a page with a long list
+ * stays a reasonable size; a group with nothing in it prints nothing, so no empty heading or list
+ * item reaches the page.
+ */
+interface Item { href: string; label: string; note?: string }
+interface Group { id: string; heading: string; lead?: string; items: Item[]; more?: { href: string; label: string } }
+interface Props { groups: Group[]; cap?: number }
+const { groups, cap = 40 } = Astro.props;
+const shown = groups.filter((g) => g.items.length > 0);
+import { rel } from '../lib/site';
+---
+{shown.map((g) => (
+  <section class="links-out" aria-labelledby={`lo-${g.id}`}>
+    <h2 id={`lo-${g.id}`}>{g.heading}</h2>
+    {g.lead && <p>{g.lead}</p>}
+    <ul class="inline-list">
+      {g.items.slice(0, cap).map((x) => (
+        <li><a href={rel(x.href)}>{x.label}</a>{x.note && <span class="muted"> ({x.note})</span>}</li>
+      ))}
+    </ul>
+    {(g.items.length > cap && g.more) && <p><a href={rel(g.more.href)}>{g.more.label}</a></p>}
+  </section>
+))}

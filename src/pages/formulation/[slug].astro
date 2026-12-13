@@ -1,15 +1,41 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Monograph from '../../layouts/Monograph.astro';
+import GenFormulation from '../../components/gen/GenFormulation.astro';
+import { genFormulations, fact } from '../../lib/gen-formulation';
 
+/**
+ * Hand-written monographs (content/formulation/*.md) and formulary-entry pages built from data
+ * records (src/data/gen/formulations-afi.json) share this URL space. genFormulations() fails the
+ * build if a record takes the slug of a markdown page, so a curated page is never shadowed.
+ */
 export async function getStaticPaths() {
   const entries = await getCollection('formulation');
-  return entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+  const gen = await genFormulations();
+  const herbTitles = Object.fromEntries((await getCollection('herb')).map((h) => [h.data.slug, h.data.title]));
+  return [
+    ...entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry, rec: null } })),
+    ...gen.map((rec) => ({
+      params: { slug: rec.data.slug },
+      props: {
+        entry: null,
+        rec,
+        herbTitles,
+        siblings: gen.filter((s) => s.id !== rec.id && fact(s, 'dosageForm') === fact(rec, 'dosageForm')),
+      },
+    })),
+  ];
 }
 
-const { entry } = Astro.props;
-const { Content, headings } = await render(entry);
+const { entry, rec, siblings, herbTitles } = Astro.props as any;
+const rendered = entry ? await render(entry) : null;
+const Content = rendered?.Content;
+const headings = rendered?.headings ?? [];
 ---
-<Monograph entry={entry} headings={headings} sectionLabel="Formulations" sectionHref="/formulation/">
-  <Content />
-</Monograph>
+{entry ? (
+  <Monograph entry={entry} headings={headings} sectionLabel="Formulations" sectionHref="/formulation/">
+    {Content && <Content />}
+  </Monograph>
+) : (
+  <GenFormulation rec={rec} siblings={siblings} herbTitles={herbTitles} />
+)}

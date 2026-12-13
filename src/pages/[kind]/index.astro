@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import { SECTION_META, KINDS, initial } from '../../lib/collections';
 import { SITE_NAME, abs, rel } from '../../lib/site';
+import { genFormulations } from '../../lib/gen-formulation';
 
 export async function getStaticPaths() {
   return KINDS.map((kind) => ({ params: { kind } }));
@@ -11,9 +12,10 @@ export async function getStaticPaths() {
 
 const { kind } = Astro.params as { kind: keyof typeof SECTION_META };
 const meta = SECTION_META[kind];
-const entries = (await getCollection(kind))
-  .map((e) => e.data)
-  .sort((a, b) => a.title.localeCompare(b.title, 'en'));
+// Formulary-entry pages built from data records are listed beside the hand-written monographs.
+const genEntries = kind === 'formulation' ? (await genFormulations()).map((r) => ({ title: r.data.title, slug: r.data.slug, botanical: '' })) : [];
+const entries = [...(await getCollection(kind)).map((e) => e.data), ...genEntries]
+  .sort((a: any, b: any) => a.title.localeCompare(b.title, 'en'));
 
 const letters = [...new Set(entries.map((e) => initial(e.title)))].sort();
 const groups = letters.map((L) => ({ L, items: entries.filter((e) => initial(e.title) === L) }));
