@@ -198,10 +198,10 @@
      "part": "root",
      "names": [
       {
-       "name": "Karaviradya Taila"
+       "name": "Brhanmaricadya Taila"
       },
       {
-       "name": "Brhanmaricadya Taila"
+       "name": "Karaviradya Taila"
       }
      ],
      "notLegible": 0
@@ -222,7 +222,7 @@
     "field": "constituents",
     "value": {
      "part": "root",
-     "text": "Glycosides- Cardiac Glycosides and Resinous Matter"
+     "text": "Glycosides - Cardiac Glycosides and Resinous Matter"
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Karavira (root)"
@@ -703,6 +703,18 @@
      "terms": [
       "Madhura",
       "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Gunja (root)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Ruksa",
+      "Sita"
      ]
     },
     "src": "api",
@@ -2871,7 +2883,7 @@
     "field": "constituents",
     "value": {
      "part": "root",
-     "text": "Glycosides -Cardiac Glycosides"
+     "text": "Glycosides - Cardiac Glycosides"
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Karamarda (root)"
@@ -3104,6 +3116,18 @@
      "terms": [
       "Tikta",
       "Kasaya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Phalgu (root)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Guru",
+      "Sita"
      ]
     },
     "src": "api",
@@ -3874,7 +3898,7 @@
     "value": {
      "name": "Cleome gynandra",
      "withAuthor": "Cleome gynandra L.",
-     "family": "Capparaceae",
+     "family": "Cleomaceae",
      "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60518-2",
      "printedAs": null
     },
@@ -3921,7 +3945,10 @@
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-13",
+  "sourceNotes": [
+   "Family as World Flora Online places Cleome gynandra L. (wfo-0000611317): Cleomaceae. The Pharmacopoeia prints the older family name Capparidaceae."
+  ]
  },
  {
   "id": "h1-jayanti",
@@ -4959,7 +4986,7 @@
     "field": "dose",
     "value": {
      "part": "seed",
-     "text": "1- 3 g"
+     "text": "1-3 g"
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Kakajangha (seed)"
@@ -5345,6 +5372,17 @@
      "part": "whole plant",
      "terms": [
       "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol IV, monograph Vrscikali (whole plant)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Usna"
      ]
     },
     "src": "api",
@@ -5743,7 +5781,7 @@
     "field": "constituents",
     "value": {
      "part": "fruit",
-     "text": "Carbohydrate -Starch"
+     "text": "Carbohydrate - Starch"
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Sali (fruit)"
@@ -7121,8 +7159,7 @@
       "Svarya",
       "Hrdya",
       "Kanthya",
-      "Mukha",
-      "Sodhaka",
+      "Mukha Sodhaka",
       "Visaghna"
      ]
     },
@@ -7278,52 +7315,57 @@
    {
     "field": "rasa",
     "value": {
-     "part": "root and stem",
+     "part": "root",
+     "of": "root and stem",
      "terms": [
       "Kasaya"
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem), root values"
    },
    {
     "field": "guna",
     "value": {
-     "part": "root and stem",
+     "part": "root",
+     "of": "root and stem",
      "terms": [
       "Laghu",
       "Ruksa"
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem), root values"
    },
    {
     "field": "virya",
     "value": {
-     "part": "root and stem",
+     "part": "root",
+     "of": "root and stem",
      "terms": [
       "Sita"
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem), root values"
    },
    {
     "field": "vipaka",
     "value": {
-     "part": "root and stem",
+     "part": "root",
+     "of": "root and stem",
      "terms": [
       "Katu"
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem), root values"
    },
    {
     "field": "karma",
     "value": {
-     "part": "root and stem",
+     "part": "root",
+     "of": "root and stem",
      "terms": [
       "Slesmasamsamana",
       "Pittahara",
@@ -7334,7 +7376,72 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem), root values"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "stem",
+     "of": "root and stem",
+     "terms": [
+      "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem), stem values"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "stem",
+     "of": "root and stem",
+     "terms": [
+      "Laghu",
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem), stem values"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "stem",
+     "of": "root and stem",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem), stem values"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "stem",
+     "of": "root and stem",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem), stem values"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "stem",
+     "of": "root and stem",
+     "terms": [
+      "Slesmasamsamana",
+      "Pittahara",
+      "Kaphamedohara",
+      "Dipana",
+      "Pacana"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem), stem values"
    },
    {
     "field": "sanskritSynonyms",
@@ -7442,7 +7549,10 @@
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-13",
+  "sourceNotes": [
+   "The Kaliyaka monograph prints its Karma list for the stem and then the word Kaphamedohara once more on a line of its own; it is shown once, in the stem list."
+  ]
  },
  {
   "id": "h1-masura",
@@ -8291,7 +8401,7 @@
       "Varnaprasadana",
       "Anulomana",
       "Lekhana",
-      "Visaghn"
+      "Visaghni"
      ]
     },
     "src": "api",
@@ -9955,7 +10065,7 @@
        "href": "/formulation/gorocanadi-vati/"
       },
       {
-       "name": "Mrtasanj ivani Gutika"
+       "name": "Mrtasanjivani Gutika"
       },
       {
        "name": "Javahara Mohara"
@@ -10076,6 +10186,17 @@
      "terms": [
       "Kasaya",
       "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Arimeda (stem bark)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "stem bark",
+     "terms": [
+      "Usna"
      ]
     },
     "src": "api",
@@ -11839,6 +11960,18 @@
     "loc": "Part I, Vol VI, monograph Rakta Citraka (root)"
    },
    {
+    "field": "vipaka",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Katu",
+      "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Rakta Citraka (root)"
+   },
+   {
     "field": "karma",
     "value": {
      "part": "root",
@@ -13591,7 +13724,7 @@
     "field": "dose",
     "value": {
      "part": "seed",
-     "text": "0.5-1 g. of the drug in powder form"
+     "text": "0.5-1 g of the drug in powder form"
     },
     "src": "api",
     "loc": "Part I, Vol II, monograph Sthulaila (seed)"
@@ -14472,6 +14605,20 @@
     "loc": "Part I, Vol VI, monograph Erandakarkati (root)"
    },
    {
+    "field": "formulations",
+    "value": {
+     "part": "root",
+     "names": [
+      {
+       "name": "Asmariharakasaya Curna"
+      }
+     ],
+     "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Erandakarkati (root)"
+   },
+   {
     "field": "dose",
     "value": {
      "part": "root",
@@ -15282,6 +15429,17 @@
     "loc": "Part I, Vol III, monograph Kakanasika (seed)"
    },
    {
+    "field": "guna",
+    "value": {
+     "part": "seed",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Kakanasika (seed)"
+   },
+   {
     "field": "virya",
     "value": {
      "part": "seed",
@@ -15322,13 +15480,10 @@
      "part": "seed",
      "names": [
       {
-       "name": "Cyavanaprasa Avaleha"
-      },
-      {
        "name": "Tryusanadi Ghrta"
       }
      ],
-     "notLegible": 0
+     "notLegible": 1
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Kakanasika (seed)"
@@ -15346,7 +15501,7 @@
     "field": "constituents",
     "value": {
      "part": "seed",
-     "text": "Fixed Oil- (Semidrying type)"
+     "text": "Fixed Oil (Semidrying type)"
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Kakanasika (seed)"
@@ -16575,6 +16730,7 @@
    {
     "field": "sanskritSynonyms",
     "value": [
+     "Ragi",
      "Madhuli",
      "Markatahastatrna"
     ],
@@ -17866,6 +18022,19 @@
      "terms": [
       "Madhura",
       "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Ramasitalika (whole plant)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Kincit Guru",
+      "Ruksa",
+      "Sara"
      ]
     },
     "src": "api",
@@ -20045,6 +20214,19 @@
      "part": "rhizome",
      "terms": [
       "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Vrscikakanda (rhizome)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Ruksa",
+      "Laghu",
+      "Sugandhi"
      ]
     },
     "src": "api",

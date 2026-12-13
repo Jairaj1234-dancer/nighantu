@@ -9,7 +9,7 @@ import { formularySentence } from '../../lib/lead';
 import { related } from '../../lib/related';
 import { identityRows } from '../../lib/identity-rows';
 import { genFormulations, fact, afiLocator, genAnswer, FORM_LABEL } from '../../lib/gen-formulation';
-import { genHerbs, rowsOf, valueOf, partRows, herbAnswer } from '../../lib/gen-herb';
+import { genHerbs, rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer } from '../../lib/gen-herb';
 
 /**
  * Plain-Markdown twin of every monograph. Several crawlers and agents prefer a
@@ -52,14 +52,13 @@ function herbTwin(rec: any): string {
   const wfo = valueOf(rec, 'wfoName');
   const rows = partRows(rec);
   const syn: string[] = valueOf(rec, 'sanskritSynonyms') ?? [];
-  const list = (xs?: string[]) => (xs?.length ? xs.join(', ') : 'not legible in the scan');
   const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
   const key = [
     d.names?.sa ? `- **Sanskrit name:** ${d.names.sa}` : '',
     `- **Accepted botanical name:** ${acc.withAuthor} (${acc.powo}; ${wfo.url})`,
     acc.family ? `- **Family:** ${acc.family}` : '',
     acc.printedAs ? `- **Name printed in the Pharmacopoeia:** ${acc.printedAs}` : '',
-    rows.length ? `- **Pharmacopoeia monographs:** Ayurvedic Pharmacopoeia of India, Part I: ${rows.map((r) => `${r.title} (${r.part}), Vol ${r.vol}`).join('; ')}` : '',
+    monographRows(rows).length ? `- **Pharmacopoeia monographs:** Ayurvedic Pharmacopoeia of India, Part I: ${monographRows(rows).map((r) => `${r.title} (${r.part}), Vol ${r.vol}`).join('; ')}` : '',
     syn.length ? `- **Sanskrit synonyms, as printed:** ${syn.join(', ')}` : '',
   ].filter(Boolean);
   const props = rows.filter((r) => r.rasa || r.guna || r.virya || r.vipaka);
@@ -81,7 +80,7 @@ function herbTwin(rec: any): string {
       '',
       '| Part (volume) | Rasa | Guna | Virya | Vipaka |',
       '| --- | --- | --- | --- | --- |',
-      ...props.map((r) => `| ${r.part} (Vol ${r.vol}) | ${list(r.rasa)} | ${list(r.guna)} | ${list(r.virya)} | ${r.vipaka?.length ? r.vipaka.join(', ') : 'not given'} |`),
+      ...props.map((r) => `| ${r.part} (Vol ${r.vol}) | ${propCell(r, 'rasa')}${r.anurasa ? ` (anurasa ${r.anurasa.join(', ')})` : ''} | ${propCell(r, 'guna')} | ${propCell(r, 'virya')} | ${propCell(r, 'vipaka')} |`),
       '',
     ] : []),
     ...(rows.some((r) => r.karma?.length) ? ['## Karma, as printed', '', ...rows.filter((r) => r.karma?.length).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.karma!.join(', ')}`), ''] : []),

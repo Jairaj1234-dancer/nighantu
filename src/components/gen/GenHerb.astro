@@ -15,7 +15,7 @@ import Crumbs from '../Crumbs.astro';
 import LinksOut from '../LinksOut.astro';
 import { pageDates } from '../../lib/dates';
 import { SITE_NAME, abs, rel } from '../../lib/site';
-import { rowsOf, valueOf, partRows, partsPhrase, herbAnswer, type GenRecord } from '../../lib/gen-herb';
+import { rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, type GenRecord } from '../../lib/gen-herb';
 
 interface Props { rec: GenRecord; familyHref?: string; sameFamily: { href: string; label: string }[] }
 const { rec, familyHref, sameFamily } = Astro.props;
@@ -25,6 +25,7 @@ const { published: datePublished, modified } = pageDates('herb', d.slug);
 const acc = valueOf(rec, 'acceptedName');
 const wfo = valueOf(rec, 'wfoName');
 const rows = partRows(rec);
+const mons = monographRows(rows);
 const syn: string[] = valueOf(rec, 'sanskritSynonyms') ?? [];
 const locs = rowsOf(rec, 'locator');
 const sat = rowsOf(rec, 'satGana');
@@ -38,7 +39,7 @@ const withForms = rows.filter((r) => r.formulations?.length);
 const withDose = rows.filter((r) => r.dose);
 const withCons = rows.filter((r) => r.constituents);
 const cell = (xs?: string[]) => (xs?.length ? xs.join(', ') : '');
-const description = `${d.title}${d.names?.sa && d.names.sa !== d.title ? ` (${d.names.sa})` : ''}, ${acc.name}${acc.family ? ` (${acc.family})` : ''}: ${rows.length ? `the Ayurvedic Pharmacopoeia of India monograph${rows.length > 1 ? 's' : ''} for the ${rows.map((r) => r.part).join(', ')}, with rasa, guna, virya and vipaka as printed` : 'its official identity'}${locs.length ? ', and the classical nighantu verses that name it' : ''}.`;
+const description = `${d.title}${d.names?.sa && d.names.sa !== d.title ? ` (${d.names.sa})` : ''}, ${acc.name}${acc.family ? ` (${acc.family})` : ''}: ${mons.length ? `the Ayurvedic Pharmacopoeia of India monograph${mons.length > 1 ? 's' : ''} for the ${mons.map((r) => r.part).join(', ')}, with rasa, guna, virya and vipaka as printed` : 'its official identity'}${locs.length ? ', and the classical nighantu verses that name it' : ''}.`;
 
 const jsonld = [
   {
@@ -113,7 +114,7 @@ const groups = [
       <tr><th scope="row">Accepted botanical name</th><td><i>{acc.withAuthor}</i><span class="date-src"><a href={acc.powo} rel="noopener">Plants of the World Online</a> · <a href={wfo.url} rel="noopener">World Flora Online</a></span></td></tr>
       {acc.family && <tr><th scope="row">Family</th><td>{familyHref ? <a href={rel(familyHref)}>{acc.family}</a> : acc.family}</td></tr>}
       {acc.printedAs && <tr><th scope="row">Name printed in the Pharmacopoeia</th><td><i>{acc.printedAs}</i>; the botanical checklists accept the name <i>{acc.name}</i></td></tr>}
-      {rows.length > 0 && <tr><th scope="row">Pharmacopoeia monographs</th><td>Ayurvedic Pharmacopoeia of India, Part I: {rows.map((r) => `${r.title} (${r.part}), Vol ${r.vol}`).join('; ')}</td></tr>}
+      {mons.length > 0 && <tr><th scope="row">Pharmacopoeia monographs</th><td>Ayurvedic Pharmacopoeia of India, Part I: {mons.map((r) => `${r.title} (${r.part}), Vol ${r.vol}`).join('; ')}</td></tr>}
       {syn.length > 0 && <tr><th scope="row">Sanskrit synonyms, as the Pharmacopoeia prints them</th><td>{syn.join(', ')}</td></tr>}
       {afi.length > 0 && <tr><th scope="row">Ayurvedic Formulary of India</th><td>{afi.map((a) => `Part ${a.value.part}, list of plant drugs used in the formulations, serial ${a.value.sl} (printed as ${a.value.printedName})`).join('; ')}</td></tr>}
       {locs.length > 0 && <tr><th scope="row">Classical texts that name it</th><td>{[...new Set(locs.map((l) => l.value.text))].join(', ')}</td></tr>}
@@ -135,10 +136,9 @@ const groups = [
             {rows.filter((r) => r.rasa || r.guna || r.virya || r.vipaka).map((r) => (
               <tr>
                 <th scope="row">{r.part} (Vol {r.vol})</th>
-                <td>{cell(r.rasa) || <span class="muted">not legible in the scan</span>}{r.anurasa && <span class="muted"> (anurasa {r.anurasa.join(', ')})</span>}</td>
-                <td>{cell(r.guna) || <span class="muted">not legible in the scan</span>}</td>
-                <td>{cell(r.virya) || <span class="muted">not legible in the scan</span>}</td>
-                <td>{cell(r.vipaka) || <span class="muted">not given</span>}</td>
+                {(['rasa', 'guna', 'virya', 'vipaka'] as const).map((k) => (
+                  <td>{cell(r[k]) ? propCell(r, k) : <span class="muted">{propCell(r, k)}</span>}{k === 'rasa' && r.anurasa && <span class="muted"> (anurasa {r.anurasa.join(', ')})</span>}</td>
+                ))}
               </tr>
             ))}
           </tbody>
@@ -168,7 +168,7 @@ const groups = [
             <dt>{r.part[0].toUpperCase() + r.part.slice(1)} (Vol {r.vol})</dt>
             <dd>
               {r.formulations!.map((f, i) => <>{i > 0 && ', '}{f.href ? <a href={rel(f.href)}>{f.name}</a> : f.name}</>)}
-              {(r.notLegible ?? 0) > 0 && <span class="muted"> ({r.notLegible} more {r.notLegible === 1 ? 'name is' : 'names are'} not shown: the scan text does not give them with certainty)</span>}
+              {(r.notLegible ?? 0) > 0 && <span class="muted"> ({r.notLegible} more {r.notLegible === 1 ? 'name is not shown: the scan text does not give it' : 'names are not shown: the scan text does not give them'} with certainty)</span>}
             </dd>
           </>
         ))}

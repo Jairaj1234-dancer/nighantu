@@ -16,6 +16,7 @@ import { abs } from './site';
 import { TEXTS } from './texts';
 import { CHAPTERS, CHAPTER_SOURCES } from './chapters';
 import { genFormulations, genAnswer, fact } from './gen-formulation';
+import { genHerbs, herbAnswer, valueOf } from './gen-herb';
 import lexicon from '../data/lexicon.json';
 import meanings from '../data/lexicon-meanings.json';
 import concepts from '../data/concepts.json';
@@ -31,10 +32,17 @@ export const LLMS_SECTIONS: LlmsSection[] = [
   {
     id: 'herbs',
     label: 'Herbs',
-    blurb: 'Single-herb monographs: identification, Ayurvedic pharmacology, phytochemistry, classical references and published research.',
-    entries: async () => (await getCollection('herb'))
-      .map((e) => ({ title: e.data.title, path: `/herb/${e.data.slug}/`, note: e.data.botanical || e.data.ayurvedicCategory || '' }))
-      .sort(byTitle),
+    blurb: 'Single-herb monographs (identification, Ayurvedic pharmacology, phytochemistry, classical references and published research), and plant pages read from the Ayurvedic Pharmacopoeia of India monographs.',
+    entries: async () => [
+      ...(await getCollection('herb'))
+        .map((e) => ({ title: e.data.title, path: `/herb/${e.data.slug}/`, note: e.data.botanical || e.data.ayurvedicCategory || '' })),
+      ...(await genHerbs()).map((r) => ({
+        title: r.data.title,
+        path: `/herb/${r.data.slug}/`,
+        note: valueOf(r, 'acceptedName')?.name ?? '',
+        full: [herbAnswer(r)],
+      })),
+    ].sort(byTitle),
   },
   {
     id: 'formulations',

@@ -29,23 +29,57 @@ export interface PartRow {
   part: string; vol: string; title: string; loc: string;
   rasa?: string[]; anurasa?: string[]; guna?: string[]; virya?: string[]; vipaka?: string[]; prabhava?: string[];
   karma?: string[]; formulations?: { name: string; href?: string }[]; notLegible?: number; dose?: string; constituents?: string;
+  /** Terms of a property cell that the scan text garbles: counted, never guessed. */
+  illegible?: Record<string, number>;
+  /** Set on a row for one part inside a monograph that covers several parts and prints values for each (root, stem). */
+  sub?: { part: string; of: string };
 }
 
-/** One row per Pharmacopoeia monograph (a plant part), in the order the record lists them. */
+/**
+ * One row per Pharmacopoeia monograph (a plant part), in the order the record lists them. A monograph
+ * that covers two parts and prints values for each (Kaliyaka, root and stem) gets one more row per
+ * part, right after it, from the facts whose locator names that part's values.
+ */
 export function partRows(rec: GenRecord): PartRow[] {
-  const out: PartRow[] = rowsOf(rec, 'apiMonograph').map((f) => ({ part: f.value.part, vol: f.value.vol, title: f.value.title, loc: f.loc }));
-  const at = (loc: string) => out.find((r) => r.loc === loc);
+  const mons: PartRow[] = rowsOf(rec, 'apiMonograph').map((f) => ({ part: f.value.part, vol: f.value.vol, title: f.value.title, loc: f.loc }));
+  const subs = new Map<string, PartRow>();
+  const at = (f: any): PartRow | undefined => {
+    const m = mons.find((r) => r.loc === f.loc);
+    if (m) return m;
+    const parent = mons.find((r) => f.loc.startsWith(`${r.loc}, `));
+    if (!parent || !f.value?.part) return undefined;
+    if (!subs.has(f.loc)) {
+      subs.set(f.loc, { part: `${f.value.part}, in the ${parent.part} monograph`, vol: parent.vol, title: parent.title, loc: f.loc, sub: { part: f.value.part, of: parent.part } });
+    }
+    return subs.get(f.loc);
+  };
   for (const f of rec.data.facts) {
-    const r = at(f.loc);
-    if (!r || f.src !== 'api') continue;
+    if (f.src !== 'api') continue;
+    const r = at(f);
+    if (!r) continue;
     const v = f.value;
-    if (['rasa', 'guna', 'virya', 'vipaka', 'prabhava', 'karma'].includes(f.field)) (r as any)[f.field] = v.terms;
+    if (['rasa', 'guna', 'virya', 'vipaka', 'prabhava', 'karma'].includes(f.field)) {
+      (r as any)[f.field] = v.terms;
+      if (v.illegible) r.illegible = { ...(r.illegible ?? {}), [f.field]: v.illegible };
+    }
     if (f.field === 'rasa' && v.anurasa) r.anurasa = v.anurasa;
     if (f.field === 'formulations') { r.formulations = v.names; r.notLegible = v.notLegible; }
     if (f.field === 'dose') r.dose = v.text;
     if (f.field === 'constituents') r.constituents = v.text;
   }
-  return out;
+  return mons.flatMap((m) => [m, ...[...subs.values()].filter((s) => s.loc.startsWith(`${m.loc}, `))]);
+}
+
+/** The monograph rows only (no per-part rows inside a monograph): for lists of monographs. */
+export const monographRows = (rows: PartRow[]): PartRow[] => rows.filter((r) => !r.sub);
+
+/** A property cell as printed, with a count of the terms the scan text garbles. */
+export function propCell(r: PartRow, field: 'rasa' | 'guna' | 'virya' | 'vipaka'): string {
+  const xs = (r as any)[field] as string[] | undefined;
+  const n = r.illegible?.[field] ?? 0;
+  const more = n ? `${n} more ${n === 1 ? 'term' : 'terms'} not legible in the scan text` : '';
+  if (xs?.length) return more ? `${xs.join(', ')} (${more})` : xs.join(', ');
+  return more ? `${n === 1 ? 'one term' : `${n} terms`}, not legible in the scan text` : 'none in the scan text';
 }
 
 /** "leaf (Vol I) and root (Vol III)" */
@@ -65,11 +99,11 @@ export function herbAnswer(rec: GenRecord): string {
   const sa = d.names?.sa && d.names.sa !== d.title ? ` (Sanskrit ${d.names.sa})` : '';
   let s = `${d.title}${sa} is the plant ${acc.withAuthor}${acc.family ? `, of the family ${acc.family}` : ''}.`;
   if (rows.length) {
-    s += ` The Ayurvedic Pharmacopoeia of India describes its ${partsPhrase(rows)}`;
+    s += ` The Ayurvedic Pharmacopoeia of India describes its ${partsPhrase(monographRows(rows))}`;
     s += acc.printedAs ? `, under the name ${acc.printedAs}.` : '.';
     const r = rows.find((x) => x.rasa && x.virya && x.vipaka);
     if (r) {
-      s += ` For the ${r.part} it gives ${and(lower(r.rasa))} rasa, ${and(lower(r.virya))} virya and ${and(lower(r.vipaka))} vipaka.`;
+      s += ` For the ${r.sub?.part ?? r.part} it gives ${and(lower(r.rasa))} rasa, ${and(lower(r.virya))} virya and ${and(lower(r.vipaka))} vipaka.`;
     }
   }
   const locs = rowsOf(rec, 'locator');
