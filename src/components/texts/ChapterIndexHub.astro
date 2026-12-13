@@ -14,14 +14,19 @@ const { t, canonical } = Astro.props;
 const src = CHAPTER_SOURCES[t.slug];
 const m = src.meta;
 const total = m.sthanas.reduce((n: number, s: any) => n + s.chapters.length, 0);
+/** What the count counts: verses unless the chapter file says otherwise. */
+/** Line breaks kept as the template had them before these lines took expressions. */
+const NL = '\n';
+const NL2 = '\n  ';
+const IND = '  ';
+const unit = src.units?.one ?? 'verse';
 ---
 
 <p class="answer">
-  The {t.title} (<span lang="sa-Latn">{t.iast}</span>) is one of the three great compendia of Ayurveda. In the SARIT
+  The {t.title} (<span lang="sa-Latn">{t.iast}</span>) {t.role}. In the SARIT
   e-text of {src.editionShort} it has {m.sthanas.length} sections and {total} chapters:
   {m.sthanas.map((s: any, i: number) => <>{i > 0 && (i === m.sthanas.length - 1 ? ' and ' : ', ')}<span lang="sa-Latn">{s.name}</span> ({s.chapters.length})</>)}.
-  Meulenbeld treats the first five sections as earlier than the Uttaratantra, which a later reviser added.
-</p>
+{IND}{t.layers}{NL}</p>
 
 <table class="facts">
   <caption>Key facts</caption>
@@ -35,7 +40,7 @@ const total = m.sthanas.reduce((n: number, s: any) => n + s.chapters.length, 0);
       </tr>
     ))}
     <tr><th scope="row">Structure</th><td>{m.sthanas.length} sections, {total} chapters, in the order of the SARIT e-text</td></tr>
-    <tr><th scope="row">Citation form</th><td>{src.loc} <i>section</i> <i>chapter</i>.<i>verse</i>, for example {src.loc} {m.sthanas[0].abbr} 1.1</td></tr>
+    <tr><th scope="row">Citation form</th><td>{src.loc} <i>section</i> <i>chapter</i>.<i>{unit}</i>, for example {src.loc} {m.sthanas[0].abbr} 1.1</td></tr>
   </tbody>
 </table>
 
@@ -75,7 +80,6 @@ const total = m.sthanas.reduce((n: number, s: any) => n + s.chapters.length, 0);
 
 <aside class="cite" id="cite">
   <strong>How to cite</strong>
-  Cite by section, chapter and verse, for example {src.loc} {m.sthanas[0].abbr} 1.1, and name the edition, because
-  verse numbers differ between printings. For this page: Age Ayurveda. &ldquo;{t.title}.&rdquo;
+  Cite by section, chapter and {unit}, for example {src.loc} {m.sthanas[0].abbr} 1.1, and name the edition, because{NL2}{unit} numbers differ between printings. For this page: Age Ayurveda. &ldquo;{t.title}.&rdquo;
   <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
 </aside>

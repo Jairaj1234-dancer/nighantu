@@ -10,6 +10,7 @@ import NighantuHub from './NighantuHub.astro';
 import SamhitaHub from './SamhitaHub.astro';
 import ChapterIndexHub from './ChapterIndexHub.astro';
 import { TEXTS_BUILT } from '../../lib/texts';
+import { CHAPTERS, CHAPTER_SOURCES } from '../../lib/chapters';
 import { pageDates } from '../../lib/dates';
 import { SITE_NAME, abs } from '../../lib/site';
 
@@ -19,10 +20,13 @@ const t = rec.data;
 const canonical = `/text/${t.slug}/`;
 /** The ledger date, which scripts/stamp-dates.mjs keeps for every data-built hub. */
 const { modified } = pageDates('text', t.slug);
+/** Chapter pages against chapters, so a hub that has pages for only some of its chapters says so. */
+const allCh = rec.kind === 'chapters' ? CHAPTER_SOURCES[t.slug].chapters.length : 0;
+const pagedCh = rec.kind === 'chapters' ? CHAPTERS[t.slug].length : 0;
 const description = rec.kind === 'nighantu'
   ? `${t.title} (${t.iast}) of ${t.author}: cited date range, its ${t.structure.vargas} vargas, editions and open copies, and the entries the text confirms, linked to herb pages.`
   : rec.kind === 'chapters'
-    ? `${t.title} (${t.iast}): its sections and chapters with a page for each chapter, the cited date range, commentaries and the editions behind the e-text.`
+    ? `${t.title} (${t.iast}): its sections and chapters with ${pagedCh === allCh ? 'a page for each chapter' : `a page for ${pagedCh} of its ${allCh} chapters`}, the cited date range, commentaries and the editions behind the e-text.`
     : `${t.title} (${t.iast}): dated layers with page citations, its sthanas and chapters, commentaries, editions and open copies.`;
 
 const jsonld = [

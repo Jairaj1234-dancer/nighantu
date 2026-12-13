@@ -1,10 +1,21 @@
 #!/usr/bin/env python3
 """
-Build the chapter records of the Ashtanga Hridaya and the Sushruta Samhita, the data behind
-/text/<slug>/<sthana>/<n>/, in the same record shape as scripts/charaka-chapters.py:
+Build the chapter records of the samhitas other than the Charaka, the data behind
+/text/<slug>/<section>/<n>/, in the same record shape as scripts/charaka-chapters.py:
 
   python3 scripts/text-chapters.py ashtanga-hridaya     -> src/data/texts/ashtanga-hridaya-chapters.json
   python3 scripts/text-chapters.py sushruta-samhita     -> src/data/texts/sushruta-samhita-chapters.json
+  python3 scripts/text-chapters.py ashtanga-sangraha    -> src/data/texts/ashtanga-sangraha-chapters.json
+
+A text's config may set:
+- `structure`: 'sthana' (the default), 'khanda' (books in place of sthanas) or 'flat' (one run of
+  chapters with no section level; its single section slug is the unit word in the URL, such as
+  'adhikara', so that /text/<slug>/<unit>/<n>/ never meets the two-segment varga route).
+- `units`: what the count counts, as {'one': 'passage', 'many': 'passages'}; verses by default.
+- `rows`: where the chapter names and counts come from; chapter-gaps.tsv by default.
+- `topicsDir`: the folder of topic files under measurement/expansion; topics-ah-su by default.
+- `idRe` and `idTok`: the xml:id pattern of the e-text and the map from its section token to the
+  section number, for e-texts whose ids name the section in letters (AS.Sū.1.1).
 
 Inputs, all read in place and never copied into the repository:
 - the SARIT TEI e-text of each work, for verse counts and to confirm that every substance named on a
@@ -73,6 +84,30 @@ TEXTS = {
     },
 }
 
+TEXTS['ashtanga-sangraha'] = {
+    'label': 'Ashtanga Sangraha', 'code': 'As', 'sarit': 'astangasangraha.xml', 'loc': 'AS',
+    'title': 'Ashtanga Sangraha', 'iast': 'Aṣṭāṅgasaṅgraha',
+    'units': {'one': 'passage', 'many': 'passages'},
+    'rows': 'texts-candidates', 'topicsDir': 'topics-as',
+    'idRe': r'AS\.([^.]+)\.(\d+)\.(\d+)$',
+    'idTok': {'Sū': 1, 'Śā': 2, 'ni': 3, 'Ni': 3, 'Ci': 4, 'Ka': 5, 'Utt': 6, 'U': 6},
+    'sthanas': [('sutrasthana', 'Sūtrasthāna', 'Sū'), ('sarirasthana', 'Śārīrasthāna', 'Śā'),
+                ('nidanasthana', 'Nidānasthāna', 'Ni'), ('cikitsasthana', 'Cikitsāsthāna', 'Ci'),
+                ('kalpasthana', 'Kalpasthāna', 'Ka'), ('uttarasthana', 'Uttarasthāna', 'U')],
+    'edition': 'A. D. Athavale (ed.), Aṣṭāṅgasaṅgraha of Vṛddhavāgbhaṭa, Pune, 1980',
+    'editionShort': 'the Athavale edition (1980)',
+    'countNote': 'Last passage number in the SARIT TEI e-text, which follows the Athavale edition of 1980. A passage is a numbered verse or prose section; a few chapters skip numbers, and other printings number some differently.',
+    'names': re.compile(r"(?<![\w.])(?:Ashtanga[ -]?Sa[mn]graha|Ashtanga Samgraha|Aṣṭāṅga[ -]?[Ss]aṅgraha|Aṣṭāṅgasaṅgraha|Aṣṭāṅgasaṃgraha)"),
+    'sthanaRe': [
+        ('sutrasthana', r'S[uū]tra(?:[ -]?[Ss]th[aā]na)?|S[uū]\.?'),
+        ('sarirasthana', r'(?:Ś[aā]r[iī]ra|Sh?ar[iī]ra|Shareera)(?:[ -]?[Ss]th[aā]na)?|Sh?a\.|Śā\.?'),
+        ('nidanasthana', r'Nid[aā]na(?:[ -]?[Ss]th[aā]na)?|Ni\.?'),
+        ('cikitsasthana', r'(?:Cikits[aā]|Chikits[aā])(?:[ -]?[Ss]th[aā]na)?|Ch?i\.?'),
+        ('kalpasthana', r'Kalpa(?:[ -]?[Ss]th[aā]na)?|Ka\.?'),
+        ('uttarasthana', r'Uttara(?:[ -]?[Ss]th[aā]na|tantra)?|Utt?\.?|U\.'),
+    ],
+}
+
 # Chapter names misspelt in the e-text, corrected here (the page says so).
 SPELLING = {
     'Virecanadravyaviklpavijñānīya': 'Virecanadravyavikalpavijñānīya',
@@ -85,6 +120,12 @@ SPELLING = {
     'Kiṭakalpa': 'Kīṭakalpa',
     'Bhaṅgadarapratiṣedha': 'Bhagandarapratiṣedha',
     'Vraṇavijñanīyapratiṣedha': 'Vraṇavijñānīyapratiṣedha',
+    # Ashtanga Sangraha: names as the opening formula gives them, with the e-text's slips mended.
+    'Prakṛtibheddīya': 'Prakṛtibhedīya',
+    'Chardrihṛdrogatṛṣṇācikitsita': 'Chardihṛdrogatṛṣṇācikitsita',
+    'Arśasa cikitsita': 'Arśasāṃ cikitsita',
+    'Sandhisitāsitarogavijñānīyaṃ nāmā dhyāya': 'Sandhisitāsitarogavijñānīya',
+    'Karṇarogamapratiṣedha': 'Karṇarogapratiṣedha',
 }
 
 BASIS = {
@@ -92,6 +133,38 @@ BASIS = {
     'closing colophon (SARIT)': 'closing colophon of the chapter in the SARIT e-text',
     'opening formula (SARIT)': 'opening formula of the chapter in the SARIT e-text',
 }
+
+# Ashtanga Sangraha chapters whose name is read from the opening formula but has had no read-through
+# yet: listed on the hub without a page until the next review.
+AS_UNREVIEWED = {
+    (1, 9): 'viruddhānnavijñānīya', (1, 12): 'dvividhauṣadhavijñānīya', (1, 13): 'agryasaṅgrahaṇīya',
+    (1, 14): 'śodhanādigaṇasaṅgraha', (1, 15): 'mahākaṣāyasaṅgraha', (1, 16): 'vividhadravyagaṇasaṅgraha',
+    (1, 17): 'dravyādivijñānīya', (1, 23): 'bheṣajāvacaraṇīya', (1, 32): 'āścyotanāñjanavidhi',
+    (2, 10): 'vikṛtehāvijñānīya', (2, 11): 'vikṛtavyādhivijñānīya', (3, 11): 'vidradhivṛddhigulmanidāna',
+    (4, 17): 'udaracikitsita', (5, 3): 'vamanavirecanavyāpatsiddhi', (5, 8): 'bheṣajakalpa',
+    (6, 9): 'unmādapratiṣedha', (6, 29): 'vraṇavibhaktiparijñānīya',
+    (6, 34): 'granthyarbudaślīpadāpacīnāḍīvijñānīya', (6, 43): 'kīṭaviṣapratiṣedha',
+}
+
+
+def chapter_rows(cfg):
+    """Chapter rows as {sthana_no, chapter_no, chapter_name_iast, verse_count, name_basis, note}."""
+    if cfg.get('rows') != 'texts-candidates':
+        return [r for r in csv.DictReader(open(os.path.join(MEAS, 'chapter-gaps.tsv'), encoding='utf-8'), delimiter='\t')
+                if r['text'] == cfg['label']]
+    names = [nm for _, nm, _ in cfg['sthanas']]
+    out = []
+    for r in csv.DictReader(open(os.path.join(MEAS, 'domains', 'texts', 'texts-candidates.tsv'), encoding='utf-8'), delimiter='\t'):
+        if r['text'] != cfg['label'] or r['section'] not in names:
+            continue
+        si, n = names.index(r['section']) + 1, int(r['chapter_no'])
+        nm, review = r['chapter_name_iast'].strip(), False
+        if not nm and (si, n) in AS_UNREVIEWED:
+            nm, review = AS_UNREVIEWED[(si, n)], True
+        out.append({'sthana_no': str(si), 'chapter_no': str(n), 'chapter_name_iast': nm,
+                    'verse_count': r['verse_count'], 'name_basis': 'opening formula (SARIT)' if nm else '',
+                    'note': 'unreviewed name' if review else ''})
+    return out
 
 # ----------------------------------------------------------------------------- IAST helpers
 CONS = {'kh': 'ख', 'gh': 'घ', 'ch': 'छ', 'jh': 'झ', 'ṭh': 'ठ', 'ḍh': 'ढ', 'th': 'थ', 'dh': 'ध', 'ph': 'फ', 'bh': 'भ',
@@ -179,12 +252,14 @@ def sarit_chapters(cfg):
     path = os.environ.get('SARIT_FILE', os.path.join(MAIN, 'sources-private', '318', cfg['sarit']))
     root = ET.parse(path).getroot()
     body = root.find(f'.//{NS}body')
-    rx = re.compile(rf"{cfg['code']}\.(\d+)\.(\d+)\.0*(\d+)")
+    rx = re.compile(cfg.get('idRe') or rf"{cfg['code']}\.(\d+)\.(\d+)\.0*(\d+)")
+    tok = cfg.get('idTok')
     out, cur = {}, None
     for e in body.iter():
         m = rx.match(e.get(XID) or '')
-        if m:
-            cur = (f'{int(m.group(1))}/{int(m.group(2))}', int(m.group(3)))
+        if m and (not tok or m.group(1) in tok):
+            si = tok[m.group(1)] if tok else int(m.group(1))
+            cur = (f'{si}/{int(m.group(2))}', int(m.group(3)))
         if cur is None or tag(e) not in ('ab', 'l', 'p'):
             continue
         rec = out.setdefault(cur[0], {'verses': 0, 'words': []})
@@ -261,6 +336,10 @@ HOMONYMS = {'madhuka', 'vasā', 'madhu', 'kṣīra', 'ghṛta', 'taila', 'lava�
             'madhūka', 'vāsā', 'tāla'}
 
 
+# Words of the topic lines that share a spelling with a herb page but name a disorder there.
+NOT_SUBSTANCES = {'kāmalā', 'kumbhīkā', 'sūryāvarta', 'vṛddhi'}
+
+
 def herb_index():
     out = {}
     d = os.path.join(ROOT, 'content', 'herb')
@@ -290,13 +369,12 @@ def main():
     upto = tuple(int(x) for x in upto.split('/')) if upto else None
     sarit = sarit_chapters(cfg)
     topics = {}
-    tdir = os.path.join(MEAS, 'topics-ah-su')
+    tdir = os.path.join(MEAS, cfg.get('topicsDir', 'topics-ah-su'))
     for f in sorted(os.listdir(tdir)):
         if f.endswith('.json'):
             for k, v in json.load(open(os.path.join(tdir, f), encoding='utf-8')).items():
                 topics[k] = v
-    gaps = [r for r in csv.DictReader(open(os.path.join(MEAS, 'chapter-gaps.tsv'), encoding='utf-8'), delimiter='\t')
-            if r['text'] == cfg['label']]
+    gaps = chapter_rows(cfg)
     counts = {}
     for r in gaps:
         sslug = cfg['sthanas'][int(r['sthana_no']) - 1][0]
@@ -314,10 +392,16 @@ def main():
         why = []
         name = re.sub(r'\s*Adhyāya$', '', r['chapter_name_iast']).strip()
         name = re.sub(r'adhyāya$', '', re.sub(r'ādhyāya$', 'a', name))
-        basis = BASIS[r['name_basis']]
+        if name and cfg.get('rows') == 'texts-candidates':
+            name = name[0].upper() + name[1:]
+        basis = BASIS[r['name_basis']] if name else None
         if name in SPELLING:
             name = SPELLING[name]
             basis += ', with a misspelling in the e-text corrected'
+        if not name:
+            why.append('chapter name not yet read')
+        if r['note'] == 'unreviewed name':
+            why.append('kept for the next review')
         if r['note'] and 'typo' in r['note']:
             basis += ', where the e-text misspells it'
         if r['note'] and 'colophon repeats' in r['note']:
@@ -325,7 +409,7 @@ def main():
         if not sa or not sa['verses']:
             why.append('no verse count in the SARIT file')
         elif str(sa['verses']) != r['verse_count']:
-            why.append(f"verse count {sa['verses']} differs from chapter-gaps.tsv {r['verse_count']}")
+            why.append(f"count {sa['verses']} differs from the source table {r['verse_count']}")
         tlist = [{'pada': None, 'from': int(t['from']), 'to': int(t['to']), 'text': t['text'].strip()} for t in tp.get('topics', [])]
         last = 0
         for t in tlist:
@@ -337,7 +421,15 @@ def main():
         if upto and (si, n) > upto:
             why.append('kept for the next review')
         named, seen = [], set()
-        for nm in tp.get('named', []):
+        cands = tp.get('named')
+        if cands is None and cfg.get('rows') == 'texts-candidates':
+            # No hand list: the Sanskrit plant names our own topic lines use that match a herb page.
+            words = re.findall(r"[a-zāīūṛṝḷṃṁḥṅñṭḍṇśṣ]+", unicodedata.normalize('NFC', ' '.join(
+                [tp.get('summary', ''), *[t['text'] for t in tp.get('topics', [])]]).lower()))
+            cands = [w for w in dict.fromkeys(words)
+                     if len(plain(w)) >= 4 and w not in HOMONYMS and w not in NOT_SUBSTANCES
+                     and fold(w) in herbs and not w.isascii()]
+        for nm in cands or []:
             nm = unicodedata.normalize('NFC', nm.strip().lower())
             p = plain(nm)
             stem = p[:max(4, len(p) - 1)]
@@ -353,8 +445,8 @@ def main():
             'sthanaName': sname,
             'abbr': abbr,
             'n': n,
-            'iast': f'{name} Adhyāya',
-            'devanagari': deva(f'{name} Adhyāya'),
+            'iast': f'{name} Adhyāya' if name else None,
+            'devanagari': deva(f'{name} Adhyāya') if name else None,
             'nameBasis': basis,
             'padaNames': None,
             'verses': sa['verses'] if sa else None,
@@ -366,7 +458,7 @@ def main():
             'citedBy': cited,
             'checkedOn': CHECKED_ON,
         }
-        visible = ' '.join([rec['iast'], rec['summary'], *[t['text'] for t in tlist],
+        visible = ' '.join([rec['iast'] or '', rec['summary'], *[t['text'] for t in tlist],
                             *[x['name'] for x in named], *[x['title'] for x in cited]])
         if len(visible) + 250 < FLOOR:
             why.append(f'under the {FLOOR}-character floor')
@@ -383,6 +475,8 @@ def main():
         'edition': cfg['edition'],
         'editionShort': cfg['editionShort'],
         'countNote': cfg['countNote'],
+        **({'units': cfg['units']} if cfg.get('units') else {}),
+        **({'structure': cfg['structure']} if cfg.get('structure') else {}),
         'sarit': {'url': 'http://sarit.indology.info/', 'licence': 'CC BY-SA 3.0'},
         'meta': {
             'slug': slug, 'title': cfg['title'], 'iast': cfg['iast'], 'devanagari': deva(cfg['iast']),

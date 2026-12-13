@@ -18,6 +18,14 @@ const { t, c, prev, next } = Astro.props;
 const src = CHAPTER_SOURCES[t.slug];
 /** Citation prefix and edition wording; the Charaka file carries none of these, so its defaults apply. */
 const P = src.loc ?? 'Ca';
+/** What the count counts: verses unless the chapter file says otherwise (the Ashtanga Sangraha counts passages). */
+const U = src.units ?? { one: 'verse', many: 'verses' };
+const cap = (w: string) => w[0].toUpperCase() + w.slice(1);
+/** A work with no section level names the text where others name the section; a khanda work has books. */
+const flat = src.structure === 'flat';
+/** Line breaks kept as the template had them before these lines took expressions. */
+const NL = '\n';
+const sectionWord = src.structure === 'khanda' ? 'Book' : 'Section';
 const canonical = `/text/${t.slug}/${c.sthana}/${c.n}/`;
 const { modified } = pageDates('text', `${t.slug}/${c.sthana}/${c.n}`);
 const sthana = t.sthanas.find((s: any) => s.name === c.sthanaName);
@@ -26,11 +34,11 @@ const loc = `${P} ${c.abbr} ${c.n}`;
 const name = c.iast.replace(/ Adhyāya$/, '');
 const topics = c.topics ?? [];
 const padas: number[] = c.padaVerses ? c.padaVerses.map((_: number, i: number) => i + 1) : [];
-const range = (x: any) => (x.from === x.to ? `verse ${x.from}` : `verses ${x.from} to ${x.to}`);
+const range = (x: any) => (x.from === x.to ? `${U.one} ${x.from}` : `${U.many} ${x.from} to ${x.to}`);
 const named = c.named ?? [];
 const cited = c.citedBy ?? [];
 const scan = src.loc ? null : t.editions?.find((e: any) => e.year === '1941');
-const description = `${name} Adhyāya, ${c.sthanaName} chapter ${c.n} of the ${t.title} (${loc}): ${c.verses} verses, ${topics.length} topics with verse ranges${cited.length ? `, ${cited.length} pages that cite it` : ''}, and where to read it.`;
+const description = `${name} Adhyāya, ${flat ? '' : `${c.sthanaName} `}chapter ${c.n} of the ${t.title} (${loc}): ${c.verses} ${U.many}, ${topics.length} topics with ${U.one} ranges${cited.length ? `, ${cited.length} pages that cite it` : ''}, and where to read it.`;
 
 const jsonld = [
   {
@@ -65,15 +73,15 @@ const jsonld = [
   },
 ];
 ---
-<Base title={`${name} Adhyāya (${t.title}, ${c.sthanaName} ${c.n}): verses and topics · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+<Base title={`${name} Adhyāya (${t.title}, ${c.sthanaName} ${c.n}): ${U.many} and topics · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
   <Crumbs trail={[{ label: 'Classical texts', href: '/chronology/' }, { label: t.title, href: `/text/${t.slug}/` }, { label: `${c.sthanaName} ${c.n}` }]} />
   <div class="chapter-hub" data-gen="chapter">
   <h1 lang="sa-Latn">{name} Adhyāya</h1>
   <p class="binomial"><span class="deva" lang="sa">{c.devanagari}</span> · {t.title}, {c.sthanaName}, chapter {c.n}{ofTotal && ` of ${ofTotal}`}</p>
 
   <p class="answer">
-    The <span lang="sa-Latn">{name}</span> is chapter {c.n} of the <span lang="sa-Latn">{c.sthanaName}</span> of the {t.title},
-    cited as {loc}. In the SARIT e-text of {src.editionShort ?? 'the 1941 edition'} it runs to {c.verses} verses{padas.length > 0 && <>, in {padas.length} quarters (pāda) numbered separately</>}.
+    The <span lang="sa-Latn">{name}</span> is chapter {c.n} of {flat ? <>the {t.title}</> : <>the <span lang="sa-Latn">{c.sthanaName}</span> of the {t.title}</>},
+    cited as {loc}. In the SARIT e-text of {src.editionShort ?? 'the 1941 edition'} it runs to {c.verses} {U.many}{padas.length > 0 && <>, in {padas.length} quarters (pāda) numbered separately</>}.
     {c.summary}
   </p>
 
@@ -81,10 +89,10 @@ const jsonld = [
     <caption>Key facts</caption>
     <tbody>
       <tr><th scope="row">Text</th><td><a href={rel(`/text/${t.slug}/`)}>{t.title}</a> (<span lang="sa-Latn">{t.iast}</span>)</td></tr>
-      <tr><th scope="row">Section</th><td><span lang="sa-Latn">{c.sthanaName}</span>, chapter {c.n}{ofTotal && ` of ${ofTotal}`}</td></tr>
+      <tr><th scope="row">{sectionWord}</th><td><span lang="sa-Latn">{c.sthanaName}</span>, chapter {c.n}{ofTotal && ` of ${ofTotal}`}</td></tr>
       <tr><th scope="row">Chapter name</th><td><span lang="sa-Latn">{c.iast}</span> <span class="deva" lang="sa">{c.devanagari}</span><span class="date-src">Name from the {c.nameBasis}.</span></td></tr>
       {c.padaNames && <tr><th scope="row">Quarters</th><td>{c.padaNames.map((p: string, i: number) => <>{i > 0 && ', '}{i + 1}. <span lang="sa-Latn">{p}</span></>)}</td></tr>}
-      <tr><th scope="row">Verses</th><td>{c.verses}{c.padaVerses && <> ({c.padaVerses.map((v: number, i: number) => `pāda ${i + 1}: ${v}`).join(', ')})</>}<span class="date-src">{src.countNote ?? 'Last verse number in the SARIT TEI e-text, which follows the 1941 Nirnaya Sagar edition. Other printings number some verses differently.'}</span></td></tr>
+      <tr><th scope="row">{cap(U.many)}</th><td>{c.verses}{c.padaVerses && <> ({c.padaVerses.map((v: number, i: number) => `pāda ${i + 1}: ${v}`).join(', ')})</>}<span class="date-src">{src.countNote ?? 'Last verse number in the SARIT TEI e-text, which follows the 1941 Nirnaya Sagar edition. Other printings number some verses differently.'}</span></td></tr>
       <tr><th scope="row">Citation form</th><td>{loc}.1 to {loc}.{c.padaVerses ? `${c.padaVerses.length}.${c.padaVerses.at(-1)}` : c.verses}{c.padaVerses && ' (chapter.pāda.verse)'}</td></tr>
       {c.cso && <tr><th scope="row">Charaka Samhita Online</th><td><a href={c.cso.url} rel="noopener">{c.cso.title}</a>, DOI <a href={`https://doi.org/${c.cso.doi}`} rel="noopener">{c.cso.doi}</a></td></tr>}
     </tbody>
@@ -93,7 +101,7 @@ const jsonld = [
   {topics.length > 0 && (
     <>
       <h2 id="topics">What the chapter covers</h2>
-      <p>Each line names the subject of a run of verses, in our words, read from the Sanskrit. It is a guide to where things are, not a translation.</p>
+      <p>Each line names the subject of a run of {U.many}, in our words, read from the Sanskrit. It is a guide to where things are, not a translation.</p>
       {padas.length > 0 ? padas.map((p) => (
         <>
           <h3>Pāda {p}{c.padaNames?.[p - 1] && <>: <span lang="sa-Latn">{c.padaNames[p - 1]}</span></>}</h3>
@@ -139,13 +147,12 @@ const jsonld = [
   <h2 id="read">Read the chapter</h2>
   <ul>
     {c.cso && <li><a href={c.cso.url} rel="noopener">Charaka Samhita Online: {c.cso.title}</a>, Sanskrit with an English translation and commentary, DOI <a href={`https://doi.org/${c.cso.doi}`} rel="noopener">{c.cso.doi}</a> <span class="muted">(CC BY-NC-SA; linked, not copied)</span></li>}
-    <li><a href={src.sarit.url} rel="noopener">SARIT</a>: TEI e-text of the {src.edition} <span class="muted">({src.sarit.licence}; the source of the verse count)</span></li>
+    <li><a href={src.sarit.url} rel="noopener">SARIT</a>: TEI e-text of the {src.edition} <span class="muted">({src.sarit.licence}; the source of the {U.one} count)</span></li>
     {scan && <li><a href={scan.url} rel="noopener">Scan of the 1941 edition</a> with Cakrapāṇidatta's commentary <span class="muted">({scan.licence})</span></li>}
   </ul>
 
-  <p class="meta">
-    Verse numbers follow the SARIT e-text. Cite the printed edition with them, because verse numbers differ between
-    printings. The topic lines were written for this page from the Sanskrit and checked against its verse numbers;
+  <p class="meta">{NL}{cap(U.one)} numbers follow the SARIT e-text. Cite the printed edition with them, because {U.one} numbers differ between
+    printings. The topic lines were written for this page from the Sanskrit and checked against its {U.one} numbers;
     no translation was used or copied.
   </p>
 
@@ -158,7 +165,7 @@ const jsonld = [
 
   <aside class="cite" id="cite">
     <strong>How to cite</strong>
-    Cite the verse as {loc}.<i>verse</i>{c.padaVerses && ' (with the pāda before the verse)'} and name the edition. For this page:
+    Cite the {U.one} as {loc}.<i>{U.one}</i>{c.padaVerses && ' (with the pāda before the verse)'} and name the edition. For this page:
     Age Ayurveda. &ldquo;{name} Adhyāya ({loc}).&rdquo; <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
   </aside>
   </div>
