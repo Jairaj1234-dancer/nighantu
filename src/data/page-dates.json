@@ -580,7 +580,7 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "2389764ab904d58c",
+    "hash": "6b146fb639cfb290",
     "published": "2026-09-09",
     "modified": "2026-12-13"
   },
@@ -908,9 +908,9 @@
     "render": "e558086b424a13ad"
   },
   "formulation/eladi-thailam": {
-    "hash": "137f4addd5f40ca6",
+    "hash": "29ad56a2a58c2599",
     "published": "2026-09-09",
-    "modified": "2026-12-12",
+    "modified": "2026-12-13",
     "render": "e14adc054b21df22"
   },
   "formulation/eladi-vati": {
@@ -1136,16 +1136,10 @@
     "render": "2b9d182809bb5790"
   },
   "formulation/kumkumadi-tailam": {
-    "hash": "21553dfd060860cb",
+    "hash": "8e70e207553c875c",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-13",
     "render": "cff8870f1b3d026e"
-  },
-  "formulation/kumkumadi-thailam": {
-    "hash": "116c16f37f7510a7",
-    "published": "2026-09-09",
-    "modified": "2026-10-26",
-    "render": "b3e32583d77e3226"
   },
   "formulation/kuntalakanti-tailam": {
     "hash": "c2a6029e2974fb8b",
@@ -1480,9 +1474,9 @@
     "render": "59b93ebf59a1aa49"
   },
   "glossary/compounds-1-a": {
-    "hash": "293e4414054a2297",
+    "hash": "28e54c7e290ca47f",
     "published": "2026-09-09",
-    "modified": "2026-10-26",
+    "modified": "2026-12-13",
     "render": "dab91affb802da03"
   },
   "glossary/compounds-a-c": {
@@ -1492,9 +1486,9 @@
     "render": "b9a890221587b37e"
   },
   "glossary/compounds-c-d": {
-    "hash": "eef75e3cc549407d",
+    "hash": "e0d471835677bf2f",
     "published": "2026-09-09",
-    "modified": "2026-10-21",
+    "modified": "2026-12-13",
     "render": "99f07e2b3a31f429"
   },
   "glossary/compounds-d-g": {
@@ -1516,15 +1510,15 @@
     "render": "cc7ca6ee637afcd6"
   },
   "glossary/compounds-o-q": {
-    "hash": "9ace9d857ec39a84",
+    "hash": "488ea3fec9264ba1",
     "published": "2026-09-09",
-    "modified": "2026-10-30",
+    "modified": "2026-12-13",
     "render": "1712926522068230"
   },
   "glossary/compounds-q-t": {
-    "hash": "e7609b041b65bf57",
+    "hash": "c9b1e47deda74d1a",
     "published": "2026-09-09",
-    "modified": "2026-10-26",
+    "modified": "2026-12-13",
     "render": "d623f97e1d0b4e2e"
   },
   "glossary/compounds-t-z": {
