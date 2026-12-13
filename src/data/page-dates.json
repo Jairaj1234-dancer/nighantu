@@ -126,9 +126,9 @@
     "render": "715809c72fe04576"
   },
   "chronology": {
-    "hash": "07c75269b0a44fe5",
+    "hash": "fbc619fcabff874a",
     "published": "2026-12-12",
-    "modified": "2026-12-12"
+    "modified": "2026-12-13"
   },
   "cite": {
     "hash": "e27e9cea2bcecd91",
@@ -27062,6 +27062,751 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "10855ecf29be671c"
+  },
+  "text/sushruta-samhita": {
+    "hash": "8cbffd863705ac65",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/1": {
+    "hash": "32de8938758ad853",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/10": {
+    "hash": "8991d66c5e0cc52d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/11": {
+    "hash": "b9af36838bfbd534",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/12": {
+    "hash": "84d4418bd1468252",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/13": {
+    "hash": "15786a13ec36967c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/14": {
+    "hash": "4475772f409826ca",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/15": {
+    "hash": "153a241db54cb053",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/16": {
+    "hash": "a4a2e3d75066565a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/17": {
+    "hash": "9c0e81fa3b652d58",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/18": {
+    "hash": "e6b3b0715756004d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/19": {
+    "hash": "13f2cf3be3242586",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/2": {
+    "hash": "fc93cf3e657532c8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/20": {
+    "hash": "1c7561c9ebd64341",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/21": {
+    "hash": "b85b084c74a343cf",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/22": {
+    "hash": "72a5f855711d8098",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/23": {
+    "hash": "34731c609f874f50",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/24": {
+    "hash": "42a1e7200edb4954",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/25": {
+    "hash": "360e33fd777ec8e0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/26": {
+    "hash": "789efbface284082",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/27": {
+    "hash": "56c3d97334a11e13",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/28": {
+    "hash": "23c4cba381a8cd67",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/29": {
+    "hash": "b66378c2efe142cb",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/3": {
+    "hash": "79d162743e38df04",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/30": {
+    "hash": "78bc983b1d3c5071",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/31": {
+    "hash": "e67a73b651c8be59",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/32": {
+    "hash": "584a5f04442a534f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/33": {
+    "hash": "50ed518262a81341",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/34": {
+    "hash": "a1666693ab686212",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/35": {
+    "hash": "03c6c13ab95c59d6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/36": {
+    "hash": "ae077b702a2e24a8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/37": {
+    "hash": "83b184474264346a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/38": {
+    "hash": "b966098677c18653",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/39": {
+    "hash": "f78f3d73e28c0048",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/4": {
+    "hash": "4790b5fcae9c7a09",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/40": {
+    "hash": "eddb2d82a4b81a68",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/5": {
+    "hash": "0c5838e5e9d1c53f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/6": {
+    "hash": "f74c4bc7c01df494",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/7": {
+    "hash": "531632f991b3f9b4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/8": {
+    "hash": "7f85589d8369f916",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/cikitsasthana/9": {
+    "hash": "da2cdf351f999c6f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/kalpasthana/1": {
+    "hash": "8d1372c277c5b01d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/kalpasthana/2": {
+    "hash": "41785a8b643876ab",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/kalpasthana/3": {
+    "hash": "7d0f764a706dc16a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/kalpasthana/4": {
+    "hash": "01a8b88f6e016eef",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/kalpasthana/5": {
+    "hash": "76468c759ccaa3c2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/kalpasthana/6": {
+    "hash": "9584d4e16c862f15",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/kalpasthana/7": {
+    "hash": "4d257d802c4dcecf",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/kalpasthana/8": {
+    "hash": "ca86a920994f2798",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/1": {
+    "hash": "94749fbba2637c90",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/10": {
+    "hash": "be923a87d5155415",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/11": {
+    "hash": "1fa3b886b9d99aa1",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/12": {
+    "hash": "dbb4e7b5b97ff100",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/13": {
+    "hash": "bab214db824964f0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/14": {
+    "hash": "55e60970d6edea9b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/15": {
+    "hash": "1ca4effb54bf2a27",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/16": {
+    "hash": "a5a66ef2c7b6fad1",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/2": {
+    "hash": "930be58d939144d4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/3": {
+    "hash": "6871e1d31d5458e7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/4": {
+    "hash": "f212d8404d1ae6e4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/5": {
+    "hash": "bb852647dc14567d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/6": {
+    "hash": "280e836bafe61417",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/7": {
+    "hash": "b88141a51deaec25",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/8": {
+    "hash": "131da77af7f10695",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/nidanasthana/9": {
+    "hash": "8416bdf3bbd53b1a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sarirasthana/1": {
+    "hash": "4c24898b716b251b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sarirasthana/10": {
+    "hash": "4570e7c9b078483a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sarirasthana/2": {
+    "hash": "c11e45a3c114e504",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sarirasthana/3": {
+    "hash": "f62c295388df4802",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sarirasthana/4": {
+    "hash": "e9c47ba4a33ecbc5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sarirasthana/5": {
+    "hash": "bb8e09f424d17187",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sarirasthana/6": {
+    "hash": "79b11505ef9bdcaf",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sarirasthana/7": {
+    "hash": "e23a5c238f6cada7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sarirasthana/8": {
+    "hash": "e295baffcf48c267",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sarirasthana/9": {
+    "hash": "9dbce3c145ddfdd9",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/1": {
+    "hash": "7fd0f1a4cf5240a4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/10": {
+    "hash": "752c4a797165f334",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/11": {
+    "hash": "99495f34a566662e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/12": {
+    "hash": "58663da0c353d0ac",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/13": {
+    "hash": "ec2a43d1a0e1e94a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/14": {
+    "hash": "d1fcecfd4fe3a1b4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/15": {
+    "hash": "ab3af10c9f1920d8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/16": {
+    "hash": "26ea34e24eac5083",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/17": {
+    "hash": "93e808d49a383b78",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/18": {
+    "hash": "939ec9475daec8ce",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/19": {
+    "hash": "6325288ab72ab397",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/2": {
+    "hash": "488f8068b2951e5e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/20": {
+    "hash": "d39a1721cd01e1d8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/21": {
+    "hash": "62c00abb2e5572ff",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/22": {
+    "hash": "4286d77e5d77b994",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/23": {
+    "hash": "aa7c15999556954c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/24": {
+    "hash": "f3efb491d602b27a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/25": {
+    "hash": "8b1a35d2702fcf19",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/26": {
+    "hash": "1a4d1775343233de",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/27": {
+    "hash": "9e53d7450b8753f7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/28": {
+    "hash": "a078ea51f6ca88a2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/29": {
+    "hash": "ea5558e5df2cf59f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/3": {
+    "hash": "2d224ec032cf9d02",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/30": {
+    "hash": "8e69d390011297b3",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/31": {
+    "hash": "69d4ae60970ab7d0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/32": {
+    "hash": "5d5adecd7182a9d1",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/33": {
+    "hash": "dcd3a48401c852a7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/34": {
+    "hash": "b46f442c177c2510",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/35": {
+    "hash": "591ee35f78c7bd65",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/36": {
+    "hash": "e1b85ddb59323c89",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/37": {
+    "hash": "55c9105c947209cb",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/38": {
+    "hash": "64765f70e68b1b19",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/39": {
+    "hash": "ae30b415b9661a47",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/4": {
+    "hash": "31fe9f16342bc385",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/40": {
+    "hash": "3ba444574d08ebf2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/41": {
+    "hash": "01c4510cb4491e76",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/42": {
+    "hash": "c79edbd6f0aa5926",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/43": {
+    "hash": "01c75393d2caec91",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/44": {
+    "hash": "10246feea19d9cd5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/45": {
+    "hash": "446e647ee6a620e6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/46": {
+    "hash": "0873c723fe9ab59e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/5": {
+    "hash": "b5d9df3a90bf9b29",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/6": {
+    "hash": "a6ceaadf1c889e49",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/7": {
+    "hash": "1b7cac9bd1d0c3e7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/8": {
+    "hash": "19fef0f0b9c0e60e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/sutrasthana/9": {
+    "hash": "ce56750932e9bebd",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/1": {
+    "hash": "4211b1b680f56ea5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/10": {
+    "hash": "ba7f9c8a869e9ddc",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/11": {
+    "hash": "2300a7176c96b889",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/12": {
+    "hash": "4bf6d0da1b1be41e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/13": {
+    "hash": "af16f19dc57a57c7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/14": {
+    "hash": "f11dd0814c10e1b0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/15": {
+    "hash": "6914cd28a3160833",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/16": {
+    "hash": "9131e48cb0ccdf7f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/17": {
+    "hash": "28dbc48d9c140dc3",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/18": {
+    "hash": "00a42f31735c0fe6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/19": {
+    "hash": "b5a2f8bad5a890c8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/2": {
+    "hash": "4eb1eadf0623cd0b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/20": {
+    "hash": "288ff19a5b22f545",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/21": {
+    "hash": "88a0637f02eecac6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/22": {
+    "hash": "8e21722b4a04e997",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/23": {
+    "hash": "ad39328acb8b232d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/24": {
+    "hash": "e9a388959f4ef93d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/25": {
+    "hash": "b9907fd85cb41c19",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/26": {
+    "hash": "e7703e5f57272413",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/27": {
+    "hash": "333d478ed9737297",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/28": {
+    "hash": "88c9d1fbbc83ae43",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/3": {
+    "hash": "7d870b8c80de634f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/4": {
+    "hash": "efb55130aa9d9753",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/5": {
+    "hash": "400d978c368941f0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/6": {
+    "hash": "515892d0ebbaef78",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/7": {
+    "hash": "3951d3997f2048dc",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/8": {
+    "hash": "9530fd38a09d5af7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/sushruta-samhita/uttaratantra/9": {
+    "hash": "55170fec1f867c77",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "verification": {
     "hash": "dedb951b8c5b4168",
