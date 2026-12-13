@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Arishtas-Asavas-Fermented"
-answer: "Abhayarishta is a classical Ayurvedic fermented arishta or asava. Listed in the Ayurvedic Formulary of India (AFI), Parts I and II. Bhaishajya Ratnavali, Arsha Rogadhikara (Piles treatment chapter)."
+answer: "Abhayarishta is a classical Ayurvedic fermented arishta. The Ayurvedic Formulary of India attributes it to Bhaisajyaratnavali, Arsorogadhikara."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Formulary of India (AFI), Parts I and II. Referenced in Bhaishajya Ratnavali and Charaka Samhita. Widely manufactured by major Ayurvedic pharmacies under GMP standards."
+whoStatus: "Listed in the Ayurvedic Formulary of India (AFI), Part I, entry 1:1. Referenced in Bhaishajya Ratnavali and Charaka Samhita. Widely manufactured by major Ayurvedic pharmacies under GMP standards."
 aliases: []
 tags: ["ayurveda", "formulation", "arishta", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Arishtas-Asavas-Fermented/Abhayar
 
 ## Where is it described in the classical texts?
 
-Bhaishajya Ratnavali, Arsha Rogadhikara (Piles treatment chapter). Also referenced in Charaka Samhita for Vibandha (constipation) and Udara Roga (abdominal disorders). Known as the 'king of medicine' for piles.
+Bhaishajya Ratnavali, Arsorogadhikara, verses 105-107, the source the Ayurvedic Formulary of India (Part I, entry 1:1) gives. The Charaka Samhita, Cikitsasthana 14, verses 138-143, gives a different recipe under the same name, built on Haritaki and Amalaki with Kapittha, Indravaruni, Vidanga, Pippali, Lodhra, Maricha and Elavaluka.
 
 ## How does it work?
 
