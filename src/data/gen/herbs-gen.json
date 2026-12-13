@@ -441,15 +441,6 @@
     "loc": "Part I, Vol II, monograph Bhallataka (fruit)"
    },
    {
-    "field": "dose",
-    "value": {
-     "part": "fruit",
-     "text": "1.2 g of the drug in Ksirapaka form"
-    },
-    "src": "api",
-    "loc": "Part I, Vol II, monograph Bhallataka (fruit)"
-   },
-   {
     "field": "constituents",
     "value": {
      "part": "fruit",
@@ -481,6 +472,29 @@
     },
     "src": "dcs",
     "loc": "RājNigh, Āmrādi varga, counters 66-69"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Madanapāla Nighaṇṭu",
+     "place": "Abhayādi varga (1)",
+     "verses": "277-278",
+     "numbering": "DCS",
+     "href": "/text/madanapala-nighantu/abhayadi/"
+    },
+    "src": "dcs",
+    "loc": "MPālNigh, Abhayādi varga, counters 277-278"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Candanādi varga",
+     "verses": "128-129",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Candanādi varga, counters 128-129"
    },
    {
     "field": "satGana",
@@ -765,6 +779,18 @@
     "loc": "RājNigh, Guḍūcyādi varga, counters 112-113"
    },
    {
+    "field": "locator",
+    "value": {
+     "text": "Madanapāla Nighaṇṭu",
+     "place": "Abhayādi varga (1)",
+     "verses": "291-292",
+     "numbering": "DCS",
+     "href": "/text/madanapala-nighantu/abhayadi/"
+    },
+    "src": "dcs",
+    "loc": "MPālNigh, Abhayādi varga, counters 291-292"
+   },
+   {
     "field": "afiPlantList",
     "value": {
      "part": "I",
@@ -974,12 +1000,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Śālmalyādi varga (8)",
-     "verses": "86-89",
+     "verses": "87-89",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/salmalyadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Śālmalyādi varga, counters 86-89"
+    "loc": "RājNigh, Śālmalyādi varga, counters 87-89"
    },
    {
     "field": "afiPlantList",
@@ -1224,12 +1250,23 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Candanādi varga (12)",
-     "verses": "87-88",
+     "verses": "85-86",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/candanadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Candanādi varga, counters 87-88"
+    "loc": "RājNigh, Candanādi varga, counters 85-86"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Candanādi varga",
+     "verses": "24-25",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Candanādi varga, counters 24-25"
    },
    {
     "field": "afiPlantList",
@@ -1455,7 +1492,7 @@
     "field": "locator",
     "value": {
      "text": "Amarakośa",
-     "place": "2",
+     "place": "Kāṇḍa 2",
      "verses": "109",
      "numbering": "DCS"
     },
@@ -1465,13 +1502,14 @@
    {
     "field": "locator",
     "value": {
-     "text": "Aṣṭāṅga Nighaṇṭu",
-     "place": "1",
-     "verses": "211",
-     "numbering": "DCS"
+     "text": "Rāja Nighaṇṭu",
+     "place": "Śālmalyādi varga (8)",
+     "verses": "153-154",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/salmalyadi/"
     },
     "src": "dcs",
-    "loc": "AṣṭNigh, 1, counters 211"
+    "loc": "RājNigh, Śālmalyādi varga, counters 153-154"
    },
    {
     "field": "afiPlantList",
@@ -1897,6 +1935,41 @@
     "loc": "BhPr Nigh Karpūrādi varga, 25"
    },
    {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Candanādi varga (12)",
+     "verses": "37-38",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/candanadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Candanādi varga, counters 37-38"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Madanapāla Nighaṇṭu",
+     "place": "Abhayādi varga (1)",
+     "verses": "193-194",
+     "numbering": "DCS",
+     "href": "/text/madanapala-nighantu/abhayadi/"
+    },
+    "src": "dcs",
+    "loc": "MPālNigh, Abhayādi varga, counters 193-194"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Candanādi varga",
+     "verses": "77-78",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Candanādi varga, counters 77-78"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Pinus roxburghii",
@@ -1934,6 +2007,10 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
    }
   },
   "links": {},
@@ -2666,15 +2743,6 @@
     "loc": "Part I, Vol II, monograph Karamarda (stem bark)"
    },
    {
-    "field": "dose",
-    "value": {
-     "part": "stem bark",
-     "text": "48 g of the drug for decoction"
-    },
-    "src": "api",
-    "loc": "Part I, Vol II, monograph Karamarda (stem bark)"
-   },
-   {
     "field": "apiMonograph",
     "value": {
      "vol": "III",
@@ -3067,7 +3135,7 @@
     "field": "locator",
     "value": {
      "text": "Amarakośa",
-     "place": "2",
+     "place": "Kāṇḍa 2",
      "verses": "110",
      "numbering": "DCS"
     },
@@ -3078,7 +3146,7 @@
     "field": "locator",
     "value": {
      "text": "Aṣṭāṅga Nighaṇṭu",
-     "place": "1",
+     "place": "chapter 1",
      "verses": "217",
      "numbering": "DCS"
     },
@@ -3286,7 +3354,7 @@
     "field": "locator",
     "value": {
      "text": "Aṣṭāṅga Nighaṇṭu",
-     "place": "1",
+     "place": "chapter 1",
      "verses": "73",
      "numbering": "DCS"
     },
@@ -3507,6 +3575,17 @@
     },
     "src": "dcs",
     "loc": "RājNigh, Parpaṭādi varga, counters 57-58"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Guḍūcyādi varga",
+     "verses": "247-248",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Guḍūcyādi varga, counters 247-248"
    },
    {
     "field": "afiPlantList",
@@ -3929,23 +4008,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Śatāhvādi varga (4)",
-     "verses": "129-130",
+     "verses": "130-131",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/satahvadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Śatāhvādi varga, counters 129-130"
-   },
-   {
-    "field": "locator",
-    "value": {
-     "text": "Amarakośa",
-     "place": "2",
-     "verses": "114",
-     "numbering": "DCS"
-    },
-    "src": "dcs",
-    "loc": "AKośa, 2, counters 114"
+    "loc": "RājNigh, Śatāhvādi varga, counters 130-131"
    },
    {
     "field": "acceptedName",
@@ -4305,7 +4373,7 @@
     "field": "dose",
     "value": {
      "part": "root",
-     "text": "0. 6-2.0 g of the drug in powder form"
+     "text": "0.6-2.0 g of the drug in powder form"
     },
     "src": "api",
     "loc": "Part I, Vol I, monograph Ativisa (root)"
@@ -4314,7 +4382,7 @@
     "field": "constituents",
     "value": {
      "part": "root",
-     "text": "Alkaloids (atisine, dihydroatisine, hetisined and heteratisine)"
+     "text": "Alkaloids (atisine, dihydroatisine, hetisine and heteratisine)"
     },
     "src": "api",
     "loc": "Part I, Vol I, monograph Ativisa (root)"
@@ -4342,6 +4410,29 @@
     },
     "src": "dcs",
     "loc": "RājNigh, Pippalyādi varga, counters 133-135"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Madanapāla Nighaṇṭu",
+     "place": "Abhayādi varga (1)",
+     "verses": "246-247",
+     "numbering": "DCS",
+     "href": "/text/madanapala-nighantu/abhayadi/"
+    },
+    "src": "dcs",
+    "loc": "MPālNigh, Abhayādi varga, counters 246-247"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Guḍūcyādi varga",
+     "verses": "9-10",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Guḍūcyādi varga, counters 9-10"
    },
    {
     "field": "satGana",
@@ -4543,7 +4634,7 @@
     "field": "locator",
     "value": {
      "text": "Amarakośa",
-     "place": "2",
+     "place": "Kāṇḍa 2",
      "verses": "214",
      "numbering": "DCS"
     },
@@ -4554,7 +4645,7 @@
     "field": "locator",
     "value": {
      "text": "Aṣṭāṅga Nighaṇṭu",
-     "place": "1",
+     "place": "chapter 1",
      "verses": "90",
      "numbering": "DCS"
     },
@@ -4856,6 +4947,18 @@
     "loc": "RājNigh, Śatāhvādi varga, counters 141-142"
    },
    {
+    "field": "locator",
+    "value": {
+     "text": "Madanapāla Nighaṇṭu",
+     "place": "Abhayādi varga (1)",
+     "verses": "250",
+     "numbering": "DCS",
+     "href": "/text/madanapala-nighantu/abhayadi/"
+    },
+    "src": "dcs",
+    "loc": "MPālNigh, Abhayādi varga, counters 250"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Dicliptera paniculata",
@@ -5050,6 +5153,18 @@
     "loc": "RājNigh, Guḍūcyādi varga, counters 28-29"
    },
    {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Harītakyādi varga (2)",
+     "verses": "116-120",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/haritakyadi-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Harītakyādi varga, 116-120"
+   },
+   {
     "field": "afiPlantList",
     "value": {
      "part": "I",
@@ -5136,6 +5251,10 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    }
   },
   "links": {
@@ -5265,7 +5384,7 @@
     "field": "locator",
     "value": {
      "text": "Aṣṭāṅga Nighaṇṭu",
-     "place": "1",
+     "place": "chapter 1",
      "verses": "121",
      "numbering": "DCS"
     },
@@ -5803,12 +5922,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Karavīrādi varga (10)",
-     "verses": "56-58",
+     "verses": "57-60",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/karaviradi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Karavīrādi varga, counters 56-58"
+    "loc": "RājNigh, Karavīrādi varga, counters 57-60"
    },
    {
     "field": "acceptedName",
@@ -6339,6 +6458,41 @@
     "loc": "Part I, Vol V, monograph Elavalukam (seed)"
    },
    {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Śatāhvādi varga (4)",
+     "verses": "123-125",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/satahvadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Śatāhvādi varga, counters 123-125"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Karpūrādi varga (3)",
+     "verses": "99-100",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/karpuradi-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Karpūrādi varga, 99-100"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Candanādi varga",
+     "verses": "75-76",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Candanādi varga, counters 75-76"
+   },
+   {
     "field": "afiPlantList",
     "value": {
      "part": "I",
@@ -6401,6 +6555,14 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    }
   },
   "links": {},
@@ -6533,12 +6695,25 @@
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
-     "place": "Ekārthādivarga, Ekārthavarga",
+     "place": "Ekārthādi varga (23)",
      "verses": "21",
-     "numbering": "DCS"
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/ekarthadi/"
     },
     "src": "dcs",
     "loc": "RājNigh, Ekārthādivarga, Ekārthavarga, counters 21"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Mūlakādi varga (7)",
+     "verses": "207-208",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/mulakadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Mūlakādi varga, counters 207-208"
    },
    {
     "field": "afiPlantList",
@@ -6723,7 +6898,7 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "2 to 3 g powder 1/2 to 2 ml juice"
+     "text": "2 to 3 g powder"
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Jalapippali (whole plant)"
@@ -7114,6 +7289,17 @@
     "loc": "BhPr Nigh Karpūrādi varga, 14"
    },
    {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Candanādi varga",
+     "verses": "8-9",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Candanādi varga, counters 8-9"
+   },
+   {
     "field": "afiPlantList",
     "value": {
      "part": "I",
@@ -7176,6 +7362,10 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
    }
   },
   "links": {},
@@ -7496,6 +7686,17 @@
     },
     "src": "dcs",
     "loc": "RājNigh, Candanādi varga, counters 129-130"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Candanādi varga",
+     "verses": "66-67",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Candanādi varga, counters 66-67"
    },
    {
     "field": "acceptedName",
@@ -7861,7 +8062,7 @@
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa",
-     "place": "6, 2",
+     "place": "Nighaṇṭu, Harītakyādi varga",
      "verses": "90",
      "numbering": "DCS"
     },
@@ -7872,12 +8073,24 @@
     "field": "locator",
     "value": {
      "text": "Dhanvantari Nighaṇṭu",
-     "place": "2",
+     "place": "Śatapuṣpādi varga",
      "verses": "1",
      "numbering": "DCS"
     },
     "src": "dcs",
     "loc": "DhanvNigh, 2, counters 1"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Śatāhvādi varga (4)",
+     "verses": "10-13",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/satahvadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Śatāhvādi varga, counters 10-13"
    },
    {
     "field": "acceptedName",
@@ -8069,12 +8282,23 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Candanādi varga (12)",
-     "verses": "123-126",
+     "verses": "124-126",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/candanadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Candanādi varga, counters 123-126"
+    "loc": "RājNigh, Candanādi varga, counters 124-126"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Candanādi varga",
+     "verses": "59-61",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Candanādi varga, counters 59-61"
    },
    {
     "field": "acceptedName",
@@ -8238,7 +8462,7 @@
     "field": "constituents",
     "value": {
      "part": "aerial root",
-     "text": "Catechin and leucocynidin in the bark"
+     "text": "Catechin and leucocyanidin in the bark"
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Vanda (aerial root)"
@@ -8985,16 +9209,26 @@
     "loc": "Part I, Vol IV, monograph Visamusti (seed)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Karaskara",
+     "Visatindu",
+     "Kakatinduka"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol IV, monograph Visamusti (seed)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
-     "place": "Śatāhvādi varga (4)",
-     "verses": "181-182",
+     "place": "Prabhadrādi varga (9)",
+     "verses": "142-143",
      "numbering": "DCS",
-     "href": "/text/raja-nighantu/satahvadi/"
+     "href": "/text/raja-nighantu/prabhadradi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Śatāhvādi varga, counters 181-182"
+    "loc": "RājNigh, Prabhadrādi varga, counters 142-143"
    },
    {
     "field": "afiPlantList",
@@ -9167,7 +9401,7 @@
     "field": "dose",
     "value": {
      "part": "stem bark",
-     "text": "1-3 g (Powder). 10-20 g (for decoction)"
+     "text": "1-3 g (Powder); 10-20 g (for decoction)"
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Sakhotaka (stem bark)"
@@ -9198,12 +9432,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Prabhadrādi varga (9)",
-     "verses": "123-125",
+     "verses": "123",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/prabhadradi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Prabhadrādi varga, counters 123-125"
+    "loc": "RājNigh, Prabhadrādi varga, counters 123"
    },
    {
     "field": "acceptedName",
@@ -9787,7 +10021,7 @@
     "field": "dose",
     "value": {
      "part": "stem bark",
-     "text": "40 g for decoction.3-5 g in powder form"
+     "text": "40 g for decoction; 3-5 g in powder form"
     },
     "src": "api",
     "loc": "Part I, Vol II, monograph Arimeda (stem bark)"
@@ -9797,12 +10031,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Śālmalyādi varga (8)",
-     "verses": "41-43",
+     "verses": "41-42",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/salmalyadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Śālmalyādi varga, counters 41-43"
+    "loc": "RājNigh, Śālmalyādi varga, counters 41-42"
    },
    {
     "field": "acceptedName",
@@ -10023,17 +10257,17 @@
     "value": {
      "vol": "V",
      "title": "Corakah",
-     "part": "root sock",
+     "part": "root stock",
      "printedName": "Angelica glauca",
      "family": "Apiaceae"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Corakah (root sock)"
+    "loc": "Part I, Vol V, monograph Corakah (root stock)"
    },
    {
     "field": "rasa",
     "value": {
-     "part": "root sock",
+     "part": "root stock",
      "terms": [
       "Madhura",
       "Tikta",
@@ -10041,12 +10275,12 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Corakah (root sock)"
+    "loc": "Part I, Vol V, monograph Corakah (root stock)"
    },
    {
     "field": "guna",
     "value": {
-     "part": "root sock",
+     "part": "root stock",
      "terms": [
       "Laghu",
       "Ruksa",
@@ -10054,34 +10288,34 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Corakah (root sock)"
+    "loc": "Part I, Vol V, monograph Corakah (root stock)"
    },
    {
     "field": "virya",
     "value": {
-     "part": "root sock",
+     "part": "root stock",
      "terms": [
       "Usna"
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Corakah (root sock)"
+    "loc": "Part I, Vol V, monograph Corakah (root stock)"
    },
    {
     "field": "vipaka",
     "value": {
-     "part": "root sock",
+     "part": "root stock",
      "terms": [
       "Katu"
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Corakah (root sock)"
+    "loc": "Part I, Vol V, monograph Corakah (root stock)"
    },
    {
     "field": "karma",
     "value": {
-     "part": "root sock",
+     "part": "root stock",
      "terms": [
       "Vatahara",
       "Kaphahara",
@@ -10096,12 +10330,12 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Corakah (root sock)"
+    "loc": "Part I, Vol V, monograph Corakah (root stock)"
    },
    {
     "field": "formulations",
     "value": {
-     "part": "root sock",
+     "part": "root stock",
      "names": [
       {
        "name": "Guducyadi Modaka"
@@ -10116,16 +10350,39 @@
      "notLegible": 0
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Corakah (root sock)"
+    "loc": "Part I, Vol V, monograph Corakah (root stock)"
    },
    {
     "field": "dose",
     "value": {
-     "part": "root sock",
+     "part": "root stock",
      "text": "3-6 g"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Corakah (root sock)"
+    "loc": "Part I, Vol V, monograph Corakah (root stock)"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Candanādi varga (12)",
+     "verses": "134-136",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/candanadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Candanādi varga, counters 134-136"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Candanādi varga",
+     "verses": "70-72",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Candanādi varga, counters 70-72"
    },
    {
     "field": "satGana",
@@ -10175,6 +10432,10 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
    }
   },
   "links": {},
@@ -10553,7 +10814,7 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "Curna (powder) : 3 to 5 g Svarasa (juice) : 10 to 20 ml"
+     "text": "Curna (powder): 3 to 5 g; Svarasa (juice): 10 to 20 ml"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Jalakumbhi (whole plant)"
@@ -10562,7 +10823,7 @@
     "field": "constituents",
     "value": {
      "part": "whole plant",
-     "text": "Flavonoids like Vicenin, lucenin and cyanidina-3-glucoside"
+     "text": "Flavonoids like vicenin, lucenin and cyanidin-3-glucoside"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Jalakumbhi (whole plant)"
@@ -10738,28 +10999,6 @@
     "loc": "Part I, Vol V, monograph Kapitana (stem bark)"
    },
    {
-    "field": "locator",
-    "value": {
-     "text": "Amarakośa",
-     "place": "2",
-     "verses": "111",
-     "numbering": "DCS"
-    },
-    "src": "dcs",
-    "loc": "AKośa, 2, counters 111"
-   },
-   {
-    "field": "locator",
-    "value": {
-     "text": "Amarakośa",
-     "place": "2",
-     "verses": "76",
-     "numbering": "DCS"
-    },
-    "src": "dcs",
-    "loc": "AKośa, 2, counters 76"
-   },
-   {
     "field": "acceptedName",
     "value": {
      "name": "Thespesia populnea",
@@ -10785,10 +11024,6 @@
    "api": {
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
-   },
-   "dcs": {
-    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
-    "url": "https://github.com/OliverHellwig/sanskrit"
    },
    "powo": {
     "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
@@ -10955,6 +11190,41 @@
     "loc": "Part I, Vol V, monograph Mahamed A (rhizome and root)"
    },
    {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Parpaṭādi varga (5)",
+     "verses": "25-27",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/parpatadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Parpaṭādi varga, counters 25-27"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Harītakyādi varga (2)",
+     "verses": "111-115",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/haritakyadi-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Harītakyādi varga, 111-115"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Guḍūcyādi varga",
+     "verses": "123-125",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Guḍūcyādi varga, counters 123-125"
+   },
+   {
     "field": "satGana",
     "value": {
      "code": "SAT-F.188",
@@ -11002,6 +11272,14 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    }
   },
   "links": {
@@ -11470,9 +11748,10 @@
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
-     "place": "Pipp.",
+     "place": "Pippalyādi varga (6)",
      "verses": "47",
-     "numbering": "DCS"
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/pippalyadi/"
     },
     "src": "dcs",
     "loc": "RājNigh, Pipp., counters 47"
@@ -11628,7 +11907,7 @@
     "field": "dose",
     "value": {
      "part": "heart wood",
-     "text": "3 - 6 g of the drug in powder form 30 - 60 g of the drug for decoction"
+     "text": "3-6 g of the drug in powder form; 30-60 g of the drug for decoction"
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Saka (heart wood)"
@@ -11645,24 +11924,14 @@
    {
     "field": "locator",
     "value": {
-     "text": "Amarakośa",
-     "place": "2",
-     "verses": "206",
-     "numbering": "DCS"
+     "text": "Rāja Nighaṇṭu",
+     "place": "Prabhadrādi varga (9)",
+     "verses": "124-125",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/prabhadradi/"
     },
     "src": "dcs",
-    "loc": "AKośa, 2, counters 206"
-   },
-   {
-    "field": "locator",
-    "value": {
-     "text": "Amarakośa",
-     "place": "2",
-     "verses": "594",
-     "numbering": "DCS"
-    },
-    "src": "dcs",
-    "loc": "AKośa, 2, counters 594"
+    "loc": "RājNigh, Prabhadrādi varga, counters 124-125"
    },
    {
     "field": "acceptedName",
@@ -11797,7 +12066,7 @@
     "field": "dose",
     "value": {
      "part": "leaf",
-     "text": "Curna (powder) : 3 to 6 g Svarasa (juice) : 10 to 20 ml"
+     "text": "Curna (powder): 3 to 6 g; Svarasa (juice): 10 to 20 ml"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Saurabhanimba (leaf)"
@@ -12138,7 +12407,7 @@
     "field": "dose",
     "value": {
      "part": "stem bark",
-     "text": "3-6 g kvatha- 10-20 ml"
+     "text": "3-6 g; kvatha 10-20 ml"
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Tuni (stem bark)"
@@ -12163,6 +12432,29 @@
     },
     "src": "bhpr",
     "loc": "BhPr Nigh Vaṭādi varga, 37-38"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Candanādi varga (12)",
+     "verses": "72-73",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/candanadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Candanādi varga, counters 72-73"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Candanādi varga",
+     "verses": "17-18",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Candanādi varga, counters 17-18"
    },
    {
     "field": "acceptedName",
@@ -12202,6 +12494,10 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
    }
   },
   "links": {},
@@ -12323,7 +12619,7 @@
     "field": "constituents",
     "value": {
      "part": "fruit pulp",
-     "text": "Inorganic acids, Sugars, Saponin and bitter principle - Tamarindinca"
+     "text": "Inorganic acids, sugars, saponin and a bitter principle"
     },
     "src": "api",
     "loc": "Part I, Vol IV, monograph Cinca (fruit pulp)"
@@ -12515,6 +12811,17 @@
     "loc": "RājNigh, Parpaṭādi varga, counters 134-136"
    },
    {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Guḍūcyādi varga",
+     "verses": "225-227",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Guḍūcyādi varga, counters 225-227"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Jatropha glandulifera",
@@ -12677,12 +12984,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Śālmalyādi varga (8)",
-     "verses": "59-61",
+     "verses": "60-61",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/salmalyadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Śālmalyādi varga, counters 59-61"
+    "loc": "RājNigh, Śālmalyādi varga, counters 60-61"
    },
    {
     "field": "acceptedName",
@@ -12835,12 +13142,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Parpaṭādi varga (5)",
-     "verses": "76-77",
+     "verses": "77",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/parpatadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Parpaṭādi varga, counters 76-77"
+    "loc": "RājNigh, Parpaṭādi varga, counters 77"
    },
    {
     "field": "acceptedName",
@@ -12892,10 +13199,8 @@
   "slug": "indivara",
   "title": "Indivara",
   "names": {
-   "sa": "indīvarā",
-   "alt": [
-    "indīvarā"
-   ]
+   "sa": "Indivara",
+   "alt": []
   },
   "facts": [
    {
@@ -12989,18 +13294,6 @@
     "loc": "Part I, Vol VI, monograph Indivara (rhizome)"
    },
    {
-    "field": "locator",
-    "value": {
-     "text": "Rāja Nighaṇṭu",
-     "place": "Guḍūcyādi varga (3)",
-     "verses": "94-95",
-     "numbering": "DCS",
-     "href": "/text/raja-nighantu/guducyadi/"
-    },
-    "src": "dcs",
-    "loc": "RājNigh, Guḍūcyādi varga, counters 94-95"
-   },
-   {
     "field": "acceptedName",
     "value": {
      "name": "Pontederia vaginalis",
@@ -13026,10 +13319,6 @@
    "api": {
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
-   },
-   "dcs": {
-    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
-    "url": "https://github.com/OliverHellwig/sanskrit"
    },
    "powo": {
     "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
@@ -13149,7 +13438,7 @@
        "href": "/formulation/kalyanaka-ghrita/"
       },
       {
-       "name": "Vasty amayantaka Ghrta"
+       "name": "Vastyamayantaka Ghrta"
       },
       {
        "name": "Manasamitra Vataka"
@@ -13179,6 +13468,110 @@
     "loc": "Part I, Vol II, monograph Sthulaila (seed)"
    },
    {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Sthulaila",
+     "part": "fruit",
+     "printedName": "Amomum subulatum",
+     "family": "Zingiberaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sthulaila (fruit)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "fruit",
+     "terms": [
+      "Tikta",
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sthulaila (fruit)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "fruit",
+     "terms": [
+      "Laghu",
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sthulaila (fruit)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "fruit",
+     "terms": [
+      "Usna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sthulaila (fruit)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "fruit",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sthulaila (fruit)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "fruit",
+     "terms": [
+      "Anulomana",
+      "Dipana",
+      "Hrdya",
+      "Kaphahara",
+      "Mutrala",
+      "Pittasaraka",
+      "Sirahsodhaka",
+      "Vatahara"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sthulaila (fruit)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "fruit",
+     "text": "Curna (powder): 1 to 3 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sthulaila (fruit)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "fruit",
+     "text": "Volatile oil, predominantly cineole"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sthulaila (fruit)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Brhadela",
+     "Brhat Ela",
+     "Bhadraila"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sthulaila (fruit)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -13189,6 +13582,18 @@
     },
     "src": "dcs",
     "loc": "RājNigh, Pippalyādi varga, counters 83-84"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Karpūrādi varga (3)",
+     "verses": "53-54",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/karpuradi-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Karpūrādi varga, 53-54"
    },
    {
     "field": "acceptedName",
@@ -13228,6 +13633,10 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    }
   },
   "links": {
@@ -13327,7 +13736,7 @@
     "field": "dose",
     "value": {
      "part": "leaf",
-     "text": "Curna (Powder): 3 to 6 g AMRAGANDffl-GUGGULU (Leaf)"
+     "text": "Curna (powder): 3 to 6 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Adari (leaf)"
@@ -13482,6 +13891,18 @@
     "loc": "Part I, Vol VI, monograph Aranya-Surana (tuber)"
    },
    {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Mūlakādi varga (7)",
+     "verses": "65-66",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/mulakadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Mūlakādi varga, counters 65-66"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Amorphophallus sylvaticus",
@@ -13515,6 +13936,10 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
    }
   },
   "links": {
@@ -13772,7 +14197,7 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "Curna (powder): 1 to 3 g Svarasa (juice) : 10 to 20 g"
+     "text": "Curna (powder): 1 to 3 g; Svarasa (juice): 10 to 20 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Bijapatra (whole plant)"
@@ -14147,7 +14572,7 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "Curna (powder): 1 to 3 g Svarasa (juice) : 10 to 20 drops"
+     "text": "Curna (powder): 1 to 3 g; Svarasa (juice): 10 to 20 drops"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Brhat Dugdhika (whole plant)"
@@ -14300,7 +14725,7 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "Curna (powder) : 1 to 2 g DVTpANTARASATAVARI (Root)"
+     "text": "Curna (powder): 1 to 2 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Dvipantara Damanaka (whole plant)"
@@ -14361,7 +14786,7 @@
   "slug": "gundrah",
   "title": "Gundrah",
   "names": {
-   "sa": "Gunthah",
+   "sa": "Gundrah",
    "alt": []
   },
   "facts": [
@@ -14470,16 +14895,8 @@
     "field": "constituents",
     "value": {
      "part": "rhizome and fruit",
-     "text": "Flavonoids (Quercetin, isorhamnetin-3-0-rutinoside); sterols (13- sitosterol, lanosterol, cholesterol)"
+     "text": "Flavonoids (quercetin, isorhamnetin-3-O-rutinoside); sterols (beta-sitosterol, lanosterol, cholesterol)"
     },
-    "src": "api",
-    "loc": "Part I, Vol V, monograph Gundrah (rhizome and fruit)"
-   },
-   {
-    "field": "sanskritSynonyms",
-    "value": [
-     "Gunthah"
-    ],
     "src": "api",
     "loc": "Part I, Vol V, monograph Gundrah (rhizome and fruit)"
    },
@@ -14917,7 +15334,7 @@
     "field": "constituents",
     "value": {
      "part": "root",
-     "text": "a- eleostearic acid, 2-acetyl-5-chloropyrrole"
+     "text": "alpha-Eleostearic acid, 2-acetyl-5-chloropyrrole"
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Karkasa (root)"
@@ -14930,6 +15347,29 @@
     ],
     "src": "api",
     "loc": "Part I, Vol V, monograph Karkasa (root)"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Mūlakādi varga (7)",
+     "verses": "187-188",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/mulakadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Mūlakādi varga, counters 187-188"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "Guḍūcyādi varga",
+     "verses": "184-185",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, Guḍūcyādi varga, counters 184-185"
    },
    {
     "field": "acceptedName",
@@ -14965,6 +15405,10 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
    }
   },
   "links": {},
@@ -15637,6 +16081,18 @@
     "loc": "Part I, Vol V, monograph Lavaliphala (fruit)"
    },
    {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Āmrādiphala varga (7)",
+     "verses": "67",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/amradiphala-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Āmrādiphala varga, 67"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Phyllanthus acidus",
@@ -15670,6 +16126,10 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    }
   },
   "links": {},
@@ -16956,15 +17416,6 @@
     "loc": "Part I, Vol V, monograph Pull An I (leaf)"
    },
    {
-    "field": "constituents",
-    "value": {
-     "part": "leaf",
-     "text": "Octacesanol, sitosterol, calycopterin, 3'0-Methylcalycopterin, 4-0 methylcalycopterin, ellagic acid quercetin and proanthocyanidin"
-    },
-    "src": "api",
-    "loc": "Part I, Vol V, monograph Pull An I (leaf)"
-   },
-   {
     "field": "apiMonograph",
     "value": {
      "vol": "V",
@@ -17060,15 +17511,6 @@
     "loc": "Part I, Vol V, monograph Pullani (root)"
    },
    {
-    "field": "constituents",
-    "value": {
-     "part": "root",
-     "text": "Octacesanol, sitosterol, calycopterin, 3'0-methylcalycopterin, 4-0 methylcalycopterin, ellagic acid, gossoypol and quercetin"
-    },
-    "src": "api",
-    "loc": "Part I, Vol V, monograph Pullani (root)"
-   },
-   {
     "field": "apiMonograph",
     "value": {
      "vol": "V",
@@ -17159,15 +17601,6 @@
     "value": {
      "part": "stem",
      "text": "3-6 g"
-    },
-    "src": "api",
-    "loc": "Part I, Vol V, monograph Pullani (stem)"
-   },
-   {
-    "field": "constituents",
-    "value": {
-     "part": "stem",
-     "text": "Octacesanol, sitosterol, calycopterin, 3'0-Methylcalycopterin, 4-0"
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Pullani (stem)"
@@ -17461,7 +17894,7 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "10-20 ml (Swarasa). 5-10 g (Powder for external use only)"
+     "text": "10-20 ml (Swarasa); 5-10 g (Powder for external use only)"
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Sahadevi (whole plant)"
@@ -18397,7 +18830,7 @@
     "field": "dose",
     "value": {
      "part": "wood",
-     "text": "50 - 100 ml Kvatha. TnsrriDIKAH (Aerial Part)"
+     "text": "50-100 ml Kvatha"
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Tinisah (wood)"
@@ -18410,6 +18843,30 @@
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Tinisah (wood)"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Prabhadrādi varga (9)",
+     "verses": "114-115",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/prabhadradi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Prabhadrādi varga, counters 114-115"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Vaṭādi varga (6)",
+     "verses": "62",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/vatadi-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Vaṭādi varga, 62"
    },
    {
     "field": "acceptedName",
@@ -18445,6 +18902,14 @@
    "wfo": {
     "label": "World Flora Online, Plant List 2025-12",
     "url": "https://www.worldfloraonline.org/"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    }
   },
   "links": {},
@@ -19300,15 +19765,6 @@
       }
      ],
      "notLegible": 1
-    },
-    "src": "api",
-    "loc": "Part I, Vol V, monograph Vtsala (root)"
-   },
-   {
-    "field": "dose",
-    "value": {
-     "part": "root",
-     "text": "1 3 g"
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Vtsala (root)"
