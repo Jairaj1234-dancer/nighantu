@@ -12,7 +12,7 @@ family: ""
 sanskrit: ""
 ayurvedicCategory: ""
 whoStatus: "Crocus sativus (saffron) is included in WHO's list of traditional medicinal plants. Kumkumadi Tailam is a classical Ayurvedic formulation; the Ayurvedic Formulary of India attributes it to Yogaratnakara, Ksudrarogadhikara. Regulated as traditional medicine under AYUSH, India. No specific WHO monograph for the compound formulation."
-aliases: ["Kumkumadi Tailam", "KumkumadiTailam", "Polyherbal formulation (Kumkumadi Tailam) - primary ingredient: Crocus sativus L. (Saffron/Kumkuma)"]
+aliases: ["Kumkumadi Tailam", "Kumkumadi Thailam", "KumkumadiTailam", "Polyherbal formulation (Kumkumadi Tailam) - primary ingredient: Crocus sativus L. (Saffron/Kumkuma)"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
 productHints: []
@@ -38,7 +38,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Kumkumadi-T
 
 ## Where is it described in the classical texts?
 
-Yogaratnakara, Ksudrarogadhikara (as cited by the Ayurvedic Formulary of India); Bhaishajya Ratnavali (Kshudra Roga Chikitsa chapter); also documented in Ashtanga Hridayam. Formulation contains 21+ herbs for Varnya (complexion-enhancing) therapy. Referenced in Indian Pharmacopoeia Commission volumes 3 and 4.
+The Ayurvedic Formulary of India, Part I, entry 8:8 (KUNKUMADI TAILA), takes the recipe from Yogaratnakara, Ksudrarogadhikara, page 740. Its four verses list 27 drugs at one aksa (12 g) each, ground and cooked on a low fire with fourfold cow's milk (6.144 l) in two prasthas of sesame oil (1.536 kg), 29 ingredient rows in all. The formulary gives its use as external, for nasya and abhyanga.
 
 ## How does it work?
 
