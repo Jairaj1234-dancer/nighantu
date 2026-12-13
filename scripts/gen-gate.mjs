@@ -125,7 +125,10 @@ if (fs.existsSync(CODES)) {
     for (const row of rows) {
       codeRows += 1;
       const where = `${CODES} ${slug} ${row.code ?? '?'}`;
-      for (const k of ['system', 'code', 'term', 'relation']) if (!row[k]) fail(where, `missing ${k}`);
+      for (const k of ['system', 'code', 'relation']) if (!row[k]) fail(where, `missing ${k}`);
+      // A code the publisher files this term under must carry its official term. A related ICD-11
+      // code may stand alone: its title is printed only where WHO's own title is on file.
+      if (!row.term && !(row.system === 'ICD-11-TM2' && row.relation === 'related')) fail(where, 'missing the official term');
       const sys = systems[row.system];
       if (!sys) { fail(where, `unknown system ${row.system}`); continue; }
       for (const k of ['label', 'release', 'url']) if (!sys[k]) fail(`${CODES} system ${row.system}`, `missing ${k}`);
@@ -133,7 +136,7 @@ if (fs.existsSync(CODES)) {
       if (!onHost(url, CODE_HOSTS)) fail(where, `${url} is not an official publisher of this code`);
       if (!['exact', 'related'].includes(row.relation)) fail(where, `relation must be exact or related`);
       if ('definition' in row || 'description' in row) fail(where, 'code rows carry the code and the official term only');
-      checkWording(where, row.term);
+      checkWording(where, [row.term, row.english]);
     }
   }
 }

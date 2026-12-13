@@ -1,0 +1,24 @@
+{
+  "about": "Official terminology codes for lexicon terms: the WHO International Standard Terminologies on Ayurveda (2022), the NAMASTE portal of the Ministry of Ayush (morbidity codes and Standard Ayurveda Terminology), and WHO ICD-11 Traditional Medicine Module 2. Each row gives the code and the term as its publisher writes it, and no definition. \"exact\" means the publisher files this term under the code; \"related\" means the code is a broader or neighbouring entry. WHO codes are the ones recorded in this site's own lexicon records; ICD-11 codes reached through NAMASTE are always \"related\".",
+  "systems": {
+    "WHO-IST": {
+      "label": "WHO International Standard Terminologies on Ayurveda",
+      "release": "2022",
+      "url": "https://www.who.int/publications/i/item/9789240064935",
+      "licence": "CC BY-NC-SA 3.0 IGO"
+    },
+    "NAMASTE": {
+      "label": "NAMASTE portal, Ministry of Ayush",
+      "release": "read 13 December 2026",
+      "url": "https://namaste.ayush.gov.in/ayurveda"
+    },
+    "ICD-11-TM2": {
+      "label": "WHO ICD-11, Traditional Medicine Module 2",
+      "release": "2026-01",
+      "url": "https://icd.who.int/browse/2026-01/mms/en",
+      "licence": "CC BY-ND 3.0 IGO"
+    }
+  },
+  "terms": {
+  }
+}

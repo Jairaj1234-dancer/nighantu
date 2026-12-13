@@ -1,0 +1,61 @@
+---
+/**
+ * The "Official codes" block on a lexicon page. Codes the publisher files this term under are a
+ * table of code and official term; related codes (a broader or neighbouring entry, and every
+ * ICD-11 TM2 code) are listed after it as codes only. Renders nothing for a term with no code.
+ */
+import OfficialCode from './OfficialCode.astro';
+import { codesFor, CODE_SYSTEMS } from '../lib/codes-crosswalk';
+import { show } from '../lib/show';
+
+interface Props { slug: string }
+const { slug } = Astro.props;
+const rows = codesFor(slug);
+const exact = rows.filter((r) => r.relation === 'exact' && show(r.term));
+const related = rows.filter((r) => !exact.includes(r));
+const tm2Url = (code: string) => /^[A-Z0-9]{4}$/.test(code)
+  ? `https://icd.who.int/browse/2026-01/mms/en#/http%3A%2F%2Fid.who.int%2Ficd%2Frelease%2F11%2Fmms%2F${code}`
+  : CODE_SYSTEMS['ICD-11-TM2'].url;
+const urlOf = (r: any) => r.system === 'ICD-11-TM2' ? tm2Url(r.code) : (r.url ?? CODE_SYSTEMS[r.system]?.url);
+const used = [...new Set(rows.map((r) => r.system))];
+---
+{rows.length > 0 && (
+  <section class="term-codes">
+    <h2>Official codes</h2>
+    <p>
+      Where official terminologies file this term. Each code is given with the term as its publisher
+      writes it; definitions are not reproduced.
+    </p>
+    {exact.length > 0 && (
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Code</th><th scope="col">Official term</th></tr></thead>
+          <tbody>
+            {exact.map((r) => (
+              <tr>
+                <td><OfficialCode system={r.system} code={r.code} url={urlOf(r)} release={CODE_SYSTEMS[r.system]?.release} /></td>
+                <td>{r.term}{show(r.english) && <> ({r.english})</>}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+    {related.length > 0 && (
+      <p class="related-codes">
+        <strong>Related codes</strong> (a broader or neighbouring entry, not this term itself):{' '}
+        {related.map((r, i) => <>{i > 0 && ', '}<OfficialCode system={r.system} code={r.code} url={urlOf(r)} title={r.term} release={CODE_SYSTEMS[r.system]?.release} /></>)}.
+      </p>
+    )}
+    <p class="codes-src">
+      Sources: {used.map((s, i) => <>{i > 0 && '; '}<a href={CODE_SYSTEMS[s].url} rel="noopener">{CODE_SYSTEMS[s].label}</a> ({CODE_SYSTEMS[s].release}{CODE_SYSTEMS[s].licence && <>, {CODE_SYSTEMS[s].licence}</>})</>)}.
+    </p>
+  </section>
+)}
+
+<style>
+  .term-codes .table-scroll { overflow-x: auto; margin: 1rem 0; }
+  .term-codes th, .term-codes td { text-align: left; padding: .35rem .7rem; border-top: 1px solid var(--rule); vertical-align: top; font-size: .93rem; }
+  .term-codes .related-codes, .term-codes .codes-src { font-size: .92rem; }
+  .term-codes .codes-src { color: var(--ink-soft); }
+</style>
