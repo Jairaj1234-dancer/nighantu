@@ -38,7 +38,7 @@ const range = (x: any) => (x.from === x.to ? `${U.one} ${x.from}` : `${U.many} $
 const named = c.named ?? [];
 const cited = c.citedBy ?? [];
 const scan = src.loc ? null : t.editions?.find((e: any) => e.year === '1941');
-const description = `${name} Adhyāya, ${flat ? '' : `${c.sthanaName} `}chapter ${c.n} of the ${t.title} (${loc}): ${c.verses} ${U.many}, ${topics.length} topics with ${U.one} ranges${cited.length ? `, ${cited.length} pages that cite it` : ''}, and where to read it.`;
+const description = `${name} Adhyāya, ${flat ? '' : `${c.sthanaName} `}chapter ${c.n} of the ${t.title} (${loc}): ${c.gap?.count ?? c.verses} ${U.many}, ${topics.length} topics with ${U.one} ranges${cited.length ? `, ${cited.length} pages that cite it` : ''}, and where to read it.`;
 
 const jsonld = [
   {
@@ -81,7 +81,7 @@ const jsonld = [
 
   <p class="answer">
     The <span lang="sa-Latn">{name}</span> is chapter {c.n} of {flat ? <>the {t.title}</> : <>the <span lang="sa-Latn">{c.sthanaName}</span> of the {t.title}</>},
-    cited as {loc}. In the SARIT e-text of {src.editionShort ?? 'the 1941 edition'} it runs to {c.verses} {U.many}{padas.length > 0 && <>, in {padas.length} quarters (pāda) numbered separately</>}.
+    cited as {loc}. In the SARIT e-text of {src.editionShort ?? 'the 1941 edition'} {c.gap ? <>its {U.many} are numbered up to {c.verses}, but numbers {c.gap.from} to {c.gap.to} are absent, so the chapter has {c.gap.count}</> : <>it runs to {c.verses} {U.many}</>}{padas.length > 0 && <>, in {padas.length} quarters (pāda) numbered separately</>}.
     {c.summary}
   </p>
 
@@ -92,7 +92,7 @@ const jsonld = [
       <tr><th scope="row">{sectionWord}</th><td><span lang="sa-Latn">{c.sthanaName}</span>, chapter {c.n}{ofTotal && ` of ${ofTotal}`}</td></tr>
       <tr><th scope="row">Chapter name</th><td><span lang="sa-Latn">{c.iast}</span> <span class="deva" lang="sa">{c.devanagari}</span><span class="date-src">Name from the {c.nameBasis}.</span></td></tr>
       {c.padaNames && <tr><th scope="row">Quarters</th><td>{c.padaNames.map((p: string, i: number) => <>{i > 0 && ', '}{i + 1}. <span lang="sa-Latn">{p}</span></>)}</td></tr>}
-      <tr><th scope="row">{cap(U.many)}</th><td>{c.verses}{c.padaVerses && <> ({c.padaVerses.map((v: number, i: number) => `pāda ${i + 1}: ${v}`).join(', ')})</>}<span class="date-src">{src.countNote ?? 'Last verse number in the SARIT TEI e-text, which follows the 1941 Nirnaya Sagar edition. Other printings number some verses differently.'}</span></td></tr>
+      <tr><th scope="row">{cap(U.many)}</th><td>{c.verses}{c.gap && ` (${c.gap.count} numbered; ${c.gap.from} to ${c.gap.to} absent)`}{c.padaVerses && <> ({c.padaVerses.map((v: number, i: number) => `pāda ${i + 1}: ${v}`).join(', ')})</>}<span class="date-src">{src.countNote ?? 'Last verse number in the SARIT TEI e-text, which follows the 1941 Nirnaya Sagar edition. Other printings number some verses differently.'}</span></td></tr>
       <tr><th scope="row">Citation form</th><td>{loc}.1 to {loc}.{c.padaVerses ? `${c.padaVerses.length}.${c.padaVerses.at(-1)}` : c.verses}{c.padaVerses && ' (chapter.pāda.verse)'}</td></tr>
       {c.cso && <tr><th scope="row">Charaka Samhita Online</th><td><a href={c.cso.url} rel="noopener">{c.cso.title}</a>, DOI <a href={`https://doi.org/${c.cso.doi}`} rel="noopener">{c.cso.doi}</a></td></tr>}
     </tbody>

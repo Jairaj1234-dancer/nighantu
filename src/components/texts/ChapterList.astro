@@ -13,7 +13,8 @@ const src = CHAPTER_SOURCES[slug];
 const m = src.meta;
 const total = m.sthanas.reduce((n: number, s: any) => n + s.chapters.length, 0);
 const pages = m.sthanas.reduce((n: number, s: any) => n + s.chapters.filter((c: any) => chapterOf(slug, s.slug, c.n)).length, 0);
-const verses = src.chapters.reduce((n: number, c: any) => n + (c.verses ?? 0), 0);
+/** Sum of last verse numbers, unless the chapter file gives a counted total (where numbers are skipped or doubled). */
+const verses = src.unitTotal ?? src.chapters.reduce((n: number, c: any) => n + (c.verses ?? 0), 0);
 /** What the count counts (verses unless the chapter file says otherwise), and whether there is a section level. */
 const units = src.units?.many ?? 'verses';
 const flat = src.structure === 'flat';
@@ -21,7 +22,7 @@ const flat = src.structure === 'flat';
 <h2 id="chapters">Sections and chapters</h2>
 <p>
   The SARIT e-text of {src.editionShort} divides the {m.title} into {flat ? '' : `${m.sthanas.length} sections and `}{total} chapters,
-  {verses.toLocaleString('en-IN')} numbered {units} in all. {pages} chapters have their own page, with the {src.units?.one ?? 'verse'} count, the chapter's
+  {verses.toLocaleString('en-IN')} numbered {units} in all{src.unitTotalNote && ` (${src.unitTotalNote})`}. {pages} chapters have their own page, with the {src.units?.one ?? 'verse'} count, the chapter's
   topics with {src.units?.one ?? 'verse'} ranges written for this site from the Sanskrit, and the pages here that cite it. Chapter names are
   read from the e-text; each chapter page says where.
 </p>
