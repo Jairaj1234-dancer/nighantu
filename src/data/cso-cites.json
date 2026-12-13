@@ -1,4 +1,259 @@
 {
   "about": "Charaka Samhita citations on this site that link to their chapter on Charaka Samhita Online. Keyed by the file the citation is written in, then by the record it belongs to (the record slug for data files, * for a markdown page). A citation links only where it is listed here, so a passage whose text cannot be identified with certainty stays plain. Read by src/lib/charaka-cite.mjs.",
-  "links": {}
+  "links": {
+    "content/choosing/citing-the-classical-texts.md": {
+      "*": ["Ca. Su. 1.57", "Ca. Su. 1.59-61", "Ca. Su. 12.8", "Ca.Vi.5/10-23", "Ca.Vi.5/24", "Charaka Samhita Chikitsa 15", "Charaka Samhita Nidana 1", "Charaka Samhita Nidana 4", "Charaka Samhita Sutra 1", "Charaka Samhita Sutra 16", "Charaka Samhita Sutra 17", "Charaka Samhita Sutra 21", "Charaka Samhita Sutra 23", "Charaka Samhita Sutra 7", "Charaka Samhita Sutra 9", "Charaka Samhita Vimana 2", "Charaka Samhita Vimana 4", "Charaka Samhita Vimana 5", "Charaka Samhita Vimana 8", "Vimanasthana 2", "Vimanasthana 8", "Vimanasthana 8.110"]
+    },
+    "content/device/nasya-dropper-nasya-administration-chair.md": {
+      "*": ["Siddhisthana Chapter 9"]
+    },
+    "content/formulation/arishtaka.md": {
+      "*": ["Charaka Chikitsasthana 24.160"]
+    },
+    "content/formulation/avaleha.md": {
+      "*": ["Charaka Chikitsasthana 1.1"]
+    },
+    "content/formulation/krimighna-vati.md": {
+      "*": ["Vimana Sthana, Chapter 7"]
+    },
+    "content/herb/kshavaka.md": {
+      "*": ["Charaka Samhita, Sutrasthana 4"]
+    },
+    "content/herb/tanduliyaka.md": {
+      "*": ["Charaka (Sutrasthana 27.94"]
+    },
+    "content/practice/anuvasana-niruha-krama.md": {
+      "*": ["Caraka Siddhisthāna 1"]
+    },
+    "content/practice/asthi-rasayana.md": {
+      "*": ["Caraka Cikitsā 1.4", "Caraka Cikitsāsthāna 1", "Caraka Cikitsāsthāna 1.4"]
+    },
+    "content/practice/baspa-sveda.md": {
+      "*": ["Caraka Saṃhitā Sūtrasthāna 14", "Caraka Sūtrasthāna 14"]
+    },
+    "content/practice/brahma-rasayana.md": {
+      "*": ["Caraka Cikitsā-sthāna 1.1"]
+    },
+    "content/practice/choorna-pinda-sveda.md": {
+      "*": ["Caraka Sūtrasthāna 14"]
+    },
+    "content/practice/jambira-pinda-sveda.md": {
+      "*": ["Caraka Sūtrasthāna 14"]
+    },
+    "content/practice/jihva-nirlekhana.md": {
+      "*": ["Caraka Saṃhitā, Sūtrasthāna 5"]
+    },
+    "content/practice/kavala-gandusha.md": {
+      "*": ["Caraka Saṃhitā, Sūtrasthāna 5"]
+    },
+    "content/practice/kutipraveshika-rasayana.md": {
+      "*": ["Caraka Cikitsā-sthāna 1.1"]
+    },
+    "content/practice/kutipraveshika-vajikarana.md": {
+      "*": ["Caraka Cikitsā 2", "Caraka Cikitsā-sthāna 2"]
+    },
+    "content/practice/matra-basti.md": {
+      "*": ["Siddhi Sthāna 4"]
+    },
+    "content/practice/medhya-rasayana.md": {
+      "*": ["Caraka Saṃhitā, Cikitsāsthāna 1.3"]
+    },
+    "content/practice/mukha-abhyanga-intensive.md": {
+      "*": ["Caraka Sūtra 5"]
+    },
+    "content/practice/nadi-sveda.md": {
+      "*": ["Caraka Sūtra 14"]
+    },
+    "content/practice/nasya.md": {
+      "*": ["Caraka Siddhisthāna 9", "Caraka Sūtrasthāna 5"]
+    },
+    "content/practice/navara-kizhi.md": {
+      "*": ["Caraka Sūtrasthāna 14"]
+    },
+    "content/practice/niruha-basti.md": {
+      "*": ["Caraka Siddhisthāna 1"]
+    },
+    "content/practice/pada-prakshalana.md": {
+      "*": ["Caraka Sūtrasthāna 5"]
+    },
+    "content/practice/patra-pinda-sveda-specialty.md": {
+      "*": ["Caraka Sūtrasthāna 14"]
+    },
+    "content/practice/patra-pinda-sveda.md": {
+      "*": ["Caraka Sūtrasthāna 14"]
+    },
+    "content/practice/sarvanga-vamana.md": {
+      "*": ["Caraka Saṃhitā Sūtrasthāna 15"]
+    },
+    "content/practice/snehapana.md": {
+      "*": ["Caraka Saṃhitā Sūtrasthāna 13", "Caraka Sūtrasthāna 13"]
+    },
+    "content/practice/svedana.md": {
+      "*": ["Caraka Sūtrasthāna 14"]
+    },
+    "content/practice/tikshna-nasya.md": {
+      "*": ["Siddhi Sthāna 9"]
+    },
+    "content/practice/vatatapika-rasayana.md": {
+      "*": ["Caraka Cikitsā 1.1", "Caraka Cikitsāsthāna 1.1"]
+    },
+    "content/text/ashtanga-hridaya.md": {
+      "*": ["Charaka Chikitsasthana 1.1"]
+    },
+    "src/data/concepts.json": {
+      "agni-and-digestion": ["Charaka Chikitsasthana 15", "Charaka Ci.15", "Charaka Ci.15/70", "Charaka Vimana 6", "Charaka Vimanasthana 6", "Vimanasthana 6"],
+      "ahara-vidhi": ["Charaka Sutrasthana 26", "Charaka Sutrasthana 27", "Charaka Sutrasthana 5", "Charaka Vimana 1", "Charaka Vimanasthana 1", "Vimanasthana 1"],
+      "ama-formation": ["Charaka Vi.2", "Vimanasthana 2"],
+      "chikitsa-sutra": ["Ca.Su.1.124-126", "Ca.Su.1.134", "Ca.Su.1.44-45", "Ca.Su.10", "Ca.Su.10.3-5", "Ca.Su.11.54", "Ca.Su.11.55", "Ca.Su.22", "Ca.Su.22.12", "Ca.Su.22.4", "Ca.Su.22.44", "Ca.Su.23.3-23", "Ca.Su.23.40", "Ca.Su.9.3", "Ca.Su.9.4-5", "Charaka Samhita, Sutrasthana, chapter 10", "Charaka Samhita, Sutrasthana, chapter 23"],
+      "dhatu-formation": ["Charaka Chikitsasthana 15", "Charaka Chikitsasthana 15.13-15", "Charaka Chikitsasthana 15.16", "Charaka Chikitsasthana 15.16-15", "Charaka Chikitsasthana 15.17-15", "Charaka Chikitsasthana 15.21", "Charaka Chikitsasthana 15.36"],
+      "dinacharya-rationale": ["Charaka Samhita, Sutrasthana 5", "Charaka Samhita, Sutrasthana 7", "Charaka Sutrasthana 5", "Charaka Sutrasthana 6", "Charaka Sutrasthana 7", "Charaka Sutrasthana 8"],
+      "disease-classification": ["Charaka Sutra 11.44", "Charaka Sutra 20", "Charaka Sutra 20.2", "Charaka Vimana 6/3", "Vimana Sthana 6/3", "Vimanasthana 1"],
+      "dosha-dushya-sammurchana": ["Charaka (Nidana 4", "Charaka Chikitsa 28/20-23", "Charaka Chikitsasthana 28/20-23", "Charaka Nidana 1", "Charaka Nidana 4", "Charaka Sutra 24", "Charaka Sutra 24/48", "Charaka Sutra 28", "Charaka Sutra 28/31-33", "Charaka Sutrasthana 24/48", "Charaka Sutrasthana 28", "Charaka Vimana 5/3", "Charaka Vimana 6/7", "Vimanasthana 6"],
+      "kala-parinama": ["Charaka Sharira 1.122", "Charaka Sutra 6", "Charaka Vimana 3"],
+      "manas-in-health": ["Charaka Nidana 8", "Charaka Samhita, Vimanasthana 8", "Charaka Sharirasthana 4", "Charaka Su. 1.57", "Charaka Su. 1.58", "Charaka Su. 11.45", "Vimanasthana 8"],
+      "nidana-panchaka": ["Charaka Vi. 1/2"],
+      "ojas-and-immunity": ["Ca.Su. 28/7", "Charaka Samhita, Sutrasthana 28", "Charaka Sharirasthana 7", "Charaka Sutrasthana 17", "Charaka Sutrasthana 28", "Charaka Sutrasthana 30"],
+      "panchakarma-rationale": ["Ca.Su.13.80-81", "Ca.Su.2.34-35", "Ch.Su.13.80-81", "Ch.Su.16.20", "Charaka Su.16", "Charaka Sutrasthana 15", "Charaka Sutrasthana 16"],
+      "prajnaparadha": ["Charaka Vimana 3"],
+      "rasayana-theory": ["Charaka Chikitsasthana 1", "Charaka Chikitsasthana 2", "Vimanasthana 5"],
+      "ritucharya-rationale": ["Charaka Samhita, Sutrasthana 6", "Charaka Sutrasthana 6", "Charaka Sutrasthana 6.41"],
+      "roga-marga": ["Ca.Ci.28", "Ca.Ci.28/72-74", "Ca.Ci.28/74", "Ca.Su.11", "Ca.Su.11/48", "Ca.Su.11/48-49", "Ca.Su.11/49", "Ca.Su.28/31", "Ca.Su.28/31-33", "Ca.Su.28/32", "Ca.Su.28/33"],
+      "sadhya-asadhya": ["Ca.In.12/62-64", "Ca.In.12/65", "Ca.In.12/65-66", "Ca.In.12/66", "Ca.In.2/3", "Ca.In.2/5", "Ca.In.2/6", "Ca.Su.10", "Ca.Su.10/10", "Ca.Su.10/11-13", "Ca.Su.10/11-20", "Ca.Su.10/14-16", "Ca.Su.10/15", "Ca.Su.10/17", "Ca.Su.10/17-18", "Ca.Su.10/19", "Ca.Su.10/19-20", "Ca.Su.10/20", "Ca.Su.10/7-8", "Ca.Su.10/8", "Ca.Su.10/9", "Ca.Su.18/39", "Ca.Su.18/39-41", "Ca.Su.18/40", "Ca.Su.18/41"],
+      "samprapti": ["Charaka Nidana 1"],
+      "shodhana-shamana": ["Ca.Si.1.16-17", "Ca.Si.2.8", "Ca.Su.16.13-16", "Ca.Su.16.17-19", "Ca.Su.22.18", "Ca.Su.22.9", "Ch.Su.16.17-19", "Ch.Su.16.20", "Charaka Su. 15.16", "Charaka Su.16.13-16", "Charaka Su.16.20", "Vimanasthana 5"],
+      "srotas-system": ["Ca.Vi.5", "Ca.Vi.5/10-23", "Ca.Vi.5/24", "Ca.Vi.5/25", "Ca.Vi.5/3", "Ca.Vi.5/3-4", "Ca.Vi.5/5", "Ca.Vi.5/5-7", "Ca.Vi.5/7", "Ca.Vi.5/9", "Charaka Vimana 5/7", "Charaka Vimana 5/9", "Vimana Sthana 5"],
+      "swasthya-definition": ["Charaka Sutrasthana 5", "Vimanasthana 6.12", "Vimanasthana 8.94"],
+      "tissue-need-and-lack": ["Charaka Sutrasthana 1.44-45", "Charaka Sutrasthana 21.17", "Charaka Sutrasthana 21.4", "Charaka Sutrasthana 23"],
+      "tridosha-theory": ["Ca. Su. 1.57", "Ca. Su. 1.59", "Ca. Su. 1.59-61", "Ca. Su. 1.60", "Ca. Su. 1.61", "Ca. Su. 12.8"],
+      "vega-dharana": ["Charaka Su 7", "Charaka Su 7.10", "Charaka Su 7.6", "Charaka Sutrasthana 11"],
+      "vyadhikshamatva": ["Ca.Su. 30.11", "Ca.Su. 30.7-11", "Charaka Su. 28.7"]
+    },
+    "src/data/lexicon-meanings.json": {
+      "adana-kala": ["Charaka Samhita, Sutrasthana 6"],
+      "agni": ["Charaka Samhita, Chikitsasthana 15"],
+      "agnimandya": ["Charaka Samhita, Cikitsasthana 15"],
+      "ahara-shakti": ["Charaka Samhita, Vimanasthana 8"],
+      "ahara-vidhi-vidhana": ["Charaka Samhita, Vimanasthana 1"],
+      "ahitayu": ["Charaka Samhita, Sutrasthana 30"],
+      "ama-visha": ["Charaka Samhita, Sutrasthana 26"],
+      "amla": ["Charaka Samhita, Sutrasthana 26"],
+      "anupana": ["Charaka Samhita, Sutrasthana 27"],
+      "anupashaya": ["Charaka Samhita, Nidanasthana 1"],
+      "anurasa": ["Charaka Samhita, Sutrasthana 26"],
+      "apara-ojas": ["Charaka Samhita, Sharirasthana 7"],
+      "asadhya": ["Charaka Samhita, Sutrasthana 10"],
+      "ayu": ["Charaka Samhita, Sutrasthana 1"],
+      "ayurveda": ["Charaka Samhita, Sutrasthana 1"],
+      "bala-vriddhi": ["Charaka Samhita, Sharirasthana 6"],
+      "dashavidha-pariksha": ["Charaka Samhita, Vimanasthana 8"],
+      "dhatu": ["Charaka Samhita, Chikitsasthana 15"],
+      "dhatu-poshana": ["Charaka Samhita, Cikitsasthana 15"],
+      "dosha": ["Charaka Samhita, Sutrasthana 1"],
+      "dosha-kshaya": ["Charaka Samhita, Sutrasthana 17"],
+      "drava": ["Charaka Samhita, Sutrasthana 26"],
+      "dravya": ["Charaka Samhita, Sutrasthana 1"],
+      "duhkhayu": ["Charaka Samhita, Sutrasthana 30"],
+      "guru": ["Charaka Samhita, Sutrasthana 22"],
+      "gurvadi-guna": ["Charaka Samhita, Sutrasthana 26"],
+      "hetu": ["Charaka Samhita, Nidanasthana 1"],
+      "hitayu": ["Charaka Samhita, Sutrasthana 30"],
+      "indriya-artha": ["Charaka Samhita, Sutrasthana 8"],
+      "karma-dravyaguna": ["Charaka Samhita, Sutrasthana 1"],
+      "kashaya": ["Charaka Samhita, Sutrasthana 26"],
+      "kathina": ["Charaka Samhita, Sutrasthana 26"],
+      "katu": ["Charaka Samhita, Sutrasthana 26"],
+      "khara": ["Charaka Samhita, Sutrasthana 1"],
+      "krichchhrasadhya": ["Charaka Samhita, Sutrasthana 10"],
+      "laghu": ["Charaka Samhita, Sutrasthana 1"],
+      "lakshana": ["Charaka Samhita, Nidanasthana 1"],
+      "langhana-pachana": ["Charaka Samhita, Vimanasthana 3"],
+      "lavana": ["Charaka Samhita, Sutrasthana 26"],
+      "loka-purusha-samya": ["Charaka Samhita, Sharirasthana 5"],
+      "madhura": ["Charaka Samhita, Sutrasthana 26"]
+    },
+    "src/data/lexicon.json": {
+      "achara-rasayana": ["Ca.Su.7.26-29", "Ca.Su.8"],
+      "adana-kala": ["Ca.Su.6.4-5", "Caraka Su.6.6"],
+      "adharaniya-vega": ["Ca.Su.7.26-29"],
+      "agni": ["Ca.Sū.12.11", "Charaka Sū.12.11"],
+      "agnimandya": ["Ca.Ci.15.42", "Ca.Ci.15.42-44", "Ca.Ci.15.44", "Ca.Ci.15.56", "Ca.Su.20", "Ca.Su.20/17", "Ca.Sū.20"],
+      "ahara": ["Ca.Su.27"],
+      "ahara-shakti": ["Vimanasthana 8"],
+      "ahara-vidhi-vidhana": ["Ca.Su.5", "Ca.Vi.1.21"],
+      "akasha": ["Ca.Sū. 1.48", "Ca.Śā. 1.27-29", "Ca.Śā. 5.4", "Caraka Sū. 26"],
+      "ama": ["Ca.Ci.15.15", "Ca.Ci.15.56", "Ca.Ci.15.75"],
+      "ama-visha": ["Ca.Ci.15.45-46", "Ca.Ci.15.46", "Ca.Sū.26", "Ca.Sū.26.102", "Ca.Sū.26.102-103", "Charaka Cikitsā 15"],
+      "amla": ["Ca.Su.1.60", "Ca.Su.26.28", "Ca.Su.26.43"],
+      "anupana": ["Ca.Su.27", "Ca.Su.27.327-328"],
+      "anurasa": ["Ca.Su.26.28"],
+      "apana-vata": ["Charaka Ci.28.10", "Charaka Ci.28.10-11"],
+      "apara-ojas": ["Ca.Śā.7", "Ca.Śā.7/15"],
+      "apathya": ["Ca.Su.25.31", "Ca.Su.25.45-46", "Ca.Su.25.46"],
+      "artavavaha-srotas": ["Ca.Vi.5"],
+      "asadhya": ["Caraka Su. 10/9"],
+      "asatmyendriyartha-samyoga": ["Ca.Sū.1.54", "Ca.Sū.11.39-41", "Ca.Sū.11.42", "Ca.Sū.8.12", "Vimānasthāna 6", "Vimānasthāna 6.6"],
+      "ashtavidha-pariksha": ["Caraka Vi. 8/94"],
+      "asthi-dhatu": ["Charaka Chikitsasthana 15", "Charaka Vimanasthana 8"],
+      "atipravritti": ["Ca.Vi.5/24"],
+      "atma": ["Ca.Śā.1.16", "Ca.Śā.1.72"],
+      "ayu": ["Charaka Su 1.42", "Charaka Sutrasthana 1.42"],
+      "ayurveda": ["Charaka Su 1.41", "Charaka Su 1.43", "Charaka Su 30.26"],
+      "bala-vriddhi": ["CS Sū. 28.7", "CS Śā. 6.12", "CS Śā. 6.13"],
+      "bhutagni": ["Ca.Ci.15.13"],
+      "brimhana": ["Ca.Su.22.10", "Ca.Su.22.11", "Ca.Su.22.13-14", "Ca.Su.22.9-10"],
+      "buddhi": ["Ca.Sū.11.39-41", "Ca.Sū.8.12", "Ca.Śā.1.21-23", "Ca.Śā.1.23"],
+      "chikitsa": ["Ca.Su.1.53", "Ca.Su.11.54", "Ca.Su.16.34", "Ca.Su.22", "Ca.Su.9.5"],
+      "daiva-vyapashraya": ["Ca.Su.11", "Ca.Su.11.54"],
+      "dashavidha-pariksha": ["Caraka Vi. 8"],
+      "deha-prakriti": ["Charaka Sharirasthana 4/36"],
+      "dharaniya-vega": ["Ca.Ci.1.4", "Ca.Su.7.3-4", "Ca.Su.8"],
+      "dhatu": ["Charaka Sutrasthana 28"],
+      "dhatu-agni": ["Ca.Ci.15", "Ca.Sū.28.3"],
+      "dhatu-poshana": ["Ca.Sū.28.4"],
+      "dhatu-sara": ["Ca.Vi.8", "Charaka Vimanasthana 8"],
+      "dhatvagni": ["Ca.Ci.15.15", "Ca.Ci.15.39"],
+      "dinacharya": ["Ca.Su.5", "Ca.Su.6", "Ca.Su.8"],
+      "dosha": ["Charaka Sutrasthana 1/57", "Charaka Sutrasthana 17/117"],
+      "dosha-gati": ["Charaka Sutrasthana 17", "Charaka Sutrasthana 17/113"],
+      "dosha-kshaya": ["Charaka Nidana 4", "Charaka Sutrasthana 17", "Charaka Sutrasthana 17/63", "Charaka Sutrasthana 17/7"],
+      "dosha-prakopa": ["Charaka Sutrasthana 17", "Charaka Sutrasthana 17/114"],
+      "dosha-prakriti": ["Charaka Vi 8/95", "Vimanasthana 8"],
+      "dosha-prashamana": ["Charaka Sutrasthana 17/114"],
+      "dosha-vriddhi": ["Charaka Sutrasthana 17/62"],
+      "drava": ["Charaka Sutrasthana 1.60"],
+      "dravya": ["Ca.Su.1.48", "Ca.Su.1.51"],
+      "guna": ["Ca.Su.1.49", "Ca.Su.1.51"],
+      "guru": ["Ca.Su.26.43", "Charaka Su.26.43"],
+      "gurvadi-guna": ["Ca.Su.1.49", "Charaka Sutrasthana 1"],
+      "hetu": ["Ca. Ni. 1.10", "Ca. Ni. 1.3", "Ca. Vi. 8.57"],
+      "indriya": ["Ca.Sū.8.10", "Ca.Sū.8.12", "Ca.Sū.8.3", "Caraka (Sū.8.4", "Caraka Sū.8.4"],
+      "indriya-artha": ["Ca.Śā.1.17", "Ca.Śā.1.20"],
+      "jala": ["Ca.Sū. 26.11", "Ca.Sū. 26.8", "Ca.Śā. 4.6", "Caraka Su 26.11", "Caraka Sū. 26"],
+      "jatharagni": ["Ca.Ci.15.39", "Ca.Ci.15.56"],
+      "jnanendriya": ["Ca.Sa.1.24", "Ca.Sū.8", "Ca.Sū.8.10", "Ca.Śā.1.17", "Caraka Śā.1"],
+      "kala": ["Ca.Sū.11.42", "Ca.Sū.11.42-43", "Vimānasthāna 6"],
+      "kapha": ["Charaka Sutrasthana 17/117"],
+      "karana": ["Ca.Su.1.51", "Ca.Vi.8.69", "Ca.Vi.8.70"],
+      "karma": ["Ca.Su.1.49", "Ca.Su.1.52", "Ca.Su.26.10", "Ca.Vi.8.77"],
+      "karma-dravyaguna": ["Ca.Su.1.49", "Ca.Su.1.50-51", "Ca.Su.1.52", "Ca.Su.26.10", "Ca.Vi.3"],
+      "karmendriya": ["Ca.Sū.11.39", "Ca.Sū.8.14", "Ca.Śā.1.25-26", "Ca.Śā.1.26", "Caraka Śā.1.26"],
+      "karya": ["Ca.Su.1.52", "Ca.Su.1.53", "Ca.Vi.8.84"],
+      "kashaya": ["Ca.Su.26.43"],
+      "katu": ["Ca.Su. 26.43"],
+      "khara": ["Ca.Su. 1.59"],
+      "kitta": ["Charaka Chi 15/15", "Charaka Chi 15/18", "Charaka Chi 15/18-19", "Charaka Su 28/4"],
+      "koshtha": ["CS Sū. 11.48"],
+      "kshira-dadhi-nyaya": ["Ca.Ci.15", "Ca.Su.28.4"],
+      "laghu": ["Ca.Su. 26.11"],
+      "lakshana": ["Ca. Ni. 1.8", "Ca. Ni. 1.9"],
+      "langhana": ["Ca.Su.16.20", "Ca.Su.22.10", "Ca.Su.22.18", "Ca.Su.22.9"],
+      "langhana-pachana": ["Ca.Ci. 15", "Ca.Su. 16.20", "Ca.Su. 22", "Ca.Su. 22.18", "Ca.Su. 22.20-21", "Ca.Vi. 3.43", "Ca.Vi. 3.44", "Vimana Sthana 3"],
+      "lavana": ["Ca.Su. 26.9"],
+      "loka-purusha-samya": ["Charaka Sha 5", "Charaka Sha 5.4"],
+      "mala-kshaya": ["Ca.Si.9/34", "Ca.Su.17/70", "Ca.Su.17/71", "Charaka Su 17", "Charaka Su 17/72"]
+    },
+    "src/data/prakriti.json": {
+      "*": ["Ca. Vi. 8.96", "Ca. Vi. 8.97", "Ca. Vi. 8.98", "Caraka Samhita Vimanasthana 8.95-100", "Caraka Samhita, Vimanasthana 8.95-100"]
+    }
+  }
 }
