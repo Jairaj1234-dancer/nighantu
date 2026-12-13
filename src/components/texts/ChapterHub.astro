@@ -81,7 +81,7 @@ const jsonld = [
 
   <p class="answer">
     The <span lang="sa-Latn">{name}</span> is chapter {c.n} of {flat ? <>the {t.title}</> : <>the <span lang="sa-Latn">{c.sthanaName}</span> of the {t.title}</>},
-    cited as {loc}. In the SARIT e-text of {src.editionShort ?? 'the 1941 edition'} {c.gap ? <>its {U.many} are numbered up to {c.verses}, but numbers {c.gap.from} to {c.gap.to} are absent, so the chapter has {c.gap.count}</> : <>it runs to {c.verses} {U.many}</>}{padas.length > 0 && <>, in {padas.length} quarters (pāda) numbered separately</>}.
+    cited as {loc}. In the SARIT e-text of {src.editionShort ?? 'the 1941 edition'} {c.gap ? <>its {U.many} are numbered up to {c.verses}, but numbers {c.gap.from} to {c.gap.to} are absent, so the chapter has {c.gap.count}</> : `it runs to ${c.verses} ${U.many}`}{padas.length > 0 && <>, in {padas.length} quarters (pāda) numbered separately</>}.
     {c.summary}
   </p>
 
