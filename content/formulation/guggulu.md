@@ -68,12 +68,12 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Guggulus-Resin-Based/Guggulu/meta
 
 ## How is it used traditionally?
 
-Sushruta Samhita has an entire chapter (Guggulu Kalpa) dedicated to it. Described in Charaka as Medohara (fat-reducing). Base for many compound formulations.
+The Sushruta Samhita has no separate chapter on guggulu. It describes the resin in the chapter on the major vata disorders (Cikitsasthana 5.40-45, Trikamji numbering) as fragrant, light, subtle, sharp, hot, pungent in taste and after digestion, laxative (sara), good for the heart (hridya), unctuous and slimy; fresh guggulu as nourishing (brimhana) and old guggulu as reducing (apakarshana). Base for many compound formulations.
 
 ## Where is it described in the classical texts?
 
 - Charaka Samhita
-- Sushruta Samhita (Guggulu Kalpa)
+- Sushruta Samhita (Cikitsasthana 5.35 and 5.40-45)
 - Bhavaprakasha Nighantu
 - Sharangadhara Samhita
 
