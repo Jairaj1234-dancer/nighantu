@@ -198,10 +198,13 @@
      "part": "root",
      "names": [
       {
+       "name": "Karaviradya Taila"
+      },
+      {
        "name": "Brhanmaricadya Taila"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Karavira (root)"
@@ -650,6 +653,24 @@
       "Vranapaha",
       "Garbhanirodhaka"
      ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Gunja (seed)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "seed",
+     "names": [
+      {
+       "name": "Mrtasanjivani Gutika",
+       "href": "/formulation/mrtasanjivani-gutika/"
+      },
+      {
+       "name": "Gunjabhadra Rasa"
+      }
+     ],
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol I, monograph Gunja (seed)"
@@ -1188,6 +1209,9 @@
        "href": "/formulation/madhukasava/"
       },
       {
+       "name": "Mrdvikasava"
+      },
+      {
        "name": "Karpuradyarka"
       },
       {
@@ -1210,7 +1234,7 @@
        "name": "Guducyadi Taila"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol IV, monograph Agaru (heart wood)"
@@ -1462,10 +1486,13 @@
        "href": "/formulation/maha-pancagavya-ghrita/"
       },
       {
+       "name": "Laksmi Vilasa Rasa"
+      },
+      {
        "name": "Nyagrodhadi Gana Kvatha"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Nicula (fruit)"
@@ -2540,7 +2567,8 @@
        "href": "/formulation/kanakasava/"
       },
       {
-       "name": "Ekangavira Rasa"
+       "name": "Ekangavira Rasa",
+       "href": "/formulation/ekangavira-rasa/"
       },
       {
        "name": "Puspadhanva Rasa"
@@ -2556,9 +2584,12 @@
       },
       {
        "name": "Visatinduka Taila"
+      },
+      {
+       "name": "Dhattura Taila"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol IV, monograph Dhattura (whole plant)"
@@ -3322,11 +3353,15 @@
        "href": "/formulation/nilikadya-taila/"
       },
       {
+       "name": "Astavarga Kvatha Curna",
+       "href": "/formulation/astavarga-kvatha-churna/"
+      },
+      {
        "name": "Rasnairandadi Kvatha Curna",
        "href": "/formulation/rasnairandadi-kvatha-churna/"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Sahacara (whole plant)"
@@ -3523,9 +3558,12 @@
       },
       {
        "name": "Trayamana kvatha"
+      },
+      {
+       "name": "Maha paisacika ghrta"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Trayamana (rhizome)"
@@ -4580,6 +4618,10 @@
      "part": "root",
      "terms": [
       "Tridosahara",
+      "Rasayana",
+      "Mutravirecaniya",
+      "Stanyajanana",
+      "Pipasahara",
       "Kusthaghna",
       "Dahaprasamana",
       "Vamaka"
@@ -5022,13 +5064,13 @@
     "field": "apiMonograph",
     "value": {
      "vol": "V",
-     "title": "Ks Irakakoli",
+     "title": "Ksirakakoli",
      "part": "bulb",
      "printedName": "Fritillaria roylei",
      "family": "Liliaceae"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Ks Irakakoli (bulb)"
+    "loc": "Part I, Vol V, monograph Ksirakakoli (bulb)"
    },
    {
     "field": "rasa",
@@ -5039,7 +5081,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Ks Irakakoli (bulb)"
+    "loc": "Part I, Vol V, monograph Ksirakakoli (bulb)"
    },
    {
     "field": "guna",
@@ -5051,7 +5093,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Ks Irakakoli (bulb)"
+    "loc": "Part I, Vol V, monograph Ksirakakoli (bulb)"
    },
    {
     "field": "virya",
@@ -5062,7 +5104,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Ks Irakakoli (bulb)"
+    "loc": "Part I, Vol V, monograph Ksirakakoli (bulb)"
    },
    {
     "field": "vipaka",
@@ -5073,7 +5115,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Ks Irakakoli (bulb)"
+    "loc": "Part I, Vol V, monograph Ksirakakoli (bulb)"
    },
    {
     "field": "karma",
@@ -5082,6 +5124,10 @@
      "terms": [
       "Vatahara",
       "Pittahara",
+      "Rasayana",
+      "Brmhana",
+      "Sukravardhaka",
+      "Vrsya",
       "Stanyajanana",
       "Kaphakara",
       "Trsnahara",
@@ -5090,7 +5136,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Ks Irakakoli (bulb)"
+    "loc": "Part I, Vol V, monograph Ksirakakoli (bulb)"
    },
    {
     "field": "formulations",
@@ -5120,7 +5166,7 @@
      "notLegible": 1
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Ks Irakakoli (bulb)"
+    "loc": "Part I, Vol V, monograph Ksirakakoli (bulb)"
    },
    {
     "field": "dose",
@@ -5129,7 +5175,7 @@
      "text": "3-5 g in the powder form"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Ks Irakakoli (bulb)"
+    "loc": "Part I, Vol V, monograph Ksirakakoli (bulb)"
    },
    {
     "field": "constituents",
@@ -5138,7 +5184,7 @@
      "text": "Alkaloids Kashimirine (imperialine), peimine, Peimisine, Propeimine, Peimiphine and Peimitidine"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Ks Irakakoli (bulb)"
+    "loc": "Part I, Vol V, monograph Ksirakakoli (bulb)"
    },
    {
     "field": "locator",
@@ -5585,13 +5631,13 @@
     "field": "apiMonograph",
     "value": {
      "vol": "III",
-     "title": "Sal I",
+     "title": "Sali",
      "part": "fruit",
      "printedName": "Oryza sativa",
      "family": "Poaceae"
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Sal I (fruit)"
+    "loc": "Part I, Vol III, monograph Sali (fruit)"
    },
    {
     "field": "rasa",
@@ -5606,7 +5652,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Sal I (fruit)"
+    "loc": "Part I, Vol III, monograph Sali (fruit)"
    },
    {
     "field": "guna",
@@ -5618,7 +5664,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Sal I (fruit)"
+    "loc": "Part I, Vol III, monograph Sali (fruit)"
    },
    {
     "field": "virya",
@@ -5629,7 +5675,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Sal I (fruit)"
+    "loc": "Part I, Vol III, monograph Sali (fruit)"
    },
    {
     "field": "vipaka",
@@ -5640,7 +5686,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Sal I (fruit)"
+    "loc": "Part I, Vol III, monograph Sali (fruit)"
    },
    {
     "field": "karma",
@@ -5661,7 +5707,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Sal I (fruit)"
+    "loc": "Part I, Vol III, monograph Sali (fruit)"
    },
    {
     "field": "formulations",
@@ -5674,12 +5720,15 @@
       {
        "name": "Dadhika Ghrta",
        "href": "/formulation/dadhika-ghrita/"
+      },
+      {
+       "name": "Tandulodakam"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Sal I (fruit)"
+    "loc": "Part I, Vol III, monograph Sali (fruit)"
    },
    {
     "field": "dose",
@@ -5688,7 +5737,7 @@
      "text": "100 ml Tandulodaka"
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Sal I (fruit)"
+    "loc": "Part I, Vol III, monograph Sali (fruit)"
    },
    {
     "field": "constituents",
@@ -5697,31 +5746,31 @@
      "text": "Carbohydrate -Starch"
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Sal I (fruit)"
+    "loc": "Part I, Vol III, monograph Sali (fruit)"
    },
    {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
      "place": "Dhānya varga (9)",
-     "verses": "14-15",
+     "verses": "7-13",
      "numbering": "e-Nighantu",
      "href": "/bhavaprakasha/dhanya-varga/"
     },
     "src": "bhpr",
-    "loc": "BhPr Nigh Dhānya varga, 14-15"
+    "loc": "BhPr Nigh Dhānya varga, 7-13"
    },
    {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Śālyādi varga (16)",
-     "verses": "15-16",
+     "verses": "5-7",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/salyadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Śālyādi varga, counters 15-16"
+    "loc": "RājNigh, Śālyādi varga, counters 5-7"
    },
    {
     "field": "satGana",
@@ -6072,9 +6121,15 @@
      "names": [
       {
        "name": "Kravyada Rasa"
+      },
+      {
+       "name": "Canakamla"
+      },
+      {
+       "name": "Canakadi Lepa"
       }
      ],
-     "notLegible": 2
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Canaka (whole plant)"
@@ -6100,6 +6155,7 @@
    {
     "field": "sanskritSynonyms",
     "value": [
+     "Harimanthah",
      "Sakalapriya",
      "Vajimantha"
     ],
@@ -6370,13 +6426,13 @@
     "field": "apiMonograph",
     "value": {
      "vol": "VI",
-     "title": "Elay Alukam",
+     "title": "Elavalukam",
      "part": "stem bark",
      "printedName": "Prunus avium",
      "family": "Rosaceae"
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Elay Alukam (stem bark)"
+    "loc": "Part I, Vol VI, monograph Elavalukam (stem bark)"
    },
    {
     "field": "rasa",
@@ -6388,7 +6444,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Elay Alukam (stem bark)"
+    "loc": "Part I, Vol VI, monograph Elavalukam (stem bark)"
    },
    {
     "field": "guna",
@@ -6399,7 +6455,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Elay Alukam (stem bark)"
+    "loc": "Part I, Vol VI, monograph Elavalukam (stem bark)"
    },
    {
     "field": "virya",
@@ -6410,7 +6466,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Elay Alukam (stem bark)"
+    "loc": "Part I, Vol VI, monograph Elavalukam (stem bark)"
    },
    {
     "field": "vipaka",
@@ -6421,7 +6477,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Elay Alukam (stem bark)"
+    "loc": "Part I, Vol VI, monograph Elavalukam (stem bark)"
    },
    {
     "field": "karma",
@@ -6436,7 +6492,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Elay Alukam (stem bark)"
+    "loc": "Part I, Vol VI, monograph Elavalukam (stem bark)"
    },
    {
     "field": "dose",
@@ -6445,7 +6501,7 @@
      "text": "Curna (powder) : 1 to 3 g"
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Elay Alukam (stem bark)"
+    "loc": "Part I, Vol VI, monograph Elavalukam (stem bark)"
    },
    {
     "field": "sanskritSynonyms",
@@ -6455,7 +6511,7 @@
      "Eluka"
     ],
     "src": "api",
-    "loc": "Part I, Vol V, monograph Elavalukam (seed)"
+    "loc": "Part I, Vol VI, monograph Elavalukam (root)"
    },
    {
     "field": "locator",
@@ -7083,10 +7139,25 @@
        "href": "/formulation/brahmi-vati/"
       },
       {
+       "name": "Rasnadikasaya"
+      },
+      {
+       "name": "Rasnadarvadi Kasaya"
+      },
+      {
+       "name": "Rasnapancakam"
+      },
+      {
+       "name": "Rasna Saptakam"
+      },
+      {
+       "name": "Rasnasunthyadi Kasaya"
+      },
+      {
        "name": "Rasnairandadi Kasaya"
       }
      ],
-     "notLegible": 5
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Kulanjana (rhizome)"
@@ -7196,13 +7267,13 @@
     "field": "apiMonograph",
     "value": {
      "vol": "V",
-     "title": "K Aliy Aka",
+     "title": "Kaliyaka",
      "part": "root and stem",
      "printedName": "Coscinium fenestratum",
      "family": "Menispermaceae"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph K Aliy Aka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
    },
    {
     "field": "rasa",
@@ -7213,7 +7284,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph K Aliy Aka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
    },
    {
     "field": "guna",
@@ -7225,7 +7296,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph K Aliy Aka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
    },
    {
     "field": "virya",
@@ -7236,7 +7307,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph K Aliy Aka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
    },
    {
     "field": "vipaka",
@@ -7247,7 +7318,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph K Aliy Aka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
    },
    {
     "field": "karma",
@@ -7263,7 +7334,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph K Aliy Aka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
    },
    {
     "field": "sanskritSynonyms",
@@ -7274,7 +7345,7 @@
      "Kaleyaka"
     ],
     "src": "api",
-    "loc": "Part I, Vol V, monograph K Aliy Aka (root and stem)"
+    "loc": "Part I, Vol V, monograph Kaliyaka (root and stem)"
    },
    {
     "field": "locator",
@@ -7638,9 +7709,12 @@
       {
        "name": "Aravindasava",
        "href": "/formulation/aravindasava/"
+      },
+      {
+       "name": "Karpuradyarista"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol II, monograph Mura (root)"
@@ -7855,8 +7929,7 @@
     "field": "sanskritSynonyms",
     "value": [
      "Atimukta",
-     "Atimuktaka",
-     "Madhailata"
+     "Atimuktaka"
     ],
     "src": "api",
     "loc": "Part I, Vol VI, monograph Madhavi (flower)"
@@ -8429,7 +8502,15 @@
       "Vatahara",
       "Mutravirecaniya",
       "Sukrajanana",
-      "Vrsya"
+      "Vrsya",
+      "Rasayana",
+      "Grahi",
+      "Vranaropana",
+      "Sramahara",
+      "Netrya",
+      "Grahanasana",
+      "Mangalakara",
+      "Garbhasthapana"
      ]
     },
     "src": "api",
@@ -8536,7 +8617,15 @@
       "Vatahara",
       "Mutravirecaniya",
       "Sukrajanana",
-      "Vrsya"
+      "Vrsya",
+      "Rasayana",
+      "Grahi",
+      "Vranaropana",
+      "Raksoghna",
+      "Sramahara",
+      "Netrya",
+      "Grahanasana",
+      "Garbhasthapana"
      ]
     },
     "src": "api",
@@ -8611,6 +8700,8 @@
       "Vatahara",
       "Visaghna",
       "Vrsya",
+      "Rasayana",
+      "Grahi",
       "Vranaropana",
       "Raksoghna",
       "Sramahara",
@@ -8690,6 +8781,14 @@
       "Mutravirecaniya",
       "Sukrajanana",
       "Vrsya",
+      "Rasayana",
+      "Grahi",
+      "Vranaropana",
+      "Raksoghna",
+      "Sramahara",
+      "Netrya",
+      "Grahanasana",
+      "Mangalakara",
       "Garbhasthapana"
      ]
     },
@@ -8775,6 +8874,14 @@
       "Mutravirecaniya",
       "Sukrajanana",
       "Vrsya",
+      "Rasayana",
+      "Grahi",
+      "Vranaropana",
+      "Raksoghna",
+      "Sramahara",
+      "Netrya",
+      "Grahanasana",
+      "Mangalakara",
       "Garbhasthapana"
      ]
     },
@@ -8888,13 +8995,13 @@
     "field": "apiMonograph",
     "value": {
      "vol": "III",
-     "title": "Nagayalli",
+     "title": "Nagavalli",
      "part": "leaf",
      "printedName": "Piper betle",
      "family": "Piperaceae"
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Nagayalli (leaf)"
+    "loc": "Part I, Vol III, monograph Nagavalli (leaf)"
    },
    {
     "field": "rasa",
@@ -8907,7 +9014,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Nagayalli (leaf)"
+    "loc": "Part I, Vol III, monograph Nagavalli (leaf)"
    },
    {
     "field": "guna",
@@ -8921,7 +9028,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Nagayalli (leaf)"
+    "loc": "Part I, Vol III, monograph Nagavalli (leaf)"
    },
    {
     "field": "virya",
@@ -8932,7 +9039,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Nagayalli (leaf)"
+    "loc": "Part I, Vol III, monograph Nagavalli (leaf)"
    },
    {
     "field": "vipaka",
@@ -8943,7 +9050,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Nagayalli (leaf)"
+    "loc": "Part I, Vol III, monograph Nagavalli (leaf)"
    },
    {
     "field": "karma",
@@ -8963,7 +9070,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Nagayalli (leaf)"
+    "loc": "Part I, Vol III, monograph Nagavalli (leaf)"
    },
    {
     "field": "formulations",
@@ -8990,7 +9097,7 @@
      "notLegible": 0
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Nagayalli (leaf)"
+    "loc": "Part I, Vol III, monograph Nagavalli (leaf)"
    },
    {
     "field": "dose",
@@ -8999,7 +9106,7 @@
      "text": "10-20 ml of Swarasa"
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Nagayalli (leaf)"
+    "loc": "Part I, Vol III, monograph Nagavalli (leaf)"
    },
    {
     "field": "constituents",
@@ -9008,7 +9115,7 @@
      "text": "Essential Oil, Amino Acids, Vitamins and Enzymes"
     },
     "src": "api",
-    "loc": "Part I, Vol III, monograph Nagayalli (leaf)"
+    "loc": "Part I, Vol III, monograph Nagavalli (leaf)"
    },
    {
     "field": "locator",
@@ -9185,16 +9292,24 @@
        "name": "Maha Visagarbha Taila"
       },
       {
-       "name": "Ekangavira Rasa"
+       "name": "Agnitundi Vati",
+       "href": "/formulation/agnitundi-vati/"
+      },
+      {
+       "name": "Ekangavira Rasa",
+       "href": "/formulation/ekangavira-rasa/"
       },
       {
        "name": "Visatinduka Vati"
       },
       {
        "name": "Krmimudgara Rasa"
+      },
+      {
+       "name": "Navajivana Rasa"
       }
      ],
-     "notLegible": 2
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol IV, monograph Visamusti (seed)"
@@ -9670,6 +9785,7 @@
    {
     "field": "sanskritSynonyms",
     "value": [
+     "Bahuvarah",
      "Selu"
     ],
     "src": "api",
@@ -10811,6 +10927,20 @@
     "loc": "Part I, Vol VI, monograph Jalakumbhi (whole plant)"
    },
    {
+    "field": "formulations",
+    "value": {
+     "part": "whole plant",
+     "names": [
+      {
+       "name": "Jalakumbhibhasmaprayogah"
+      }
+     ],
+     "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Jalakumbhi (whole plant)"
+   },
+   {
     "field": "dose",
     "value": {
      "part": "whole plant",
@@ -11052,13 +11182,13 @@
     "field": "apiMonograph",
     "value": {
      "vol": "V",
-     "title": "Mahamed A",
+     "title": "Mahameda",
      "part": "rhizome and root",
      "printedName": "Polygonatum cirrhifolium",
      "family": "Liliaceae"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Mahamed A (rhizome and root)"
+    "loc": "Part I, Vol V, monograph Mahameda (rhizome and root)"
    },
    {
     "field": "rasa",
@@ -11069,7 +11199,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Mahamed A (rhizome and root)"
+    "loc": "Part I, Vol V, monograph Mahameda (rhizome and root)"
    },
    {
     "field": "guna",
@@ -11081,7 +11211,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Mahamed A (rhizome and root)"
+    "loc": "Part I, Vol V, monograph Mahameda (rhizome and root)"
    },
    {
     "field": "virya",
@@ -11092,7 +11222,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Mahamed A (rhizome and root)"
+    "loc": "Part I, Vol V, monograph Mahameda (rhizome and root)"
    },
    {
     "field": "vipaka",
@@ -11103,7 +11233,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Mahamed A (rhizome and root)"
+    "loc": "Part I, Vol V, monograph Mahameda (rhizome and root)"
    },
    {
     "field": "karma",
@@ -11122,7 +11252,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Mahamed A (rhizome and root)"
+    "loc": "Part I, Vol V, monograph Mahameda (rhizome and root)"
    },
    {
     "field": "formulations",
@@ -11158,7 +11288,7 @@
      "notLegible": 0
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Mahamed A (rhizome and root)"
+    "loc": "Part I, Vol V, monograph Mahameda (rhizome and root)"
    },
    {
     "field": "dose",
@@ -11167,7 +11297,7 @@
      "text": "3-6 g"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Mahamed A (rhizome and root)"
+    "loc": "Part I, Vol V, monograph Mahameda (rhizome and root)"
    },
    {
     "field": "constituents",
@@ -11176,7 +11306,7 @@
      "text": "Glucose, Sucrose"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Mahamed A (rhizome and root)"
+    "loc": "Part I, Vol V, monograph Mahameda (rhizome and root)"
    },
    {
     "field": "sanskritSynonyms",
@@ -11187,7 +11317,7 @@
      "Devamani"
     ],
     "src": "api",
-    "loc": "Part I, Vol V, monograph Mahamed A (rhizome and root)"
+    "loc": "Part I, Vol V, monograph Mahameda (rhizome and root)"
    },
    {
     "field": "locator",
@@ -11389,9 +11519,12 @@
       {
        "name": "Marma Gutika",
        "href": "/formulation/marma-gutika/"
+      },
+      {
+       "name": "Kayasthyadi Varti"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Mudga (seed)"
@@ -11712,7 +11845,9 @@
      "terms": [
       "Dipana",
       "Grahi",
-      "Pacana"
+      "Pacana",
+      "Rasayana",
+      "Rucya"
      ]
     },
     "src": "api",
@@ -11749,12 +11884,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Pippalyādi varga (6)",
-     "verses": "47",
+     "verses": "46-47",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/pippalyadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Pipp., counters 47"
+    "loc": "RājNigh, Pippalyādi varga, counters 46-47"
    },
    {
     "field": "acceptedName",
@@ -12599,9 +12734,12 @@
      "names": [
       {
        "name": "Sankha Dravaka"
+      },
+      {
+       "name": "Sankha Vati"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol IV, monograph Cinca (fruit pulp)"
@@ -12619,7 +12757,7 @@
     "field": "constituents",
     "value": {
      "part": "fruit pulp",
-     "text": "Inorganic acids, sugars, saponin and a bitter principle"
+     "text": "Sugars, saponin and a bitter principle"
     },
     "src": "api",
     "loc": "Part I, Vol IV, monograph Cinca (fruit pulp)"
@@ -14185,6 +14323,7 @@
       "Kaphahara",
       "Kaphapittasamaka",
       "Mutrajanana",
+      "Rasayana",
       "Stambhana",
       "Visaghna",
       "Vranaropana"
@@ -14425,6 +14564,20 @@
     "loc": "Part I, Vol VI, monograph Erandakarkati (fruit)"
    },
    {
+    "field": "formulations",
+    "value": {
+     "part": "fruit",
+     "names": [
+      {
+       "name": "Apakvaphalaniryasa Lepa"
+      }
+     ],
+     "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Erandakarkati (fruit)"
+   },
+   {
     "field": "dose",
     "value": {
      "part": "fruit",
@@ -14436,10 +14589,11 @@
    {
     "field": "sanskritSynonyms",
     "value": [
+     "Madhukarkati",
      "Gopalakarkati"
     ],
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Erandakarkati (root)"
+    "loc": "Part I, Vol VI, monograph Erandakarkati (fruit)"
    },
    {
     "field": "acceptedName",
@@ -14734,8 +14888,7 @@
     "field": "sanskritSynonyms",
     "value": [
      "Konakanda",
-     "Sugandhidru",
-     "Sira hsulakari"
+     "Sugandhidru"
     ],
     "src": "api",
     "loc": "Part I, Vol VI, monograph Dvipantara Damanaka (whole plant)"
@@ -15169,14 +15322,13 @@
      "part": "seed",
      "names": [
       {
-       "name": "Cyavanaprasa"
+       "name": "Cyavanaprasa Avaleha"
       },
       {
-       "name": "Avaleha",
-       "href": "/formulation/avaleha/"
+       "name": "Tryusanadi Ghrta"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Kakanasika (seed)"
@@ -15317,6 +15469,35 @@
       "Rucikara",
       "Rasayana"
      ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Karkasa (root)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "root",
+     "names": [
+      {
+       "name": "Hiraka Rasayana"
+      },
+      {
+       "name": "Visanasaka Yoga"
+      },
+      {
+       "name": "Kakadani Taila"
+      },
+      {
+       "name": "Kalagnirudra Rasa"
+      },
+      {
+       "name": "Sannipata Vidhvamsa Rasa"
+      },
+      {
+       "name": "Candrarudra Rasa"
+      }
+     ],
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Karkasa (root)"
@@ -15852,13 +16033,13 @@
     "field": "apiMonograph",
     "value": {
      "vol": "VI",
-     "title": "Laghupatra Var S Abhu",
+     "title": "Laghupatravarsabhu",
      "part": "whole plant",
      "printedName": "Trianthema decandra",
      "family": "Ficoidaceae"
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Laghupatra Var S Abhu (whole plant)"
+    "loc": "Part I, Vol VI, monograph Laghupatravarsabhu (whole plant)"
    },
    {
     "field": "rasa",
@@ -15869,7 +16050,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Laghupatra Var S Abhu (whole plant)"
+    "loc": "Part I, Vol VI, monograph Laghupatravarsabhu (whole plant)"
    },
    {
     "field": "guna",
@@ -15880,7 +16061,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Laghupatra Var S Abhu (whole plant)"
+    "loc": "Part I, Vol VI, monograph Laghupatravarsabhu (whole plant)"
    },
    {
     "field": "virya",
@@ -15891,7 +16072,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Laghupatra Var S Abhu (whole plant)"
+    "loc": "Part I, Vol VI, monograph Laghupatravarsabhu (whole plant)"
    },
    {
     "field": "vipaka",
@@ -15902,7 +16083,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Laghupatra Var S Abhu (whole plant)"
+    "loc": "Part I, Vol VI, monograph Laghupatravarsabhu (whole plant)"
    },
    {
     "field": "karma",
@@ -15916,7 +16097,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Laghupatra Var S Abhu (whole plant)"
+    "loc": "Part I, Vol VI, monograph Laghupatravarsabhu (whole plant)"
    },
    {
     "field": "dose",
@@ -15925,7 +16106,7 @@
      "text": "Curna (powder) : 3 to 6 g"
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Laghupatra Var S Abhu (whole plant)"
+    "loc": "Part I, Vol VI, monograph Laghupatravarsabhu (whole plant)"
    },
    {
     "field": "constituents",
@@ -15934,7 +16115,7 @@
      "text": "Saponins and alkaloid punarnavine"
     },
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Laghupatra Var S Abhu (whole plant)"
+    "loc": "Part I, Vol VI, monograph Laghupatravarsabhu (whole plant)"
    },
    {
     "field": "sanskritSynonyms",
@@ -15942,7 +16123,7 @@
      "Dvijayangi"
     ],
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Laghupatra Var S Abhu (whole plant)"
+    "loc": "Part I, Vol VI, monograph Laghupatravarsabhu (whole plant)"
    },
    {
     "field": "acceptedName",
@@ -16228,8 +16409,7 @@
    {
     "field": "sanskritSynonyms",
     "value": [
-     "Sonitavarna",
-     "Lohita ksiri"
+     "Sonitavarna"
     ],
     "src": "api",
     "loc": "Part I, Vol VI, monograph Lohitaniryasa (exudate)"
@@ -16373,9 +16553,12 @@
       },
       {
        "name": "Kusthadi Kvatha"
+      },
+      {
+       "name": "Katutumbyadi Taila"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Madhulika (root)"
@@ -16837,7 +17020,6 @@
     "value": [
      "Bahukantaka",
      "Vajri",
-     "Patta Karie",
      "Sehunda"
     ],
     "src": "api",
@@ -17339,13 +17521,13 @@
     "field": "apiMonograph",
     "value": {
      "vol": "V",
-     "title": "Pull An I",
+     "title": "Pullani",
      "part": "leaf",
      "printedName": "Calycopteris floribunda",
      "family": "Combretaceae"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Pull An I (leaf)"
+    "loc": "Part I, Vol V, monograph Pullani (leaf)"
    },
    {
     "field": "rasa",
@@ -17356,7 +17538,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Pull An I (leaf)"
+    "loc": "Part I, Vol V, monograph Pullani (leaf)"
    },
    {
     "field": "guna",
@@ -17368,7 +17550,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Pull An I (leaf)"
+    "loc": "Part I, Vol V, monograph Pullani (leaf)"
    },
    {
     "field": "virya",
@@ -17379,7 +17561,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Pull An I (leaf)"
+    "loc": "Part I, Vol V, monograph Pullani (leaf)"
    },
    {
     "field": "vipaka",
@@ -17390,7 +17572,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Pull An I (leaf)"
+    "loc": "Part I, Vol V, monograph Pullani (leaf)"
    },
    {
     "field": "karma",
@@ -17404,7 +17586,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Pull An I (leaf)"
+    "loc": "Part I, Vol V, monograph Pullani (leaf)"
    },
    {
     "field": "dose",
@@ -17413,7 +17595,7 @@
      "text": "3-6 g"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Pull An I (leaf)"
+    "loc": "Part I, Vol V, monograph Pullani (leaf)"
    },
    {
     "field": "apiMonograph",
@@ -17613,7 +17795,7 @@
      "Karavelli"
     ],
     "src": "api",
-    "loc": "Part I, Vol V, monograph Pull An I (leaf)"
+    "loc": "Part I, Vol V, monograph Pullani (leaf)"
    },
    {
     "field": "acceptedName",
@@ -17883,9 +18065,12 @@
      "names": [
       {
        "name": "Candrakala Rasa"
+      },
+      {
+       "name": "Almottadi Kasayam"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Sahadevi (whole plant)"
@@ -18506,6 +18691,20 @@
     "loc": "Part I, Vol VI, monograph Sukanasa (rhizome)"
    },
    {
+    "field": "formulations",
+    "value": {
+     "part": "rhizome",
+     "names": [
+      {
+       "name": "Kasmaryadi ghrta"
+      }
+     ],
+     "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sukanasa (rhizome)"
+   },
+   {
     "field": "dose",
     "value": {
      "part": "rhizome",
@@ -19017,14 +19216,6 @@
     "loc": "Part I, Vol VI, monograph Tripaksi (whole plant)"
    },
    {
-    "field": "sanskritSynonyms",
-    "value": [
-     "Tripuhkhl"
-    ],
-    "src": "api",
-    "loc": "Part I, Vol VI, monograph Tripaksi (whole plant)"
-   },
-   {
     "field": "acceptedName",
     "value": {
      "name": "Coldenia procumbens",
@@ -19139,7 +19330,9 @@
      "part": "seed",
      "terms": [
       "Vatahara",
-      "Kaphahara"
+      "Kaphahara",
+      "Rasayana",
+      "Ubhayatobhagahara"
      ]
     },
     "src": "api",
@@ -19442,6 +19635,9 @@
      "terms": [
       "Mutrala",
       "Rakta-stambhana",
+      "Rasayana",
+      "Sothahara",
+      "Sramsana",
       "Vedanasamaka"
      ]
     },
@@ -19686,13 +19882,13 @@
     "field": "apiMonograph",
     "value": {
      "vol": "V",
-     "title": "Vtsala",
+     "title": "Visala",
      "part": "root",
      "printedName": "Trichosanthes bracteata",
      "family": "Cucurbitaceae"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Vtsala (root)"
+    "loc": "Part I, Vol V, monograph Visala (root)"
    },
    {
     "field": "rasa",
@@ -19704,7 +19900,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Vtsala (root)"
+    "loc": "Part I, Vol V, monograph Visala (root)"
    },
    {
     "field": "guna",
@@ -19716,7 +19912,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Vtsala (root)"
+    "loc": "Part I, Vol V, monograph Visala (root)"
    },
    {
     "field": "virya",
@@ -19727,7 +19923,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Vtsala (root)"
+    "loc": "Part I, Vol V, monograph Visala (root)"
    },
    {
     "field": "vipaka",
@@ -19738,7 +19934,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Vtsala (root)"
+    "loc": "Part I, Vol V, monograph Visala (root)"
    },
    {
     "field": "karma",
@@ -19753,7 +19949,7 @@
      ]
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Vtsala (root)"
+    "loc": "Part I, Vol V, monograph Visala (root)"
    },
    {
     "field": "formulations",
@@ -19762,12 +19958,15 @@
      "names": [
       {
        "name": "Paniya Kalyanaka Ghrta"
+      },
+      {
+       "name": "Visaladi Curna"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Vtsala (root)"
+    "loc": "Part I, Vol V, monograph Visala (root)"
    },
    {
     "field": "constituents",
@@ -19776,7 +19975,7 @@
      "text": "Saponins, trichosanthin"
     },
     "src": "api",
-    "loc": "Part I, Vol V, monograph Vtsala (root)"
+    "loc": "Part I, Vol V, monograph Visala (root)"
    },
    {
     "field": "acceptedName",

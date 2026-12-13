@@ -168,7 +168,7 @@ const groups = [
             <dt>{r.part[0].toUpperCase() + r.part.slice(1)} (Vol {r.vol})</dt>
             <dd>
               {r.formulations!.map((f, i) => <>{i > 0 && ', '}{f.href ? <a href={rel(f.href)}>{f.name}</a> : f.name}</>)}
-              {(r.notLegible ?? 0) > 0 && <span class="muted"> ({r.notLegible} more {r.notLegible === 1 ? 'name is' : 'names are'} not legible in the scan text)</span>}
+              {(r.notLegible ?? 0) > 0 && <span class="muted"> ({r.notLegible} more {r.notLegible === 1 ? 'name is' : 'names are'} not shown: the scan text does not give them with certainty)</span>}
             </dd>
           </>
         ))}
