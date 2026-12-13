@@ -1,0 +1,4 @@
+{
+  "about": "Charaka Samhita citations on this site that link to their chapter on Charaka Samhita Online. Keyed by the file the citation is written in, then by the record it belongs to (the record slug for data files, * for a markdown page). A citation links only where it is listed here, so a passage whose text cannot be identified with certainty stays plain. Read by src/lib/charaka-cite.mjs.",
+  "links": {}
+}

@@ -1,4 +1,5 @@
 ---
+import CsoText from '../../components/CsoText.astro';
 /**
  * One page per Ayurvedic term.
  *
@@ -133,7 +134,7 @@ const jsonld = [
 ---
 <Page title={title} description={description} canonical={canonical} updated={updated}
   trail={[{ label: 'Lexicon', href: '/lexicon/' }, { label: displayName }]} jsonld={jsonld}>
-  {ownText && <p class="answer">{ownText}</p>}
+  {ownText && <p class="answer"><CsoText t={ownText} from="src/data/lexicon-meanings.json" id={r.slug} /></p>}
   {who && (
     <p class={ownText ? undefined : 'answer'}>
       <strong>{name}</strong>{r.devanagari && <> <span class="deva">{r.devanagari}</span></>} is the
@@ -183,8 +184,8 @@ const jsonld = [
         <div class="rendering">
           <p class="english"><strong>{x.english}</strong></p>
           <p class="src">
-            {x.sourceName}
-            {x.locator && <> · {x.locator}</>}
+            <CsoText t={x.sourceName} from="src/data/lexicon.json" id={r.slug} />
+            {x.locator && <> · <CsoText t={x.locator} from="src/data/lexicon.json" id={r.slug} /></>}
             {x.locatorWithheld && <> · <em>the source's own wording is not reproduced here: {x.locatorWithheld}</em></>}
             {x.sourceKind && <> · <span class="kind">{x.sourceKind}</span></>}
             {x.verbatim === false && <> · <em>our paraphrase of the source, not its words</em></>}
@@ -192,7 +193,7 @@ const jsonld = [
           {x.englishWithheld && (
             <p class="src"><em>The source's rendering runs to a full definition and is not reproduced here, because {x.englishWithheld}.</em></p>
           )}
-          {x.assessment && <p class="assess">{x.assessment}</p>}
+          {x.assessment && <p class="assess"><CsoText t={x.assessment} from="src/data/lexicon.json" id={r.slug} /></p>}
           {x.licence === 'nd-attribution' && (
             <p class="nd">
               Reproduced unaltered and attributed from {x.licenceNote}, which is what that licence
@@ -221,7 +222,7 @@ const jsonld = [
           </p>
           {c.quote && (
             <blockquote>
-              <p>{c.quote}</p>
+              <p><CsoText t={c.quote} from="src/data/lexicon.json" id={r.slug} /></p>
               <footer>
                 {c.translator ? <>tr. {c.translator}</> : <>Sanskrit <i>mūla</i></>}
                 {c.sourceUrl && <> · <a href={c.sourceUrl} rel="noopener">source</a></>}
@@ -234,7 +235,7 @@ const jsonld = [
               {c.sourceUrl && <> The passage is at <a href={c.sourceUrl} rel="noopener">this address</a>.</>}
             </p>
           )}
-          {c.establishes && <p class="establishes">{c.establishes}</p>}
+          {c.establishes && <p class="establishes"><CsoText t={c.establishes} from="src/data/lexicon.json" id={r.slug} /></p>}
         </div>
       ))}
     </>
@@ -283,7 +284,7 @@ const jsonld = [
         {r.distinguishFrom.map((d: any) => (
           <>
             <dt>{termSlug(d.term, r.slug) ? <a href={rel(`/lexicon/${termSlug(d.term, r.slug)}/`)}>{d.term}</a> : d.term}</dt>
-            <dd>{d.why}</dd>
+            <dd><CsoText t={d.why} from="src/data/lexicon.json" id={r.slug} /></dd>
           </>
         ))}
       </dl>
@@ -295,7 +296,7 @@ const jsonld = [
       <h2>Renderings that do not hold</h2>
       <ul>
         {r.mistranslations.map((m: any) => (
-          <li>{typeof m === 'string' ? m : <>{m.rendering && <strong>{m.rendering}. </strong>}{m.why ?? m.problem ?? JSON.stringify(m)}</>}</li>
+          <li>{typeof m === 'string' ? m : <>{m.rendering && <strong>{m.rendering}. </strong>}<CsoText t={m.why ?? m.problem ?? JSON.stringify(m)} from="src/data/lexicon.json" id={r.slug} /></>}</li>
         ))}
       </ul>
     </>

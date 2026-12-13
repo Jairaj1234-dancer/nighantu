@@ -1,0 +1,13 @@
+---
+/**
+ * Print a string from a data record with its Charaka Samhita citations linked to Charaka Samhita
+ * Online, where src/data/cso-cites.json lists them for this record. Anything not listed prints as
+ * plain text, exactly as before.
+ */
+import { csoSegments, CSO_TITLE } from '../lib/charaka-cite.mjs';
+
+interface Props { t: unknown; from: string; id?: string }
+const { t, from, id = '*' } = Astro.props;
+const parts = typeof t === 'string' ? csoSegments(t, from, id) : [{ text: t == null ? '' : String(t) }];
+---
+{parts.map((p) => p.href ? <a class="cso" href={p.href} rel="noopener" title={CSO_TITLE}>{p.text}</a> : p.text)}

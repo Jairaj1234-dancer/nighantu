@@ -1,4 +1,5 @@
 ---
+import CsoText from '../../components/CsoText.astro';
 import Page from '../../layouts/Page.astro';
 import data from '../../data/prakriti.json';
 import { rel, waLink } from '../../lib/site';
@@ -55,7 +56,7 @@ const base = rel('/prakriti/');
         {q.options.map((o: any, j: number) => (
           <label>
             <input type="radio" name={q.id} value={o.d ?? ''} required={j === 0} />
-            <span>{o.t}{o.ref && <small> {o.ref}</small>}</span>
+            <span>{o.t}{o.ref && <small> <CsoText t={o.ref} from="src/data/prakriti.json" /></small>}</span>
           </label>
         ))}
       </fieldset>

@@ -1,4 +1,5 @@
 ---
+import CsoText from '../../components/CsoText.astro';
 /**
  * One page per Ayurvedic concept, built around the question rather than the essay.
  *
@@ -132,11 +133,11 @@ if ((r.contested ?? []).length) {
   trail={[{ label: 'Concepts', href: '/concept/' }, { label: r.title }]} jsonld={jsonld}>
   {r.evidenceState && (
     <p class="answer">
-      <strong>How much weight this concept bears.</strong> {r.evidenceState}
+      <strong>How much weight this concept bears.</strong> <CsoText t={r.evidenceState} from="src/data/concepts.json" id={r.slug} />
     </p>
   )}
 
-  {r.summary && <p class="lede">{r.summary}</p>}
+  {r.summary && <p class="lede"><CsoText t={r.summary} from="src/data/concepts.json" id={r.slug} /></p>}
 
   {r.slug === 'tridosha-theory' && (
     <p>
@@ -178,8 +179,8 @@ if ((r.contested ?? []).length) {
           <ol class="positions">
             {(c.positions ?? []).map((p: any) => (
               <li>
-                {positionView(p)}
-                {positionSource(p) && <span class="position-source"> {positionSource(p)}</span>}
+                <CsoText t={positionView(p)} from="src/data/concepts.json" id={r.slug} />
+                {positionSource(p) && <span class="position-source"> <CsoText t={positionSource(p)} from="src/data/concepts.json" id={r.slug} /></span>}
               </li>
             ))}
           </ol>
@@ -196,7 +197,7 @@ if ((r.contested ?? []).length) {
         assumed, the entry says so.
       </p>
       <ul class="notknown">
-        {r.notKnown.map((x: any) => <li>{typeof x === 'string' ? x : (x.question ?? JSON.stringify(x))}</li>)}
+        {r.notKnown.map((x: any) => <li><CsoText t={typeof x === 'string' ? x : (x.question ?? JSON.stringify(x))} from="src/data/concepts.json" id={r.slug} /></li>)}
       </ul>
     </>
   )}
@@ -217,7 +218,7 @@ if ((r.contested ?? []).length) {
                 <td class="term">
                   {c.lexicon ? <a href={rel(`/lexicon/${c.lexicon}/`)}>{c.term}</a> : c.term}
                 </td>
-                <td>{c.gloss}</td>
+                <td><CsoText t={c.gloss} from="src/data/concepts.json" id={r.slug} /></td>
               </tr>
             ))}
           </tbody>
@@ -242,13 +243,13 @@ if ((r.contested ?? []).length) {
           {c.sanskrit && <blockquote class="deva"><p>{c.sanskrit}</p><footer>Sanskrit <i>mūla</i></footer></blockquote>}
           {c.translation && (
             <blockquote>
-              <p>{c.translation}</p>
+              <p><CsoText t={c.translation} from="src/data/concepts.json" id={r.slug} /></p>
               <footer>{c.translator ? <>tr. {c.translator}</> : 'translation'}</footer>
             </blockquote>
           )}
           {c.quote && (
             <blockquote>
-              <p>{c.quote}</p>
+              <p><CsoText t={c.quote} from="src/data/concepts.json" id={r.slug} /></p>
               <footer>{c.translator ? <>tr. {c.translator}</> : <>Sanskrit <i>mūla</i></>}</footer>
             </blockquote>
           )}
@@ -258,7 +259,7 @@ if ((r.contested ?? []).length) {
             </p>
           )}
           {c.partWithheld && <p class="withheld">The English rendering is not reproduced: {c.partWithheld}.</p>}
-          {c.establishes && <p class="establishes">{c.establishes}</p>}
+          {c.establishes && <p class="establishes"><CsoText t={c.establishes} from="src/data/concepts.json" id={r.slug} /></p>}
           {c.sourceUrl && !c.withheld && <p class="src"><a href={c.sourceUrl} rel="noopener">source</a></p>}
         </div>
       ))}
@@ -283,9 +284,9 @@ if ((r.contested ?? []).length) {
             {m.design && <> · {m.design}</>}
             {m.n && <> · n = {m.n}</>}
           </p>
-          {m.establishes && <p class="establishes">{m.establishes}</p>}
-          {m.quality && <p class="quality"><strong>How much it shows.</strong> {m.quality}</p>}
-          {m.quote && <blockquote><p>{m.quote}</p></blockquote>}
+          {m.establishes && <p class="establishes"><CsoText t={m.establishes} from="src/data/concepts.json" id={r.slug} /></p>}
+          {m.quality && <p class="quality"><strong>How much it shows.</strong> <CsoText t={m.quality} from="src/data/concepts.json" id={r.slug} /></p>}
+          {m.quote && <blockquote><p><CsoText t={m.quote} from="src/data/concepts.json" id={r.slug} /></p></blockquote>}
         </div>
       ))}
     </>
@@ -296,7 +297,7 @@ if ((r.contested ?? []).length) {
       <h2>Open questions on this record</h2>
       <p>Recorded rather than resolved: what this entry cannot currently settle.</p>
       <ul>
-        {r.openQuestions.map((q: any) => <li>{typeof q === 'string' ? q : (q.question ?? JSON.stringify(q))}</li>)}
+        {r.openQuestions.map((q: any) => <li><CsoText t={typeof q === 'string' ? q : (q.question ?? JSON.stringify(q))} from="src/data/concepts.json" /></li>)}
       </ul>
     </>
   )}

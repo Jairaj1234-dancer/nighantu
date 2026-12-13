@@ -87,6 +87,10 @@ jobs:
       - name: Grounding checks
         run: node scripts/test/grounding.test.mjs
 
+      # Charaka citations link to the right chapter of Charaka Samhita Online, or not at all.
+      - name: Charaka citation tests
+        run: node scripts/test/charaka-cite.test.mjs
+
       # Pages built from data records must carry sourced facts; link tables must be well formed.
       - name: Generated pages carry their facts
         run: node scripts/gen-gate.mjs

@@ -1,0 +1,16 @@
+---
+/**
+ * A link to one Charaka Samhita chapter (and the section holding a verse) on Charaka Samhita Online.
+ * Renders nothing when the chapter is not in src/data/cso-map.json.
+ *
+ *   <CsoLink sthana="sutra" chapter={1} verse={41} />
+ */
+import { csoUrl } from '../lib/charaka-cite.mjs';
+
+interface Props { sthana: string; chapter: number; verse?: number; label?: string }
+const { sthana, chapter, verse, label } = Astro.props;
+const ABBR = { sutra: 'Sū', nidana: 'Ni', vimana: 'Vi', sharira: 'Śā', indriya: 'In', chikitsa: 'Ci', kalpa: 'Ka', siddhi: 'Si' };
+const href = csoUrl({ sthana, chapter, verse: verse ?? null });
+const text = label ?? `Ca ${ABBR[sthana] ?? sthana} ${chapter}${verse ? `.${verse}` : ''} on Charaka Samhita Online`;
+---
+{href && <span class="cso-link"><a class="cso" href={href} rel="noopener">{text}</a> <small>(CC BY-NC-SA, opens CSO)</small></span>}
