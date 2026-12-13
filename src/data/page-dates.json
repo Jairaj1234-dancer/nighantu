@@ -580,14 +580,14 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "d04e2e56ac918ba7",
+    "hash": "17e1fcece927329b",
     "published": "2026-09-09",
-    "modified": "2026-12-12"
+    "modified": "2026-12-13"
   },
   "formulation/abhayarishta": {
-    "hash": "382960740159ff08",
+    "hash": "d4ee68add7fcebff",
     "published": "2026-09-09",
-    "modified": "2026-12-08",
+    "modified": "2026-12-13",
     "render": "9297c4f5e6b410dd"
   },
   "formulation/agastya-haritaki-rasayana": {
@@ -1331,9 +1331,9 @@
     "render": "4a88d6f6e0b71acd"
   },
   "formulation/saraswatarishta": {
-    "hash": "c44ad5c919bd6f59",
+    "hash": "41f804ff0f0f942b",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-13",
     "render": "490743c1eebe6fb4"
   },
   "formulation/sarivadyasava": {
