@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Neelibringadi Thailam is a classical Ayurvedic taila, a medicated oil. Listed in Ayurvedic Formulary of India (AFI). Sahasrayogam (Taila Prakarana, 12th century CE Kerala tradition). One of the most celebrated Keshya (hair care) formulations in Kerala Ayurveda."
+answer: "Neelibringadi Thailam is a classical Ayurvedic taila, a medicated oil. The Ayurvedic Formulary of India, Part I, entry 8:26 (page 140), takes its recipe from the Sahasrayoga, Tailaprakarana 38, and gives it for external use on the head (sirobhyanga)."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI). Primary reference in Sahasrayogam. Modern formulations comply with Ayurvedic Pharmacopoeia of India (API) standards including substitution of Anjana with Daruharidra for safety. Microbial testing per API standards mandatory."
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 8:26 (Sahasrayoga, Tailaprakarana 38)"
 aliases: ["Neelibringadi Thailam", "NeelibringadiThailam"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Neelibringa
 
 ## Where is it described in the classical texts?
 
-Sahasrayogam (Taila Prakarana, 12th century CE Kerala tradition). One of the most celebrated Keshya (hair care) formulations in Kerala Ayurveda. Updated API formulations use [Daruharidra](/herb/daruharidra/) stem extract instead of traditional Anjana (Lead Sulphide) for safety.
+The Ayurvedic Formulary of India, Part I, entry 8:26 (NILIBHRNGADI TAILA), takes the recipe from the Sahasrayoga, Tailaprakarana, verse 38. Its 12 rows are equal measures, 768 ml each, of the juices of [nili](/herb/nili/), [bhringaraja](/herb/bhringraj/), satakratu lata (karnasphota) and [amalaki](/herb/amla/), of goat's, coconut, buffalo and cow's milk, and of sesame oil, with a paste of [yashti](/herb/yashtimadhu/), gunja root and anjana at 32 g each. The formulary glosses anjana here as [daruharidra](/herb/daruharidra/) stem extract. It gives the oil for external use on the head (sirobhyanga) and notes that the same recipe made with coconut oil is called Nilibhrngadi Kera Taila.
 
 ## How does it work?
 
@@ -52,7 +52,7 @@ Sahasrayogam (Taila Prakarana, 12th century CE Kerala tradition). One of the mos
 
 ## Recent safety updates
 
-- Modern formulations per API standards use [Daruharidra](/herb/daruharidra/) (Berberis aristata) instead of traditional Anjana (Lead Sulphide), with each batch subject to testing. Patch test recommended for first-time users as natural ingredients can cause allergic reactions in some individuals.
+- The Ayurvedic Formulary of India, Part I, entry 8:26, glosses anjana in this recipe as [Daruharidra](/herb/daruharidra/) (Berberis aristata) stem extract. Patch test recommended for first-time users as natural ingredients can cause allergic reactions in some individuals.
 - Each batch tested for microbes per Ayurvedic Pharmacopoeia of India (API) standards. Avoid contact with eyes. Discontinue if scalp irritation, redness, or itching occurs.
 
 ## What is it made of?
@@ -61,7 +61,7 @@ The Ayurvedic Formulary of India recipe, every ingredient with its part and quan
 
 ## Dosage forms and preparation
 
-**Dosage Forms:** Thailam (medicated [coconut oil](/glossary/concepts-a-m/#coconut-oil)), External application
+**Dosage Forms:** Thailam (medicated [sesame oil](/glossary/concepts-m-y/#tila-taila); made with [coconut oil](/glossary/concepts-a-m/#coconut-oil) it is Nilibhrngadi Kera Taila), External application
 
 **Standard Dosage:** Scalp application: 10-15ml
 
