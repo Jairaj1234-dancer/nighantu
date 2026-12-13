@@ -580,7 +580,7 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "17e1fcece927329b",
+    "hash": "2389764ab904d58c",
     "published": "2026-09-09",
     "modified": "2026-12-13"
   },
@@ -771,9 +771,9 @@
     "render": "85398608d4663fe7"
   },
   "formulation/brahma-rasayana": {
-    "hash": "23ef6e3fb96eefb3",
+    "hash": "991742c492f4a8f6",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-13",
     "render": "1145465571edfe69"
   },
   "formulation/brahmi-ghritam": {
@@ -950,9 +950,9 @@
     "render": "06f3c1c1a470a6f8"
   },
   "formulation/guggulu": {
-    "hash": "5c8cde6f2b40c0ee",
+    "hash": "5a5a5b90b0f59372",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-13",
     "render": "ed4c04e57a86aac7"
   },
   "formulation/guggulu-herb": {
@@ -1420,9 +1420,9 @@
     "render": "6a60fe349745d828"
   },
   "formulation/varanadi-ghritam": {
-    "hash": "4fe6ecd6d0c46f3b",
+    "hash": "20f057894558442a",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-13",
     "render": "c6c5467b8120e437"
   },
   "formulation/varunadi-kashayam": {
@@ -1432,9 +1432,9 @@
     "render": "0797b630202b76a0"
   },
   "formulation/vasa-avaleha": {
-    "hash": "be9e72bca0db0442",
+    "hash": "c6b803da92af864d",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-13",
     "render": "5d6b061d205264a0"
   },
   "formulation/vata-shirodhara-taila": {
@@ -1660,7 +1660,7 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "67d96f125ddfce93",
+    "hash": "7c8c7d15f94680d6",
     "published": "2026-09-09",
     "modified": "2026-12-13"
   },
@@ -1677,9 +1677,9 @@
     "render": "f50a8fb0799e1ebe"
   },
   "herb/agastya": {
-    "hash": "9b71f0b3d04ce860",
+    "hash": "8b4afbbc8165d615",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-13",
     "render": "ccfc7d35276077f7"
   },
   "herb/agnijara": {
@@ -1755,9 +1755,9 @@
     "render": "0a348017db4efd4d"
   },
   "herb/akika-pishti": {
-    "hash": "b023bf0a6302924b",
+    "hash": "49f35c4392b7818b",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-13",
     "render": "8034ddf4b712127c"
   },
   "herb/akshotaka": {
@@ -2757,9 +2757,9 @@
     "render": "30ae741367f64dad"
   },
   "herb/jivaka": {
-    "hash": "6afa0c8e420fa9ea",
+    "hash": "67ce1e01561b8918",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-13",
     "render": "f9d70eb6cefaf6b7"
   },
   "herb/jivanti": {
@@ -2829,9 +2829,9 @@
     "render": "bc45c5b569bdb444"
   },
   "herb/kakoli": {
-    "hash": "9d842edc28dce4c6",
+    "hash": "66a83e4bbe874bae",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-13",
     "render": "deaf44d727c384d4"
   },
   "herb/kalajaji": {
@@ -4575,9 +4575,9 @@
     "render": "993f72405c9fe3a7"
   },
   "herb/vida-lavana": {
-    "hash": "f997c93512159812",
+    "hash": "a09a01c8c78d87a7",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-13",
     "render": "4ba85dfeb86e0fd6"
   },
   "herb/vidanga": {
