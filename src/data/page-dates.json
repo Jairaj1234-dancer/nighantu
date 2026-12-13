@@ -126,7 +126,7 @@
     "render": "715809c72fe04576"
   },
   "chronology": {
-    "hash": "8a6fe2d647dc025d",
+    "hash": "07c75269b0a44fe5",
     "published": "2026-12-12",
     "modified": "2026-12-12"
   },
@@ -4720,7 +4720,7 @@
   "lexicon": {
     "hash": "9431b260d6aba1e2",
     "published": "2026-10-09",
-    "modified": "2026-10-09",
+    "modified": "2026-12-11",
     "render": "66cd6d442fe2bc02"
   },
   "lexicon/achara-rasayana": {
@@ -6392,7 +6392,7 @@
     "render": "b4a46b0b6697ebc5"
   },
   "nighantus": {
-    "hash": "8d7248d1bfa4e422",
+    "hash": "23e4485dedbb799d",
     "published": "2026-12-12",
     "modified": "2026-12-12"
   },
@@ -24997,6 +24997,151 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "53e2cacd6912d282"
+  },
+  "text/charaka-samhita": {
+    "hash": "89dc09338914b627",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/madanapala-nighantu": {
+    "hash": "0cfa11817688c55f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/madanapala-nighantu/abhayadi": {
+    "hash": "6d77202ad5d58ac5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/madanapala-nighantu/sunthyadi": {
+    "hash": "eb7dc1f80548da4b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/madanapala-nighantu/suvarnadi": {
+    "hash": "804885d4469247ac",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/raja-nighantu": {
+    "hash": "c7f24673c6874692",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/amradi": {
+    "hash": "c4feef0e173c1cb1",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/anupadi": {
+    "hash": "2cfdb993c2c1bc8d",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/candanadi": {
+    "hash": "2451d294cb23dc30",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/dharanyadi": {
+    "hash": "ad5e1c3015f77600",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/ekarthadi": {
+    "hash": "d92d19d0463d628a",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/guducyadi": {
+    "hash": "2f70c5b229b6c0d8",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/karaviradi": {
+    "hash": "a4e2ac371c3e5404",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/ksiradi": {
+    "hash": "eab47730968119a9",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/mamsadi": {
+    "hash": "f300cf6e88ef5593",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/manusyadi": {
+    "hash": "9a089d2c982a224e",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/misrakadi": {
+    "hash": "f100d4f6d396f696",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/mulakadi": {
+    "hash": "503c32fa174d5a80",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/paniyadi": {
+    "hash": "a491e2d20e3ad6a5",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/parpatadi": {
+    "hash": "dda4f7cef625fa6f",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/pippalyadi": {
+    "hash": "df9446cf9557abc9",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/prabhadradi": {
+    "hash": "254dfa65dc2c7b5b",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/rogadi": {
+    "hash": "582d6670eb54ca25",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/salmalyadi": {
+    "hash": "4c007249983c2551",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/salyadi": {
+    "hash": "8d6479650124c1d4",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/satahvadi": {
+    "hash": "a733a254028ccf58",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/sattvadi": {
+    "hash": "ddaa735d95d4fe96",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/simhadi": {
+    "hash": "e03950f194314d85",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
+  },
+  "text/raja-nighantu/suvarnadi": {
+    "hash": "fe1e2ff140723c7a",
+    "published": "2026-12-12",
+    "modified": "2026-12-12"
   },
   "text/sharangadhara-samhita": {
     "hash": "2c0844043d539758",

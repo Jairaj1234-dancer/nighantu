@@ -223,6 +223,45 @@ for (const { kind, file } of DATA_BACKED) {
 }
 
 /**
+ * THE CLASSICAL-TEXT HUBS AND THEIR VARGA PAGES, rendered from src/data/texts/*.json through
+ * src/lib/texts.ts with no file in content/, so /text/raja-nighantu/, /text/madanapala-nighantu/,
+ * /text/charaka-samhita/ and every varga page under them shipped with no ledger entry and no
+ * sitemap lastmod. The same gap the lexicon had, for the same reason.
+ *
+ * The slugs and their data files are read from the TEXTS map in src/lib/texts.ts, so there is one
+ * list and a new hub is not silently missed. A hub is hashed on its whole data record; a varga page
+ * on its own varga record plus the title of the text, which is what it renders. Varga pages exist
+ * only for the nighantu hubs and only for vargas not marked `page: false`, mirroring
+ * src/pages/text/[slug]/[varga].astro. `since` is the date git last saw the data file change, not
+ * today, for the reason given in the lexicon note above.
+ */
+/** Ledger keys of the data-built text pages, kept out of the /text/ collection index below. */
+const DATA_TEXT_KEYS = new Set();
+const TEXTS_TS = path.join('src', 'lib', 'texts.ts');
+if (fs.existsSync(TEXTS_TS)) {
+  const ts = fs.readFileSync(TEXTS_TS, 'utf8');
+  const fileOf = Object.fromEntries([...ts.matchAll(/^import\s+(\w+)\s+from\s+'\.\.\/data\/texts\/([\w-]+\.json)';/gm)]
+    .map((m) => [m[1], path.join('src', 'data', 'texts', m[2])]));
+  const mapSrc = /export const TEXTS[^=]*=\s*\{([\s\S]*?)\n\};/.exec(ts)?.[1] ?? '';
+  for (const m of mapSrc.matchAll(/'([a-z0-9-]+)':\s*\{\s*kind:\s*'(\w+)',\s*data:\s*(\w+)\s*\}/g)) {
+    const [, slug, kind, ref] = m;
+    const file = fileOf[ref];
+    if (!file || !fs.existsSync(file)) continue;
+    const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const since = gitDate(file) ?? TODAY;
+    sources.push({ key: `text/${slug}`, text: stable(data), since });
+    DATA_TEXT_KEYS.add(`text/${slug}`);
+    if (kind !== 'nighantu') continue;
+    for (const v of data.vargas ?? []) {
+      if (!v?.slug || v.page === false) continue;
+      const key = `text/${slug}/${v.slug}`;
+      sources.push({ key, text: stable({ title: data.title, varga: v }), since });
+      DATA_TEXT_KEYS.add(key);
+    }
+  }
+}
+
+/**
  * THE PRACTITIONER DIRECTORY, rendered from src/data/practitioners.json with no file per page, so
  * 2,805 of its URLs shipped with no lastmod: every listing, locality, city and state page.
  *
@@ -345,11 +384,23 @@ if (fs.existsSync(PAGES_DIR)) {
     }
   }
 }
+/**
+ * Root pages that render a data file, hashed on that file as well as their markup, so a new row in
+ * the chronology or a new card on the nighantu index revises the page. This is the KNOWN LIMITATION
+ * stated above, fixed for these two because their whole content is the data file.
+ */
+const ROOT_DATA = {
+  chronology: [path.join('src', 'data', 'texts', 'chronology.json'), TEXTS_TS],
+  nighantus: [path.join('src', 'data', 'texts', 'nighantus.json')],
+};
+const rootData = (key) => (ROOT_DATA[key] ?? []).filter((f) => fs.existsSync(f))
+  .map((f) => fs.readFileSync(f, 'utf8').trim()).join(' ');
 for (const { key, file } of rootPages) {
+  const extra = rootData(key);
   if (previousLedger[key]) {
-    sources.push({ key, file, astro: true });
+    sources.push({ key, file, astro: true, extra });
   } else {
-    sources.push({ key, file, astro: true, since: gitDate(file) ?? TODAY });
+    sources.push({ key, file, astro: true, extra, since: gitDate(file) ?? TODAY });
   }
 }
 
@@ -403,12 +454,13 @@ let renderOnly = 0;
 /** Pages that adopted a first rendered baseline, with no date change. */
 let baselined = 0;
 
-for (const { key, file, text, since, astro } of sources) {
+for (const { key, file, text, since, astro, extra: astroData } of sources) {
   const slug = key.slice(key.indexOf('/') + 1);
   let h;
   if (file && astro) {
     // An .astro file's "frontmatter" is JS, not YAML, so parseFrontmatter does not apply.
-    h = hash(fs.readFileSync(file, 'utf8').trim());
+    const markup = fs.readFileSync(file, 'utf8').trim();
+    h = hash(astroData ? `${markup} ${astroData}` : markup);
   } else if (file) {
     const raw = fs.readFileSync(file, 'utf8');
     // Hash the body and the meaningful frontmatter, not the whole file, so a
@@ -527,7 +579,8 @@ for (const { key, file, text, since, astro } of sources) {
  */
 const INDEXED_KINDS = ['herb', 'formulation', 'device', 'reference', 'text'];
 for (const kind of INDEXED_KINDS) {
-  const members = Object.entries(next).filter(([k]) => k.startsWith(`${kind}/`));
+  // The data-built text hubs and varga pages are not listed by src/pages/[kind]/index.astro.
+  const members = Object.entries(next).filter(([k]) => k.startsWith(`${kind}/`) && !DATA_TEXT_KEYS.has(k));
   if (!members.length) continue;
   const newest = members.map(([, v]) => v.modified).sort().at(-1);
   const oldest = members.map(([, v]) => v.published).sort()[0];
@@ -563,6 +616,16 @@ for (const [key, members] of PRACTITIONER_HUBS) {
 if (next.practitioners) {
   const newest = Object.entries(next).filter(([k]) => k.startsWith('practitioners/')).map(([, v]) => v.modified).sort().at(-1);
   if (newest && newest > next.practitioners.modified) next.practitioners = { ...next.practitioners, modified: newest };
+}
+
+/**
+ * THE LEXICON INDEX lists every lexicon record, so it is revised when a record is, by the
+ * collection-index rule above. It is an .astro root page whose own hash sees only its markup, so its
+ * date is the newer of that and its newest member, as for the directory front door.
+ */
+if (next.lexicon) {
+  const newest = Object.entries(next).filter(([k]) => k.startsWith('lexicon/')).map(([, v]) => v.modified).sort().at(-1);
+  if (newest && newest > next.lexicon.modified) next.lexicon = { ...next.lexicon, modified: newest };
 }
 
 const removed = Object.keys(previous).filter((k) => !(k in next));
