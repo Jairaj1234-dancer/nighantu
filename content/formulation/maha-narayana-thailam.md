@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Maha Narayana Thailam is a classical Ayurvedic taila, a medicated oil. Listed in Ayurvedic Formulary of India (AFI) Part I. Bhaishajya Ratnavali (Vatavyadhi Chikitsa) by Govind Das Sen. The 'Maha' (great) version is an expanded formulation of Narayana Thailam with 50-56+ herbs including the rare Ashtavarga group."
+answer: "Maha Narayana Thailam is a classical Ayurvedic taila, a medicated oil. The Ayurvedic Formulary of India, Part I, entry 8:45 (pages 149-150), gives its recipe from the Bhaishajya Ratnavali, Vatavyadhyadhikara 151-157."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI) Part I. Primary reference in Bhaishajya Ratnavali. Also documented in Sahasrayogam (South Indian tradition). Manufactured by major licensed pharmacies (Kottakkal AVS, AVP, Nagarjuna) under AYUSH GMP certification."
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 8:45 (Bhaishajya Ratnavali, Vatavyadhyadhikara 151-157)"
 aliases: ["Maha Narayana Thailam", "MahaNarayanaThailam"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Maha-Naraya
 
 ## Where is it described in the classical texts?
 
-Bhaishajya Ratnavali (Vatavyadhi Chikitsa) by Govind Das Sen. The 'Maha' (great) version is an expanded formulation of [Narayana Thailam](/formulation/narayana-thailam/) with 50-56+ herbs including the rare Ashtavarga group. Also referenced in Sushruta Samhita commentaries.
+The Ayurvedic Formulary of India, Part I, entry 8:45 (MAHA NARAYANA TAILA), takes the recipe from the Bhaishajya Ratnavali, Vatavyadhyadhikara, verses 151-157. Its 59 ingredient rows are a decoction of 13 roots and plants at 960 g each, sesame oil 6.144 kg with an equal weight of goat's or cow's milk and an equal measure of shatavari juice, a paste of 39 drugs at 96 g each, among them the eight drugs of the ashtavarga (jivaka, rsabhaka, meda, mahameda, kakoli, ksira kakoli, rddhi and vrddhi), and camphor, saffron and musk at 48 g each. The smaller [Narayana Thailam](/formulation/narayana-thailam/) is entry 8:23, from verses 140-144½ of the same chapter.
 
 ## How does it work?
 
