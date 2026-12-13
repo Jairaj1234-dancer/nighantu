@@ -131,7 +131,7 @@
     "render": "715809c72fe04576"
   },
   "chronology": {
-    "hash": "439970c38acf9ae8",
+    "hash": "e937af1130b07507",
     "published": "2026-12-12",
     "modified": "2026-12-13"
   },
@@ -28801,6 +28801,351 @@
     "hash": "59053db8d53825af",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "text/bhela-samhita": {
+    "hash": "7e7ad72b3ba5c6c5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/bhela-samhita/cikitsasthana/1": {
+    "hash": "247bb6076e1ccc8c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/11": {
+    "hash": "b4f5f081aa5753d5",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/13": {
+    "hash": "34fa764e7b771c41",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/15": {
+    "hash": "c463ac013cbdd670",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/16": {
+    "hash": "9dc6e210e8757757",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/17": {
+    "hash": "9d443f1c31a1ceff",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/18": {
+    "hash": "4323e30515924562",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/2": {
+    "hash": "f3bb7735f42d1c31",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/20": {
+    "hash": "c779e26e40c3951c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/25": {
+    "hash": "7c6f49f90e90f3e5",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/26": {
+    "hash": "32b40dd4faceb9df",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/28": {
+    "hash": "f931e8255f9aa410",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/5": {
+    "hash": "035177fff235309a",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/cikitsasthana/8": {
+    "hash": "234cfe2e6ce5a30f",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/indriyasthana/10": {
+    "hash": "5ba8671f7ad31b3c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/indriyasthana/11": {
+    "hash": "cd88799e95346c76",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/indriyasthana/12": {
+    "hash": "e5bb012d636638b2",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/indriyasthana/5": {
+    "hash": "e0e7d108e276dee4",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/indriyasthana/6": {
+    "hash": "d2d973e6787ec597",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/indriyasthana/7": {
+    "hash": "e687de6c40c2c77c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/indriyasthana/8": {
+    "hash": "d4bd18b48bbeb95d",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/indriyasthana/9": {
+    "hash": "f88f64851cab7dab",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/kalpasthana/1": {
+    "hash": "54484618d74ed006",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/kalpasthana/4": {
+    "hash": "9591afc74d7b4a32",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/kalpasthana/5": {
+    "hash": "f4fe2ba15da218a7",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/kalpasthana/6": {
+    "hash": "92fcbb8304a0efcd",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/kalpasthana/7": {
+    "hash": "612337c580224081",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/kalpasthana/8": {
+    "hash": "fb4fcfa2cdd6136a",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/kalpasthana/9": {
+    "hash": "e991aeeba6c50657",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/nidanasthana/3": {
+    "hash": "5e2f69037157931f",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/nidanasthana/4": {
+    "hash": "f27a11d9559c8f7b",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/nidanasthana/5": {
+    "hash": "85698f73516acc1e",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/nidanasthana/6": {
+    "hash": "80480b303f119522",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/nidanasthana/8": {
+    "hash": "e05f2c8d864f7d30",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sarirasthana/3": {
+    "hash": "a9b0a5abd987b285",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sarirasthana/4": {
+    "hash": "c8cdf082fa36a7a8",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sarirasthana/5": {
+    "hash": "467b86de190e1282",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sarirasthana/8": {
+    "hash": "08bf068740efc382",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/siddhisthana/4": {
+    "hash": "ec142739ec9b0184",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/siddhisthana/5": {
+    "hash": "ca15520bdd6c9908",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/siddhisthana/6": {
+    "hash": "1aff8720dde2596e",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/siddhisthana/7": {
+    "hash": "d84da68f02e45ebf",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/siddhisthana/8": {
+    "hash": "136edf719331cb6c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/10": {
+    "hash": "52f4b4abc174741f",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/11": {
+    "hash": "b226c61b8cfe702d",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/12": {
+    "hash": "60de317dcbb4113d",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/13": {
+    "hash": "9dfec29c8db8a004",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/14": {
+    "hash": "7ef8acdb63ab0528",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/15": {
+    "hash": "720a328b88db97e7",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/16": {
+    "hash": "5d45958d5d9743a5",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/17": {
+    "hash": "9f9775ed09fbc103",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/18": {
+    "hash": "9eef0a062d1d1340",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/19": {
+    "hash": "4007435e4e9e841e",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/20": {
+    "hash": "29a1fe0ccc70e848",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/22": {
+    "hash": "42543774387c0cd9",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/23": {
+    "hash": "cb50a05a8cd63b6b",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/25": {
+    "hash": "faff26887dc81649",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/26": {
+    "hash": "e10b4aaf404083f6",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/27": {
+    "hash": "06a43464157df304",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/28": {
+    "hash": "df484ac8c4b29946",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/5": {
+    "hash": "78a0fa06fb31300c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/6": {
+    "hash": "062b657b72511dae",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/7": {
+    "hash": "8f2c47d4417d9ffc",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/8": {
+    "hash": "f7792f127b853c75",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/sutrasthana/9": {
+    "hash": "9978027a0a01299b",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/vimanasthana/1": {
+    "hash": "d2ea5ce7c451369b",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/vimanasthana/4": {
+    "hash": "e90918df62e5a80c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/bhela-samhita/vimanasthana/6": {
+    "hash": "ccb4ee3e8b85bb58",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "text/charaka-samhita": {
     "hash": "465673652da761c2",

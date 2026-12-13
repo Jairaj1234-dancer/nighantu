@@ -1,0 +1,34 @@
+{
+ "slug": "bhela-samhita",
+ "title": "Bhela Samhita",
+ "iast": "Bhelasaṃhitā",
+ "devanagari": "भेलसंहिता",
+ "author": "Bhela, named as one of the six pupils of Ātreya Punarvasu",
+ "role": "is a compendium of the school of Ātreya, chiefly on internal medicine (kāyacikitsā), set out as Ātreya teaching Bhela; it survives in a single incomplete manuscript in the Sarasvatī Mahal Library, Tanjore",
+ "layers": "The work's own list of contents (Sū 17.7 to 9) gives 120 chapters in the same eight sections as the Charaka Samhita; parts of 98 survive, many with gaps, and Meulenbeld dates the completion of the manuscript to about 1650 CE (Meulenbeld, vol. IIA, p. 13, 24).",
+ "dates": [
+  {
+   "display": "extant (Tanjore MS) text completed c.7th c. CE or somewhat later, after Vagbhata; a version existed before the 10th c.",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 13-14 (single Tanjore manuscript, school of Ātreya, Bhela as a pupil of Ātreya), 23-24 (date)",
+   "url": "https://archive.org/details/Meulenbeld-HIML"
+  }
+ ],
+ "commentaries": [],
+ "editions": [
+  {
+   "editor": "V. S. Venkatasubramania Sastri and C. Raja Rajeswara Sarma",
+   "title": "Bhelasaṃhitā",
+   "publisher": "Central Council for Research in Indian Medicine and Homoeopathy, New Delhi",
+   "year": "1977",
+   "note": "the base of the SARIT text"
+  }
+ ],
+ "openCopies": [
+  {
+   "where": "SARIT",
+   "url": "http://sarit.indology.info/",
+   "label": "TEI e-text of the 1977 edition, transcribed by Tsutomu Yamashita",
+   "licence": "CC BY-SA 3.0"
+  }
+ ]
+}

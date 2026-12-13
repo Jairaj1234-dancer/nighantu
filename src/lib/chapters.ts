@@ -7,12 +7,14 @@ import charakaChapters from '../data/texts/charaka-chapters.json';
 import ahChapters from '../data/texts/ashtanga-hridaya-chapters.json';
 import suChapters from '../data/texts/sushruta-samhita-chapters.json';
 import asChapters from '../data/texts/ashtanga-sangraha-chapters.json';
+import bsChapters from '../data/texts/bhela-samhita-chapters.json';
 
 const FILES: Record<string, any> = {
   'charaka-samhita': charakaChapters,
   'ashtanga-hridaya': ahChapters,
   'sushruta-samhita': suChapters,
   'ashtanga-sangraha': asChapters,
+  'bhela-samhita': bsChapters,
 };
 
 /**
