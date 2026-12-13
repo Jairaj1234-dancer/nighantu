@@ -8,6 +8,7 @@ import Base from '../../layouts/Base.astro';
 import Crumbs from '../Crumbs.astro';
 import NighantuHub from './NighantuHub.astro';
 import SamhitaHub from './SamhitaHub.astro';
+import ChapterIndexHub from './ChapterIndexHub.astro';
 import { TEXTS_BUILT } from '../../lib/texts';
 import { pageDates } from '../../lib/dates';
 import { SITE_NAME, abs } from '../../lib/site';
@@ -20,7 +21,9 @@ const canonical = `/text/${t.slug}/`;
 const { modified } = pageDates('text', t.slug);
 const description = rec.kind === 'nighantu'
   ? `${t.title} (${t.iast}) of ${t.author}: cited date range, its ${t.structure.vargas} vargas, editions and open copies, and the entries the text confirms, linked to herb pages.`
-  : `${t.title} (${t.iast}): dated layers with page citations, its sthanas and chapters, commentaries, editions and open copies.`;
+  : rec.kind === 'chapters'
+    ? `${t.title} (${t.iast}): its sections and chapters with a page for each chapter, the cited date range, commentaries and the editions behind the e-text.`
+    : `${t.title} (${t.iast}): dated layers with page citations, its sthanas and chapters, commentaries, editions and open copies.`;
 
 const jsonld = [
   {
@@ -31,7 +34,7 @@ const jsonld = [
     alternateName: [t.title, t.devanagari, t.altTitle].filter(Boolean),
     inLanguage: 'sa',
     url: abs(canonical),
-    genre: rec.kind,
+    genre: rec.kind === 'chapters' ? 'samhita' : rec.kind,
   },
   {
     '@context': 'https://schema.org',
@@ -57,7 +60,7 @@ const jsonld = [
   <h1>{t.title}</h1>
   <p class="binomial" lang="sa-Latn">{t.iast}</p>
   <div class="text-hub">
-    {rec.kind === 'nighantu' ? <NighantuHub t={t} canonical={canonical} /> : <SamhitaHub t={t} canonical={canonical} built={TEXTS_BUILT} />}
+    {rec.kind === 'nighantu' ? <NighantuHub t={t} canonical={canonical} /> : rec.kind === 'chapters' ? <ChapterIndexHub t={t} canonical={canonical} /> : <SamhitaHub t={t} canonical={canonical} built={TEXTS_BUILT} />}
   </div>
   <p class="disclaimer">
     Educational reference only. This page describes a classical text and its editions. Nothing here is advice,

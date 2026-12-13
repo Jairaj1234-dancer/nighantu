@@ -1,0 +1,81 @@
+---
+/**
+ * Page for a samhita whose hub is built from its chapter file (src/lib/chapters.ts) and a short
+ * record of dates, commentaries and editions (src/data/texts/<slug>.json): key facts, the sections
+ * and chapters with links to the chapter pages, commentaries, editions and open copies.
+ */
+import ChapterList from './ChapterList.astro';
+import DateFact from './DateFact.astro';
+import { abs } from '../../lib/site';
+import { CHAPTER_SOURCES } from '../../lib/chapters';
+
+interface Props { t: any; canonical: string }
+const { t, canonical } = Astro.props;
+const src = CHAPTER_SOURCES[t.slug];
+const m = src.meta;
+const total = m.sthanas.reduce((n: number, s: any) => n + s.chapters.length, 0);
+---
+
+<p class="answer">
+  The {t.title} (<span lang="sa-Latn">{t.iast}</span>) is one of the three great compendia of Ayurveda. In the SARIT
+  e-text of {src.editionShort} it has {m.sthanas.length} sections and {total} chapters:
+  {m.sthanas.map((s: any, i: number) => <>{i > 0 && (i === m.sthanas.length - 1 ? ' and ' : ', ')}<span lang="sa-Latn">{s.name}</span> ({s.chapters.length})</>)}.
+  Meulenbeld treats the first five sections as earlier than the Uttaratantra, which a later reviser added.
+</p>
+
+<table class="facts">
+  <caption>Key facts</caption>
+  <tbody>
+    <tr><th scope="row">Sanskrit title</th><td><span lang="sa-Latn">{t.iast}</span> <span class="deva" lang="sa">{t.devanagari}</span></td></tr>
+    <tr><th scope="row">Authorship</th><td>{t.author}<span class="date-src">{t.dates[0].cite}</span></td></tr>
+    {t.dates.map((d: any) => (
+      <tr>
+        <th scope="row">Date</th>
+        <td><DateFact display={d.display} sources={[{ cite: d.cite, url: d.url }]} /></td>
+      </tr>
+    ))}
+    <tr><th scope="row">Structure</th><td>{m.sthanas.length} sections, {total} chapters, in the order of the SARIT e-text</td></tr>
+    <tr><th scope="row">Citation form</th><td>{src.loc} <i>section</i> <i>chapter</i>.<i>verse</i>, for example {src.loc} {m.sthanas[0].abbr} 1.1</td></tr>
+  </tbody>
+</table>
+
+<ChapterList slug={t.slug} />
+
+<h2 id="commentaries">Commentaries</h2>
+<p>Dates are Meulenbeld's, with volume and page.</p>
+<div class="tablewrap">
+  <table class="data">
+    <caption class="vh">Commentaries on the {t.title}</caption>
+    <thead><tr><th scope="col">Commentary</th><th scope="col">Author</th><th scope="col">Date</th></tr></thead>
+    <tbody>
+      {t.commentaries.map((c: any) => (
+        <tr>
+          <td lang="sa-Latn">{c.name}</td>
+          <td lang="sa-Latn">{c.author}</td>
+          <td>{c.display}<span class="date-src">{c.cite}</span></td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<h2 id="editions">Editions and open copies</h2>
+<h3>Printed editions behind the e-text</h3>
+<ul>
+  {t.editions.map((e: any) => (
+    <li>{e.editor}, <i>{e.title}</i>, {e.publisher}, {e.year} <span class="muted">({e.note})</span></li>
+  ))}
+</ul>
+<h3>Digital texts</h3>
+<ul>
+  {t.openCopies.map((o: any) => (
+    <li><a href={o.url} rel="noopener">{o.where}</a>: {o.label} <span class="muted">({o.licence})</span></li>
+  ))}
+</ul>
+
+<aside class="cite" id="cite">
+  <strong>How to cite</strong>
+  Cite by section, chapter and verse, for example {src.loc} {m.sthanas[0].abbr} 1.1, and name the edition, because
+  verse numbers differ between printings. For this page: Age Ayurveda. &ldquo;{t.title}.&rdquo;
+  <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
+</aside>

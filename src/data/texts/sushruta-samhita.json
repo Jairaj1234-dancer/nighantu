@@ -1,0 +1,58 @@
+{
+ "slug": "sushruta-samhita",
+ "title": "Sushruta Samhita",
+ "iast": "Suśrutasaṃhitā",
+ "devanagari": "सुश्रुतसंहिता",
+ "author": "Sushruta tradition; reviser who added the Uttaratantra",
+ "dates": [
+  {
+   "display": "first five sections earlier than c.300-500 CE; extant text with Uttaratantra known by late 8th c.; proposals range 2000 BCE to 6th c. CE",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IA (1999), p. 343-344 (survey of proposed dates), 348-351 (layers, Dridhabala as reference point), 352 (Arabic translation under Harun al-Rashid, AD 766-809)",
+   "url": "https://archive.org/details/Meulenbeld-HIML"
+  }
+ ],
+ "commentaries": [
+  {
+   "name": "Nyāyacandrikā Pañjikā",
+   "author": "Gayadāsa",
+   "display": "c.1000 CE",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IA (1999), p. 382-383"
+  },
+  {
+   "name": "Bhānumatī",
+   "author": "Cakrapāṇidatta",
+   "display": "c.3rd quarter of the 11th c. CE",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 93"
+  },
+  {
+   "name": "Nibandhasaṃgraha",
+   "author": "Ḍalhaṇa",
+   "display": "12th c. CE, probably its latter half or last part",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IA (1999), p. 378"
+  }
+ ],
+ "editions": [
+  {
+   "editor": "Yādavaśarman Trivikramātmaja Ācārya",
+   "title": "The Suśrutasaṃhitā of Suśruta, with the Nibandhasaṃgraha commentary of Ḍalhaṇa",
+   "publisher": "Pāndurang Jāvaji, Bombay",
+   "year": "1931",
+   "note": "revised second edition; the base of the SARIT text for the Sūtrasthāna and Śārīrasthāna"
+  },
+  {
+   "editor": "Jādavji Trikamji Ācārya and Nārāyaṇ Rām Ācārya",
+   "title": "Suśrutasaṃhitā with the Nibandhasaṃgraha of Ḍalhaṇa and the Nyāyacandrikā Pañjikā of Gayadāsa on the Nidānasthāna",
+   "publisher": "Nirnaya Sagar Press, Bombay",
+   "year": "1938",
+   "note": "the base of the SARIT text for the Nidānasthāna, Cikitsāsthāna, Kalpasthāna and Uttaratantra"
+  }
+ ],
+ "openCopies": [
+  {
+   "where": "SARIT",
+   "url": "http://sarit.indology.info/",
+   "label": "TEI e-text of the root text, without the commentaries",
+   "licence": "CC BY-SA 3.0"
+  }
+ ]
+}

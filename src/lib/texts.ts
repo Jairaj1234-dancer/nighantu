@@ -9,6 +9,7 @@
 import raja from '../data/texts/raja-nighantu.json';
 import madanapala from '../data/texts/madanapala-nighantu.json';
 import charaka from '../data/texts/charaka-samhita.json';
+import sushruta from '../data/texts/sushruta-samhita.json';
 import chronology from '../data/texts/chronology.json';
 import nighantus from '../data/texts/nighantus.json';
 import agni from '../data/texts/lexicon-agni.json';
@@ -16,12 +17,14 @@ import guduchi from '../data/texts/studies-guduchi.json';
 
 /**
  * Text hubs, keyed by URL slug under /text/. `kind` picks the template. These slugs must not
- * repeat a slug of the Markdown `text` collection, which is served from the same route.
+ * repeat a slug of the Markdown `text` collection, which is served from the same route. A `chapters`
+ * hub is built from its chapter file in src/lib/chapters.ts plus a short record of dates and editions.
  */
-export const TEXTS: Record<string, { kind: 'nighantu' | 'samhita'; data: any }> = {
+export const TEXTS: Record<string, { kind: 'nighantu' | 'samhita' | 'chapters'; data: any }> = {
   'raja-nighantu': { kind: 'nighantu', data: raja },
   'madanapala-nighantu': { kind: 'nighantu', data: madanapala },
   'charaka-samhita': { kind: 'samhita', data: charaka },
+  'sushruta-samhita': { kind: 'chapters', data: sushruta },
 };
 
 export const CHRONOLOGY = chronology as any;
