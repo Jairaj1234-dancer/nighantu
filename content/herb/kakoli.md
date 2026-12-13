@@ -26,6 +26,8 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Kakoli/meta-analysis.md"
 | English | Kakoli |
 | Latin/Botanical | *Roscoea purpurea Sm. (also identified with Fritillaria roylei)* |
 
+The Ayurvedic Formulary of India, Part II (List of drugs of plant origin used in the formulations, item 58) also gives Kakoli as *Lilium polyphyllum* D. Don, with *Withania somnifera* ([Ashwagandha](/herb/ashwagandha/)) as its substitute. The study listed below concerns *Roscoea purpurea*, the plant this entry follows.
+
 ## Key Phytochemical Constituents
 
 - Phenolic acids
