@@ -1,15 +1,53 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Monograph from '../../layouts/Monograph.astro';
+import GenHerb from '../../components/gen/GenHerb.astro';
+import { genHerbs, valueOf } from '../../lib/gen-herb';
+import { familiesWithPages } from '../../lib/families';
+import taxonomy from '../../data/taxonomy.json';
 
+/**
+ * Hand-written monographs (content/herb/*.md) and plant pages built from data records
+ * (src/data/gen/herbs-gen.json) share this URL space. genHerbs() fails the build if a record takes
+ * the slug of a markdown page, so a curated page is never shadowed.
+ */
 export async function getStaticPaths() {
   const entries = await getCollection('herb');
-  return entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+  const gen = await genHerbs();
+  const families = familiesWithPages(taxonomy);
+  const famOf = (r: any) => valueOf(r, 'acceptedName')?.family as string | undefined;
+  const mdFamily = new Map<string, { href: string; label: string }[]>();
+  for (const e of entries) {
+    if (!e.data.family) continue;
+    const f = e.data.family.trim();
+    if (!mdFamily.has(f)) mdFamily.set(f, []);
+    mdFamily.get(f)!.push({ href: `/herb/${e.data.slug}/`, label: e.data.title });
+  }
+  return [
+    ...entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry, rec: null } })),
+    ...gen.map((rec) => {
+      const fam = famOf(rec);
+      const sameFamily = fam ? [
+        ...(mdFamily.get(fam) ?? []),
+        ...gen.filter((g) => g.id !== rec.id && famOf(g) === fam).map((g) => ({ href: `/herb/${g.data.slug}/`, label: g.data.title })),
+      ] : [];
+      return {
+        params: { slug: rec.data.slug },
+        props: { entry: null, rec, sameFamily, familyHref: fam && families.has(fam.toLowerCase()) ? `/family/${fam.toLowerCase()}/` : undefined },
+      };
+    }),
+  ];
 }
 
-const { entry } = Astro.props;
-const { Content, headings } = await render(entry);
+const { entry, rec, sameFamily, familyHref } = Astro.props as any;
+const rendered = entry ? await render(entry) : null;
+const Content = rendered?.Content;
+const headings = rendered?.headings ?? [];
 ---
-<Monograph entry={entry} headings={headings} sectionLabel="Herbs" sectionHref="/herb/">
-  <Content />
-</Monograph>
+{entry ? (
+  <Monograph entry={entry} headings={headings} sectionLabel="Herbs" sectionHref="/herb/">
+    {Content && <Content />}
+  </Monograph>
+) : (
+  <GenHerb rec={rec} sameFamily={sameFamily} familyHref={familyHref} />
+)}

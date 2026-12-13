@@ -9,6 +9,7 @@ import { formularySentence } from '../../lib/lead';
 import { related } from '../../lib/related';
 import { identityRows } from '../../lib/identity-rows';
 import { genFormulations, fact, afiLocator, genAnswer, FORM_LABEL } from '../../lib/gen-formulation';
+import { genHerbs, rowsOf, valueOf, partRows, herbAnswer } from '../../lib/gen-herb';
 
 /**
  * Plain-Markdown twin of every monograph. Several crawlers and agents prefer a
@@ -36,7 +37,71 @@ export async function getStaticPaths() {
   for (const rec of await genFormulations()) {
     out.push({ params: { kind: 'formulation', slug: rec.data.slug }, props: { entry: null, rec } });
   }
+  // Plant pages built from data records have a twin built from the same record.
+  for (const rec of await genHerbs()) {
+    out.push({ params: { kind: 'herb', slug: rec.data.slug }, props: { entry: null, rec, herb: true } });
+  }
   return out;
+}
+
+/** Markdown twin of a plant page built from a record, in the same order as the page. */
+function herbTwin(rec: any): string {
+  const d = rec.data;
+  const canonical = abs(`/herb/${d.slug}/`);
+  const acc = valueOf(rec, 'acceptedName');
+  const wfo = valueOf(rec, 'wfoName');
+  const rows = partRows(rec);
+  const syn: string[] = valueOf(rec, 'sanskritSynonyms') ?? [];
+  const list = (xs?: string[]) => (xs?.length ? xs.join(', ') : 'not legible in the scan');
+  const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
+  const key = [
+    d.names?.sa ? `- **Sanskrit name:** ${d.names.sa}` : '',
+    `- **Accepted botanical name:** ${acc.withAuthor} (${acc.powo}; ${wfo.url})`,
+    acc.family ? `- **Family:** ${acc.family}` : '',
+    acc.printedAs ? `- **Name printed in the Pharmacopoeia:** ${acc.printedAs}` : '',
+    rows.length ? `- **Pharmacopoeia monographs:** Ayurvedic Pharmacopoeia of India, Part I: ${rows.map((r) => `${r.title} (${r.part}), Vol ${r.vol}`).join('; ')}` : '',
+    syn.length ? `- **Sanskrit synonyms, as printed:** ${syn.join(', ')}` : '',
+  ].filter(Boolean);
+  const props = rows.filter((r) => r.rasa || r.guna || r.virya || r.vipaka);
+  const locs = rowsOf(rec, 'locator');
+  const sat = rowsOf(rec, 'satGana');
+  return [
+    `# ${d.title}`,
+    '',
+    `Canonical version of this page: ${canonical}`,
+    '',
+    `> ${herbAnswer(rec)}`,
+    '',
+    '## Key facts',
+    '',
+    ...key,
+    '',
+    ...(props.length ? [
+      '## Rasa, guna, virya and vipaka (Ayurvedic Pharmacopoeia of India, as printed)',
+      '',
+      '| Part (volume) | Rasa | Guna | Virya | Vipaka |',
+      '| --- | --- | --- | --- | --- |',
+      ...props.map((r) => `| ${r.part} (Vol ${r.vol}) | ${list(r.rasa)} | ${list(r.guna)} | ${list(r.virya)} | ${r.vipaka?.length ? r.vipaka.join(', ') : 'not given'} |`),
+      '',
+    ] : []),
+    ...(rows.some((r) => r.karma?.length) ? ['## Karma, as printed', '', ...rows.filter((r) => r.karma?.length).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.karma!.join(', ')}`), ''] : []),
+    ...(rows.some((r) => r.formulations?.length) ? ['## Formulations the Pharmacopoeia names', '', ...rows.filter((r) => r.formulations?.length).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.formulations!.map((f) => (f.href ? `[${f.name}](${abs(f.href)})` : f.name)).join(', ')}`), ''] : []),
+    ...(rows.some((r) => r.dose) ? ['## Dose, as printed (not advice)', '', ...rows.filter((r) => r.dose).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.dose}`), ''] : []),
+    ...(rows.some((r) => r.constituents) ? ['## Constituents named in the monograph', '', ...rows.filter((r) => r.constituents).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.constituents}`), ''] : []),
+    ...((locs.length || sat.length) ? ['## Classical and official references', '',
+      ...locs.map((l) => `- ${l.value.text}, ${l.value.place}, verse${/-/.test(l.value.verses) ? 's' : ''} ${l.value.verses} (${l.value.numbering === 'DCS' ? 'Digital Corpus of Sanskrit numbering' : 'e-Nighantu numbering'})`),
+      ...sat.map((x) => `- NAMASTE Standard Ayurveda Terminology ${x.value.code}, ${x.value.term}: listed as ${x.value.listedAs}`), ''] : []),
+    ...((d.sourceNotes ?? []).length ? ['## Notes on the sources', '', ...d.sourceNotes.map((n: string) => `- ${n}`), ''] : []),
+    '---',
+    '',
+    `Canonical version of this page: ${canonical}`,
+    '',
+    '## Sources',
+    '',
+    ...Object.values(d.sources).map((x: any) => `- ${x.label}${x.url ? `, ${x.url}` : ''}`),
+    '',
+    'Published by Age Ayurveda in the Nighantu. Educational reference only, not medical advice.',
+  ].join('\n');
 }
 
 /** Markdown twin of a formulary-entry page, from the same record and in the same order as the page. */
@@ -93,7 +158,10 @@ function genTwin(rec: any): string {
 }
 
 export const GET: APIRoute = async ({ props }) => {
-  const { entry, rec: genRec } = props as { entry: any; rec?: any };
+  const { entry, rec: genRec, herb } = props as { entry: any; rec?: any; herb?: boolean };
+  if (!entry && genRec && herb) {
+    return new Response(herbTwin(genRec), { headers: { 'Content-Type': 'text/markdown; charset=utf-8' } });
+  }
   if (!entry && genRec) {
     return new Response(genTwin(genRec), { headers: { 'Content-Type': 'text/markdown; charset=utf-8' } });
   }

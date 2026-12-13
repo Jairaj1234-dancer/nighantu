@@ -1,0 +1,81 @@
+/**
+ * Herb pages built from data records (src/data/gen/herbs-gen.json): one record per plant, built
+ * from its official identity (an Ayurvedic Pharmacopoeia of India monograph, the Ayurvedic Formulary
+ * of India list of plant drugs, or NAMASTE Standard Ayurveda Terminology), its accepted botanical
+ * name, and the classical nighantu verses that describe it. The templates read records only through
+ * this module.
+ *
+ * Every printed fact is a row of `facts` naming its source and locator. Pharmacopoeia facts carry the
+ * part the monograph covers (leaf, root ...), because the Pharmacopoeia describes each part in a
+ * monograph of its own and can give the parts different properties.
+ */
+import { getCollection } from 'astro:content';
+import { assertNoClash, published } from './gen';
+
+export type GenRecord = { id: string; data: any };
+
+export const rowsOf = (rec: GenRecord, field: string): any[] => rec.data.facts.filter((f: any) => f.field === field);
+export const valueOf = (rec: GenRecord, field: string): any => rowsOf(rec, field)[0]?.value ?? null;
+
+/** Published herb records, after checking that none takes the URL of a markdown herb page. */
+export async function genHerbs(): Promise<GenRecord[]> {
+  const md = await getCollection('herb');
+  const gen = published(await getCollection('herbGen')) as GenRecord[];
+  assertNoClash(md as any, gen as any, 'herb');
+  return gen;
+}
+
+export interface PartRow {
+  part: string; vol: string; title: string; loc: string;
+  rasa?: string[]; anurasa?: string[]; guna?: string[]; virya?: string[]; vipaka?: string[]; prabhava?: string[];
+  karma?: string[]; formulations?: { name: string; href?: string }[]; notLegible?: number; dose?: string; constituents?: string;
+}
+
+/** One row per Pharmacopoeia monograph (a plant part), in the order the record lists them. */
+export function partRows(rec: GenRecord): PartRow[] {
+  const out: PartRow[] = rowsOf(rec, 'apiMonograph').map((f) => ({ part: f.value.part, vol: f.value.vol, title: f.value.title, loc: f.loc }));
+  const at = (loc: string) => out.find((r) => r.loc === loc);
+  for (const f of rec.data.facts) {
+    const r = at(f.loc);
+    if (!r || f.src !== 'api') continue;
+    const v = f.value;
+    if (['rasa', 'guna', 'virya', 'vipaka', 'prabhava', 'karma'].includes(f.field)) (r as any)[f.field] = v.terms;
+    if (f.field === 'rasa' && v.anurasa) r.anurasa = v.anurasa;
+    if (f.field === 'formulations') { r.formulations = v.names; r.notLegible = v.notLegible; }
+    if (f.field === 'dose') r.dose = v.text;
+    if (f.field === 'constituents') r.constituents = v.text;
+  }
+  return out;
+}
+
+/** "leaf (Vol I) and root (Vol III)" */
+export function partsPhrase(rows: PartRow[]): string {
+  const ps = rows.map((r) => `${r.part} (Vol ${r.vol})`);
+  return ps.length <= 1 ? ps.join('') : `${ps.slice(0, -1).join(', ')} and ${ps.at(-1)}`;
+}
+
+const lower = (xs: string[] = []) => xs.map((x) => x.toLowerCase());
+const and = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
+
+/** One-paragraph description used for the opener, the meta description and the twins. */
+export function herbAnswer(rec: GenRecord): string {
+  const d = rec.data;
+  const acc = valueOf(rec, 'acceptedName');
+  const rows = partRows(rec);
+  const sa = d.names?.sa && d.names.sa !== d.title ? ` (Sanskrit ${d.names.sa})` : '';
+  let s = `${d.title}${sa} is the plant ${acc.withAuthor}${acc.family ? `, of the family ${acc.family}` : ''}.`;
+  if (rows.length) {
+    s += ` The Ayurvedic Pharmacopoeia of India describes its ${partsPhrase(rows)}`;
+    s += acc.printedAs ? `, under the name ${acc.printedAs}.` : '.';
+    const r = rows.find((x) => x.rasa && x.virya && x.vipaka);
+    if (r) {
+      s += ` For the ${r.part} it gives ${and(lower(r.rasa))} rasa, ${and(lower(r.virya))} virya and ${and(lower(r.vipaka))} vipaka.`;
+    }
+  }
+  const locs = rowsOf(rec, 'locator');
+  if (locs.length) {
+    const texts = [...new Set(locs.map((l) => l.value.text))];
+    s += ` It is named in the ${and(texts)}.`;
+  }
+  return s;
+}

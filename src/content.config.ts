@@ -124,7 +124,9 @@ const genRecordSchema = z.object({
   names: z.object({ sa: z.string().optional(), dev: z.string().optional(), alt: z.array(z.string()).default([]) }).default({}),
   facts: z.array(z.object({ field: z.string(), value: z.any(), src: z.string(), loc: z.string() })).default([]),
   sources: z.record(z.object({ label: z.string(), url: z.string().optional(), ledger: z.string().optional() })).default({}),
-  links: z.record(z.array(z.string())).default({}),
+  links: z.record(z.array(z.union([z.string(), z.object({ slug: z.string(), title: z.string(), note: z.string().optional() })]))).default({}),
+  /** Plant records: notes on how the sources were read (a conflict between two sources, a value left out). */
+  sourceNotes: z.array(z.string()).optional(),
   codes: z.array(z.any()).default([]),
   status: z.enum(['publish', 'hold']),
   builtFrom: z.string().optional(),

@@ -9,6 +9,7 @@
 import { getCollection } from 'astro:content';
 import { initial } from './collections';
 import { genFormulations, fact as formFact, FORM_LABEL } from './gen-formulation';
+import { genHerbs, valueOf as herbValue } from './gen-herb';
 
 export type BrowseSection = 'herb' | 'formulation';
 export const BROWSE_SECTIONS: Record<BrowseSection, { label: string; href: string; noun: string }> = {
@@ -45,6 +46,7 @@ export async function browseEntries(section: BrowseSection): Promise<BrowseEntry
   const out: BrowseEntry[] = [];
   if (section === 'herb') {
     for (const e of await getCollection('herb')) out.push({ title: e.data.title, href: `/herb/${e.data.slug}/`, note: e.data.botanical || undefined });
+    for (const r of await genHerbs()) out.push({ title: r.data.title, href: `/herb/${r.data.slug}/`, note: herbValue(r, 'acceptedName')?.name });
   } else {
     for (const e of await getCollection('formulation')) out.push({ title: e.data.title, href: `/formulation/${e.data.slug}/`, form: formOfTitle(e.data.title) });
     for (const r of await genFormulations()) {
