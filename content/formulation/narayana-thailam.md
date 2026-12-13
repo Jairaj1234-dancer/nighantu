@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Narayana Thailam is a classical Ayurvedic taila, a medicated oil. Listed in Ayurvedic Formulary of India (AFI) Part I. Bhaishajya Ratnavali (Vatavyadhi Chikitsa, verses 140-150) by Govind Das Sen. The foundational Narayana formulation containing 33 herbs (the 'Maha' version adds Ashtavarga to reach 50+ herbs)."
+answer: "Narayana Thailam is a classical Ayurvedic taila, a medicated oil. The Ayurvedic Formulary of India, Part I, entry 8:23 (pages 138-139), gives its recipe from the Bhaishajya Ratnavali, Vatavyadhyadhikara 140-144½."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI) Part I. Primary reference in Bhaishajya Ratnavali (verses 140-150). One of the most widely used Vata-pacifying Tailas in Ayurvedic practice. Manufactured by all major licensed Ayurvedic pharmacies under GMP standards."
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 8:23 (Bhaishajya Ratnavali, Vatavyadhyadhikara 140-144½)"
 aliases: ["Narayana Thailam", "NarayanaThailam"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Narayana-Th
 
 ## Where is it described in the classical texts?
 
-Bhaishajya Ratnavali (Vatavyadhi Chikitsa, verses 140-150) by Govind Das Sen. The foundational Narayana formulation containing 33 herbs (the 'Maha' version adds Ashtavarga to reach 50+ herbs). Named after Lord Narayana (Vishnu) for its protective and restorative properties.
+The Ayurvedic Formulary of India, Part I, entry 8:23 (NARAYANA TAILA), takes the recipe from the Bhaishajya Ratnavali, Vatavyadhyadhikara, verses 140-144½. Its 34 ingredient rows are a decoction of 13 roots and plants at 480 g each (bilva, agnimantha, syonaka, patala, paribhadra, prasarani, asvagandha, brhati, kantakari, bala, atibala, goksura and punarnava), sesame oil 3.072 kg, a paste of 17 items at 96 g each (one of them rock salt), shatavari juice 3.072 l and cow's milk 12.288 l. The formulary gives its use as external for nasya, abhyanga and anuvasana. The larger [Maha Narayana Thailam](/formulation/maha-narayana-thailam/) is entry 8:45. The Sharngadhara Samhita also gives a Narayana taila, in Madhyamakhanda chapter 9 from verse 99 (Nirnaya Sagar edition, Bombay 1904, page 112).
 
 ## How does it work?
 
@@ -42,11 +42,14 @@ Bhaishajya Ratnavali (Vatavyadhi Chikitsa, verses 140-150) by Govind Das Sen. Th
 
 - Vatavyadhi (Vata-related conditions), including paralysis, tremors, and muscular atrophy: traditionally used for these conditions. Observational studies have reported improvement in neuromuscular function.
 - Lower back pain and lumbar spasm: traditionally used for these complaints. A pilot clinical study reported improvement in pain with nightly oleation and Swedana.
-- Osteoarthritis stiffness and swelling: traditionally used for these complaints. Observational studies have reported reduced symptoms with regular Abhyanga.
+- Osteoarthritis stiffness and swelling: traditionally used for these complaints. A multicentre CCRAS study with no control group applied it alongside two oral products (Kachare and others 2025, below).
 
 ## What do recent studies show?
 
-*No study for this section could be traced to a published paper. Classical formulations are researched largely in journals that PubMed does not index, so an absence here reflects the reach of the index rather than the state of the evidence.*
+- Kachare K, Makhija D, Sharma A and others 2025. [Evaluation of Yograj Guggulu, Ashwagandha Churna and Narayana Taila in management of Osteoarthritis Knee: A study in tribal dominant community](https://pubmed.ncbi.nlm.nih.gov/40215578/). *Journal of Ayurveda and Integrative Medicine* 16(2):101077. PMID [40215578](https://pubmed.ncbi.nlm.nih.gov/40215578/) · [doi:10.1016/j.jaim.2024.101077](https://doi.org/10.1016/j.jaim.2024.101077)  
+  An open-label, single-arm study at 14 institutes of the Central Council for Research in Ayurvedic Sciences: 483 people aged 40 to 65 with knee osteoarthritis took Yograj Guggulu and Ashwagandha Churna by mouth and applied Narayana Taila locally for 12 weeks. The mean total WOMAC score went from 52.26 at baseline to 23.76 at day 112 and the pain score (VAS) from 6.71 to 3.30. There was no control group, and the oil was one of three products given together, so the change cannot be credited to Narayana Taila.
+- Donga KR, Donga SB, Dei LP 2013. [Role of Nasya and Matra Basti with Narayana Taila on anovulatory factor](https://pubmed.ncbi.nlm.nih.gov/24049410/). *Ayu* 34(1):81-85. PMID [24049410](https://pubmed.ncbi.nlm.nih.gov/24049410/) · [doi:10.4103/0974-8520.115453](https://doi.org/10.4103/0974-8520.115453)  
+  24 women with anovulation, in two groups of 12, were given Narayana Taila by nasya or by matra basti. Ovulation was reported in 36.36% of the nasya group and 66.16% of the basti group. A small study with no comparison group that did not receive the oil.
 
 ## Recent safety updates
 
