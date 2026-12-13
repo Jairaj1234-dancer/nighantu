@@ -35,18 +35,20 @@ const pages = [];
  * Redirect stubs (astro.config.mjs `redirects`) are not pages: they are meant to be noindex, out of the
  * sitemap and without an h1, and point by canonical to the page that replaced them. Count, do not audit.
  */
-const isStub = (p) => /^<!doctype html><title>Redirecting to: [^<]*<\/title><meta http-equiv="refresh"/i.test(fs.readFileSync(p, 'utf8'));
-const stubs = pages.filter(isStub);
-for (const s of stubs) pages.splice(pages.indexOf(s), 1);
-console.log(`redirects    ${stubs.length} stub(s) skipped`);
+const isStub = (html) => /^<!doctype html><title>Redirecting to: [^<]*<\/title><meta http-equiv="refresh"/i.test(html);
 
 const urlOf = (p) => `${BASE}/${path.relative(DIST, path.dirname(p))}/`.replace(/\/+/g, '/').replace(/^\/\//, '/');
 
 // ---------------------------------------------------------------- per page
 let noCanonical = 0;
 let jsDependent = 0;
-for (const p of pages) {
+// Each page is read once: the stub test and the checks below share the same read.
+const built = pages.splice(0);
+let stubs = 0;
+for (const p of built) {
   const html = fs.readFileSync(p, 'utf8');
+  if (isStub(html)) { stubs += 1; continue; }
+  pages.push(p);
   const url = urlOf(p);
 
   // 1. Nothing may be excluded from indexing by accident.
@@ -94,6 +96,8 @@ for (const p of pages) {
     catch (e) { fail('bad-jsonld', `${url}: ${e.message.slice(0, 70)}`); }
   }
 }
+
+console.log(`redirects    ${stubs} stub(s) skipped`);
 
 // ---------------------------------------------------------------- sitemap
 const smIndex = path.join(DIST, 'sitemap-index.xml');

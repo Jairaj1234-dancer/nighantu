@@ -7,14 +7,26 @@ const DIST = 'dist';
 const BASE = (process.env.ATLAS_BASE || '').replace(/\/$/, '');
 
 const html = [];
+/**
+ * Every path under dist/, read once. The check used to call fs.existsSync up to three times per
+ * link, which at a few hundred thousand links is millions of stat calls; a Set lookup gives the
+ * same answer without touching the disk again. Directories are kept apart from files because a
+ * path with a trailing slash only exists when it names a directory.
+ */
+const files = new Set();
+const dirs = new Set([DIST]);
 const walk = (d) => {
   for (const e of fs.readdirSync(d, { withFileTypes: true })) {
     const p = path.join(d, e.name);
-    if (e.isDirectory()) walk(p);
-    else if (e.name.endsWith('.html')) html.push(p);
+    if (e.isDirectory()) { dirs.add(p); walk(p); }
+    else {
+      files.add(p);
+      if (e.name.endsWith('.html')) html.push(p);
+    }
   }
 };
 walk(DIST);
+const onDisk = (c) => (c.endsWith(path.sep) ? dirs.has(c.slice(0, -1)) : files.has(c) || dirs.has(c));
 
 const exists = (urlPath) => {
   // An absolute link that does not carry the configured base is broken in
@@ -26,7 +38,7 @@ const exists = (urlPath) => {
     path.join(DIST, rel, 'index.html'),
     path.join(DIST, `${rel.replace(/\/$/, '')}.html`),
   ];
-  return candidates.some((c) => fs.existsSync(c));
+  return candidates.some(onDisk);
 };
 
 const broken = new Map();

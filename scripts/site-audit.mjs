@@ -45,21 +45,25 @@ const warnings = [];
 const fail = (check, detail) => failures.push({ check, detail });
 const warn = (check, detail) => warnings.push({ check, detail });
 
-/** Every built HTML page, as {rel, url, html}. */
+/**
+ * Every built HTML page, as {rel, file, html}. The html is dropped once the per-page pass has taken
+ * what it needs from it (see the end of that loop), so the sweep holds one page's markup at a time
+ * instead of the whole site's.
+ */
 const pages = [];
+const found = [];
 (function walk(dir) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name);
     if (e.isDirectory()) walk(p);
     else if (e.name === 'index.html') {
       const rel = `/${path.relative(DIST, path.dirname(p)).split(path.sep).join('/')}/`.replace('//', '/');
-      const html = fs.readFileSync(p, 'utf8');
-      // Redirect stubs (astro.config.mjs `redirects`) are not pages: noindex, canonical to their target.
-      if (/^<!doctype html><title>Redirecting to: [^<]*<\/title><meta http-equiv="refresh"/i.test(html)) continue;
-      pages.push({ rel, file: p, html });
+      found.push({ rel, file: p });
     }
   }
 })(DIST);
+// Redirect stubs (astro.config.mjs `redirects`) are not pages: noindex, canonical to their target.
+const isStub = (html) => /^<!doctype html><title>Redirecting to: [^<]*<\/title><meta http-equiv="refresh"/i.test(html);
 
 const textOf = (html) => html
   .replace(/<script[\s\S]*?<\/script>/gi, ' ')
@@ -81,8 +85,13 @@ const mintedIds = new Set();
 const referencedIds = [];
 const linkedTo = new Set();
 let jsonldBlocks = 0;
+const pageDownloads = [];
 
-for (const p of pages) {
+for (const f of found) {
+  const html = fs.readFileSync(f.file, 'utf8');
+  if (isStub(html)) continue;
+  const p = { ...f, html };
+  pages.push(p);
   const body = textOf(p.html);
 
   // 1. a page that renders but says nothing
@@ -219,6 +228,10 @@ for (const p of pages) {
   for (const m of p.html.matchAll(/href=["'](?:https:\/\/nighantu\.ageayurveda\.com)?(\/[^"'#?]*)/g)) {
     linkedTo.add(m[1].endsWith('/') || /\.[a-z0-9]+$/i.test(m[1]) ? m[1] : `${m[1]}/`);
   }
+
+  // 8. dataset links, for the advertised-downloads pass below; then let the markup go.
+  for (const m of p.html.matchAll(/href=["'](?:https:\/\/nighantu\.ageayurveda\.com)?(\/[^"']+\.(?:jsonld|json|csv|parquet))["']/g)) pageDownloads.push(m[1]);
+  p.html = null;
 }
 
 for (const [title, where] of titles) {
@@ -239,9 +252,7 @@ for (const f of sources) {
   const txt = fs.readFileSync(p, 'utf8');
   for (const m of txt.matchAll(/https:\/\/nighantu\.ageayurveda\.com(\/[^\s)"'<>,]+\.(?:jsonld|json|csv|parquet|txt|md))/g)) advertised.add(m[1]);
 }
-for (const p of pages) {
-  for (const m of p.html.matchAll(/href=["'](?:https:\/\/nighantu\.ageayurveda\.com)?(\/[^"']+\.(?:jsonld|json|csv|parquet))["']/g)) advertised.add(m[1]);
-}
+for (const u of pageDownloads) advertised.add(u);
 let parsedOk = 0;
 for (const url of [...advertised].sort()) {
   const f = path.join(DIST, url.replace(/^\//, ''));
