@@ -88,6 +88,14 @@ for (const p of pages) {
   // 1. a page that renders but says nothing
   if (body.length < 400) fail('thin-page', `${p.rel} renders only ${body.length} characters of text`);
 
+  // 1a. generated pages (marked data-gen) carry a higher floor and may not print an empty cell
+  const gen = /<div[^>]*data-gen="[^"]+"[^>]*>([\s\S]*)<\/main>/.exec(p.html);
+  if (gen) {
+    const genText = textOf(gen[1]);
+    if (genText.length < 600) fail('thin-generated', `${p.rel} renders only ${genText.length} characters in its generated body`);
+    if (/<(td|dd|li)[^>]*>\s*<\/\1>/.test(gen[1])) fail('empty-cell', `${p.rel} prints an empty table cell or list item`);
+  }
+
   // 2. JSON-LD must parse and be typed
   for (const m of p.html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
     jsonldBlocks += 1;
