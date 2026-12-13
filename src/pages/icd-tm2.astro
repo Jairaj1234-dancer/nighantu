@@ -15,6 +15,7 @@
 import Page from '../layouts/Page.astro';
 import crosswalk from '../data/icd-tm2.json';
 import { abs, rel } from '../lib/site';
+import OfficialCode from '../components/OfficialCode.astro';
 
 const title = 'Ayurvedic disease names in WHO ICD-11 (TM2)';
 const description = 'Which Ayurvedic disease terms WHO lists against which ICD-11 Traditional Medicine Module 2 codes, taken from the WHO classification itself.';
@@ -76,7 +77,7 @@ const jsonld = {
           <tr>
             <td>{i === 0 ? <><strong>{r.sanskrit}</strong>{r.devanagari && <> <span class="deva">{r.devanagari}</span></>}</> : ''}</td>
             <td><i>{c.term}</i></td>
-            <td><a href={browserUrl(c.code)} rel="noopener">{c.code}</a></td>
+            <td><OfficialCode system="ICD-11-TM2" code={c.code} url={browserUrl(c.code)} release="2026-01" showSystem={false} /></td>
             <td>{c.title.replace(/\s*\(TM2\)\s*$/, '')}</td>
           </tr>
         )))}

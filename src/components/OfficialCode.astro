@@ -1,0 +1,46 @@
+---
+/**
+ * An official code as a small inline badge: the system's name and the code, linked to the
+ * publisher's own entry. Used for terminology codes (NAMASTE, WHO International Standard
+ * Terminologies on Ayurveda, ICD-11 TM2) and for formulary and pharmacopoeia locators.
+ *
+ * Licence rule built in: a code's title is printed only for ICD-11, whose CC BY-ND licence allows
+ * it verbatim and nothing derived. For NAMASTE and the WHO terminology the page shows the code and
+ * the official term, never a definition.
+ *
+ * Pages that want the code in their structured data use codeIdentifier() from src/lib/codes.ts.
+ */
+import { show } from '../lib/show';
+
+export type CodeSystem = 'NAMASTE' | 'WHO-IST' | 'ICD-11-TM2' | 'API' | 'AFI';
+
+interface Props {
+  system: CodeSystem;
+  code: string;
+  url?: string;
+  title?: string;
+  release?: string;
+  showSystem?: boolean;
+}
+
+const LABEL: Record<CodeSystem, { short: string; long: string }> = {
+  'NAMASTE': { short: 'NAMASTE', long: 'National AYUSH Morbidity and Standardized Terminologies Electronic portal (Ministry of Ayush)' },
+  'WHO-IST': { short: 'WHO IST', long: 'WHO International Standard Terminologies on Ayurveda (2022)' },
+  'ICD-11-TM2': { short: 'ICD-11 TM2', long: 'WHO ICD-11, Traditional Medicine Module 2' },
+  'API': { short: 'API', long: 'Ayurvedic Pharmacopoeia of India' },
+  'AFI': { short: 'AFI', long: 'Ayurvedic Formulary of India' },
+};
+
+const { system, code, url, title, release, showSystem = true } = Astro.props;
+const label = LABEL[system];
+const printedTitle = system === 'ICD-11-TM2' ? show(title) : null;
+const abbrTitle = [label.long, show(release)].filter(Boolean).join(', ');
+---
+<span class="code-badge">{showSystem && <><abbr title={abbrTitle}>{label.short}</abbr> </>}{url ? <a href={url} rel="noopener">{code}</a> : <span>{code}</span>}{printedTitle && <> <span class="code-title">{printedTitle}</span></>}</span>
+
+<style>
+  .code-badge { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .code-badge abbr { font-size: .8em; letter-spacing: .02em; color: var(--ink-soft); text-decoration: none; border: 1px solid var(--rule); border-radius: 3px; padding: 0 .3em; margin-right: .1em; }
+  .code-badge a { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; }
+  .code-badge .code-title { white-space: normal; }
+</style>
