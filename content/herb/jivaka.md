@@ -28,7 +28,7 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Jivaka/meta-analysis.md"
 | Family | Orchidaceae |
 | Official substitute | [Vidari](/herb/vidari/) (*Pueraria tuberosa*) |
 
-Jivaka belongs to the Ashtavarga and is paired with [Rishabhaka](/herb/rishabhaka/). The Ayurvedic Pharmacopoeia of India identifies Jivaka as *Malaxis acuminata* and Rishabhaka as *Malaxis muscifera*, with Vidari as the official substitute for both, as tabulated in Virk JK and others 2017, [Ashtawarga plants: suffering a triple standardization syndrome](https://pubmed.ncbi.nlm.nih.gov/29034185/), *Journal of Traditional and Complementary Medicine*. Some research papers assign the two species the other way round.
+Jivaka belongs to the Ashtavarga and is paired with [Rishabhaka](/herb/rishabhaka/). The Ayurvedic Pharmacopoeia of India identifies Jivaka as *Malaxis acuminata* and Rishabhaka as *Malaxis muscifera*, with Vidari as the official substitute for both, as tabulated in Virk JK and others 2017, [Ashtawarga plants: suffering a triple standardization syndrome](https://pubmed.ncbi.nlm.nih.gov/29034185/), *Journal of Traditional and Complementary Medicine*. Some research papers assign the two species the other way round. The Ayurvedic Formulary of India, Part II (List of drugs of plant origin used in the formulations, item 107) names a different plant for Jivaka, *Microstylis muscifera* Ridley, and gives the same substitute, *Pueraria tuberosa*.
 
 ## Key Phytochemical Constituents
 
