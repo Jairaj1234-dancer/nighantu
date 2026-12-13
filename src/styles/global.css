@@ -519,6 +519,11 @@ table.data tfoot th, table.data tfoot td { font-weight: 600; }
 .chapters .loc { flex: none; width: 3.4rem; font-size: .8rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .chapters .pill { font-size: .62rem; padding: .05rem .4rem; }
 .pill-warn { color: var(--sev-mid); border-color: var(--sev-mid); }
+/* Samhita chapter pages: topic lines with their verse locator, and a wrapped list of headwords. */
+.topics { padding-left: 0; list-style: none; }
+.topics li { margin: 0 0 .45rem; display: flex; gap: .7rem; align-items: baseline; }
+.topics .loc { flex: none; min-width: 6.5rem; font-size: .8rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.inline-list { padding-left: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; }
 
 /* Nighantus index cards: the site card, with a small definition list for the three facts. */
 .nighantu-grid { grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); }

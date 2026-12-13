@@ -1,0 +1,165 @@
+---
+/**
+ * Page for one samhita chapter: identity, verse count from the SARIT e-text, topics with verse
+ * ranges written in our own words from the Sanskrit, substances the chapter names, pages of this
+ * site that cite it, and where to read it (Charaka Samhita Online by link and DOI only; its text is
+ * CC BY-NC-SA, and SARIT's is CC BY-SA, so no verse text or translation is reproduced here).
+ * Every block renders only when it has content, so no empty row or heading is printed.
+ */
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../Crumbs.astro';
+import { CHAPTER_SOURCES } from '../../lib/chapters';
+import { pageDates } from '../../lib/dates';
+import { SITE_NAME, abs, rel } from '../../lib/site';
+
+interface Props { t: any; c: any; prev: any; next: any }
+const { t, c, prev, next } = Astro.props;
+const src = CHAPTER_SOURCES[t.slug];
+const canonical = `/text/${t.slug}/${c.sthana}/${c.n}/`;
+const { modified } = pageDates('text', `${t.slug}/${c.sthana}/${c.n}`);
+const sthana = t.sthanas.find((s: any) => s.name === c.sthanaName);
+const ofTotal = sthana?.chapters.length;
+const loc = `Ca ${c.abbr} ${c.n}`;
+const name = c.iast.replace(/ Adhyāya$/, '');
+const topics = c.topics ?? [];
+const padas: number[] = c.padaVerses ? c.padaVerses.map((_: number, i: number) => i + 1) : [];
+const range = (x: any) => (x.from === x.to ? `verse ${x.from}` : `verses ${x.from} to ${x.to}`);
+const named = c.named ?? [];
+const cited = c.citedBy ?? [];
+const scan = t.editions?.find((e: any) => e.year === '1941');
+const description = `${name} Adhyāya, ${c.sthanaName} chapter ${c.n} of the ${t.title} (${loc}): ${c.verses} verses, ${topics.length} topics with verse ranges${cited.length ? `, ${cited.length} pages that cite it` : ''}, and where to read it.`;
+
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Chapter',
+    '@id': `${abs(canonical)}#chapter`,
+    name: c.iast,
+    alternateName: [c.devanagari, loc],
+    position: c.n,
+    inLanguage: 'sa',
+    isPartOf: { '@id': `${abs(`/text/${t.slug}/`)}#work` },
+    url: abs(canonical),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Nighantu', item: abs('/') },
+      { '@type': 'ListItem', position: 2, name: 'Classical texts', item: abs('/chronology/') },
+      { '@type': 'ListItem', position: 3, name: t.title, item: abs(`/text/${t.slug}/`) },
+      { '@type': 'ListItem', position: 4, name: `${c.sthanaName} ${c.n}`, item: abs(canonical) },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    url: abs(canonical),
+    name: `${name} Adhyāya`,
+    dateModified: modified,
+    inLanguage: 'en',
+  },
+];
+---
+<Base title={`${name} Adhyāya (${t.title}, ${c.sthanaName} ${c.n}): verses and topics · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+  <Crumbs trail={[{ label: 'Classical texts', href: '/chronology/' }, { label: t.title, href: `/text/${t.slug}/` }, { label: `${c.sthanaName} ${c.n}` }]} />
+  <div class="chapter-hub" data-gen="chapter">
+  <h1 lang="sa-Latn">{name} Adhyāya</h1>
+  <p class="binomial"><span class="deva" lang="sa">{c.devanagari}</span> · {t.title}, {c.sthanaName}, chapter {c.n}{ofTotal && ` of ${ofTotal}`}</p>
+
+  <p class="answer">
+    The <span lang="sa-Latn">{name}</span> is chapter {c.n} of the <span lang="sa-Latn">{c.sthanaName}</span> of the {t.title},
+    cited as {loc}. In the SARIT e-text of the 1941 edition it runs to {c.verses} verses{padas.length > 0 && <>, in {padas.length} quarters (pāda) numbered separately</>}.
+    {c.summary}
+  </p>
+
+  <table class="facts">
+    <caption>Key facts</caption>
+    <tbody>
+      <tr><th scope="row">Text</th><td><a href={rel(`/text/${t.slug}/`)}>{t.title}</a> (<span lang="sa-Latn">{t.iast}</span>)</td></tr>
+      <tr><th scope="row">Section</th><td><span lang="sa-Latn">{c.sthanaName}</span>, chapter {c.n}{ofTotal && ` of ${ofTotal}`}</td></tr>
+      <tr><th scope="row">Chapter name</th><td><span lang="sa-Latn">{c.iast}</span> <span class="deva" lang="sa">{c.devanagari}</span><span class="date-src">Name from the {c.nameBasis}.</span></td></tr>
+      {c.padaNames && <tr><th scope="row">Quarters</th><td>{c.padaNames.map((p: string, i: number) => <>{i > 0 && ', '}{i + 1}. <span lang="sa-Latn">{p}</span></>)}</td></tr>}
+      <tr><th scope="row">Verses</th><td>{c.verses}{c.padaVerses && <> ({c.padaVerses.map((v: number, i: number) => `pāda ${i + 1}: ${v}`).join(', ')})</>}<span class="date-src">Last verse number in the SARIT TEI e-text, which follows the 1941 Nirnaya Sagar edition. Other printings number some verses differently.</span></td></tr>
+      <tr><th scope="row">Citation form</th><td>{loc}.1 to {loc}.{c.padaVerses ? `${c.padaVerses.length}.${c.padaVerses.at(-1)}` : c.verses}{c.padaVerses && ' (chapter.pāda.verse)'}</td></tr>
+      {c.cso && <tr><th scope="row">Charaka Samhita Online</th><td><a href={c.cso.url} rel="noopener">{c.cso.title}</a>, DOI <a href={`https://doi.org/${c.cso.doi}`} rel="noopener">{c.cso.doi}</a></td></tr>}
+    </tbody>
+  </table>
+
+  {topics.length > 0 && (
+    <>
+      <h2 id="topics">What the chapter covers</h2>
+      <p>Each line names the subject of a run of verses, in our words, read from the Sanskrit. It is a guide to where things are, not a translation.</p>
+      {padas.length > 0 ? padas.map((p) => (
+        <>
+          <h3>Pāda {p}{c.padaNames?.[p - 1] && <>: <span lang="sa-Latn">{c.padaNames[p - 1]}</span></>}</h3>
+          <ol class="topics">
+            {topics.filter((x: any) => x.pada === p).map((x: any) => (
+              <li><span class="loc">{loc}.{p}.{x.from}{x.to !== x.from && `-${x.to}`}</span> {x.text}</li>
+            ))}
+          </ol>
+        </>
+      )) : (
+        <ol class="topics">
+          {topics.map((x: any) => (
+            <li><span class="loc" title={range(x)}>{loc}.{x.from}{x.to !== x.from && `-${x.to}`}</span> {x.text}</li>
+          ))}
+        </ol>
+      )}
+    </>
+  )}
+
+  {named.length > 0 && (
+    <>
+      <h2 id="substances">Substances the chapter names</h2>
+      <p>Headwords as the chapter gives them, each found in this chapter of the SARIT text. A page on this site is linked only where its Sanskrit name matches exactly; a name with more than one meaning is left unlinked.</p>
+      <ul class="inline-list">
+        {named.map((x: any) => (
+          <li>{x.herb ? <a href={rel(`/herb/${x.herb}/`)}><span lang="sa-Latn">{x.name}</span> ({x.herbTitle})</a> : <span lang="sa-Latn">{x.name}</span>}</li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {cited.length > 0 && (
+    <>
+      <h2 id="cited-by">Pages on this site that cite this chapter</h2>
+      <ul>
+        {cited.map((x: any) => (
+          <li><a href={rel(x.href)}>{x.title}</a> <span class="muted">({x.cites.join('; ')})</span></li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  <h2 id="read">Read the chapter</h2>
+  <ul>
+    {c.cso && <li><a href={c.cso.url} rel="noopener">Charaka Samhita Online: {c.cso.title}</a>, Sanskrit with an English translation and commentary, DOI <a href={`https://doi.org/${c.cso.doi}`} rel="noopener">{c.cso.doi}</a> <span class="muted">(CC BY-NC-SA; linked, not copied)</span></li>}
+    <li><a href={src.sarit.url} rel="noopener">SARIT</a>: TEI e-text of the {src.edition} <span class="muted">({src.sarit.licence}; the source of the verse count)</span></li>
+    {scan && <li><a href={scan.url} rel="noopener">Scan of the 1941 edition</a> with Cakrapāṇidatta's commentary <span class="muted">({scan.licence})</span></li>}
+  </ul>
+
+  <p class="meta">
+    Verse numbers follow the SARIT e-text. Cite the printed edition with them, because verse numbers differ between
+    printings. The topic lines were written for this page from the Sanskrit and checked against its verse numbers;
+    no translation was used or copied.
+  </p>
+
+  <p>
+    {prev && <a href={rel(`/text/${t.slug}/${prev.sthana}/${prev.n}/`)}>Previous: Ca {prev.abbr} {prev.n}, <span lang="sa-Latn">{prev.iast.replace(/ Adhyāya$/, '')}</span></a>}
+    {prev && next && ' · '}
+    {next && <a href={rel(`/text/${t.slug}/${next.sthana}/${next.n}/`)}>Next: Ca {next.abbr} {next.n}, <span lang="sa-Latn">{next.iast.replace(/ Adhyāya$/, '')}</span></a>}
+  </p>
+  <p><a href={rel(`/text/${t.slug}/#sthanas`)}>All chapters of the {t.title}</a>.</p>
+
+  <aside class="cite" id="cite">
+    <strong>How to cite</strong>
+    Cite the verse as {loc}.<i>verse</i>{c.padaVerses && ' (with the pāda before the verse)'} and name the edition. For this page:
+    Age Ayurveda. &ldquo;{name} Adhyāya ({loc}).&rdquo; <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
+  </aside>
+  </div>
+  <p class="disclaimer">
+    Educational reference only. This page describes a chapter of a classical text. Nothing here is advice,
+    and nothing here describes how any condition should be managed today.
+  </p>
+</Base>

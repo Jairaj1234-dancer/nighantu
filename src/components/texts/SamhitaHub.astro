@@ -4,12 +4,14 @@
  * copies. Chapters are listed in native <details> so the 120 rows do not need a script to fold.
  */
 import DateFact from './DateFact.astro';
-import { abs } from '../../lib/site';
+import { abs, rel } from '../../lib/site';
+import { chapterIn, CHAPTERS } from '../../lib/chapters';
 
 interface Props { t: any; canonical: string; built: string }
 const { t, canonical, built } = Astro.props;
 const total = t.sthanas.reduce((n: number, s: any) => n + s.chapters.length, 0);
 const held = t.sthanas.reduce((n: number, s: any) => n + s.dcsHeld, 0);
+const pages = (CHAPTERS[t.slug] ?? []).length;
 ---
 
 <p class="answer">
@@ -38,7 +40,7 @@ const held = t.sthanas.reduce((n: number, s: any) => n + s.dcsHeld, 0);
 <p class="meta">Only Meulenbeld's ranges are shown so far. Other scholars date these layers differently; their views will be added here once each is checked on the page it is cited from.</p>
 
 <h2 id="sthanas">Sthanas and chapters</h2>
-<p>{t.chapterNameBasis} The Digital Corpus of Sanskrit holds {held} of the {total} chapters.</p>
+<p>{t.chapterNameBasis} The Digital Corpus of Sanskrit holds {held} of the {total} chapters.{pages > 0 && <> {pages} chapters have their own page, with the verse count from the SARIT e-text, the chapter's topics with verse ranges and a link to Charaka Samhita Online.</>}</p>
 <div class="sthanas">
   {t.sthanas.map((s: any, i: number) => (
     <details class="sthana" open={i === 0}>
@@ -50,7 +52,11 @@ const held = t.sthanas.reduce((n: number, s: any) => n + s.dcsHeld, 0);
         {s.chapters.map((c: any) => (
           <li value={c.n}>
             <span class="loc">{s.abbr} {c.n}</span>
-            {c.name ? <span lang="sa-Latn">{c.name}</span> : <span class="muted">name to be checked in a printed edition</span>}
+            {(() => {
+              const page = chapterIn(t.slug, s.name, c.n);
+              const label = c.name ? <span lang="sa-Latn">{c.name}</span> : page ? <span lang="sa-Latn">{page.iast.replace(/ Adhyāya$/, '')}</span> : <span class="muted">name to be checked in a printed edition</span>;
+              return page ? <a href={rel(`/text/${t.slug}/${page.sthana}/${page.n}/`)}>{label}</a> : label;
+            })()}
             {c.dcs && <span class="pill">DCS</span>}
           </li>
         ))}

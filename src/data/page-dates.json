@@ -24993,9 +24993,609 @@
     "render": "53e2cacd6912d282"
   },
   "text/charaka-samhita": {
-    "hash": "89dc09338914b627",
+    "hash": "465673652da761c2",
     "published": "2026-12-12",
-    "modified": "2026-12-12"
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/1": {
+    "hash": "c67611f002f71400",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/10": {
+    "hash": "f955b57f5a0d5b0c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/11": {
+    "hash": "ac2e087a78f5bdbf",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/12": {
+    "hash": "bdf90db4845af84f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/13": {
+    "hash": "0fc2d571459ac53a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/14": {
+    "hash": "2ad1b039842c3f55",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/15": {
+    "hash": "0066803187b57342",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/16": {
+    "hash": "8059943609960b26",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/17": {
+    "hash": "737d7246878dd50e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/18": {
+    "hash": "96a8475bec5ade8e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/19": {
+    "hash": "41082829110b3dd6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/2": {
+    "hash": "732cb19dcf5d82b8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/20": {
+    "hash": "61d0c265a51e349e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/21": {
+    "hash": "c88641ec97039337",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/22": {
+    "hash": "06ec4adb1f21b3be",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/23": {
+    "hash": "0e795d3b15455390",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/24": {
+    "hash": "39851347eb3a5a5b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/25": {
+    "hash": "324b36482f7036b6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/26": {
+    "hash": "c37700f20025bbba",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/27": {
+    "hash": "0c7ba8ddbf2fa69c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/28": {
+    "hash": "9e2d95e848011700",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/29": {
+    "hash": "ed783bce6b37b493",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/3": {
+    "hash": "75b01d8e3f16d7de",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/30": {
+    "hash": "db05d77fdd35720a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/4": {
+    "hash": "f975e7b075f38242",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/5": {
+    "hash": "ca6457af295457b7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/6": {
+    "hash": "aaa8584c139c8ef5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/7": {
+    "hash": "d466dd7970728122",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/8": {
+    "hash": "4c9a8542886e7850",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/cikitsasthana/9": {
+    "hash": "071234fd9cb7868f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/1": {
+    "hash": "8e12d02b29eabb68",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/10": {
+    "hash": "2fe5835cdcbee7d1",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/11": {
+    "hash": "a3eda26e0a1df65b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/12": {
+    "hash": "12a9257563008c63",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/2": {
+    "hash": "10ece3d358881337",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/3": {
+    "hash": "0a26fb131343e876",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/4": {
+    "hash": "a495a0f9cca4e3ce",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/5": {
+    "hash": "9b81c90aca19b71a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/6": {
+    "hash": "c4bd40dda90da6a7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/7": {
+    "hash": "3a8e052722bba4dc",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/8": {
+    "hash": "c2d5ad4981da50bd",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/indriyasthana/9": {
+    "hash": "52fb3e2af5cd58ae",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/1": {
+    "hash": "c60fe7bb476c9cda",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/10": {
+    "hash": "82baf1d4a83d2c35",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/11": {
+    "hash": "a38bed140c050a5b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/12": {
+    "hash": "dd97415462bfbd39",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/2": {
+    "hash": "f18405e965c6c704",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/3": {
+    "hash": "4bc11d599c009508",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/4": {
+    "hash": "8872366cea438324",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/5": {
+    "hash": "0851b776b279d188",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/6": {
+    "hash": "8f97a24e0ef8ab91",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/7": {
+    "hash": "0b39175e4dece672",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/8": {
+    "hash": "7a16deb98708b60e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/kalpasthana/9": {
+    "hash": "5a85b5d953ee81c7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/nidanasthana/1": {
+    "hash": "918e89995e7057bb",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/nidanasthana/2": {
+    "hash": "066a9b913c7bde2f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/nidanasthana/3": {
+    "hash": "64bbabb1a7c98d17",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/nidanasthana/4": {
+    "hash": "f538467d3df64562",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/nidanasthana/5": {
+    "hash": "ed56c8e9a9f7265d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/nidanasthana/6": {
+    "hash": "d0eded0c49cc7b00",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/nidanasthana/7": {
+    "hash": "11db7eb98e574a58",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/nidanasthana/8": {
+    "hash": "7bfe2d3874e09b9f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sarirasthana/1": {
+    "hash": "21afe880c82ad8bd",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sarirasthana/2": {
+    "hash": "523c3583afe4fdbe",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sarirasthana/3": {
+    "hash": "b867eee4f7fc1c47",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sarirasthana/4": {
+    "hash": "999d906909c41183",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sarirasthana/5": {
+    "hash": "deb4d96d25520317",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sarirasthana/6": {
+    "hash": "e313f5244e904c60",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sarirasthana/7": {
+    "hash": "30ffbdba7cab3779",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sarirasthana/8": {
+    "hash": "93a57f0a2a9b5793",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/1": {
+    "hash": "b168fd39bb1d5601",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/10": {
+    "hash": "ab66fd087128984a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/11": {
+    "hash": "1927dfea35ecdeef",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/12": {
+    "hash": "f6f7599408fcbcd2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/2": {
+    "hash": "5c81ab062a73b0d9",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/3": {
+    "hash": "fdba5fa5442b92f4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/4": {
+    "hash": "967e5025c0f87e1f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/5": {
+    "hash": "fa5a49dd7da686f8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/6": {
+    "hash": "f5854efd3e205b12",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/7": {
+    "hash": "10e7a00a6522fc72",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/8": {
+    "hash": "28f1b13b6632d62c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/siddhisthana/9": {
+    "hash": "a83b159b9df3c9f5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/1": {
+    "hash": "fbeb7d8c7161386d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/10": {
+    "hash": "47dafbc18d824d6e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/11": {
+    "hash": "f2f41e2193cb4c51",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/12": {
+    "hash": "863c606c0b3b8998",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/13": {
+    "hash": "528e294f7795b84b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/14": {
+    "hash": "fabc209ca7300854",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/15": {
+    "hash": "9d9589c6342e6062",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/16": {
+    "hash": "dbc30110bd00a575",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/17": {
+    "hash": "e8eec2e4ea5e3558",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/18": {
+    "hash": "191ff7a0a390579e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/19": {
+    "hash": "79ef5d37b47ff592",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/2": {
+    "hash": "f70a16edc729f0d5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/20": {
+    "hash": "0fee7166b87cbc7e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/21": {
+    "hash": "0c197002abc6d0a9",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/22": {
+    "hash": "3852bdf57bfbd2a8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/23": {
+    "hash": "bb0c378764fedf1e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/24": {
+    "hash": "414d0beefa1a9684",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/25": {
+    "hash": "cf17e3565239e585",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/26": {
+    "hash": "d2e533843359a0c9",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/27": {
+    "hash": "aeded300c3ebb740",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/28": {
+    "hash": "2cfabfda37307e1f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/29": {
+    "hash": "989de2b99d40b08e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/3": {
+    "hash": "09c5dfe2c21adde0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/30": {
+    "hash": "eb547afa62e7906d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/4": {
+    "hash": "5f6234eaaba455f0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/5": {
+    "hash": "e81e6dd987feba17",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/6": {
+    "hash": "f3176761d05230da",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/7": {
+    "hash": "b967edc7b30b4460",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/8": {
+    "hash": "09d2fa22f839c862",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/sutrasthana/9": {
+    "hash": "8ba6cc1641977f56",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/vimanasthana/1": {
+    "hash": "a737e42aeb47de12",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/vimanasthana/2": {
+    "hash": "e42847c111be8910",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/vimanasthana/3": {
+    "hash": "d7e960ed71e61704",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/vimanasthana/4": {
+    "hash": "d379d2b9fff7df69",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/vimanasthana/5": {
+    "hash": "f007b9c43ebd0d96",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/vimanasthana/6": {
+    "hash": "f0dc34098588b229",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/vimanasthana/7": {
+    "hash": "711a53992f816a5d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/charaka-samhita/vimanasthana/8": {
+    "hash": "6a4e480607647a21",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "text/madanapala-nighantu": {
     "hash": "0cfa11817688c55f",

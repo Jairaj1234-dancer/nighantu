@@ -1,0 +1,20 @@
+---
+/**
+ * One chapter of a samhita, from the chapter records in src/lib/chapters.ts (CHAPTERS). Only records
+ * with status "publish" have a page; the template is src/components/texts/ChapterHub.astro.
+ */
+import ChapterHub from '../../../../components/texts/ChapterHub.astro';
+import { TEXTS } from '../../../../lib/texts';
+import { CHAPTERS } from '../../../../lib/chapters';
+
+export function getStaticPaths() {
+  return Object.entries(CHAPTERS).flatMap(([slug, chapters]) =>
+    chapters.map((c: any, i: number) => ({
+      params: { slug, sthana: c.sthana, chapter: String(c.n) },
+      props: { t: TEXTS[slug].data, c, prev: chapters[i - 1] ?? null, next: chapters[i + 1] ?? null },
+    })));
+}
+
+const { t, c, prev, next } = Astro.props as any;
+---
+<ChapterHub t={t} c={c} prev={prev} next={next} />
