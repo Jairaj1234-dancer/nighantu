@@ -11,7 +11,7 @@ botanical: "Sesbania grandiflora (L.) Pers."
 family: "Fabaceae"
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Recognized in regional WHO traditional medicine directories; documented in WHO Traditional Medicine Strategy as a widely used medicinal food plant in Southeast Asian countries"
+whoStatus: ""
 aliases: ["Sesbania grandiflora (L.) Pers."]
 tags: ["ayurveda", "herb", "single-herb", "general-herbs", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
