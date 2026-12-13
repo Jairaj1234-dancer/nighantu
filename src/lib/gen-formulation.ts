@@ -54,6 +54,6 @@ export function genAnswer(rec: GenRecord): string {
   const form = FORM_LABEL[fact(rec, 'dosageForm')] ?? { name: fact(rec, 'dosageForm'), gloss: '' };
   const ing = fact(rec, 'ingredients') ?? [];
   const src = fact(rec, 'classicalSource');
-  return `${rec.data.title} is a ${form.name}${form.gloss ? ` (${form.gloss})` : ''} listed in the Ayurvedic Formulary of India, Part ${e.part}, as entry ${e.entry}. `
+  return `${rec.data.title} is ${/^[aeiou]/i.test(form.name) ? 'an' : 'a'} ${form.name}${form.gloss ? ` (${form.gloss})` : ''} listed in the Ayurvedic Formulary of India, Part ${e.part}, as entry ${e.entry}. `
     + `The formulary gives its source as ${src} and lists ${ing.length} ingredients.`;
 }
