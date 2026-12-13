@@ -232,8 +232,8 @@ BASIS = {
 AS_UNREVIEWED = {
     (1, 9): 'viruddhānnavijñānīya', (1, 12): 'dvividhauṣadhavijñānīya', (1, 13): 'agryasaṅgrahaṇīya',
     (1, 14): 'śodhanādigaṇasaṅgraha', (1, 15): 'mahākaṣāyasaṅgraha', (1, 16): 'vividhadravyagaṇasaṅgraha',
-    (1, 17): 'dravyādivijñānīya', (1, 23): 'bheṣajāvacaraṇīya', (1, 32): 'āścyotanāñjanavidhi',
-    (2, 10): 'vikṛtehāvijñānīya', (2, 11): 'vikṛtavyādhivijñānīya', (3, 11): 'vidradhivṛddhigulmanidāna',
+    (1, 17): 'dravyādivijñānīya', (1, 21): 'doṣopakramaṇīya', (1, 23): 'bheṣajāvacaraṇīya', (1, 32): 'āścyotanāñjanavidhi',
+    (2, 10): 'vikṛtehāvijñānīya', (2, 11): 'vikṛtavyādhivijñānīya', (3, 2): 'jvaranidāna', (3, 11): 'vidradhivṛddhigulmanidāna',
     (4, 17): 'udaracikitsita', (5, 3): 'vamanavirecanavyāpatsiddhi', (5, 8): 'bheṣajakalpa',
     (6, 9): 'unmādapratiṣedha', (6, 29): 'vraṇavibhaktiparijñānīya',
     (6, 34): 'granthyarbudaślīpadāpacīnāḍīvijñānīya', (6, 43): 'kīṭaviṣapratiṣedha',

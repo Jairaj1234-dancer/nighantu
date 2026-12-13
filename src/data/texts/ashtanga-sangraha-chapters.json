@@ -1258,18 +1258,193 @@
    "padaNames": null,
    "verses": 119,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
-   "named": [],
+   "summary": "Chapter on incompatible food, which goes on to sleep and its disorders, rules for sexual life, causes of disease and epidemics, and the argument that untimely death is real and that the body must be guarded.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 3,
+     "text": "Opening formula; foods not to be eaten together: domestic, marsh and water animal meat with honey, jaggery, sesame, milk, māṣa, radish, lotus stalk or sprouted grain; fish with milk, reasoned from shared sweetness but opposite vīrya; sour things with milk; a long run of further pairings."
+    },
+    {
+     "pada": null,
+     "from": 4,
+     "to": 6,
+     "text": "More pairings: kāmpillaka cooked in buttermilk, surā with kṛsarā and pāyasa, honey, ghee, fat, oil and water in equal measure, pippalī cooked in fish-frying fat; hot with cold, new with old, raw with cooked; plunging into water after heat; incompatibilities of drugs left unstated."
+    },
+    {
+     "pada": null,
+     "from": 7,
+     "to": 10,
+     "text": "What makes a thing viruddha: it stirs the doṣas without expelling them; opposition arises from strong qualities, in unequal or equal proportion, from processing or by nature; verse examples such as milk with kulattha, jackfruit or fish, and equal honey and ghee, offered only as examples."
+    },
+    {
+     "pada": null,
+     "from": 11,
+     "to": 13,
+     "text": "The text ascribes to incompatible food visphoṭa, śopha, mada, vidradhi, gulma, yakṣmā, loss of strength, memory and mind, fever, raktapitta, the eight great diseases and death like poison; it directs śodhana or śamana, and says the young, strong and habituated are little harmed."
+    },
+    {
+     "pada": null,
+     "from": 14,
+     "to": 17,
+     "text": "The text says a combination set against the doṣa may take away pain, that wholesome things become unwholesome by mode of combination and the reverse, and that an accustomed unwholesome habit is dropped by a quarter at a time, at widening intervals of one, then two, then three."
+    },
+    {
+     "pada": null,
+     "from": 18,
+     "to": 24,
+     "text": "The three supports of the body: food, sleep and sexual life (abrahmacarya in the e-text); sleep born of tamas, mostly at night, entering when kapha covers the channels and tired senses withdraw; dreams when the mind stays active; happiness, growth, strength, virility, knowledge and life depend on sleep."
+    },
+    {
+     "pada": null,
+     "from": 25,
+     "to": 29,
+     "text": "Night waking is dry, day sleep unctuous, dozing while seated neither; day sleep suits grīṣma and raises kapha and pitta in other seasons; it is allowed to the exhausted, grieving, aged, children, weak and injured, refused to the fatty and kapha-laden, and even night sleep to the poisoned."
+    },
+    {
+     "pada": null,
+     "from": 30,
+     "to": 36,
+     "text": "Disorders of wrong sleep, from halīmaka and heaviness to swelling and the spread of poison; kapha blocking the channels gives sloth and more sleep; vamana, purgation, bloodletting, smoke, hunger, worry, a hard bed and dry food check excess sleep, and these with vāta and pitta increase cause sleeplessness."
+    },
+    {
+     "pada": null,
+     "from": 37,
+     "to": 40,
+     "text": "Sleeplessness brings body ache, head heaviness, yawning and vāta disorders; tandrā arises when a little kapha stirred by vāta blocks the vessels, with eyes half open, twisted and teary; the text gives it as sādhya only within a short limit counted in nights; sleep is taken at night by habit."
+    },
+    {
+     "pada": null,
+     "from": 41,
+     "to": 45,
+     "text": "After unaccustomed waking, sleep half that time next morning before eating; for scant sleep the text lists milk, sugarcane juice, meat soups, jaggery and flour sweets, śāli, wines, māṣa, buffalo curd, abhyaṅga, bath, filling of head and ears, eye tarpaṇa, a fragrant airy room, massage and ghee with jīvanīya drugs."
+    },
+    {
+     "pada": null,
+     "from": 46,
+     "to": 48,
+     "text": "Pleasing objects bring sleep; for the contented and continent sleep keeps its time, and the over-sleeper avoids these aids; sleep arises from time, nature, disease, mental and bodily fatigue, kapha, external causes and tamas, the first sustaining the body and the others tied to sin or disease."
+    },
+    {
+     "pada": null,
+     "from": 49,
+     "to": 53,
+     "text": "Rules for intercourse: women, places and times to avoid, among them the menstruating, pregnant and another's wife, shrines, cremation grounds, midday, midnight and parvan days; no reversed postures or held semen; the man not hungry and fed vṛṣya food for three days; intervals by season; bathing, unguents, cool water and sleep afterwards."
+    },
+    {
+     "pada": null,
+     "from": 54,
+     "to": 61,
+     "text": "Effects ascribed: weakness after intercourse even in the strong; wrong practice bringing loss of sight, life, ojas and śukra, genital diseases and adharma; ills from supine posture, suppressed urges, head blows and excess; no intercourse before sixteen or after seventy; similes of a small pond and worm-eaten wood; śukra to be guarded."
+    },
+    {
+     "pada": null,
+     "from": 62,
+     "to": 66,
+     "text": "Passing pleasures are not to be chased; prajñāparādha, wrong contact of senses with objects and disorder of time can bring disease even to one keeping wholesome food; the unwholesome does not harm at once when other factors check provocation, and unwholesome things, doṣas and bodies are not all equal."
+    },
+    {
+     "pada": null,
+     "from": 67,
+     "to": 71,
+     "text": "What makes an unwholesome item most harmful: doṣas built up by many causes, mutually opposed, long-standing and lodged deep in the vital seats; habituation that makes some ill things suitable; doṣas spent by work, wind and sun; one disease in many people from shared exposure to vitiated air and the rest."
+    },
+    {
+     "pada": null,
+     "from": 72,
+     "to": 77,
+     "text": "Vitiation of air, water, land and time from the course of planets, portents and collective karma; the text describes the corrupt wind, tainted water and shrunken reservoirs, the land full of bad food and bereft of dharma and great herbs, and the unseasonable time, each harder to avoid than the one before; it then turns to those whose karma is not fixed."
+    },
+    {
+     "pada": null,
+     "from": 78,
+     "to": 82,
+     "text": "For them the text directs the five karmas, rasāyana and drugs gathered beforehand, with brahmacarya, compassion, giving, good conduct, worship, staying in unspoiled lands and daivavyapāśraya measures; the regimen of each season is kept even in unseasonable weather."
+    },
+    {
+     "pada": null,
+     "from": 83,
+     "to": 89,
+     "text": "Lifespan rests on daiva, karma of a former birth, and pauruṣa, karma of this life, each graded three ways; their combinations give long, middling or mixed life; the stronger overrides the weaker; some karma is fixed in its ripening, some in its time; death is thus timely or untimely."
+    },
+    {
+     "pada": null,
+     "from": 90,
+     "to": 96,
+     "text": "Supporting views: Vedic teachers count one hundred and one deaths, one timely and the rest adventitious; rites to kill a rival and the mitravindā iṣṭi for long life; the fourfold death of the Saugatas; sages would not advise avoiding mad elephants and rash acts, or teach rasāyana, if life were fixed."
+    },
+    {
+     "pada": null,
+     "from": 97,
+     "to": 104,
+     "text": "Further arguments: walls, fortresses, guarding and shunning adultery would be pointless; poison and snakes summoned by mantra, sudden seizure by saṃnyāsa and rohiṇī, daily battles; Indra would not take up weapons nor the Aśvins drugs; pots and painted figures last by care; so untimely death is held established."
+    },
+    {
+     "pada": null,
+     "from": 105,
+     "to": 112,
+     "text": "Death despite a good physician and the other supports is timely, otherwise untimely; similes of a chariot worn out step by step and a lamp burning till its oil is spent; the body is to be guarded above all, as a ruler guards a city, with wholesome food weighed by its rules and no suppression of urges."
+    },
+    {
+     "pada": null,
+     "from": 113,
+     "to": 119,
+     "text": "One who keeps to the wholesome is not seized untimely, and if disease still comes he is free of debt to the good; unavoidable illness is not to be mourned; a wholesome life is likened to amṛta, the greedy fool lives for harm; the chapter closes recalling Ātreya's words against inauspicious acts."
+    }
+   ],
+   "named": [
+    {
+     "name": "pippalī",
+     "herb": "pippali",
+     "herbTitle": "Pippali"
+    },
+    {
+     "name": "mūlaka",
+     "herb": "mulaka",
+     "herbTitle": "Mulaka"
+    },
+    {
+     "name": "panasa",
+     "herb": "panasa",
+     "herbTitle": "Panasa"
+    },
+    {
+     "name": "bhallātaka"
+    },
+    {
+     "name": "kākamācī",
+     "herb": "kakamachi",
+     "herbTitle": "Kakamachi"
+    },
+    {
+     "name": "lakuca",
+     "herb": "lakuca",
+     "herbTitle": "Lakuca"
+    },
+    {
+     "name": "pīlu",
+     "herb": "pilu",
+     "herbTitle": "Pilu"
+    },
+    {
+     "name": "karīra",
+     "herb": "karira",
+     "herbTitle": "Karira"
+    },
+    {
+     "name": "kusumbha",
+     "herb": "kusumbha",
+     "herbTitle": "Kusumbha"
+    },
+    {
+     "name": "upodakā"
+    }
+   ],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "sutrasthana/10",
@@ -1414,18 +1589,164 @@
    "padaNames": null,
    "verses": 92,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
-   "named": [],
+   "summary": "Chapter on the two kinds of auṣadha and their divisions, followed by the rasa, vīrya and actions of metals, gems, minerals, salts, kṣāras, many plant drugs and flowers, and the effects of walking, footwear, umbrella, winds, sun and shade.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 2,
+     "text": "Opening formula; auṣadha is twofold, ūrjaskara (rasāyana and vājīkaraṇa) and rogaghna; dravya and adravya; dravya as earthly, plant-born and animal-born; plants in four classes, vanaspati, vānaspatya, vīrudh and oṣadhi, each defined; honey and ghee as animal-born."
+    },
+    {
+     "pada": null,
+     "from": 3,
+     "to": 4,
+     "text": "Adravya measures such as fasting, wind, sun, shade, mantra, consolation, fright, joy and massage; daivavyapāśraya, yuktivyapāśraya and sattvāvajaya; apakarṣaṇa, prakṛtivighāta and nidānatyāga, each external or internal; drugs may follow surgery but surgery is not used where drugs suffice."
+    },
+    {
+     "pada": null,
+     "from": 5,
+     "to": 7,
+     "text": "Measures opposed to the cause, to the disease, or to both, with examples such as musta, parpaṭaka and yavāgū in jvara, rajanī and barley in prameha; measures that seem non-opposed, such as vomiting in chardi; non-medicines (anauṣadha) that kill at once or harm in time; properties of drugs to follow."
+    },
+    {
+     "pada": null,
+     "from": 8,
+     "to": 14,
+     "text": "Rasa, vipāka, vīrya and actions of metals: gold, silver, copper, kāṃsya, tin and lead, black iron and tīkṣṇa iron, with the disorders the text says each removes."
+    },
+    {
+     "pada": null,
+     "from": 15,
+     "to": 25,
+     "text": "Gems and minerals: padmarāga, pearl, coral, diamond and other stones worn as amulets, glass, conch, samudraphena, tuttha, gairika, manaḥśilā, haritāla, añjana, rasāñjana, śilājatu as rasāyana, vaṃśarocanā and tugākṣīrī."
+    },
+    {
+     "pada": null,
+     "from": 26,
+     "to": 34,
+     "text": "Salts in general and saindhava, sauvarcala, viḍa, sāmudra, audbhida, kṛṣṇa, romaka and earth salt, with saindhava preferred; yavakṣāra and svarjikā; kṣāra in general as very sharp and hot, harmful to śukra, ojas, hair and eyes."
+    },
+    {
+     "pada": null,
+     "from": 35,
+     "to": 42,
+     "text": "Harītakī with its long list of disorders it is said to subdue; āmalaka and akṣa (vibhītaka), whose kernel is called good for hair; triphalā as the best rasāyana for eye, skin and other disorders."
+    },
+    {
+     "pada": null,
+     "from": 43,
+     "to": 49,
+     "text": "Caturjāta and trijātaka; marica; pippalī fresh and dry, not to be overused outside rasāyana rules; nāgara and ārdraka; trikaṭu; cavikā and pippalīmūla; citraka; pañcakola as the same set without marica."
+    },
+    {
+     "pada": null,
+     "from": 50,
+     "to": 55,
+     "text": "The pañcamūla groups: great (bilva, kāśmarya, tarkārī, pāṭalā, ṭuṇṭuka), small (bṛhatī, aṃśumatī and gokṣura), middle (balā, punarnavā, eraṇḍa, śūrpaparṇī), and those named jīvana, tṛṇa, balya and kaṇṭaka, with their actions on the doṣas."
+    },
+    {
+     "pada": null,
+     "from": 56,
+     "to": 62,
+     "text": "Seeds and spices: kāravī, kuñcī, ajājī, dhānya and tumburu, bāṣpikā, dīpyaka, sarṣapa, hiṅgu, the best from Boṣkāṇa; aromatics such as śatāhvā, kuṣṭha, tagara, suradāru, elā, tvak and coraka; sairyaka and gokṣuraka."
+    },
+    {
+     "pada": null,
+     "from": 63,
+     "to": 68,
+     "text": "Bitter drugs: the two viṣā, musta, amṛtā as tridoṣaghna and rasāyana, bhūnimba and parpaṭa for fever, nimba, mahānimba, and guggulu with its long list of actions on fat, kapha, swellings and glands."
+    },
+    {
+     "pada": null,
+     "from": 69,
+     "to": 75,
+     "text": "Śaṅkhapuṣpī as medhya, agaru, candana and red sandal, uśīra and vālaka, madhuka for raktapitta and wounds, the two niśā, prapauṇḍarīka, and the three balā, nāgabalā among them."
+    },
+    {
+     "pada": null,
+     "from": 76,
+     "to": 83,
+     "text": "Tāmbūla and pūga; jātipatrī, kaṭuphala, kaṅkola, lavaṅga, karpūra and latākastūrikā for mouth and thirst; flowers such as padma, bakula, campaka, mālatī, sinduvāra, ketaka and śirīṣa; āgastya flower by nasya in quartan fever; kuṅkuma and avalveḍaka seed (so the e-text reads)."
+    },
+    {
+     "pada": null,
+     "from": 84,
+     "to": 92,
+     "text": "Effects ascribed to sitting, walking, footwear and umbrella; draught and still air; east, west, south and north winds; sun, shade, darkness and moonlight; closing verse that this is only an indication, no substance is not a drug, and forms are learnt from forest dwellers."
+    }
+   ],
+   "named": [
+    {
+     "name": "harītakī",
+     "herb": "haritaki",
+     "herbTitle": "Haritaki"
+    },
+    {
+     "name": "āmalaka",
+     "herb": "amla",
+     "herbTitle": "Amla"
+    },
+    {
+     "name": "pippalī",
+     "herb": "pippali",
+     "herbTitle": "Pippali"
+    },
+    {
+     "name": "marica",
+     "herb": "black-pepper",
+     "herbTitle": "Black Pepper"
+    },
+    {
+     "name": "nāgara"
+    },
+    {
+     "name": "citraka",
+     "herb": "chitrak",
+     "herbTitle": "Chitrak"
+    },
+    {
+     "name": "bilva",
+     "herb": "bilva",
+     "herbTitle": "Bilva"
+    },
+    {
+     "name": "musta"
+    },
+    {
+     "name": "amṛtā"
+    },
+    {
+     "name": "nimba",
+     "herb": "neem",
+     "herbTitle": "Neem"
+    },
+    {
+     "name": "guggulu"
+    },
+    {
+     "name": "śaṅkhapuṣpī",
+     "herb": "shankhpushpi",
+     "herbTitle": "Shankhpushpi"
+    },
+    {
+     "name": "candana",
+     "herb": "chandana",
+     "herbTitle": "Chandana"
+    },
+    {
+     "name": "madhuka"
+    },
+    {
+     "name": "hiṅgu",
+     "herb": "hingu",
+     "herbTitle": "Hingu"
+    }
+   ],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "sutrasthana/13",
@@ -1489,18 +1810,134 @@
    "padaNames": null,
    "verses": 47,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
-   "named": [],
+   "summary": "Chapter on the forty-five great kaṣāya groups, each of ten drugs named by its action, from jīvanīya and bṛṃhaṇīya to the groups that steady the garbha and stabilise age.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 2,
+     "text": "Opening formula; kaṣāyas are endless as drugs and diseases are, but forty-five great groups of ten will be told, for slower learners and as examples for the wise; overlap of drugs between groups; why all rasas except lavaṇa count as kaṣāya in preparation."
+    },
+    {
+     "pada": null,
+     "from": 3,
+     "to": 9,
+     "text": "Groups named jīvanīya (jīvantī, kākolī, the two medā, ṛṣabhaka, jīvaka, madhuka), bṛṃhaṇīya, lekhanīya (with musta, kuṣṭha, vacā, haridrā), bhedanīya, sandhāna, dīpanīya (with hiṅgu, marica and pañcakola) and balya."
+    },
+    {
+     "pada": null,
+     "from": 10,
+     "to": 16,
+     "text": "Groups for complexion (candana, mañjiṣṭhā, sārivā), the throat, the heart (sour fruits such as dāḍima and mātuluṅga), against tṛpti, against arśas (kuṭaja, bilva, citraka), against kuṣṭha (khadira, āmalaka, abhayā) and against itching."
+    },
+    {
+     "pada": null,
+     "from": 17,
+     "to": 22,
+     "text": "Groups against kṛmi (viḍaṅga, marica) and viṣa (mañjiṣṭhā, śirīṣa), for producing and purifying breast milk, and for producing and purifying śukra."
+    },
+    {
+     "pada": null,
+     "from": 23,
+     "to": 29,
+     "text": "Groups called snehopaga and svedopaga; groups against vomiting, thirst and hiccup; groups that bind the stool and that restore its colour."
+    },
+    {
+     "pada": null,
+     "from": 30,
+     "to": 36,
+     "text": "Groups that hold back urine, restore its colour and make it flow; groups against kāsa, śvāsa and jvara (with drākṣā and triphalā); a group against fatigue."
+    },
+    {
+     "pada": null,
+     "from": 37,
+     "to": 41,
+     "text": "Groups against burning, cold, udarda and body ache; a group against śūla with pañcakola, and the first daśamūla against swelling."
+    },
+    {
+     "pada": null,
+     "from": 42,
+     "to": 47,
+     "text": "Groups that stay bleeding, steady pain, restore consciousness, steady the garbha and stabilise age (amṛtā, pathyā, dhātrī, maṇḍūkaparṇī, punarnavā); closing that these yogas are to be arranged by the disease and the patient."
+    }
+   ],
+   "named": [
+    {
+     "name": "jīvantī",
+     "herb": "jivanti",
+     "herbTitle": "Jivanti"
+    },
+    {
+     "name": "kākolī",
+     "herb": "kakoli",
+     "herbTitle": "Kakoli"
+    },
+    {
+     "name": "ṛṣabhaka",
+     "herb": "rishabhaka",
+     "herbTitle": "Rishabhaka"
+    },
+    {
+     "name": "jīvaka",
+     "herb": "jivaka",
+     "herbTitle": "Jivaka"
+    },
+    {
+     "name": "madhuka"
+    },
+    {
+     "name": "vacā",
+     "herb": "vacha",
+     "herbTitle": "Vacha"
+    },
+    {
+     "name": "kuṣṭha"
+    },
+    {
+     "name": "citraka",
+     "herb": "chitrak",
+     "herbTitle": "Chitrak"
+    },
+    {
+     "name": "kuṭaja",
+     "herb": "kutaj",
+     "herbTitle": "Kutaj"
+    },
+    {
+     "name": "khadira",
+     "herb": "khadira",
+     "herbTitle": "Khadira"
+    },
+    {
+     "name": "viḍaṅga",
+     "herb": "vidanga",
+     "herbTitle": "Vidanga"
+    },
+    {
+     "name": "mañjiṣṭhā",
+     "herb": "manjishtha",
+     "herbTitle": "Manjishtha"
+    },
+    {
+     "name": "śirīṣa",
+     "herb": "shirisha",
+     "herbTitle": "Shirisha"
+    },
+    {
+     "name": "drākṣā",
+     "herb": "draksha",
+     "herbTitle": "Draksha"
+    },
+    {
+     "name": "punarnavā",
+     "herb": "punarnava",
+     "herbTitle": "Punarnava"
+    }
+   ],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "sutrasthana/16",
@@ -1514,18 +1951,124 @@
    "padaNames": null,
    "verses": 41,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
-   "named": [],
+   "summary": "Chapter gathering named drug groups (the text counts twenty-five), from vidāryādi to pippalyādi, with the members of each and the disorders the text ascribes to it, and how the groups are used.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 5,
+     "text": "Opening formula; vidāryādi group with its members and its action on vāta and pitta; sārivādi group against burning, raktapitta, thirst and fever; padmakādi group with the ten jīvana drugs, said to promote milk and nourish."
+    },
+    {
+     "pada": null,
+     "from": 6,
+     "to": 10,
+     "text": "Parūṣakādi and añjanādi groups; paṭolādi and guḍūcyādi groups against kapha, pitta, fever and vomiting; āragvadhādi group, with members such as indrayava, nimba, amṛtā and saptacchada, against kuṣṭha, poison, fever and prameha."
+    },
+    {
+     "pada": null,
+     "from": 11,
+     "to": 17,
+     "text": "Asanādi group against śvitra, kuṣṭha and fat; varaṇādi group against kapha, fat and gulma; ūṣakādi group, mostly minerals and salts, with hiṅgu and śilājatu; vīratarādi group for urine and aśmarī."
+    },
+    {
+     "pada": null,
+     "from": 18,
+     "to": 23,
+     "text": "Lodhrādi group against fat, kapha and yoni disorders; arkādi group with rāsnā and bhārṅgī against kapha, fat and poison; surasādi group against kapha, kṛmi, pratiśyāya and cough."
+    },
+    {
+     "pada": null,
+     "from": 24,
+     "to": 31,
+     "text": "Muṣkakādi and vatsakādi groups; vacā and haridrā groups against āma diarrhoea; priyaṅgvādi and ambaṣṭhādi groups against pakva diarrhoea, also uniting and wound-closing."
+    },
+    {
+     "pada": null,
+     "from": 32,
+     "to": 37,
+     "text": "Mustādi group for yoni and breast milk disorders; nyagrodhādi group for wounds and fractures; elādi group of aromatics for complexion and itching; śyāmādi group with dantī, dravantī and śaṅkhinī against gulma and poison."
+    },
+    {
+     "pada": null,
+     "from": 38,
+     "to": 41,
+     "text": "Pippalyādi group against kapha and āma; the text counts twenty-five groups, lets a like substitute stand in for one not found, and directs them as kalka, kvātha, sneha or leha in drink, nasya, anuvāsana, lepa or abhyaṅga."
+    }
+   ],
+   "named": [
+    {
+     "name": "vidārī",
+     "herb": "vidari",
+     "herbTitle": "Vidari"
+    },
+    {
+     "name": "sārivā",
+     "herb": "ananta-mool",
+     "herbTitle": "Ananta Mool"
+    },
+    {
+     "name": "paṭola",
+     "herb": "patola",
+     "herbTitle": "Patola"
+    },
+    {
+     "name": "guḍūcī",
+     "herb": "guduchi",
+     "herbTitle": "Guduchi"
+    },
+    {
+     "name": "āragvadha",
+     "herb": "aragwadha",
+     "herbTitle": "Aragwadha"
+    },
+    {
+     "name": "asana",
+     "herb": "asana",
+     "herbTitle": "Asana"
+    },
+    {
+     "name": "varaṇa"
+    },
+    {
+     "name": "lodhra",
+     "herb": "lodhra",
+     "herbTitle": "Lodhra"
+    },
+    {
+     "name": "arka"
+    },
+    {
+     "name": "surasa"
+    },
+    {
+     "name": "vatsaka"
+    },
+    {
+     "name": "vacā",
+     "herb": "vacha",
+     "herbTitle": "Vacha"
+    },
+    {
+     "name": "priyaṅgu",
+     "herb": "priyangu",
+     "herbTitle": "Priyangu"
+    },
+    {
+     "name": "nyagrodha",
+     "herb": "nyagrodha",
+     "herbTitle": "Nyagrodha"
+    },
+    {
+     "name": "pippalī",
+     "herb": "pippali",
+     "herbTitle": "Pippali"
+    }
+   ],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "sutrasthana/17",
@@ -1539,18 +2082,150 @@
    "padaNames": null,
    "verses": 60,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
-   "named": [],
+   "summary": "Chapter on dravya and its five elements, the rasas and their qualities, vīrya, vipāka and prabhāva, how they combine or override one another, and examples where a substance acts against its rasa.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 3,
+     "text": "Opening formula; every substance is made of the five mahābhūtas and named by the one that prevails, so no substance has a single rasa and no disease a single doṣa; rasa and anurasa; qualities of the elements carried over to the rasas."
+    },
+    {
+     "pada": null,
+     "from": 4,
+     "to": 9,
+     "text": "Qualities and actions of earthy, watery, fiery, airy and ākāśa substances, such as bulk and firmness for earth or burning and digestion for fire; nothing in the world fails to be a drug when used with purpose."
+    },
+    {
+     "pada": null,
+     "from": 10,
+     "to": 13,
+     "text": "Fire and air substances move mostly upward, earth and water downward, mixed ones both ways; śamana as the opposite of the doṣa; airy substances bind, fiery ones kindle and digest, the two together scrape, earth and water nourish."
+    },
+    {
+     "pada": null,
+     "from": 14,
+     "to": 19,
+     "text": "Heat, dryness and heaviness of the six rasas in order; views of lavaṇa; vīrya taken by some as eightfold, heavy to hot; vīrya defined as that by which action is done; the text explains why the eight are called vīrya and prabhāva the overriding nature."
+    },
+    {
+     "pada": null,
+     "from": 20,
+     "to": 23,
+     "text": "Others hold vīrya twofold, hot and cold, from the agni and soma nature of substances and time; actions ascribed to hot and to cold vīrya."
+    },
+    {
+     "pada": null,
+     "from": 24,
+     "to": 28,
+     "text": "Vipāka: sweet for madhura and lavaṇa, sour for amla, pungent for the rest, with lesser or greater degree; Parāśara's view of three pākas; an objection about bitter and astringent with pungent vipāka; substances whose rasa, vipāka and vīrya agree."
+    },
+    {
+     "pada": null,
+     "from": 29,
+     "to": 29,
+     "text": "Examples where mixed qualities change action: honey, barley, marsh meat, oil, kāñjika, kapittha, āmalaka, saindhava, śuṇṭhī, pippalī, laśuna, palāṇḍu, mūlaka, the great pañcamūla and kulattha, given only as illustrations."
+    },
+    {
+     "pada": null,
+     "from": 30,
+     "to": 38,
+     "text": "A substance acts by rasa, vipāka, guṇa, vīrya or prabhāva; the strongest prevails; at equal strength vipāka overrides rasa, vīrya both, prabhāva all; opposed factors need not cancel; how rasa is known on contact and vīrya and vipāka by result."
+    },
+    {
+     "pada": null,
+     "from": 39,
+     "to": 44,
+     "text": "Debate on the number of rasas: why the text holds six, neither countless nor one, though ghee, oil and jaggery in the sweet group differ; why heavy and the like are called vīrya and the rest guṇa."
+    },
+    {
+     "pada": null,
+     "from": 45,
+     "to": 51,
+     "text": "Rejection of six vipākas matching the rasas, with examples such as vrīhi, dāḍima, oil and pippalī; exceptions to the rule of rasa: barley, ghee, mudga, māṣa, phāṇita, curd, kapittha against āmalaka, dhātakī against harītakī."
+    },
+    {
+     "pada": null,
+     "from": 52,
+     "to": 60,
+     "text": "Prabhāva: dantī purges where citraka of like rasa does not, mṛdvīkā against madhuka, ghee against milk; śirīṣa against poison, gems, mantras and herbs, agada by sight; all such special actions are called prabhāva and held beyond reasoning."
+    }
+   ],
+   "named": [
+    {
+     "name": "pippalī",
+     "herb": "pippali",
+     "herbTitle": "Pippali"
+    },
+    {
+     "name": "harītakī",
+     "herb": "haritaki",
+     "herbTitle": "Haritaki"
+    },
+    {
+     "name": "āmalaka",
+     "herb": "amla",
+     "herbTitle": "Amla"
+    },
+    {
+     "name": "dantī",
+     "herb": "danti",
+     "herbTitle": "Danti"
+    },
+    {
+     "name": "citraka",
+     "herb": "chitrak",
+     "herbTitle": "Chitrak"
+    },
+    {
+     "name": "madhuka"
+    },
+    {
+     "name": "mṛdvīkā"
+    },
+    {
+     "name": "kapittha",
+     "herb": "kapittha",
+     "herbTitle": "Kapittha"
+    },
+    {
+     "name": "dāḍima",
+     "herb": "dadima",
+     "herbTitle": "Dadima"
+    },
+    {
+     "name": "laśuna",
+     "herb": "lasuna",
+     "herbTitle": "Lasuna"
+    },
+    {
+     "name": "palāṇḍu",
+     "herb": "palandu",
+     "herbTitle": "Palandu"
+    },
+    {
+     "name": "mūlaka",
+     "herb": "mulaka",
+     "herbTitle": "Mulaka"
+    },
+    {
+     "name": "śirīṣa",
+     "herb": "shirisha",
+     "herbTitle": "Shirisha"
+    },
+    {
+     "name": "dhātakī",
+     "herb": "dhataki",
+     "herbTitle": "Dhataki"
+    },
+    {
+     "name": "śuṇṭhī"
+    }
+   ],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "sutrasthana/18",
@@ -1737,18 +2412,120 @@
    "padaNames": null,
    "verses": 44,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
-   "named": [],
+   "summary": "Chapter on the upakrama for each doṣa and their combinations, the seasons of caya and prakopa, the order in which doṣas are to be subdued, sāma and nirāma doṣas, and when to expel or hold them.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 1,
+     "text": "Opening formula; for vāta the text directs sneha, sveda, mild śodhana, unctuous, hot, sweet, sour and salty food, abhyaṅga, upanāha, pressing and bathing, wines, medicated snehas including śatapāka and sahasrapāka, basti, oil, meat soup and the hemanta regimen."
+    },
+    {
+     "pada": null,
+     "from": 2,
+     "to": 2,
+     "text": "For pitta: ghee, downward purging, sweet, bitter and astringent drugs, cool fragrances and baths, gems and flower garlands on the chest, sandal-scented sprinkling, music, friends, embraces, moonlit terraces, a shower house, lotus pools and gardens, with milk and purgatives as the grīṣma regimen."
+    },
+    {
+     "pada": null,
+     "from": 3,
+     "to": 3,
+     "text": "For kapha: sharp śodhana, dry food with pungent, bitter and astringent rasa, old strong wines, running, swimming, waking, wrestling, exercise, dry rubbing, honey, yūṣa, vamana, fasting, smoke, gargles and giving up comforts as the vasanta regimen."
+    },
+    {
+     "pada": null,
+     "from": 4,
+     "to": 7,
+     "text": "The same measures adapted to combined doṣas: grīṣma regimen for vāta with pitta, vasanta for kapha with vāta, śarad for kapha with pitta; the order of rasas for vāta, for pitta (the first word corrupt in the e-text) and for kapha."
+    },
+    {
+     "pada": null,
+     "from": 8,
+     "to": 13,
+     "text": "Caya, prakopa and praśama of vāta, pitta and kapha across the seasons, with reasons from plants and climate; food can bring these on at any time; a provoked doṣa spreads at once from feet to head and withdraws slowly, like a flood."
+    },
+    {
+     "pada": null,
+     "from": 14,
+     "to": 17,
+     "text": "A doṣa is best subdued at caya; when all are provoked the strongest is taken first without opposing the others; at equal strength the order is vāta, pitta, kapha, as Parāśara also holds, likened to an army routed when its leader falls."
+    },
+    {
+     "pada": null,
+     "from": 18,
+     "to": 21,
+     "text": "Some put kapha first by its seat, since a coated head, chest and throat leave no taste for food, so no drug can be given; then pitta, then vāta; others give the order pitta to kapha."
+    },
+    {
+     "pada": null,
+     "from": 22,
+     "to": 27,
+     "text": "Suśruta's order for jvara and atisāra, pitta, kapha, vāta, with the reasons; others give kapha, pitta, vāta because these arise from the āmāśaya; doṣas swollen in their own seats act fastest."
+    },
+    {
+     "pada": null,
+     "from": 28,
+     "to": 32,
+     "text": "The physician judges which doṣa prevails by its actions and does not bind himself to an order; a pure measure calms one disease without stirring another; doṣas do not destroy one another, as the three guṇas coexist."
+    },
+    {
+     "pada": null,
+     "from": 33,
+     "to": 38,
+     "text": "Signs of sāma vāta, pitta and kapha and of their ripened state; āma as the first dhātu left undigested in the āmāśaya from weak heat, or by others as born of mixed doṣas like poison from kodrava; sāma doṣas, dūṣyas and diseases."
+    },
+    {
+     "pada": null,
+     "from": 39,
+     "to": 44,
+     "text": "Spread sāma doṣas are not to be expelled, like juice from unripe fruit; first pācana, dīpana, sneha and sveda, then śodhana by the nearest route, mouth, nose or anus; doṣas moving out on their own are not checked, and the bound ones are digested or removed."
+    }
+   ],
+   "named": [
+    {
+     "name": "candana",
+     "herb": "chandana",
+     "herbTitle": "Chandana"
+    },
+    {
+     "name": "priyaṅgu",
+     "herb": "priyangu",
+     "herbTitle": "Priyangu"
+    },
+    {
+     "name": "karpūra",
+     "herb": "camphor",
+     "herbTitle": "Camphor"
+    },
+    {
+     "name": "kāleyaka"
+    },
+    {
+     "name": "kunda"
+    },
+    {
+     "name": "mallikā"
+    },
+    {
+     "name": "kadamba",
+     "herb": "kadamba",
+     "herbTitle": "Kadamba"
+    },
+    {
+     "name": "āmra",
+     "herb": "amra",
+     "herbTitle": "Amra"
+    },
+    {
+     "name": "jambū",
+     "herb": "jambu",
+     "herbTitle": "Jambu"
+    }
+   ],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "sutrasthana/22",
@@ -1813,18 +2590,74 @@
    "padaNames": null,
    "verses": 36,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
+   "summary": "Chapter on giving medicine: examining patient, cause, doṣa, seat and drug, matching strength and season, the eleven times of drug intake, the timing of śodhana, and the rules for a king's medicine.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 2,
+     "text": "Opening formula; before giving medicine examine the patient's land, food, habits, strength, sattva, sātmya and diseases, the cause that provoked the doṣa, the doṣa by its signs, the degree of the cause, and the rasa of each doṣa and drug."
+    },
+    {
+     "pada": null,
+     "from": 3,
+     "to": 4,
+     "text": "For compound disorders and drugs the whole is judged by its combined effect; the seat of the disease is found, a spread doṣa being harder; the drug is chosen by site, and its potency and amount matched to doṣa, disease and patient."
+    },
+    {
+     "pada": null,
+     "from": 5,
+     "to": 6,
+     "text": "The text warns that strong śodhana, fire, kṣāra and knife harm a weak patient, that śamana stronger than the disease or body brings other trouble; the frail, women and children get mild drugs increased step by step, and a weak drug only stirs a strong disease."
+    },
+    {
+     "pada": null,
+     "from": 7,
+     "to": 7,
+     "text": "The drug itself examined for rasa, vīrya, vipāka, guṇa, prabhāva, place and season of gathering, storage, processing and dose; subtle factors that confuse even a wise physician; constant study of the śāstra; diseases with general rules and exceptions."
+    },
+    {
+     "pada": null,
+     "from": 8,
+     "to": 11,
+     "text": "Time: three seasons of cold, heat and rain with the moderate periods between, in which vamana and the like are done; in cold and rains the body and drugs are weakened, in summer drugs grow too sharp; in urgent cases the drug is adjusted against the season."
+    },
+    {
+     "pada": null,
+     "from": 12,
+     "to": 16,
+     "text": "Eleven times of taking medicine by the patient's state, named abhakta, prāgbhakta, madhyabhakta, adhobhakta, sabhakta, antarābhakta, sāmudga, muhurmuhuḥ, sagrāsa, grāsāntara and night; the first four explained, with the vāyu and disorders that the second, third and fourth suit."
+    },
+    {
+     "pada": null,
+     "from": 17,
+     "to": 22,
+     "text": "Sabhakta for children and drug-averse patients, antarābhakta, sāmudga for hiccup and tremor, muhurmuhuḥ for breathing disorders, vomiting and poison, sagrāsa and grāsāntara for prāṇa disorders, night for disorders above the clavicle; when medicine is to be withheld."
+    },
+    {
+     "pada": null,
+     "from": 23,
+     "to": 28,
+     "text": "Verses: examine the disease, then the drug, then act; a disease that has gone returns from a small cause like a hidden spark, so measures continue; a pathya grown hateful is made pleasant again; contentment of mind; how cravings are handled."
+    },
+    {
+     "pada": null,
+     "from": 29,
+     "to": 32,
+     "text": "Doṣas accumulated in cold, heat and rain are removed in Caitra, Śrāvaṇa and Kārttika, or in months of prāvṛṭ, śarad and vasanta, at three-month intervals; the time for action is not missed; after seven days without result another measure is used."
+    },
+    {
+     "pada": null,
+     "from": 33,
+     "to": 36,
+     "text": "Medicine for a king: pleasant, small, pure, well tested, given by an attentive physician approved by the ministers and tasted by attendants and himself; drugs from one's own region; a potent, well prepared drug at the right time and dose is likened to amṛta."
+    }
+   ],
    "named": [],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "sutrasthana/24",
@@ -2336,18 +3169,56 @@
    "padaNames": null,
    "verses": 21,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
+   "summary": "Chapter on āścyotana eye drops and añjana collyrium: when and how each is applied, the four kinds and three forms of añjana, doses, vessels and probes, contraindications, and signs of too little or too much effect.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 2,
+     "text": "Opening formula; āścyotana as the first measure in all eye diseases, with various drugs; when the disorder is not yet manifest, a paste on the lids sparing the lashes, called biḍālaka."
+    },
+    {
+     "pada": null,
+     "from": 3,
+     "to": 4,
+     "text": "Not at night; in a windless room the cleaned eye is opened with the left hand and ten, twelve or eight drops fall from two aṅgula at the inner corner; warm drops for vāta and kapha, cool for pitta, rakta and poison; faults of wrong strength or amount; how the drug reaches the channels."
+    },
+    {
+     "pada": null,
+     "from": 5,
+     "to": 6,
+     "text": "Añjana once signs of ripening appear after śodhana and the disease is in the eye alone, never at the height of the doṣa; four kinds, lekhana, ropaṇa, snehana and prasādana; lekhana with the five rasas from amla on."
+    },
+    {
+     "pada": null,
+     "from": 7,
+     "to": 10,
+     "text": "Ropaṇa with bitter and astringent drugs and fat in abhiṣyanda; snehana with fats in vātika timira; prasādana for sight harmed by seeing an eclipse, lightning or a piśāca, and in health; pratyañjana; six kinds by rasa, or sharp and mild."
+    },
+    {
+     "pada": null,
+     "from": 11,
+     "to": 13,
+     "text": "Three forms, piṇḍa, rasakriyā and cūrṇa, with doses measured by hareṇu, viḍaṅga and śalākā; the vessel for each rasa, from gold for sweet to copper or iron for astringent; the grinding stone; five probes of gold, silver, copper and iron, and the finger."
+    },
+    {
+     "pada": null,
+     "from": 14,
+     "to": 16,
+     "text": "Timing: in weather not too cold, hot, cloudy or windy, at both times of day; the painful eye first; the text lists those not to receive añjana, the angry, tired, just fed, purged or weeping and others, and the eye disorders it ascribes to giving it then."
+    },
+    {
+     "pada": null,
+     "from": 17,
+     "to": 21,
+     "text": "Applying añjana from inner corner to outer, neither too much nor too little; moving the eye gently, no sudden opening, squeezing or washing; washing with suitable water and wiping each eye; smoke after sharp añjana; signs of too little, too much and right effect; cool drops or pratyañjana for excess."
+    }
+   ],
    "named": [],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "sutrasthana/33",
@@ -3348,18 +4219,50 @@
    "padaNames": null,
    "verses": 35,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
+   "summary": "Chapter on ariṣṭa, the omens of approaching death seen in a person's perceptions, body, breathing, conduct and nature, with time limits for some signs and the views of Caraka, Suśruta and Kṛṣṇātreya on how fixed such signs are.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 5,
+     "text": "Opening formula; one who sees the sky as solid, the formless as formed, bright as dark, the moon many-formed without its mark, or rākṣasas and pretas while awake, or fails to see Arundhatī beside the Seven Sages or Dhruva, is said to perish."
+    },
+    {
+     "pada": null,
+     "from": 6,
+     "to": 10,
+     "text": "False hearing of clouds, torrents, vīṇā, paṇava and flute; not hearing the sound when the ears are pressed; smell, taste and touch perceived wrongly; not smelling a lamp; numbness to blows; perceiving beyond the senses without tapas or yoga: the text declares death."
+    },
+    {
+     "pada": null,
+     "from": 11,
+     "to": 18,
+     "text": "Bodily omens: a dusky tongue, foul mouth and sunken left eye; dragging feet; weakening despite ample wholesome food; stool and urine out of proportion to intake; disturbed breathing; fainting when raised; causeless laughter and a dark, yellow or reddish shadow."
+    },
+    {
+     "pada": null,
+     "from": 19,
+     "to": 24,
+     "text": "Those who hate physician, medicine, food, teacher and friends are under Samavartin's sway; cold sweat on neck, forehead and chest; crows refusing his bali; causeless gain or loss of intellect and lustre; a change of prakṛti; six qualities that leave one dying within six months."
+    },
+    {
+     "pada": null,
+     "from": 25,
+     "to": 30,
+     "text": "A drunken gait and speech point to death within a month, insensibility to hair pulling within six days; food not passing the throat, hostile servants, tears; the physician should not announce death even when asked, and should avoid one attended by Yama's messengers and piśācas."
+    },
+    {
+     "pada": null,
+     "from": 31,
+     "to": 35,
+     "text": "Caraka's saying that no death comes without ariṣṭa, Suśruta's reading that ariṣṭa means sure death unless warded off by rasāyana, tapas and gifts, and Kṛṣṇātreya's stable and unstable ariṣṭa; a false ariṣṭa from doṣa excess subsides, so the physician should always study ariṣṭa."
+    }
+   ],
    "named": [],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "sarirasthana/11",
@@ -3373,18 +4276,86 @@
    "padaNames": null,
    "verses": 64,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
+   "summary": "Chapter on the fatal forms of diseases: general signs of approaching death in the sick, then disease by disease the features the text marks as fatal, followed by wounds, behaviours and omens in medicine, food and household.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 2,
+     "text": "Opening formula; disease arising with excessive causes, prodromes and signs; sudden moles and lines on the face, spots on nails and teeth, coloured veins on the abdomen, unquenched hunger and thirst, frothy blood, throat rattling and other signs that mark a patient as near death."
+    },
+    {
+     "pada": null,
+     "from": 3,
+     "to": 10,
+     "text": "Fatal forms of jvara, kāsa, raktapitta with rainbow, black or green colours and blood from the hair pores, yakṣmā with flank pain and bloody vomiting, chardi smelling of urine and stool, tṛṣṇā in one wasted by another disease, and madātyaya."
+    },
+    {
+     "pada": null,
+     "from": 11,
+     "to": 15,
+     "text": "Fatal arśas with swelling of hands, feet, navel and face; fatal atīsāra whose stools the text likens to liver, meat washings, oil, ghee, marrow, brain, ink, pus and honey, with threads, flies and streaks, or with a slack, prolapsed anus and undigested food."
+    },
+    {
+     "pada": null,
+     "from": 16,
+     "to": 18,
+     "text": "The close of atīsāra with thirst and pravāhikā; aśmarī with swollen scrotum and retained urine; meha with thirst, burning, piṭakā and rotting flesh; piṭakā on vital points, back, breasts, head, feet or hands in a pramehin lacking vigour."
+    },
+    {
+     "pada": null,
+     "from": 19,
+     "to": 25,
+     "text": "Complications of piṭakā; a broad, dense gulma raised like a tortoise and covered with veins; jaṭhara in the weak, with distension returning after virecana; pāṇḍuroga with yellow eyes and nails; śopha spreading from the feet in a man, from the face in a woman."
+    },
+    {
+     "pada": null,
+     "from": 26,
+     "to": 32,
+     "text": "Fever and diarrhoea after swelling; swollen feet with slack calves; swollen face, hands and feet in the wasting, said to bring death within a month; a belly hiding the penis; fatal visarpa, kuṣṭha with falling limbs and worms, and vāyu with numb, trembling limbs."
+    },
+    {
+     "pada": null,
+     "from": 33,
+     "to": 36,
+     "text": "Fatal vātāsra; all diseases kill one whose voice, dhātus, strength and agni are spent; the emaciated with vātavyādhi, apasmāra, kuṣṭha, udara, kṣaya, gulma or meha are to be shunned; severe wasting and anorexia are said to allow no more than three fortnights."
+    },
+    {
+     "pada": null,
+     "from": 37,
+     "to": 42,
+     "text": "Vāyu that takes life at once: a large vātāṣṭhīlā fixed in the heart with thirst; vāyu slackening the calves and twisting the nose; vāyu seizing anus, heart and groins, binding the malas, or stretching the ribs and chest in one with fixed eyes."
+    },
+    {
+     "pada": null,
+     "from": 43,
+     "to": 47,
+     "text": "Sudden fever, thirst, fainting and loosened joints in the dying; heavy facial sweat at dawn in lepajvara; masūrikā like coral beads that appear and vanish; visphoṭa like split lentils; yellow eyes, full face, wasted temples and fright."
+    },
+    {
+     "pada": null,
+     "from": 48,
+     "to": 52,
+     "text": "Fatal vraṇa smelling of sandal, uśīra, wine, corpse or crow, coloured like moss, cockscomb or saffron, burning within yet cold, a vāta, pitta or kapha wound lacking its usual pain, burning or pus, spear or banner shapes appearing; bhagandara passing stool, urine and wind."
+    },
+    {
+     "pada": null,
+     "from": 53,
+     "to": 58,
+     "text": "Behaviours of the dying: knocking knee on knee, biting nails, hair or grass, scratching the ground, striking clods, laughing, kicking the bed, fingering the body openings; upward breathing with lost warmth; disorders growing while one's nature declines."
+    },
+    {
+     "pada": null,
+     "from": 59,
+     "to": 64,
+     "text": "Omens around medicine: the physician cannot assemble the medicine, a well-tried medicine fails, its colour or smell changes, a fuelled lamp dies in still air, vessels break or fall; Ātreya holds life in doubt when a disease suddenly leaves a weak man."
+    }
+   ],
    "named": [],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "sarirasthana/12",
@@ -3494,18 +4465,122 @@
    "padaNames": null,
    "verses": 106,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
+   "summary": "Chapter on the nidāna of jvara: its eight causes and pathogenesis, prodromes, the signs of each doṣa, combination and sannipāta, āgantu fevers, the paired divisions, sāma and nirāma stages, the five intermittent fevers, fever in each dhātu, special forms and the signs of release.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 3,
+     "text": "Opening formula; jvara arises from eight causes, the doṣas singly, in pairs, all together and an external cause; provoked doṣas enter the āmāśaya, block the channels of rasa and sweat, drive the digestive fire out and raise body heat."
+    },
+    {
+     "pada": null,
+     "from": 4,
+     "to": 4,
+     "text": "Prodromes: distaste, aversion to food, heaviness, sloth, stumbling, excess sleep, dislike of good advice, of children and of sweets, craving for sour, salty and pungent, yawning, watery eyes, horripilation and shifting likes for sun, shade, wind and water."
+    },
+    {
+     "pada": null,
+     "from": 5,
+     "to": 12,
+     "text": "Signs of vāta jvara: irregular onset and remission, shifting pains in feet, calves, thighs, back, bones and chest, jaw stiffness, ringing ears, headache, rough reddish skin, nails and excreta, dry mouth, thirst, dry cough, tremor, giddiness, delirium and a wish for warmth."
+    },
+    {
+     "pada": null,
+     "from": 13,
+     "to": 15,
+     "text": "Signs of pitta jvara: fever spreading through all limbs at once, delirium, pungent taste, suppuration of nose and mouth, wish for cold, fainting, loose stools, vomiting of pitta, red rashes, yellow or green skin, sweat, foul breath and great thirst."
+    },
+    {
+     "pada": null,
+     "from": 16,
+     "to": 20,
+     "text": "Signs of kapha jvara: anorexia, dullness, blocked channels, salivation, sweet mouth, nausea, cough, white skin, cold piṭakā and drowsiness; each doṣa's fever rises at its own time, is aggravated by its causes, eased by their opposites, and combined signs mark saṃsarga fever."
+    },
+    {
+     "pada": null,
+     "from": 21,
+     "to": 23,
+     "text": "Signs of the paired fevers: vāta with pitta brings headache, burning, sleeplessness and yawning; kapha with vāta brings joint pain, pīnasa, constipation, cold and drowsiness; kapha with pitta brings alternating cold and burning, cough and a coated, bitter mouth."
+    },
+    {
+     "pada": null,
+     "from": 24,
+     "to": 30,
+     "text": "Sannipāta jvara: all the signs together, day sleep and night waking, odd singing, dancing and laughing, red watery eyes, ringing ears, a burnt rough tongue, spitting of blood, pitta and kapha, rashes, voice failure and throat gurgling; this form is called abhinyāsa and hṛtaujas."
+    },
+    {
+     "pada": null,
+     "from": 31,
+     "to": 37,
+     "text": "Pitta driven outward by kapha-obstructed vāta yellows the eyes; sannipāta with bound doṣa and lost agni is called asādhya, otherwise kṛcchra; sannipāta where pitta sits apart, with burning first or later, and what follows when the cold or the burning phase ends."
+    },
+    {
+     "pada": null,
+     "from": 38,
+     "to": 44,
+     "text": "Āgantu jvara of four kinds: from injury, where vāyu vitiates the blood; from possession, smell of herbs, poison, anger, fear, grief and desire, each with its signs; fevers from curses and sorcery are grave sannipāta fevers, and spells first scorch the mind."
+    },
+    {
+     "pada": null,
+     "from": 45,
+     "to": 49,
+     "text": "Fever is eightfold, yet in brief twofold in pairs: bodily and mental, mild and sharp, inner and outer, natural and unnatural, sādhya and asādhya, sāma and nirāma; heat first in body or mind, vāyu's coldness or burning by association, inner and outer signs."
+    },
+    {
+     "pada": null,
+     "from": 50,
+     "to": 54,
+     "text": "Natural fever arises from vāta, pitta and kapha in the rains, autumn and spring in order, unnatural fever otherwise; how each season's doṣa draws the others along; fever in the strong with little doṣa and no complications is called sādhya."
+    },
+    {
+     "pada": null,
+     "from": 55,
+     "to": 57,
+     "text": "Signs of sāma fever, with no hunger, much urine and undigested stool; signs of a ripening fever, with more fever, thirst, delirium and flow of malas; the ripe stage shown by the reverse and after seven nights of laṅghana."
+    },
+    {
+     "pada": null,
+     "from": 58,
+     "to": 66,
+     "text": "Five fevers by mala, time and strength: santata, satata, anyedyuṣka, tṛtīyaka and caturthaka; santata in rasa and all channels; Agniveśa's limits of seven, ten and twelve days for vāta, pitta and kapha, Hārīta's doubled reckoning, and long courses from impurity."
+    },
+    {
+     "pada": null,
+     "from": 67,
+     "to": 79,
+     "text": "Viṣama jvara: a small doṣa in the lean or convalescent gains strength, lodges in fine distant channels and is never wholly expelled, so fever comes and goes; the seed in moist soil and lurking poison as similes; a waning doṣa hides in rasa, causing emaciation."
+    },
+    {
+     "pada": null,
+     "from": 80,
+     "to": 87,
+     "text": "Satata in rakta comes twice a day, anyedyuṣka once from māṃsa channels, tṛtīyaka from medas, gripping head, trika or back by doṣa pair; caturthaka in medas, majjā or asthi, starting from shanks or head, called hard to manage, and its reversed form."
+    },
+    {
+     "pada": null,
+     "from": 88,
+     "to": 94,
+     "text": "Fever's timing tied to doṣa strength, food and activity; signs of fever in rasa, rakta, māṃsa, medas, asthi, majjā and śukra, from nausea and red piṭakā to bone pain, hiccup, inner burning with outer cold, flow of śukra and death."
+    },
+    {
+     "pada": null,
+     "from": 95,
+     "to": 102,
+     "text": "These grow harder in turn and the last two are to be shunned; pralepaka, vātabalāsaka and the deadly hāridraka fever; night fever, early night fever from vāta, fever with half the body cold, and a hot body with cold hands and feet."
+    },
+    {
+     "pada": null,
+     "from": 103,
+     "to": 106,
+     "text": "At release the doṣa stirs the dhātus and subsides, with sweating, groaning, vomiting, tremor, delirium and forceful liquid stool; signs that fever has gone: lightness, no fatigue or heat, clear senses, sneezing, desire for food and itching of the head."
+    }
+   ],
    "named": [],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "nidanasthana/3",
@@ -3951,18 +5026,74 @@
    "padaNames": null,
    "verses": 47,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
+   "summary": "Chapter on the nidāna of vidradhi, vṛddhi and gulma: causes, kinds, sites and signs of abscess, scrotal enlargement including antravṛddhi, the eight gulmas with raktagulma in women, and the related conditions ānāha, aṣṭhīlā and tūnī.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 4,
+     "text": "Opening formula; stale, hot, rough, dry and burning foods, crooked lying postures and blood-vitiating causes produce a deep-rooted, painful swelling, round or long, inside or outside; vidradhi is sixfold, from each doṣa, all together, blood and injury."
+    },
+    {
+     "pada": null,
+     "from": 5,
+     "to": 11,
+     "text": "External vidradhi is hard and knotted, internal deeper, dense like gulma and swift to kill; its sites from navel and bladder to liver, spleen, heart, groin and kidneys; the signs of vāta, pitta, kapha and sannipāta kinds, and blood vidradhi, internal only in women."
+    },
+    {
+     "pada": null,
+     "from": 12,
+     "to": 20,
+     "text": "Vidradhi from injury; complications by site, such as hiccup at the navel, painful foul urine at the bladder, waist and back pain at the kidneys; drainage by mouth or anus; the sannipāta kind and certain ripe ones are to be shunned."
+    },
+    {
+     "pada": null,
+     "from": 21,
+     "to": 22,
+     "text": "A dense swelling of the breast vessels in newly delivered or pregnant women, which the text says does not arise in girls because their channels have fine mouths."
+    },
+    {
+     "pada": null,
+     "from": 23,
+     "to": 28,
+     "text": "Vṛddhi: blocked vāyu reaches the scrotum through the groin; seven kinds from the doṣas, blood, fat, urine and intestine; the vāta kind like an air-filled bag, pitta like a ripe udumbara, kapha cold and hard, fat like a tāla fruit, urine like a water bag."
+    },
+    {
+     "pada": null,
+     "from": 29,
+     "to": 33,
+     "text": "Urine vṛddhi with dysuria; antravṛddhi from cold water bathing, loads, long roads and straining, when vāyu forces part of the small intestine into the groin, gurgling back when pressed; the text calls it asādhya and resembling vāta vṛddhi."
+    },
+    {
+     "pada": null,
+     "from": 34,
+     "to": 36,
+     "text": "Gulma is eightfold, the eighth from defective ārtava in women; its causes in the depleted, after vamana and virecana or with suppressed urges; why it is called śūla; vāyu hardening into a palpable knot in five sites, and its prodromes."
+    },
+    {
+     "pada": null,
+     "from": 37,
+     "to": 39,
+     "text": "Signs of vāta gulma, mobile, shifting and pricking, mostly in the bladder; pitta gulma, burning like hot iron, mostly at the navel; kapha gulma, fixed, heavy and little painful, mostly at heart and flanks; combined kinds, and nicaya gulma called asādhya."
+    },
+    {
+     "pada": null,
+     "from": 40,
+     "to": 42,
+     "text": "Raktagulma arises only in women: vāyu blocks menstrual blood, the mass grows monthly with signs like pregnancy, yet moves as a whole and not limb by limb; gulma ripens late or never, vidradhi quickly because it rests in badly vitiated blood."
+    },
+    {
+     "pada": null,
+     "from": 43,
+     "to": 47,
+     "text": "Internal and external gulma compared; ānāha as painful distension from blocked wind; aṣṭhīlā a hard raised knot, pratyaṣṭhīlā lying crosswise; tūnī as severe pain moving from the pakvāśaya to anus and genitals, and pratūnī the reverse."
+    }
+   ],
    "named": [],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "nidanasthana/12",
@@ -5545,18 +6676,168 @@
    "padaNames": null,
    "verses": 54,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
-   "named": [],
+   "summary": "Chapter on the cikitsā of udara: repeated purgation, medicated ghees, powders and pills, measures for the vāta, pitta, kapha, sannipāta, splenic, obstructed, perforated and watery forms, surgical opening and draining, and the diet the text directs afterwards.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 3,
+     "text": "Opening formula; since every udara comes from heaped doṣas blocking the channels, the text directs frequent virecana: castor oil with urine or milk for one or two months, milk diet, cow or buffalo urine, camel milk, pippalī steeped in snuhī latex, nimba oil."
+    },
+    {
+     "pada": null,
+     "from": 4,
+     "to": 8,
+     "text": "Ghees for udara: harītakī ghee stored a month in a barley heap, butter cooked with mahāvṛkṣa latex, a ghee of citraka, dantī, trivṛt, viḍaṅga, triphalā and others said to counter vidradhi, ānāha, kuṣṭha and unmāda, and ghees with pañcakola, daśamūla and kulattha."
+    },
+    {
+     "pada": null,
+     "from": 9,
+     "to": 13,
+     "text": "Purgatives once the doṣa is loosened: āsavas and ariṣṭas with snuhī latex, a paṭola, trivṛt and kampillaka powder taken with urine on a seven-day cycle, the mūtravarti pills, milks for the depleted, vardhamāna pippalī, śilājatu, guggulu, and a ban on water."
+    },
+    {
+     "pada": null,
+     "from": 14,
+     "to": 17,
+     "text": "For vāta signs, oils cooked with bilva and other kṣāras, castor oil as for vāta gulma, a warm plaster of śigru, arka and devadāru in urine, pouring of decoctions, steady sweating, and wrapping the purged belly, which the text says keeps vāyu from distending it."
+    },
+    {
+     "pada": null,
+     "from": 18,
+     "to": 21,
+     "text": "Vātodara: oleation with vidāryādi ghee, repeated purgation with tilvaka ghee, milk for strength, āsthāpana with vidāryādi or daśamūla decoction, anuvāsana with sesame and castor oil, oils for pain, and gentle śamana for those unfit for virecana."
+    },
+    {
+     "pada": null,
+     "from": 22,
+     "to": 25,
+     "text": "Pittodara: oleation with sweet ghee, purgation with śyāmā, trivṛt and triphalā, āsthāpana with nyagrodhādi decoction, milk bastis for the weak, purgation with milk and trivṛt, sātalā or āragvadha by doṣa, meals with medicated milk and a pāyasa poultice."
+    },
+    {
+     "pada": null,
+     "from": 26,
+     "to": 29,
+     "text": "Kaphodara: vatsakādi ghee, purgation with snuhī ghee, āsthāpana with muṣkakādi decoction, kṣāra and sharp ariṣṭas, sweating and poultices; sānnipātika udara is taken up only after a guarded prognosis, with purging ghees and a long āsthāpana decoction."
+    },
+    {
+     "pada": null,
+     "from": 30,
+     "to": 32,
+     "text": "Where nothing subsides, the text directs informing the kin and then giving poison in food or drink, or sugarcane bitten by a black snake, saying it breaks the doṣa mass, with recovery or death; then milk gruel, a month on greens, and camel milk."
+    },
+    {
+     "pada": null,
+     "from": 33,
+     "to": 37,
+     "text": "Plīhodara: venesection at the left arm and pressing the spleen, kṣāras with milk or oil, hiṅgu, pippalī and citraka, rohītaka ghee and a seven-night rohītaka and harītakī steep, agnikarma as for gulma; for pitta excess jīvanīya ghee and bloodletting, likewise for yakṛt."
+    },
+    {
+     "pada": null,
+     "from": 38,
+     "to": 39,
+     "text": "Baddhodara: sharp nirūha with oil, salt and urine, anuvāsana, laxative foods and sharp purgation; chidrodara managed like kaphodara without sweating; dakodara first with rough, sharp drugs and kṣāras to remove the water, with kapha-reducing appetising food."
+    },
+    {
+     "pada": null,
+     "from": 40,
+     "to": 40,
+     "text": "If these fail, after telling the friends, the text describes opening the belly below the navel, four aṅgulas to the left, clearing the obstruction or having a leak bitten shut by markoṭakas, suturing, a black earth and yaṣṭīmadhuka plaster, and milk diet."
+    },
+    {
+     "pada": null,
+     "from": 41,
+     "to": 43,
+     "text": "For dakodara the text directs puncture below and left of the navel with a vrīhimukha and a tube, draining half the fluid first; it says draining all at once brings thirst and fever, so small amounts follow at intervals, then binding and staged milk diet."
+    },
+    {
+     "pada": null,
+     "from": 44,
+     "to": 49,
+     "text": "General rules: since all udara arises from massed doṣas, doṣa-calming measures everywhere; light appetising foods, ṣaṣṭika rice steeped in cow urine, milk gruel and sugarcane juice; avoidance of very hot, sour, salty, heavy foods, jaggery, greens, water, exertion and day sleep."
+    },
+    {
+     "pada": null,
+     "from": 50,
+     "to": 54,
+     "text": "Buttermilk prepared by doṣa and by kind of udara, with pippalī, yavānī, vacā, śuṇṭhī, hapuṣā or vyoṣa, which the text likens to amṛta in vāta and kapha; milk after every measure, said to steady the dhātus and remove remaining doṣa."
+    }
+   ],
+   "named": [
+    {
+     "name": "eraṇḍa",
+     "herb": "eranda-moola",
+     "herbTitle": "Eranda Moola"
+    },
+    {
+     "name": "pippalī",
+     "herb": "pippali",
+     "herbTitle": "Pippali"
+    },
+    {
+     "name": "snuhī"
+    },
+    {
+     "name": "harītakī",
+     "herb": "haritaki",
+     "herbTitle": "Haritaki"
+    },
+    {
+     "name": "citraka",
+     "herb": "chitrak",
+     "herbTitle": "Chitrak"
+    },
+    {
+     "name": "dantī",
+     "herb": "danti",
+     "herbTitle": "Danti"
+    },
+    {
+     "name": "trivṛt",
+     "herb": "trivrit",
+     "herbTitle": "Trivrit"
+    },
+    {
+     "name": "viḍaṅga",
+     "herb": "vidanga",
+     "herbTitle": "Vidanga"
+    },
+    {
+     "name": "paṭola",
+     "herb": "patola",
+     "herbTitle": "Patola"
+    },
+    {
+     "name": "bilva",
+     "herb": "bilva",
+     "herbTitle": "Bilva"
+    },
+    {
+     "name": "śigru"
+    },
+    {
+     "name": "devadāru",
+     "herb": "devadaru",
+     "herbTitle": "Devadaru"
+    },
+    {
+     "name": "punarnavā",
+     "herb": "punarnava",
+     "herbTitle": "Punarnava"
+    },
+    {
+     "name": "rohītaka",
+     "herb": "rohitaka",
+     "herbTitle": "Rohitaka"
+    },
+    {
+     "name": "guggulu"
+    }
+   ],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "cikitsasthana/18",
@@ -6277,18 +7558,150 @@
    "padaNames": null,
    "verses": 42,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
-   "named": [],
+   "summary": "Chapter on the complications of vamana and virecana: why an emetic or purgative goes the wrong way, stalls or acts too much, the named disorders this brings, the measures the text gives for each, and a closing count of twelve.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 3,
+     "text": "Opening formula; an emetic goes downward in the very hungry, soft-bowelled or those with little kapha, or when the dose or timing is wrong; a purgative goes upward in those with indigestion or kapha; the text directs repeating it, but not a third time."
+    },
+    {
+     "pada": null,
+     "from": 4,
+     "to": 8,
+     "text": "A weak drug digested like food in a hard bowel; a drug that fails to act, given again after sneha and sveda; heaviness and retention after purgation without prior emesis; dullness from a mild drug in kapha excess; severe distension; with the measures for each."
+    },
+    {
+     "pada": null,
+     "from": 9,
+     "to": 11,
+     "text": "Parikartikā, burning and cutting pain at navel, bladder, anus and penis from a strong drug in the weak, for which the text gives slimy bastis with black sesame, madhuka and honey, anuvāsana with yaṣṭīmadhuka oil, and pomegranate in food and ghee."
+    },
+    {
+     "pada": null,
+     "from": 12,
+     "to": 14,
+     "text": "Parisrava, a scanty flow of pitta and kapha with stiffness, swelling, itching, pallor and gulma, met by āsthāpana with tiniśa, dhava, aśvakarṇa, palāśa and balā decoctions and then sharp purification; pravāhikā from forcing or holding the urge."
+    },
+    {
+     "pada": null,
+     "from": 15,
+     "to": 16,
+     "text": "Hṛdayopasaraṇa, when suppressed belching or vomiting drives the doṣas to the heart with fainting, tongue biting and rolled eyes; the text directs massage, grain sweating, a sharp nasal medicine, emesis with yaṣṭīmadhuka in rice water, and bastis."
+    },
+    {
+     "pada": null,
+     "from": 17,
+     "to": 19,
+     "text": "Seizure of the whole body from excess purgation in the unprepared or delicate, met by massage, sweating and yaṣṭīmadhuka oil; atiyoga that liquefies the dhātus, checked with hundred-washed ghee, cold sweet astringent measures, sandal, uśīra, goat blood and raktapitta measures."
+    },
+    {
+     "pada": null,
+     "from": 20,
+     "to": 23,
+     "text": "Excess vamana: fruit-juice drinks with ghee, sugar and honey, gruel of kṣīrivṛkṣa shoots, astringent milks, a mustā lick for vomiting with belching, gruel for locked jaw and speech, measures for a tongue drawn in or thrust out, eyes pressed back, and music for the unconscious."
+    },
+    {
+     "pada": null,
+     "from": 24,
+     "to": 27,
+     "text": "Excess virecana: emesis with rice water and honey, drinks of priyaṅgu, rodhra, samaṅgā or udumbara bark, replacing a prolapsed anus; a cloth or dog and crow test to tell jīvarakta from raktapitta; eṇa blood with honey and a cold milk basti."
+    },
+    {
+     "pada": null,
+     "from": 28,
+     "to": 29,
+     "text": "Other complications are met by disease and doṣa, with reference to the chapter on basti complications; the counterparts in emesis of parikartikā, parisrava and pravāhikā in purgation are throat soreness, kapha discharge and dry belching."
+    },
+    {
+     "pada": null,
+     "from": 30,
+     "to": 35,
+     "text": "Verses: a drug fails when excessive, untimely, scanty, ill prepared or stale; giving the drug again; hot water for a slow, bound flow, said to calm distension and thirst; sweating for a drug stuck by doṣa; vomiting out a drug that causes belching after purgation."
+    },
+    {
+     "pada": null,
+     "from": 36,
+     "to": 39,
+     "text": "A drug held in the chest by kapha may flow by evening or night; one held by vāyu calls for a second dose with oil and salt; pitta signs while the drug digests call for sweet cold drugs, kapha signs for sharp, hot, pungent ones."
+    },
+    {
+     "pada": null,
+     "from": 40,
+     "to": 42,
+     "text": "The text counts twelve complications of both kinds of purification from faulty procedure, from wrong direction and digestion of the drug to parikarta, parisrava, pravāhikā, heart seizure, body seizure and flow of dhātus, and calls the śāstra a light."
+    }
+   ],
+   "named": [
+    {
+     "name": "yaṣṭīmadhuka"
+    },
+    {
+     "name": "dāḍima",
+     "herb": "dadima",
+     "herbTitle": "Dadima"
+    },
+    {
+     "name": "devadāru",
+     "herb": "devadaru",
+     "herbTitle": "Devadaru"
+    },
+    {
+     "name": "pippalī",
+     "herb": "pippali",
+     "herbTitle": "Pippali"
+    },
+    {
+     "name": "tiniśa"
+    },
+    {
+     "name": "dhava",
+     "herb": "dhava",
+     "herbTitle": "Dhava"
+    },
+    {
+     "name": "palāśa",
+     "herb": "palasha",
+     "herbTitle": "Palasha"
+    },
+    {
+     "name": "balā",
+     "herb": "bala-mool",
+     "herbTitle": "Bala Mool"
+    },
+    {
+     "name": "mustā"
+    },
+    {
+     "name": "rodhra"
+    },
+    {
+     "name": "samaṅgā"
+    },
+    {
+     "name": "udumbara",
+     "herb": "udumbara",
+     "herbTitle": "Udumbara"
+    },
+    {
+     "name": "kāśmarya"
+    },
+    {
+     "name": "candana",
+     "herb": "chandana",
+     "herbTitle": "Chandana"
+    },
+    {
+     "name": "dūrvā",
+     "herb": "durva",
+     "herbTitle": "Durva"
+    }
+   ],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "kalpasthana/4",
@@ -6556,19 +7969,83 @@
    "padaNames": null,
    "verses": 33,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
-   "named": [],
+   "summary": "Chapter on bheṣajakalpa: choosing the land for medicinal plants, the season and manner of collecting and storing them, the five forms of preparation, their doses, the cooking of medicated fats, the table of weights and measures, and the three grades of sneha pāka.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 3,
+     "text": "Opening formula; the land for medicinal plants, level, clean, covered with kuśa and rohiṣa grass, away from cremation grounds and anthills; lands dominated by each bhūta, and which suit plants for virecana, bṛṃhaṇa, vamana and śamana."
+    },
+    {
+     "pada": null,
+     "from": 4,
+     "to": 5,
+     "text": "The text directs collecting fully grown, unharmed, deep-rooted plants growing to the north: shoots and leaves in rains and spring, roots in summer or the cold season, bark, bulbs and latex in autumn, heartwood in early winter; others match cool and hot plants to seasons."
+    },
+    {
+     "pada": null,
+     "from": 6,
+     "to": 8,
+     "text": "The collector fasts, wears white and honours the deity, Aśvins, cows and brāhmaṇas; storage in covered vessels hung in rooms with east or north doors; drugs fresh or under a year old, but pippalī, viḍaṅga, jaggery, honey and ghee used old."
+    },
+    {
+     "pada": null,
+     "from": 9,
+     "to": 13,
+     "text": "Five kaṣāya forms, each stronger than the one after it: niryāsa or juice, kalka or paste, with cūrṇa counted as kalka, niryūha or decoction, śīta or cold infusion, and phāṇṭa or hot infusion; how a decoction is cooked."
+    },
+    {
+     "pada": null,
+     "from": 14,
+     "to": 18,
+     "text": "Form and dose follow the drug's rasa and vīrya and the strength of disease and patient, and some hold dose to be unfixed; still the text gives four pala of juice, one karṣa of paste or powder, decoction reduced to a quarter, and infusion proportions."
+    },
+    {
+     "pada": null,
+     "from": 19,
+     "to": 25,
+     "text": "Medicated fats: proportions of fat to liquid and paste, with others' views and Śaunaka's; the signs of completion, from the noise stopping to a paste that rolls between the fingers; ghee froth subsiding, oil froth rising; straining and storing in a sealed jar."
+    },
+    {
+     "pada": null,
+     "from": 26,
+     "to": 30,
+     "text": "Weights and measures from marīci and sarṣapa up through karṣa, pala, kuḍava, prastha, āḍhaka, droṇa and tulā, with their synonyms; double measure for liquids and fresh drugs, water where no liquid is named, equal parts and root where unspecified."
+    },
+    {
+     "pada": null,
+     "from": 31,
+     "to": 33,
+     "text": "Three grades of sneha pāka: the mild for nasya, the hard-waxy for abhyaṅga, the waxy for drinking and basti; burnt fat is discarded and raw fat dulls agni; plants of the Himalaya are said to be cool and wholesome, those of the Vindhya hot."
+    }
+   ],
+   "named": [
+    {
+     "name": "kuśa",
+     "herb": "kusha",
+     "herbTitle": "Kusha"
+    },
+    {
+     "name": "rohiṣa",
+     "herb": "rohisha",
+     "herbTitle": "Rohisha"
+    },
+    {
+     "name": "pippalī",
+     "herb": "pippali",
+     "herbTitle": "Pippali"
+    },
+    {
+     "name": "viḍaṅga",
+     "herb": "vidanga",
+     "herbTitle": "Vidanga"
+    }
+   ],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "count 33 differs from the source table 119",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "uttarasthana/1",
@@ -7118,18 +8595,176 @@
    "padaNames": null,
    "verses": 65,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
-   "named": [],
+   "summary": "Chapter on unmāda: its six kinds, causes, prodromal and general signs, the features of each kind, and the measures the text gives, from śodhana and medicated ghees to shock, consolation and bali.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 4,
+     "text": "Opening formula; six kinds of unmāda (vāta, pitta, kapha, sannipāta, ādhi and viṣa); unmāda as derangement of mind by doṣas gone astray; causes such as unwholesome food, slighting gods, brahmins and teachers, emotional blows and poisons; doṣas reaching the heart and blocking the channels of the mind."
+    },
+    {
+     "pada": null,
+     "from": 5,
+     "to": 7,
+     "text": "Prodromal signs such as emptiness in the head, sounds in the ears, salivation, loss of appetite and dreams of whirling or sinking in murky water; the general sign is loss of mind, intellect and memory, the body wandering like a chariot without a driver."
+    },
+    {
+     "pada": null,
+     "from": 8,
+     "to": 10,
+     "text": "Signs by doṣa: vāta with untimely laughing, dancing, singing and foam at the mouth; pitta with anger, attacking with fists, clods and weapons, nakedness and craving for shade and water; kapha with little speech and food, fondness for solitude and women, sleepiness and dislike of cleanliness."
+    },
+    {
+     "pada": null,
+     "from": 11,
+     "to": 14,
+     "text": "The sannipāta form, called dreadful and to be refused; the ādhi form after loss of wealth or a loved one, with paleness, lament and sudden weeping or smiling; the viṣa form with a dusky face, lost lustre and red eyes, also to be refused."
+    },
+    {
+     "pada": null,
+     "from": 15,
+     "to": 19,
+     "text": "First measures: sneha for vāta, vamana with virecana for kapha and pitta, then basti and head purgation; a named oil, mahākalyāṇaka and pañcagavya by doṣa; for persistence strong nasal drops and collyrium, gladdening, consoling, frightening, beating and threatening; abhyaṅga, lepa, dhūpa and ghee for the purified patient."
+    },
+    {
+     "pada": null,
+     "from": 20,
+     "to": 23,
+     "text": "A ghee with hiṅgu, sauvarcala and vyoṣa cooked with urine; brāhmī ghṛta from brāhmī juice with vyoṣa, śyāmā, trivṛt, bimbī, śaṅkhapuṣpī and others, the dose raised by one pala to four pala; the text ascribes to it action on unmāda, kuṣṭha and apasmāra, and on voice and memory."
+    },
+    {
+     "pada": null,
+     "from": 24,
+     "to": 28,
+     "text": "Kalyāṇaka ghee from a long list including devadāru, the two sārivā and two rajanī, bṛhatī, kuṣṭha, mañjiṣṭhā, nāgakesara, dāḍima, utpala and dantī, one karṣa each, with a long list of conditions the text names it for, among them graha, apasmāra, low semen, scanty menses and poor memory, and for puṃsavana."
+    },
+    {
+     "pada": null,
+     "from": 29,
+     "to": 30,
+     "text": "Mahākalyāṇaka ghee: twenty-one of these drugs, from the two sārivā onward, boiled in water, and ghee cooked in it with four parts of gṛṣṭi milk and with vīrā, the two medā, kākolī, kapikacchū and others, called more nourishing than the former."
+    },
+    {
+     "pada": null,
+     "from": 31,
+     "to": 34,
+     "text": "Mahāpaiśācaka ghee from jaṭilā, pūtanā, keśī, vacā, trāyamāṇā, kaṭurohiṇī, palaṅkaṣā, the two nākulī, śāliparṇī and others; the text names it for quartan fever, unmāda, graha and apasmāra, likens it to amṛta and says it aids intellect, memory and a child's growth."
+    },
+    {
+     "pada": null,
+     "from": 35,
+     "to": 39,
+     "text": "A garlic ghee: a hundred garlic, thirty abhayā, trūṣaṇa, ash of cowhide, milk and urine with old ghee, hiṅgu and honey added when cool, by drinking, anointing and nasal use; or old ghee alone in a large dose, then confining the patient in a pit or house; once compliant, the drug groups are used as collyrium, rubs and nasal drops."
+    },
+    {
+     "pada": null,
+     "from": 40,
+     "to": 43,
+     "text": "An oil with aśvagandhā, ajagandhā, ugragandhā, garlic, mustard, rāsnā and others, with cow urine, for drinking, nasya, abhyaṅga and anuvāsana; nasal and collyrium pastes of śirīṣa, madhuka, hiṅgu, tagara, vacā and kuṣṭha in goat urine, and of vyoṣa, two haridrā, mañjiṣṭhā and śirīṣa seed."
+    },
+    {
+     "pada": null,
+     "from": 44,
+     "to": 47,
+     "text": "A wick of brāhmī, aindrī, viḍaṅga, vyoṣa, hiṅgu, jyotiṣmatī, harītakī and others ground in elephant urine and shade dried, for nasya, collyrium, lepa and dhūpa; a collyrium of apāmārga fruits with cow and jackal bile, for humans and cattle; avapīḍa with mustard oil and blowing powder."
+    },
+    {
+     "pada": null,
+     "from": 48,
+     "to": 51,
+     "text": "The sharp smoke with hiṅgu as given in the Sūtrasthāna; fumigation and other uses of urine, bile, dung, hair, nails and skin of jackal, porcupine, owl, bat, wolf and goat, and of putrid dog, cow and fish, mostly for vāta and kapha; tiktaka and jīvanīya ghees for the paittika form."
+    },
+    {
+     "pada": null,
+     "from": 52,
+     "to": 58,
+     "text": "Cool, sweet, light food, venesection, rest in a windless place; then shock measures: a dry well, hunger, news of loss, marvels, binding in the sun, touching with kapikacchū or hot iron, whipping, frightening with defanged snakes, tamed beasts or armed men, and threats by the king's men, fear for life being reckoned the greatest."
+    },
+    {
+     "pada": null,
+     "from": 59,
+     "to": 65,
+     "text": "For one struck by loss, consolation with a like gain; emotions settled by their opposites; if signs of bhūta exceed, bhūta measures and bali of sesame paste, barley, meats, surā and flowers at crossroads and confluences; the self-controlled are not seized; signs of recovery: clear senses, intellect and mind, dhātus in their normal state."
+    }
+   ],
+   "named": [
+    {
+     "name": "brāhmī",
+     "herb": "brahmi",
+     "herbTitle": "Brahmi"
+    },
+    {
+     "name": "nāgakesara",
+     "herb": "nagakesara",
+     "herbTitle": "Nagakesara"
+    },
+    {
+     "name": "padmaka",
+     "herb": "padmaka",
+     "herbTitle": "Padmaka"
+    },
+    {
+     "name": "hiṅgu",
+     "herb": "hingu",
+     "herbTitle": "Hingu"
+    },
+    {
+     "name": "vacā",
+     "herb": "vacha",
+     "herbTitle": "Vacha"
+    },
+    {
+     "name": "kuṣṭha"
+    },
+    {
+     "name": "mañjiṣṭhā",
+     "herb": "manjishtha",
+     "herbTitle": "Manjishtha"
+    },
+    {
+     "name": "devadāru",
+     "herb": "devadaru",
+     "herbTitle": "Devadaru"
+    },
+    {
+     "name": "aśvagandhā",
+     "herb": "ashwagandha",
+     "herbTitle": "Ashwagandha"
+    },
+    {
+     "name": "harītakī",
+     "herb": "haritaki",
+     "herbTitle": "Haritaki"
+    },
+    {
+     "name": "apāmārga",
+     "herb": "apamarga",
+     "herbTitle": "Apamarga"
+    },
+    {
+     "name": "śirīṣa",
+     "herb": "shirisha",
+     "herbTitle": "Shirisha"
+    },
+    {
+     "name": "jyotiṣmatī",
+     "herb": "jyotishmati",
+     "herbTitle": "Jyotishmati"
+    },
+    {
+     "name": "viḍaṅga",
+     "herb": "vidanga",
+     "herbTitle": "Vidanga"
+    },
+    {
+     "name": "kapikacchū"
+    }
+   ],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "uttarasthana/10",
@@ -8268,18 +9903,68 @@
    "padaNames": null,
    "verses": 33,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
+   "summary": "Chapter on knowing the kinds of vraṇa: its two origins, signs of a vitiated and a clean wound, the fifteen kinds, the eight seats and their discharges, and grades of sādhya, kṛcchra, yāpya and asādhya.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 3,
+     "text": "Opening formula; the name vraṇa explained from covering or opening the body; two kinds, nija from the doṣas and āgantu from weapons, stones, sticks, nails, teeth, horns, poison and the like, the latter becoming nija once vāta and the rest settle in it."
+    },
+    {
+     "pada": null,
+     "from": 4,
+     "to": 6,
+     "text": "Wounds as duṣṭa or śuddha; the general signs of a vitiated wound: too closed or open, too soft or hard, raised or sunken, odd colour, putrid flesh, foul pus, pockets, burning, itching, swelling, pain and a long course; fifteen kinds in detail."
+    },
+    {
+     "pada": null,
+     "from": 7,
+     "to": 11,
+     "text": "Signs of the vāta, pitta, kapha and rakta wounds by colour, discharge and pain, with similes such as whey, cow urine, butter and the smell of a horse stable; mixed forms by two, three and all; a pitta and rakta form with discharge like ghee scum and fish-wash odour."
+    },
+    {
+     "pada": null,
+     "from": 12,
+     "to": 13,
+     "text": "The clean wound: free of the vitiated signs, tongue-coloured, smooth, painless, without discharge, with dusky margins and level or slightly raised centre; eight seats of wounds, skin, flesh, vessels, sinews, joints, bone, koṣṭha and marma, each with its own discharge."
+    },
+    {
+     "pada": null,
+     "from": 14,
+     "to": 21,
+     "text": "Discharge by seat: watery from skin, ghee-like from flesh, a gush of blood or pus from vessels, thick mucus-like from sinews, frothy and bloody from joints on movement, marrow-mixed from bone, urine, faeces, blood and pus from the koṣṭha; marma not given separately."
+    },
+    {
+     "pada": null,
+     "from": 22,
+     "to": 25,
+     "text": "Ease of management by seat and shape; misshapen wounds, mostly āgantu, and self-bursting doṣaja ones as hard to manage; why wounds in the young, firm, strong, steady, self-controlled and those with strong agni go well, and the reverse in the old, lean, weak and timid."
+    },
+    {
+     "pada": null,
+     "from": 26,
+     "to": 28,
+     "text": "Sites where wounds close easily and sites where they do not, with frothy or foreign-body wounds and inward bhagandara; wounds in kuṣṭha, poisoning, śoṣa and madhumeha as kṛcchra; avapāṭikā, niruddhamaṇi, niruddhaguda and all bone injuries as yāpya."
+    },
+    {
+     "pada": null,
+     "from": 29,
+     "to": 29,
+     "text": "Signs of asādhya wounds: fleshy protruding masses, inner pus, discharge of fat, marrow or brain matter, koṣṭha wounds carrying urine, faeces or wind, wounds with visarpa, fever, thirst, cough, vomiting or diarrhoea, a broken skull with brain visible, or signs of all three doṣas."
+    },
+    {
+     "pada": null,
+     "from": 30,
+     "to": 33,
+     "text": "Reasons a sādhya wound still fails: cut vessels, depth, worms, retained foreign body, poison, wrong bandaging, excess oil or dryness, wine, day sleep, exercise, night waking and wrong care; signs of closing: pigeon-coloured, dry, firm margins with small eruptions."
+    }
+   ],
    "named": [],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "uttarasthana/30",
@@ -8539,18 +10224,56 @@
    "padaNames": null,
    "verses": 32,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
+   "summary": "Chapter on knowing granthi, arbuda, ślīpada, apacī and nāḍī: the kinds of each, their signs by doṣa and tissue, and which the text calls sādhya or to be refused.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 5,
+     "text": "Opening formula; granthi as a round raised swelling from kapha-led doṣas in fat, flesh and blood; nine kinds, from the doṣas, blood, flesh, fat, bone, vessel and wound; signs of the vāta, pitta and kapha forms and what each discharges when burst or ripe."
+    },
+    {
+     "pada": null,
+     "from": 6,
+     "to": 11,
+     "text": "The blood granthi with numbness and pitta signs; the flesh granthi from fleshy foods, large and hard; the fat granthi, soft and mobile, waxing and waning with the body; the bone granthi after fracture or blow; the vessel granthi from sudden plunging in water or exercise after weariness."
+    },
+    {
+     "pada": null,
+     "from": 12,
+     "to": 14,
+     "text": "The wound granthi from an unclosed or freshly closed wound, wet, unbandaged or struck, with burning and itching; doṣa, blood and fat forms as sādhya, but not large, rough, mobile ones or those on marma, throat or abdomen; a larger growth is arbuda."
+    },
+    {
+     "pada": null,
+     "from": 15,
+     "to": 18,
+     "text": "Arbuda: six kinds from the doṣas through fat, seldom suppurating owing to fat, kapha and fixity; the blood arbuda as a fleshy, sprouting, fast-growing mass ceaselessly discharging vitiated blood; blood and flesh arbuda to be refused, the other four undertaken."
+    },
+    {
+     "pada": null,
+     "from": 19,
+     "to": 23,
+     "text": "Ślīpada: kapha-led doṣas descending through groin and thigh to the feet, slowly causing dense swelling; vāta, pitta and kapha forms; refusal past a year or when huge and oozing; others place it also in hands, nose, lips and ears; frequent in ānūpa land."
+    },
+    {
+     "pada": null,
+     "from": 24,
+     "to": 26,
+     "text": "Apacī or gaṇḍamālā: doṣas in fat at throat, neck, axilla and groin forming many hard, skin-coloured nodules shaped like brinjal or āmalaka, some ripening, some oozing, some vanishing as others appear, waxing like dūrvā; refused with fever, vomiting, side pain, cough or coryza."
+    },
+    {
+     "pada": null,
+     "from": 27,
+     "to": 32,
+     "text": "Nāḍī or gati: pus burrowing deep when a ripe swelling is not opened or wound care is wrong; five kinds, from the doṣas singly, together, and a foreign body; signs by doṣa and time of discharge; the all-doṣa form refused; a retained foreign body keeps a painful channel discharging frothy bloody pus."
+    }
+   ],
    "named": [],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "uttarasthana/35",
@@ -9079,18 +10802,176 @@
    "padaNames": null,
    "verses": 90,
    "padaVerses": null,
-   "summary": "",
-   "topics": [],
-   "named": [],
+   "summary": "Chapter on kīṭa poisoning: classes of stinging and biting creatures by doṣa, bite signs including those of scorpions, management by doṣa, and many agadas, plasters, pills and fumigations the text gives.",
+   "topics": [
+    {
+     "pada": null,
+     "from": 1,
+     "to": 4,
+     "text": "Opening formula; kīṭas said to arise from the faeces, urine, semen, eggs and putrid bodies of snakes, in four classes by doṣas singly and combined; eighteen vāyavya kīṭas listed, among them kumbhīnasa and ucciṭiṅga, said to provoke vāta."
+    },
+    {
+     "pada": null,
+     "from": 5,
+     "to": 11,
+     "text": "Twenty-four āgneya kīṭas provoking pitta, among them kauṇḍinyaka, kaṇabhaka, śatapādaka and gardabhī; thirteen saumya ones provoking kapha, from viśvambhara to kāṣāyavāsika; twelve mixed ones, from tuṅganāsa to agnikīṭa, called life-destroying."
+    },
+    {
+     "pada": null,
+     "from": 12,
+     "to": 16,
+     "text": "Bite signs by class: pricking pain for vāta, burning, redness and visarpa for pitta with similes of ripe pīlu or date, mild pain for kapha, all signs for the mixed; general features such as swelling, fainting and fever; bites by wing, touch, mouth or all means."
+    },
+    {
+     "pada": null,
+     "from": 17,
+     "to": 22,
+     "text": "Bites of particular creatures: kaṇabha, trikaṇṭaka, a lizard, the frog with its single fang, fish, viśvambhara with kapha vomiting and diarrhoea, and the centipede, its bite yellow or coloured like atasī flowers, with sweat, redness, swelling and eruptions."
+    },
+    {
+     "pada": null,
+     "from": 23,
+     "to": 28,
+     "text": "House lizard bites with heart pain; mosquito bites, mild, though some called asādhya; flies biting the eyes, the sthālikā kind refused; ant bites burning like fire; bodies urinated on by kīṭas with watery blisters; scorpion venom burning first, rising fast, then settling in the bite."
+    },
+    {
+     "pada": null,
+     "from": 29,
+     "to": 35,
+     "text": "Scorpions said to arise from putrid dung, putrid bodies and putrid snakes, as mild, middling and great in venom, told apart by colour and joints; the great kind with swollen tongue, rigid limbs, black blood vomit, sweating, fainting and sloughing flesh, usually fatal."
+    },
+    {
+     "pada": null,
+     "from": 36,
+     "to": 39,
+     "text": "Ucciṭiṅga biting with the mouth, more painful than a sādhya scorpion, causing erection, gooseflesh and a feeling as of cold water on the limbs; uṣṭradhūmaka named for camel colour, rātrika for night roaming; further kinds not given as signs and measures are shared; the doṣa leanings of each group."
+    },
+    {
+     "pada": null,
+     "from": 40,
+     "to": 47,
+     "text": "Measures of opposite quality to the dominant doṣa; signs of vātika, paittika and ślaiṣmika poison; piṇyāka plaster, oil, sveda and nourishment for vāta, cold affusions and plasters for pitta, lekhana, cutting, sveda and vamana for kapha."
+    },
+    {
+     "pada": null,
+     "from": 48,
+     "to": 53,
+     "text": "Warm sveda, plaster and affusion mostly, except in fainting, suppuration or rot; Kāśyapa's fumigation of human hair, mustard and old jaggery; all anti-poison measures and śodhana; severe bites managed as snake bite; trivṛt with taṇḍulīyaka in ghee; kṣīrivṛkṣa bark and pearl plasters."
+    },
+    {
+     "pada": null,
+     "from": 54,
+     "to": 59,
+     "text": "Kāśyapa's ten-part agada of vacā, hiṅgu, viḍaṅga, saindhava, gajapippalī, pāṭhā, prativiṣā and vyoṣa; a feather fumigation; measures for kaṇabha, frog and fish bites; a great agada of vacā, pāṭhā, kuṣṭha, śirīṣa, two rajanī, śilājatu and others ground with bile."
+    },
+    {
+     "pada": null,
+     "from": 60,
+     "to": 64,
+     "text": "Recipes for particular bites: centipede with svarjikā, surasa and akṣipīḍaka in wine scum; house lizard with kapittha, arka seed, trikaṭu, karañja and two haridrā; taṇḍulīyaka with eggs for all poisons; flies with tagara, nāgara and marica; varaṭī with two salts and phaṇijjaka juice."
+    },
+    {
+     "pada": null,
+     "from": 65,
+     "to": 70,
+     "text": "Scorpion sting: warm cakra oil boiled with vidārigandhā, salted ghee or warm āranāla poured on; cumin poultice; scarifying and rubbing with rajanī, vyoṣa and śirīṣa; surasa plaster; drinks of ghee and honey, sugared milk or cold jaggery water; palāśa seed with arka latex for pain."
+    },
+    {
+     "pada": null,
+     "from": 71,
+     "to": 76,
+     "text": "Pills and plasters for scorpion and ali stings: manohnā, hiṅgu and mālatī leaves; garlic, marica, hiṅgu and surasa in arka latex; hiṅgu with haritāla; flowers of karañja, arjuna, kuṭaja and śirīṣa in whey; pippalī, yaṣṭi, apāmārga and taṇḍulīya in alkali water."
+    },
+    {
+     "pada": null,
+     "from": 77,
+     "to": 83,
+     "text": "Measures by severity: plasters for one who faints and raves, for itching and rash, and for heart pain and tingling, where the text says the force subsides in five days or not without action; for a swollen, moist bite with red vomit, svarjikā, kuṣṭha, tagara, pippalī and bṛhatī in clear surā."
+    },
+    {
+     "pada": null,
+     "from": 84,
+     "to": 90,
+     "text": "For fierce ali venom honey and ghee, venesection, vamana, collyrium and warm unctuous food; a nāgara and haritāla agada; at the end, plastering with sthāvara poison, also for ucciṭiṅga; a kuṭaja, kuṣṭha and mālatī compound likened to amṛta; śirīṣa seed steeped thrice in arka latex with pippalī."
+    }
+   ],
+   "named": [
+    {
+     "name": "vacā",
+     "herb": "vacha",
+     "herbTitle": "Vacha"
+    },
+    {
+     "name": "hiṅgu",
+     "herb": "hingu",
+     "herbTitle": "Hingu"
+    },
+    {
+     "name": "viḍaṅga",
+     "herb": "vidanga",
+     "herbTitle": "Vidanga"
+    },
+    {
+     "name": "pāṭhā",
+     "herb": "patha",
+     "herbTitle": "Patha"
+    },
+    {
+     "name": "trivṛt",
+     "herb": "trivrit",
+     "herbTitle": "Trivrit"
+    },
+    {
+     "name": "taṇḍulīyaka",
+     "herb": "tanduliyaka",
+     "herbTitle": "Tanduliyaka"
+    },
+    {
+     "name": "śirīṣa",
+     "herb": "shirisha",
+     "herbTitle": "Shirisha"
+    },
+    {
+     "name": "kuṣṭha"
+    },
+    {
+     "name": "tagara",
+     "herb": "tagara",
+     "herbTitle": "Tagara"
+    },
+    {
+     "name": "arka"
+    },
+    {
+     "name": "karañja",
+     "herb": "karanja",
+     "herbTitle": "Karanja"
+    },
+    {
+     "name": "palāśa",
+     "herb": "palasha",
+     "herbTitle": "Palasha"
+    },
+    {
+     "name": "kuṭaja",
+     "herb": "kutaj",
+     "herbTitle": "Kutaj"
+    },
+    {
+     "name": "pippalī",
+     "herb": "pippali",
+     "herbTitle": "Pippali"
+    },
+    {
+     "name": "kapittha",
+     "herb": "kapittha",
+     "herbTitle": "Kapittha"
+    }
+   ],
    "cso": null,
    "citedBy": [],
-   "checkedOn": "2026-12-13",
-   "status": "hold",
-   "held": [
-    "kept for the next review",
-    "fewer than three topic lines",
-    "under the 600-character floor"
-   ]
+   "checkedOn": "2026-12-14",
+   "status": "publish"
   },
   {
    "key": "uttarasthana/44",

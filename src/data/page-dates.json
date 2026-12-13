@@ -28153,7 +28153,7 @@
     "modified": "2026-12-13"
   },
   "text/ashtanga-sangraha": {
-    "hash": "2befef4a45a76195",
+    "hash": "b29899d169891c83",
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
@@ -28196,6 +28196,11 @@
     "hash": "1d476781e3e5d3ca",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "text/ashtanga-sangraha/cikitsasthana/17": {
+    "hash": "36dfad3a396fd2b8",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "text/ashtanga-sangraha/cikitsasthana/18": {
     "hash": "cf0d69fafab74be1",
@@ -28282,6 +28287,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "text/ashtanga-sangraha/kalpasthana/3": {
+    "hash": "0af8106ac17acc1a",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "text/ashtanga-sangraha/kalpasthana/4": {
     "hash": "2f77e4c571277d8a",
     "published": "2026-12-13",
@@ -28302,6 +28312,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "text/ashtanga-sangraha/kalpasthana/8": {
+    "hash": "1c73b6270d263057",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "text/ashtanga-sangraha/nidanasthana/1": {
     "hash": "153d003349d82103",
     "published": "2026-12-13",
@@ -28311,6 +28326,11 @@
     "hash": "a5db827d8615ba36",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "text/ashtanga-sangraha/nidanasthana/11": {
+    "hash": "3225deac12ff8b6b",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "text/ashtanga-sangraha/nidanasthana/12": {
     "hash": "803baec7695572ac",
@@ -28336,6 +28356,11 @@
     "hash": "da3cd6baa9655be1",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "text/ashtanga-sangraha/nidanasthana/2": {
+    "hash": "58e4394d3a4378db",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "text/ashtanga-sangraha/nidanasthana/3": {
     "hash": "b070f206486d1529",
@@ -28376,6 +28401,16 @@
     "hash": "0b70e2df7d3d0fc5",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "text/ashtanga-sangraha/sarirasthana/10": {
+    "hash": "e9d55a6c947374ee",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/ashtanga-sangraha/sarirasthana/11": {
+    "hash": "674f10bd82ccb938",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "text/ashtanga-sangraha/sarirasthana/12": {
     "hash": "21bd0d011fa85fce",
@@ -28437,6 +28472,26 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "text/ashtanga-sangraha/sutrasthana/12": {
+    "hash": "6a15537ecb33b932",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/ashtanga-sangraha/sutrasthana/15": {
+    "hash": "41b3a8105b39c573",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/ashtanga-sangraha/sutrasthana/16": {
+    "hash": "0a2edc7f22f50494",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/ashtanga-sangraha/sutrasthana/17": {
+    "hash": "ac9605a2dda976e8",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "text/ashtanga-sangraha/sutrasthana/18": {
     "hash": "68e42f3069dff099",
     "published": "2026-12-13",
@@ -28457,10 +28512,20 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "text/ashtanga-sangraha/sutrasthana/21": {
+    "hash": "8ceb53c8aa25d0f0",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "text/ashtanga-sangraha/sutrasthana/22": {
     "hash": "2872f173df99c723",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "text/ashtanga-sangraha/sutrasthana/23": {
+    "hash": "a48dc26d9cc059d1",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "text/ashtanga-sangraha/sutrasthana/24": {
     "hash": "b86431973747e79c",
@@ -28506,6 +28571,11 @@
     "hash": "339d96e382712e2b",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "text/ashtanga-sangraha/sutrasthana/32": {
+    "hash": "02f42d3ef554739d",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "text/ashtanga-sangraha/sutrasthana/33": {
     "hash": "3ad3d82c61fbc03a",
@@ -28571,6 +28641,11 @@
     "hash": "628669f3e2e23abf",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "text/ashtanga-sangraha/sutrasthana/9": {
+    "hash": "548bdc8a042f8bd2",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "text/ashtanga-sangraha/uttarasthana/1": {
     "hash": "31a58bea25f82670",
@@ -28677,6 +28752,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "text/ashtanga-sangraha/uttarasthana/29": {
+    "hash": "4d53f31d2f7c2515",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "text/ashtanga-sangraha/uttarasthana/3": {
     "hash": "2f852f42cbf43e75",
     "published": "2026-12-13",
@@ -28701,6 +28781,11 @@
     "hash": "44559a2bff9125ef",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "text/ashtanga-sangraha/uttarasthana/34": {
+    "hash": "07f42cd0a13fe943",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "text/ashtanga-sangraha/uttarasthana/35": {
     "hash": "af72bc167aedea99",
@@ -28746,6 +28831,11 @@
     "hash": "8326da97bcaddf67",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "text/ashtanga-sangraha/uttarasthana/43": {
+    "hash": "ec0f4938e5dc2f0d",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "text/ashtanga-sangraha/uttarasthana/44": {
     "hash": "6fdaef5075f98597",
@@ -28801,6 +28891,11 @@
     "hash": "59053db8d53825af",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "text/ashtanga-sangraha/uttarasthana/9": {
+    "hash": "2aa7986fbe61cc70",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "text/bhela-samhita": {
     "hash": "7e7ad72b3ba5c6c5",
