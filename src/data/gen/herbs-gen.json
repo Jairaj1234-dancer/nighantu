@@ -20686,10 +20686,6 @@
     "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
     "url": "https://archive.org/details/indianmedicinalp02kirt"
    },
-   "dcs": {
-    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
-    "url": "https://github.com/OliverHellwig/sanskrit"
-   },
    "wfo": {
     "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
@@ -21130,10 +21126,6 @@
     "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
     "url": "https://archive.org/details/indianmedicinalp02kirt"
    },
-   "dcs": {
-    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
-    "url": "https://github.com/OliverHellwig/sanskrit"
-   },
    "wfo": {
     "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
@@ -21365,10 +21357,6 @@
    "kb": {
     "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
     "url": "https://archive.org/details/indianmedicinalp01kirt"
-   },
-   "dcs": {
-    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
-    "url": "https://github.com/OliverHellwig/sanskrit"
    },
    "bhpr": {
     "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
@@ -22579,10 +22567,6 @@
     "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
     "url": "https://archive.org/details/indianmedicinalp01kirt"
    },
-   "bhpr": {
-    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
-    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
-   },
    "wfo": {
     "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
@@ -22684,8 +22668,7 @@
     "value": [
      "Sultana champa, Surpan (Hindi)",
      "Sultan champa, punnag (Bengali)",
-     "Undi, surangi (Marathi)",
-     "Ponna (Malayalam)"
+     "Undi, surangi (Marathi)"
     ],
     "src": "kb",
     "loc": "Vol I, page 151, entry 132"
@@ -24142,10 +24125,6 @@
     "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
     "url": "https://archive.org/details/indianmedicinalp02kirt"
    },
-   "dcs": {
-    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
-    "url": "https://github.com/OliverHellwig/sanskrit"
-   },
    "wfo": {
     "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
@@ -24382,10 +24361,6 @@
    "kb": {
     "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
     "url": "https://archive.org/details/indianmedicinalp02kirt"
-   },
-   "bhpr": {
-    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
-    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    },
    "wfo": {
     "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",

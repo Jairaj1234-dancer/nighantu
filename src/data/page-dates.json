@@ -2669,7 +2669,7 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "17e68e3f2bd31f14",
+    "hash": "7f6c09631f15a65d",
     "published": "2026-09-09",
     "modified": "2026-12-14"
   },
@@ -2775,7 +2775,7 @@
   "herb/akasavalli": {
     "hash": "52f879b48e23bd53",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/akhuparni": {
     "hash": "ee6dc5e198129fd7",
@@ -3076,9 +3076,9 @@
     "render": "e16dbf807cf56f53"
   },
   "herb/bhargi": {
-    "hash": "085a21417e058f05",
+    "hash": "695fc5adcfd91527",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/bhringraj": {
     "hash": "591ad3dca5427c00",
@@ -3190,7 +3190,7 @@
   "herb/brhallonika": {
     "hash": "e54ae67a2c58e709",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/brhat-dugdhika": {
     "hash": "d4827aefc94ce92f",
@@ -3217,7 +3217,7 @@
   "herb/cancu": {
     "hash": "59b7323fb59af269",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/canda": {
     "hash": "ba7e7f4d8e768ed6",
@@ -3392,7 +3392,7 @@
   "herb/damanaka": {
     "hash": "50db4d7e996360cf",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/danti": {
     "hash": "637805a279a6d93a",
@@ -3782,7 +3782,7 @@
   "herb/hilamocika": {
     "hash": "ccdca7954763f6a7",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/himsra": {
     "hash": "1d0d96a30925dea4",
@@ -3968,7 +3968,7 @@
   "herb/jingini": {
     "hash": "a02ac682d8e85f1b",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/jivaka": {
     "hash": "67ce1e01561b8918",
@@ -4058,9 +4058,9 @@
     "render": "bc45c5b569bdb444"
   },
   "herb/kakodumbarika": {
-    "hash": "2351021ea0558b2e",
+    "hash": "fca22d98cd0681b4",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/kakoli": {
     "hash": "66a83e4bbe874bae",
@@ -4160,7 +4160,7 @@
   "herb/kanthari": {
     "hash": "dc7d1c2cb5ed9117",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/kapikachhu": {
     "hash": "001d886a7028a847",
@@ -4290,9 +4290,9 @@
     "render": "f8090b8e6d4c63b2"
   },
   "herb/katabhi": {
-    "hash": "8129476c37307d8c",
+    "hash": "4cf9348741d3f3cb",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/kataka": {
     "hash": "fd30c72a82f356ef",
@@ -4386,7 +4386,7 @@
   "herb/krsnasariva": {
     "hash": "dff859befde88a8a",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/kshara-parpati": {
     "hash": "38f5145eaea401d5",
@@ -4460,7 +4460,7 @@
   "herb/kunda": {
     "hash": "f1ffdde3f95a3715",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/kurabaka": {
     "hash": "8622a8bbb9aefe6d",
@@ -4506,7 +4506,7 @@
   "herb/laghulonika": {
     "hash": "00cf874632d7467d",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/laghupatravarsabhu": {
     "hash": "47fe601b9c940477",
@@ -4666,9 +4666,9 @@
     "render": "ff470b72d75ec4b3"
   },
   "herb/mahakosataki": {
-    "hash": "b2ce2b44aa879245",
+    "hash": "404d4e93abc4e72b",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/mahalakshmi-vilas-rasa": {
     "hash": "a8b39196a99bebf8",
@@ -4700,9 +4700,9 @@
     "render": "c7e512a1a9b30767"
   },
   "herb/mahasatavari": {
-    "hash": "1dd8eefa3e3d10e5",
+    "hash": "ff9a03944999c2af",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/makaradhwaj-vati": {
     "hash": "8f923b45c73fa120",
@@ -4755,7 +4755,7 @@
   "herb/marubaka": {
     "hash": "2c52fcb81ee9617b",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/mashaparni": {
     "hash": "9040b739abdb0a00",
@@ -4855,7 +4855,7 @@
   "herb/mucakunda": {
     "hash": "9d94536bd7a9719d",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/mudga": {
     "hash": "5dfcd9df66dd4b06",
@@ -5112,7 +5112,7 @@
   "herb/parusaka": {
     "hash": "760af6be1297e305",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/pashanabheda": {
     "hash": "a37e4f064de9f333",
@@ -5163,7 +5163,7 @@
   "herb/phanijjhaka": {
     "hash": "ef1f3280e121d318",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/pilu": {
     "hash": "43abfc52a4c4c4db",
@@ -5207,7 +5207,7 @@
   "herb/pracinamalaka": {
     "hash": "701e900e76cb2257",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/pradarantak-lauh": {
     "hash": "76646a5a12ca9062",
@@ -5275,9 +5275,9 @@
     "render": "a02dfe87b9a9f82d"
   },
   "herb/punnaga": {
-    "hash": "3cb9a1a469434917",
+    "hash": "8ee09a38bd120a6e",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/pushkarmool": {
     "hash": "c59aed8bc0055461",
@@ -5300,7 +5300,7 @@
   "herb/rajakarkati": {
     "hash": "74301444dea2b0ee",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/rajika": {
     "hash": "76cb320efac55d3f",
@@ -5450,7 +5450,7 @@
   "herb/sanapuspi": {
     "hash": "12d9200f36a44818",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/saptala": {
     "hash": "c8a46e9e49a4c2c0",
@@ -5682,12 +5682,12 @@
   "herb/sinduri": {
     "hash": "90cc658ba5595a64",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/sinduvara": {
-    "hash": "83da7310590803e1",
+    "hash": "9f87d00f49e22959",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/sitivaraka": {
     "hash": "5c7afea3729625a9",
@@ -6087,7 +6087,7 @@
   "herb/vanaharidra": {
     "hash": "9c9e74581324c236",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/vanapsa": {
     "hash": "1b23d973fee822fd",
@@ -6162,7 +6162,7 @@
   "herb/vastuka": {
     "hash": "8b1f3cfe0db57334",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/vatagajankush-rasa": {
     "hash": "6e5e513334280df3",
@@ -6185,7 +6185,7 @@
   "herb/vellantaru": {
     "hash": "033763cee3ef76da",
     "published": "2026-12-14",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "herb/vetasa": {
     "hash": "431cc402ceefbe22",
