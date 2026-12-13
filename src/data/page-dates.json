@@ -580,7 +580,7 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "6b146fb639cfb290",
+    "hash": "e7c78e6324cd4b68",
     "published": "2026-09-09",
     "modified": "2026-12-13"
   },
@@ -1172,9 +1172,9 @@
     "render": "a42ac912eb373572"
   },
   "formulation/maha-narayana-thailam": {
-    "hash": "e76c4c5288fe1bac",
+    "hash": "5a9ec2e52b2e514f",
     "published": "2026-09-09",
-    "modified": "2026-12-07",
+    "modified": "2026-12-13",
     "render": "c3d6a08885a7b2c2"
   },
   "formulation/mahasudarshan-churna": {
@@ -1195,9 +1195,9 @@
     "modified": "2026-12-04"
   },
   "formulation/murivenna": {
-    "hash": "5a7f2e3222e96382",
+    "hash": "3f93349b58b7fb8a",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-13",
     "render": "bd4a48e1a23d5748"
   },
   "formulation/mustakarishta": {
@@ -1207,15 +1207,15 @@
     "render": "3bd02297db041bd3"
   },
   "formulation/narayana-thailam": {
-    "hash": "39dfc2a85475475e",
+    "hash": "c851d1dae2de2e54",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-13",
     "render": "ebd0d86ad2b3fb53"
   },
   "formulation/neelibringadi-thailam": {
-    "hash": "2b5e3ac91571b0c6",
+    "hash": "e079f67e3f68ec14",
     "published": "2026-09-09",
-    "modified": "2026-12-02",
+    "modified": "2026-12-13",
     "render": "5ea106cab6e81921"
   },
   "formulation/nyagrodhadi-churna": {
@@ -1259,9 +1259,9 @@
     "render": "b0d4b4ce9d49b26f"
   },
   "formulation/pinda-thailam": {
-    "hash": "d1d0dd6348f2ce49",
+    "hash": "c3205f63465ba20b",
     "published": "2026-09-09",
-    "modified": "2026-12-02",
+    "modified": "2026-12-13",
     "render": "ac8d2adee1512645"
   },
   "formulation/pippali-khanda": {
@@ -1295,9 +1295,9 @@
     "render": "ff3aac919c1ed4ef"
   },
   "formulation/pushyanuga-churna": {
-    "hash": "1be081591c43a8bd",
+    "hash": "945fcca9fd6aa84c",
     "published": "2026-09-09",
-    "modified": "2026-12-02",
+    "modified": "2026-12-13",
     "render": "effb7eb1e35457ed"
   },
   "formulation/rasnasaptakam-kashayam": {
@@ -1313,9 +1313,9 @@
     "render": "189ff7138024761c"
   },
   "formulation/sahacharadi-thailam": {
-    "hash": "f3bd0b6e336309fc",
+    "hash": "6647cf85ec908315",
     "published": "2026-09-09",
-    "modified": "2026-12-08",
+    "modified": "2026-12-13",
     "render": "f1b03433a7821d57"
   },
   "formulation/sanjivani-vati": {
