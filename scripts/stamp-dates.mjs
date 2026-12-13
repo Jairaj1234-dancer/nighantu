@@ -238,6 +238,20 @@ for (const { kind, file } of DATA_BACKED) {
 /** Ledger keys of the data-built text pages, kept out of the /text/ collection index below. */
 const DATA_TEXT_KEYS = new Set();
 const TEXTS_TS = path.join('src', 'lib', 'texts.ts');
+/**
+ * GENERATED CHAPTER PAGES, /text/<slug>/<sthana>/<n>/, one per published record of a chapter file
+ * (src/data/texts/*-chapters.json, keyed by the file's `text` slug; the same filter as src/pages/text/[slug]/[sthana]/[chapter].astro).
+ * Each is hashed on its own record and dated from the record's checkedOn, never from git: a first run
+ * over hundreds of new keys would otherwise spawn one `git log` per key, and git's date is the date
+ * of the commit, not of the reading of the source.
+ */
+const CHAPTERS = {};
+for (const f of fs.existsSync(path.join('src', 'data', 'texts')) ? fs.readdirSync(path.join('src', 'data', 'texts')) : []) {
+  const m = /^([a-z0-9-]+)-chapters\.json$/.exec(f);
+  if (!m) continue;
+  const doc = JSON.parse(fs.readFileSync(path.join('src', 'data', 'texts', f), 'utf8'));
+  CHAPTERS[doc.text ?? m[1]] = (doc.chapters ?? []).filter((c) => c.status === 'publish');
+}
 if (fs.existsSync(TEXTS_TS)) {
   const ts = fs.readFileSync(TEXTS_TS, 'utf8');
   const fileOf = Object.fromEntries([...ts.matchAll(/^import\s+(\w+)\s+from\s+'\.\.\/data\/texts\/([\w-]+\.json)';/gm)]
@@ -249,8 +263,16 @@ if (fs.existsSync(TEXTS_TS)) {
     if (!file || !fs.existsSync(file)) continue;
     const data = JSON.parse(fs.readFileSync(file, 'utf8'));
     const since = gitDate(file) ?? TODAY;
-    sources.push({ key: `text/${slug}`, text: stable(data), since });
+    const chapters = CHAPTERS[slug] ?? [];
+    // A samhita hub links its chapter pages, so the list of published chapters is part of what it renders.
+    const hubText = chapters.length ? stable({ data, chapters: chapters.map((c) => c.key) }) : stable(data);
+    sources.push({ key: `text/${slug}`, text: hubText, since });
     DATA_TEXT_KEYS.add(`text/${slug}`);
+    for (const c of chapters) {
+      const key = `text/${slug}/${c.key}`;
+      sources.push({ key, text: stable(c), since: c.checkedOn });
+      DATA_TEXT_KEYS.add(key);
+    }
     if (kind !== 'nighantu') continue;
     for (const v of data.vargas ?? []) {
       if (!v?.slug || v.page === false) continue;
