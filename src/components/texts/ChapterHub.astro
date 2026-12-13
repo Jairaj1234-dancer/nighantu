@@ -29,7 +29,8 @@ const sectionWord = src.structure === 'khanda' ? 'Book' : 'Section';
 const canonical = `/text/${t.slug}/${c.sthana}/${c.n}/`;
 const { modified } = pageDates('text', `${t.slug}/${c.sthana}/${c.n}`);
 const sthana = t.sthanas.find((s: any) => s.name === c.sthanaName);
-const ofTotal = sthana?.chapters.length;
+/** A work kept only in part may give its own chapter count per section (sectionTotals). */
+const ofTotal = src.sectionTotals?.[c.sthana] ?? sthana?.chapters.length;
 const loc = `${P} ${c.abbr} ${c.n}`;
 const name = c.iast.replace(/ Adhyāya$/, '');
 const topics = c.topics ?? [];

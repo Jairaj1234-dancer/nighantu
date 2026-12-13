@@ -20,6 +20,7 @@ const NL = '\n';
 const NL2 = '\n  ';
 const IND = '  ';
 const unit = src.units?.one ?? 'verse';
+/** A work with no commentary on record (the Bhela Samhita) has no Commentaries section. */
 ---
 
 <p class="answer">
@@ -46,7 +47,7 @@ const unit = src.units?.one ?? 'verse';
 
 <ChapterList slug={t.slug} />
 
-<h2 id="commentaries">Commentaries</h2>
+{t.commentaries.length > 0 && <><h2 id="commentaries">Commentaries</h2>
 <p>Dates are Meulenbeld's, with volume and page.</p>
 <div class="tablewrap">
   <table class="data">
@@ -62,7 +63,7 @@ const unit = src.units?.one ?? 'verse';
       ))}
     </tbody>
   </table>
-</div>
+</div></>}
 
 <h2 id="editions">Editions and open copies</h2>
 <h3>Printed editions behind the e-text</h3>

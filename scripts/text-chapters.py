@@ -6,6 +6,10 @@ Build the chapter records of the samhitas other than the Charaka, the data behin
   python3 scripts/text-chapters.py ashtanga-hridaya     -> src/data/texts/ashtanga-hridaya-chapters.json
   python3 scripts/text-chapters.py sushruta-samhita     -> src/data/texts/sushruta-samhita-chapters.json
   python3 scripts/text-chapters.py ashtanga-sangraha    -> src/data/texts/ashtanga-sangraha-chapters.json
+  python3 scripts/text-chapters.py bhela-samhita        -> src/data/texts/bhela-samhita-chapters.json
+
+With --fill-held the existing chapter file is kept as it is, and only chapters it holds that now pass every
+check (topic lines written since) are replaced by freshly built records, so published pages do not move.
 
 A text's config may set:
 - `structure`: 'sthana' (the default), 'khanda' (books in place of sthanas) or 'flat' (one run of
@@ -16,6 +20,11 @@ A text's config may set:
 - `topicsDir`: the folder of topic files under measurement/expansion; topics-ah-su by default.
 - `idRe` and `idTok`: the xml:id pattern of the e-text and the map from its section token to the
   section number, for e-texts whose ids name the section in letters (AS.Sū.1.1).
+- `rows: 'names'`: chapters and counts are taken from the e-text itself and names from the text's own
+  table in this file (`names`), each with where it was read (`nameBasis`).
+- `minUnits`: a chapter with fewer numbered units than this is listed on the hub without a page.
+- `sectionTotals`: the number of chapters the work itself gives for each section, where the e-text
+  keeps only some of them (a damaged manuscript), so a chapter page can say "chapter 28 of 30".
 
 Inputs, all read in place and never copied into the repository:
 - the SARIT TEI e-text of each work, for verse counts and to confirm that every substance named on a
@@ -88,7 +97,7 @@ TEXTS['ashtanga-sangraha'] = {
     'label': 'Ashtanga Sangraha', 'code': 'As', 'sarit': 'astangasangraha.xml', 'loc': 'AS',
     'title': 'Ashtanga Sangraha', 'iast': 'Aṣṭāṅgasaṅgraha',
     'units': {'one': 'passage', 'many': 'passages'},
-    'rows': 'texts-candidates', 'topicsDir': 'topics-as',
+    'rows': 'texts-candidates', 'topicsDir': 'topics-as', 'minUnits': 10,
     'idRe': r'AS\.([^.]+)\.(\d+)\.(\d+)$',
     'idTok': {'Sū': 1, 'Śā': 2, 'ni': 3, 'Ni': 3, 'Ci': 4, 'Ka': 5, 'Utt': 6, 'U': 6},
     'sthanas': [('sutrasthana', 'Sūtrasthāna', 'Sū'), ('sarirasthana', 'Śārīrasthāna', 'Śā'),
@@ -107,6 +116,90 @@ TEXTS['ashtanga-sangraha'] = {
         ('uttarasthana', r'Uttara(?:[ -]?[Ss]th[aā]na|tantra)?|Utt?\.?|U\.'),
     ],
 }
+
+TEXTS['bhela-samhita'] = {
+    'label': 'Bhela Samhita', 'code': 'Bs', 'sarit': 'bhelasamhita.xml', 'loc': 'Bh',
+    'title': 'Bhela Samhita', 'iast': 'Bhelasaṃhitā',
+    'units': {'one': 'passage', 'many': 'passages'},
+    'rows': 'names', 'topicsDir': 'topics-bs', 'minUnits': 10,
+    'idRe': r'BS\.(\d+)\.(\d+)\.(\d+)$',
+    'sthanas': [('sutrasthana', 'Sūtrasthāna', 'Sū'), ('nidanasthana', 'Nidānasthāna', 'Ni'),
+                ('vimanasthana', 'Vimānasthāna', 'Vi'), ('sarirasthana', 'Śārīrasthāna', 'Śā'),
+                ('indriyasthana', 'Indriyasthāna', 'In'), ('cikitsasthana', 'Cikitsāsthāna', 'Ci'),
+                ('kalpasthana', 'Kalpasthāna', 'Ka'), ('siddhisthana', 'Siddhisthāna', 'Si')],
+    # The contents list of the work (Sū 17.7 to 9, as Meulenbeld gives it, vol. IIA p. 13).
+    'sectionTotals': {'sutrasthana': 30, 'nidanasthana': 8, 'vimanasthana': 8, 'sarirasthana': 8,
+                      'indriyasthana': 12, 'cikitsasthana': 30, 'kalpasthana': 12, 'siddhisthana': 12},
+    'edition': 'V. S. Venkatasubramania Sastri and C. Raja Rajeswara Sarma (eds.), Bhelasaṃhitā, Central Council for Research in Indian Medicine and Homoeopathy, New Delhi, 1977',
+    'editionShort': 'the Venkatasubramania Sastri and Raja Rajeswara Sarma edition (1977)',
+    'countNote': 'Last passage number in the SARIT TEI e-text, transcribed by Tsutomu Yamashita from the 1977 edition. A passage is a numbered verse or prose section. The text rests on one damaged manuscript, so some chapters begin late, skip numbers or break off.',
+    'names': re.compile(r"(?<![\w.])(?:Bhela[ -]?(?:Saṃhitā|Samhita|Samhitā)|Bheḷa[ -]?(?:Saṃhitā|Samhita)|Bhelasaṃhitā)"),
+    'sthanaRe': [
+        ('sutrasthana', r'S[uū]tra(?:[ -]?[Ss]th[aā]na)?|S[uū]\.?'),
+        ('nidanasthana', r'Nid[aā]na(?:[ -]?[Ss]th[aā]na)?|Ni\.?'),
+        ('vimanasthana', r'Vim[aā]na(?:[ -]?[Ss]th[aā]na)?|Vi\.?'),
+        ('sarirasthana', r'(?:Ś[aā]r[iī]ra|Sh?ar[iī]ra|Shareera)(?:[ -]?[Ss]th[aā]na)?|Sh?a\.|Śā\.?'),
+        ('indriyasthana', r'Indriya(?:[ -]?[Ss]th[aā]na)?|In\.?'),
+        ('cikitsasthana', r'(?:Cikits[aā]|Chikits[aā])(?:[ -]?[Ss]th[aā]na)?|Ch?i\.?'),
+        ('kalpasthana', r'Kalpa(?:[ -]?[Ss]th[aā]na)?|Ka\.?'),
+        ('siddhisthana', r'Siddhi(?:[ -]?[Ss]th[aā]na)?|Si\.?'),
+    ],
+}
+
+# Bhela Samhita chapter names. In the SARIT e-text each chapter's opening formula ("athāto ...
+# vyākhyāsyāmaḥ") stands at the end of the chapter before it; 'formula' marks a name read there.
+# Chapters with no opening formula in the e-text stay unnamed (listed by number on the hub).
+BS_NAMES = {
+    (1, 5): ('Atyāśitīya', 'formula-ati'), (1, 6): ('Navegāndhāraṇīya', 'formula'),
+    (1, 7): ('Indriyopakramaṇīya', 'formula'), (1, 8): ('Mātrāśitīya', 'formula'),
+    (1, 9): ('Catuṣpādabhiṣagjitīya', 'formula'), (1, 10): ('Āmapradoṣīya', 'formula'),
+    (1, 11): ('Samaśayanaparighanīya', 'formula'), (1, 12): ('Ātreyakhaṇḍakāpyīya', 'formula'),
+    (1, 13): ('Janapadavibhaktīya', 'formula'), (1, 14): ('Cikitsāprābhṛtīya', 'formula'),
+    (1, 15): ('Tisraiṣaṇīya', 'formula'), (1, 16): ('Vātakalākalīya', 'formula'),
+    (1, 17): ('Daśaprāṇāyatanīya', 'formula'), (1, 18): ('Annarakṣīya', 'formula'),
+    (1, 19): ('Vidhiśoṇitīya', 'formula'), (1, 20): ('Arthedaśamūlīya', 'formula'),
+    (1, 22): ('Sveda', 'formula'), (1, 23): ('Gāḍhapurīṣīya', 'formula'),
+    (1, 25): ('Ṛtuvibhāgīya', 'formula'), (1, 26): ('Aṣṭodarīya', 'formula'),
+    (1, 27): ('Annapānavidhīya', 'formula'), (1, 28): ('Bhojanavidhīya', 'formula'),
+    (2, 3): ('Gulmanidāna', 'formula'), (2, 4): ('Kāsanidāna', 'formula'),
+    (2, 5): ('Kuṣṭhanidāna', 'formula'), (2, 6): ('Pramehanidāna', 'formula'),
+    (2, 8): ('Apasmāranidāna', 'formula'),
+    (3, 1): ('Rasavimāna', 'formula'), (3, 4): ('Rogaprakṛtiviniścaya', 'formula'),
+    (3, 5): ('Vyādhitarūpīya', 'formula'), (3, 6): ('Ṛtuvimāna', 'formula'),
+    (4, 3): ('Asamānagotrīya Śārīra', 'formula'), (4, 4): ('Puruṣanicaya Śārīra', 'formula'),
+    (4, 5): ('Śarīranicaya', 'formula'), (4, 6): ('Khaḍḍikā Garbhāvakrānti Śārīra', 'formula'),
+    (4, 7): ('Śarīrasaṃkhyā Śārīra', 'formula'), (4, 8): ('Jātisūtrīya Śārīra', 'formula'),
+    (5, 5): ('Yasyaśyāvīya', 'formula'),
+    (5, 6): ('Pūrvarūpīya', 'formula'), (5, 7): ('Indriyāṇīka', 'formula'),
+    (5, 8): ('Dūta', 'formula'), (5, 9): ('Gomayacūrṇa', 'formula'),
+    (5, 10): ('Chāyā', 'formula'), (5, 11): ('Puṣpīya', 'formula'),
+    (5, 12): ('Avākcitīya', 'formula'),
+    (6, 1): ('Ekādaśasarpiṣka', 'formula'), (6, 2): ('Viṣamajvaracikitsita', 'formula'),
+    (6, 3): ('Raktapittacikitsita', 'formula'), (6, 5): ('Gulmacikitsita', 'formula'),
+    (6, 8): ('Unmādacikitsita', 'formula'), (6, 9): ('Apasmāracikitsita', 'formula'),
+    (6, 11): ('Grahaṇīcikitsā', 'formula'), (6, 13): ('Udaracikitsā', 'formula'),
+    (6, 15): ('Visarpavātaśoṇita', 'formula'), (6, 16): ('Arśasāṃ cikitsita', 'formula'),
+    (6, 17): ('Śvayathucikitsita', 'formula'), (6, 18): ('Udāvartacikitsita', 'formula'),
+    (6, 20): ('Kāsacikitsita', 'formula'), (6, 25): ('Plīhahalīmakacikitsita', 'formula'),
+    (6, 26): ('Apatantrakacikitsita', 'formula'), (6, 28): ('Pānātyayacikitsita', 'formula'),
+    (7, 1): ('Madanakalpa', 'formula'), (7, 4): ('Dhāmārgavakalpa', 'formula'),
+    (7, 5): ('Kuṭajakalpa', 'formula'), (7, 6): ('Caturaṅgulīya Kalpa', 'formula'),
+    (7, 7): ('Dantīphalakalpa', 'formula'), (7, 8): ('Śaṅkhinīkalpa', 'formula'),
+    (7, 9): ('Śyāmātrivṛtkalpa', 'formula'),
+    (8, 4): ('Daśavyāpadīyā Vamanavirecanasiddhi', 'formula'), (8, 5): ('Vastimātrīyā Siddhi', 'formula'),
+    (8, 6): ('Upakalpasiddhi', 'formula'), (8, 7): ('Phalamātrāsiddhi', 'formula'),
+    (8, 8): ('Daśavyāpadām Āsthāpanānuvāsanasiddhi', 'formula'),
+}
+
+BS_BASIS = {
+    'formula': 'opening formula of the chapter, which the SARIT e-text places at the end of the chapter before it',
+    'formula-ati': ('opening formula of the chapter, which the SARIT e-text places at the end of the chapter before it '
+                    '(athātyāśitīyaṃ, read as Atyāśitīya, the name Meulenbeld gives, vol. IIA, p. 15)'),
+}
+
+# Chapters whose count in the e-text is used although the candidate table differs: Ka 8 of the
+# Ashtanga Sangraha, where the table added the paribhāṣā verses printed after the Kalpasthāna.
+COUNT_FROM_ETEXT = {('Ashtanga Sangraha', 5, 8)}
 
 # Chapter names misspelt in the e-text, corrected here (the page says so).
 SPELLING = {
@@ -147,8 +240,16 @@ AS_UNREVIEWED = {
 }
 
 
-def chapter_rows(cfg):
+def chapter_rows(cfg, sarit=None):
     """Chapter rows as {sthana_no, chapter_no, chapter_name_iast, verse_count, name_basis, note}."""
+    if cfg.get('rows') == 'names':
+        out = []
+        for k in sorted(sarit, key=lambda k: tuple(int(x) for x in k.split('/'))):
+            si, n = (int(x) for x in k.split('/'))
+            nm, basis = BS_NAMES.get((si, n), ('', ''))
+            out.append({'sthana_no': str(si), 'chapter_no': str(n), 'chapter_name_iast': nm,
+                        'verse_count': str(sarit[k]['verses']), 'name_basis': basis, 'note': ''})
+        return out
     if cfg.get('rows') != 'texts-candidates':
         return [r for r in csv.DictReader(open(os.path.join(MEAS, 'chapter-gaps.tsv'), encoding='utf-8'), delimiter='\t')
                 if r['text'] == cfg['label']]
@@ -262,8 +363,9 @@ def sarit_chapters(cfg):
             cur = (f'{si}/{int(m.group(2))}', int(m.group(3)))
         if cur is None or tag(e) not in ('ab', 'l', 'p'):
             continue
-        rec = out.setdefault(cur[0], {'verses': 0, 'words': []})
+        rec = out.setdefault(cur[0], {'verses': 0, 'words': [], 'nums': set()})
         rec['verses'] = max(rec['verses'], cur[1])
+        rec['nums'].add(cur[1])
         rec['words'].append(text_of(e))
     for rec in out.values():
         # The AH e-text hyphenates compounds (tri-phalā); the headword check reads them joined.
@@ -374,7 +476,7 @@ def main():
         if f.endswith('.json'):
             for k, v in json.load(open(os.path.join(tdir, f), encoding='utf-8')).items():
                 topics[k] = v
-    gaps = chapter_rows(cfg)
+    gaps = chapter_rows(cfg, sarit)
     counts = {}
     for r in gaps:
         sslug = cfg['sthanas'][int(r['sthana_no']) - 1][0]
@@ -391,16 +493,17 @@ def main():
         tp = topics.get(f'{code}/{si}/{n}') or {}
         why = []
         name = re.sub(r'\s*Adhyāya$', '', r['chapter_name_iast']).strip()
-        name = re.sub(r'adhyāya$', '', re.sub(r'ādhyāya$', 'a', name))
+        if cfg.get('rows') != 'names':
+            name = re.sub(r'adhyāya$', '', re.sub(r'ādhyāya$', 'a', name))
         if name and cfg.get('rows') == 'texts-candidates':
             name = name[0].upper() + name[1:]
-        basis = BASIS[r['name_basis']] if name else None
+        basis = (BS_BASIS if cfg.get('rows') == 'names' else BASIS)[r['name_basis']] if name else None
         if name in SPELLING:
             name = SPELLING[name]
             basis += ', with a misspelling in the e-text corrected'
         if not name:
             why.append('chapter name not yet read')
-        if r['note'] == 'unreviewed name':
+        if r['note'] == 'unreviewed name' and not tp.get('topics'):
             why.append('kept for the next review')
         if r['note'] and 'typo' in r['note']:
             basis += ', where the e-text misspells it'
@@ -408,7 +511,7 @@ def main():
             basis = BASIS['opening formula (SARIT)'] + ' (its closing colophon repeats the previous chapter\'s name)'
         if not sa or not sa['verses']:
             why.append('no verse count in the SARIT file')
-        elif str(sa['verses']) != r['verse_count']:
+        elif str(sa['verses']) != r['verse_count'] and (cfg['label'], si, n) not in COUNT_FROM_ETEXT:
             why.append(f"count {sa['verses']} differs from the source table {r['verse_count']}")
         tlist = [{'pada': None, 'from': int(t['from']), 'to': int(t['to']), 'text': t['text'].strip()} for t in tp.get('topics', [])]
         last = 0
@@ -418,6 +521,8 @@ def main():
             last = t['to']
         if len(tlist) < (2 if sa and sa['verses'] < 6 else 3):
             why.append('fewer than three topic lines')
+        if cfg.get('minUnits') and sa and sa['verses'] < cfg['minUnits']:
+            why.append(f"fewer than {cfg['minUnits']} {cfg.get('units', {}).get('many', 'verses')}")
         if upto and (si, n) > upto:
             why.append('kept for the next review')
         named, seen = [], set()
@@ -462,6 +567,14 @@ def main():
                             *[x['name'] for x in named], *[x['title'] for x in cited]])
         if len(visible) + 250 < FLOOR:
             why.append(f'under the {FLOOR}-character floor')
+        if sa:
+            # Numbers the e-text skips: one run is stated on the page; more than one keeps the chapter back.
+            miss = sorted(set(range(1, sa['verses'] + 1)) - sa['nums'])
+            runs = [m for i, m in enumerate(miss) if i == 0 or miss[i - 1] != m - 1]
+            if len(runs) == 1 and miss:
+                rec['gap'] = {'from': miss[0], 'to': miss[-1], 'count': len(sa['nums'] - {0})}
+            elif len(runs) > 1:
+                why.append(f'{len(runs)} runs of passage numbers missing in the e-text')
         rec['status'] = 'hold' if why else 'publish'
         if why:
             rec['held'] = why
@@ -477,6 +590,7 @@ def main():
         'countNote': cfg['countNote'],
         **({'units': cfg['units']} if cfg.get('units') else {}),
         **({'structure': cfg['structure']} if cfg.get('structure') else {}),
+        **({'sectionTotals': cfg['sectionTotals']} if cfg.get('sectionTotals') else {}),
         'sarit': {'url': 'http://sarit.indology.info/', 'licence': 'CC BY-SA 3.0'},
         'meta': {
             'slug': slug, 'title': cfg['title'], 'iast': cfg['iast'], 'devanagari': deva(cfg['iast']),
@@ -486,11 +600,23 @@ def main():
         },
         'chapters': records,
     }
+    out = os.path.join(ROOT, 'src', 'data', 'texts', f'{slug}-chapters.json')
+    if '--fill-held' in sys.argv:
+        old = json.load(open(out, encoding='utf-8'))
+        fresh = {r['key']: r for r in records}
+        filled = []
+        for i, r in enumerate(old['chapters']):
+            f = fresh.get(r['key'])
+            if r['status'] == 'hold' and f and f['status'] == 'publish':
+                old['chapters'][i] = f
+                filled.append(r['key'])
+        data, records = old, old['chapters']
+        held = [(r['key'], r.get('held', [])) for r in records if r['status'] == 'hold']
+        print('filled', len(filled), ' '.join(filled))
     txt = json.dumps(data, ensure_ascii=False, indent=1)
     for bad in ('—', '–'):
         if bad in txt:
             sys.exit(f'{slug}-chapters.json: contains an em or en dash')
-    out = os.path.join(ROOT, 'src', 'data', 'texts', f'{slug}-chapters.json')
     with open(out, 'w', encoding='utf-8') as fh:
         fh.write(txt + '\n')
     pub = sum(1 for r in records if r['status'] == 'publish')
