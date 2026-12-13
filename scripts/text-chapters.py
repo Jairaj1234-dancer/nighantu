@@ -94,9 +94,9 @@ TEXTS['ashtanga-sangraha'] = {
     'sthanas': [('sutrasthana', 'Sūtrasthāna', 'Sū'), ('sarirasthana', 'Śārīrasthāna', 'Śā'),
                 ('nidanasthana', 'Nidānasthāna', 'Ni'), ('cikitsasthana', 'Cikitsāsthāna', 'Ci'),
                 ('kalpasthana', 'Kalpasthāna', 'Ka'), ('uttarasthana', 'Uttarasthāna', 'U')],
-    'edition': 'A. D. Athavale (ed.), Aṣṭāṅgasaṅgraha of Vṛddhavāgbhaṭa, Pune, 1980',
-    'editionShort': 'the Athavale edition (1980)',
-    'countNote': 'Last passage number in the SARIT TEI e-text, which follows the Athavale edition of 1980. A passage is a numbered verse or prose section; a few chapters skip numbers, and other printings number some differently.',
+    'edition': "Anaṃta Dāmodara Āṭhavale (ed.), Vṛddhavāgbhaṭa's Aṣṭāṅgasaṅgraha with Indu's commentary, Āyurvidyā Mudraṇālaya, Pune, 1980",
+    'editionShort': 'the Āṭhavale edition (1980)',
+    'countNote': 'Last passage number in the SARIT TEI e-text, which follows the Āṭhavale edition of 1980. A passage is a numbered verse or prose section; a few chapters skip numbers, and other printings number some differently.',
     'names': re.compile(r"(?<![\w.])(?:Ashtanga[ -]?Sa[mn]graha|Ashtanga Samgraha|Aṣṭāṅga[ -]?[Ss]aṅgraha|Aṣṭāṅgasaṅgraha|Aṣṭāṅgasaṃgraha)"),
     'sthanaRe': [
         ('sutrasthana', r'S[uū]tra(?:[ -]?[Ss]th[aā]na)?|S[uū]\.?'),

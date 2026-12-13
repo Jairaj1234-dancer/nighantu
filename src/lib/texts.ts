@@ -10,6 +10,7 @@ import raja from '../data/texts/raja-nighantu.json';
 import madanapala from '../data/texts/madanapala-nighantu.json';
 import charaka from '../data/texts/charaka-samhita.json';
 import sushruta from '../data/texts/sushruta-samhita.json';
+import sangraha from '../data/texts/ashtanga-sangraha.json';
 import chronology from '../data/texts/chronology.json';
 import nighantus from '../data/texts/nighantus.json';
 import agni from '../data/texts/lexicon-agni.json';
@@ -25,6 +26,7 @@ export const TEXTS: Record<string, { kind: 'nighantu' | 'samhita' | 'chapters'; 
   'madanapala-nighantu': { kind: 'nighantu', data: madanapala },
   'charaka-samhita': { kind: 'samhita', data: charaka },
   'sushruta-samhita': { kind: 'chapters', data: sushruta },
+  'ashtanga-sangraha': { kind: 'chapters', data: sangraha },
 };
 
 export const CHRONOLOGY = chronology as any;

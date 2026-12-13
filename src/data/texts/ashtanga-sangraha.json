@@ -1,0 +1,41 @@
+{
+ "slug": "ashtanga-sangraha",
+ "title": "Ashtanga Sangraha",
+ "iast": "Aṣṭāṅgasaṅgraha",
+ "devanagari": "अष्टाङ्गसङ्ग्रह",
+ "author": "Vāgbhaṭa (Vṛddhavāgbhaṭa in the title of the printed edition)",
+ "role": "is the larger of the two compendia ascribed to Vāgbhaṭa, written in mixed prose and verse",
+ "layers": "Meulenbeld finds it hard to accept that the Sangraha and the Ashtanga Hridaya are the work of one author.",
+ "dates": [
+  {
+   "display": "probably 7th c. CE or later; possibly latter half of 7th or early 8th c. (conditional)",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IA (1999), p. 621, 626 (Jejjata argument), 643-645 (Sangraha and Hridaya hardly the work of one author)",
+   "url": "https://archive.org/details/Meulenbeld-HIML"
+  }
+ ],
+ "commentaries": [
+  {
+   "name": "Śaśilekhā",
+   "author": "Indu",
+   "display": "before the latter half of the 12th c. CE",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IA (1999), p. 673-674"
+  }
+ ],
+ "editions": [
+  {
+   "editor": "Anaṃta Dāmodara Āṭhavale",
+   "title": "Śrīmad Vṛddhavāgbhaṭaviracitaḥ Aṣṭāṅgasaṅgrahaḥ Induvyākhyāsahitaḥ",
+   "publisher": "Āyurvidyā Mudraṇālaya, Pune",
+   "year": "1980",
+   "note": "with Indu's commentary; the base of the SARIT text"
+  }
+ ],
+ "openCopies": [
+  {
+   "where": "SARIT",
+   "url": "http://sarit.indology.info/",
+   "label": "TEI e-text of the root text, without the commentary",
+   "licence": "CC BY-SA 3.0"
+  }
+ ]
+}
