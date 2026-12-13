@@ -25702,15 +25702,615 @@
     "render": "140b116ce6ebaf34"
   },
   "text": {
-    "hash": "5cdfbd5745b85a9c",
+    "hash": "4760b82a859dff7d",
     "published": "2026-09-09",
-    "modified": "2026-11-30"
+    "modified": "2026-12-13"
   },
   "text/ashtanga-hridaya": {
-    "hash": "3ac3bf608a6f6585",
+    "hash": "bb288b8747eb4b1a",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-13",
     "render": "53e2cacd6912d282"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/1": {
+    "hash": "34e4e2e73bd9e7a9",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/10": {
+    "hash": "78bd66eb4d4ef785",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/11": {
+    "hash": "ac950b9e08f80a29",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/12": {
+    "hash": "fe38e8c288a57c10",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/13": {
+    "hash": "9ff1e0bb4ef37830",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/14": {
+    "hash": "be6f0692acd4baa7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/15": {
+    "hash": "0a51009f3aa12fa2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/16": {
+    "hash": "d2ba4047296dca58",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/17": {
+    "hash": "6d54cfa98dab0a28",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/18": {
+    "hash": "a829adc750db3e4a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/19": {
+    "hash": "f78d04efff5fb11d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/2": {
+    "hash": "8e6e10377e17b290",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/20": {
+    "hash": "2fbdd14253c91c47",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/21": {
+    "hash": "21019f9ef7e749fa",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/22": {
+    "hash": "da91be5846d75c18",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/3": {
+    "hash": "b25a0af7255199aa",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/4": {
+    "hash": "a1d164657f433445",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/5": {
+    "hash": "ec2ed24709a08ae4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/6": {
+    "hash": "3b08e1a828a0edea",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/7": {
+    "hash": "e3a370662c428e2c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/8": {
+    "hash": "7af762a7440574a2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/cikitsasthana/9": {
+    "hash": "2ead6a81c9190209",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/kalpasiddhisthana/1": {
+    "hash": "5db4159a47567e39",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/kalpasiddhisthana/2": {
+    "hash": "a16124f161ea6cfb",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/kalpasiddhisthana/3": {
+    "hash": "a21d38c86c24264e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/kalpasiddhisthana/4": {
+    "hash": "e48a821e0d22a7f5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/kalpasiddhisthana/5": {
+    "hash": "bb00df180dddde63",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/kalpasiddhisthana/6": {
+    "hash": "58e5ace0690f673d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/1": {
+    "hash": "bd86fa28f01b173e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/10": {
+    "hash": "7d48c08022b679e3",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/11": {
+    "hash": "0e4e67cce4e77d42",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/12": {
+    "hash": "1db99843f1c06fc1",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/13": {
+    "hash": "88799fb4000360e6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/14": {
+    "hash": "1c09dbb5742a6e19",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/15": {
+    "hash": "3813d6d06c249d7f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/16": {
+    "hash": "3800994e0813d709",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/2": {
+    "hash": "d5a5ff3ba66bbcb3",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/3": {
+    "hash": "1adc5956cea5eb83",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/4": {
+    "hash": "685cba194b8a32c1",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/5": {
+    "hash": "98692bb56cb2fe30",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/6": {
+    "hash": "fb13f2af81d4b31a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/7": {
+    "hash": "ac34fccdfd48fc1c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/8": {
+    "hash": "34eb255c3e0bab16",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/nidanasthana/9": {
+    "hash": "8ed076cbfbcf577a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sarirasthana/1": {
+    "hash": "102463c260fd292a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sarirasthana/2": {
+    "hash": "255a791b4ca8e752",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sarirasthana/3": {
+    "hash": "145abc758b8a2c0a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sarirasthana/4": {
+    "hash": "012418f15a65c054",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sarirasthana/5": {
+    "hash": "07ee38ebe2636438",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sarirasthana/6": {
+    "hash": "50936471e460a1b8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/1": {
+    "hash": "6d49504840662507",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/10": {
+    "hash": "9e986440bc4dddd2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/11": {
+    "hash": "5fb3ca8d5fa154bd",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/12": {
+    "hash": "84d0664fa8407e7a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/13": {
+    "hash": "20441ef904110fc1",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/14": {
+    "hash": "a7ede039da611919",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/15": {
+    "hash": "4098b25ab9e4b8ea",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/16": {
+    "hash": "c27b260a403e899e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/17": {
+    "hash": "e05d7929fbfec71b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/18": {
+    "hash": "b8c9d97887df3729",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/19": {
+    "hash": "425b1b90ca570330",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/2": {
+    "hash": "33872cba42bdaadd",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/20": {
+    "hash": "1d1d72998006721f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/21": {
+    "hash": "d0fb979bd3169f2e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/22": {
+    "hash": "dc35b67f314c86c2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/23": {
+    "hash": "36d1aa7f7d1dcdc4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/24": {
+    "hash": "ea42382af48c7502",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/25": {
+    "hash": "d9772f79a1887fad",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/26": {
+    "hash": "8587d483a891e2a6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/27": {
+    "hash": "3833d26e2aa9a9fb",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/28": {
+    "hash": "7c5390856398196a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/29": {
+    "hash": "b2d617d3cf2edada",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/3": {
+    "hash": "255296e57888c597",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/30": {
+    "hash": "322dd7e7d7d33ae5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/4": {
+    "hash": "12ac665f29e59adc",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/5": {
+    "hash": "be5e0956940a6b98",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/6": {
+    "hash": "6ca1d2b1d3d65c8f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/7": {
+    "hash": "03bebc52ba85d677",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/8": {
+    "hash": "1c9912b367203130",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/sutrasthana/9": {
+    "hash": "9c433eeafe73ee24",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/1": {
+    "hash": "42ccf2ab57d09102",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/10": {
+    "hash": "9afbd0aca66f2d16",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/11": {
+    "hash": "b170abba684a225b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/12": {
+    "hash": "3f09a2000256e7d5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/13": {
+    "hash": "dd67e458be76485d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/14": {
+    "hash": "ddf639685adc97f8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/15": {
+    "hash": "890ee088db62d765",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/16": {
+    "hash": "e71c9335ad9ffbc6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/17": {
+    "hash": "65eb966af48771ab",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/18": {
+    "hash": "8d289ac00aaa8c29",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/19": {
+    "hash": "73e537788a96c994",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/2": {
+    "hash": "94c723a0394eb73e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/20": {
+    "hash": "38a3da64325403e8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/21": {
+    "hash": "7f021fb9a3bfa1ba",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/22": {
+    "hash": "df9f128d574e6c98",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/23": {
+    "hash": "bddc3acb103b7bd9",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/24": {
+    "hash": "30e44658888790f8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/25": {
+    "hash": "1a09252450bd172a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/26": {
+    "hash": "1c1df55b06d57d8f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/27": {
+    "hash": "aac256ff6c949109",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/28": {
+    "hash": "af2e1eb94139de7a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/29": {
+    "hash": "ce3e2b5ec0ec02ac",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/3": {
+    "hash": "b42c65ae7d91f57e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/30": {
+    "hash": "8bfb942d7becff51",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/31": {
+    "hash": "3aa9a7414be16c40",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/32": {
+    "hash": "bf9fc40c7346feb6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/33": {
+    "hash": "3268c8f8bdee211d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/34": {
+    "hash": "8b2525e7ac41343d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/35": {
+    "hash": "a47c8548a36fdbea",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/36": {
+    "hash": "1dd41186272bbb50",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/37": {
+    "hash": "5e81049c08928b2c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/38": {
+    "hash": "2eec04076fd1683f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/39": {
+    "hash": "c0404bfe7c95f40d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/4": {
+    "hash": "e785fa05f534aca7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/40": {
+    "hash": "f21bacba2970a7ea",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/5": {
+    "hash": "f68a13f6e358b5c7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/6": {
+    "hash": "a3af065abce1177a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/7": {
+    "hash": "49521b855f19ec3e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/8": {
+    "hash": "b2ccf551ef17d575",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "text/ashtanga-hridaya/uttarasthana/9": {
+    "hash": "0321611052d29e10",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "text/charaka-samhita": {
     "hash": "465673652da761c2",
