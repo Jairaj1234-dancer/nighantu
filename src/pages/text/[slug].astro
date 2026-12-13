@@ -2,7 +2,9 @@
 import { getCollection, render } from 'astro:content';
 import Monograph from '../../layouts/Monograph.astro';
 import TextHub from '../../components/texts/TextHub.astro';
+import ChapterList from '../../components/texts/ChapterList.astro';
 import { TEXTS } from '../../lib/texts';
+import { CHAPTER_SOURCES } from '../../lib/chapters';
 
 /**
  * Two sources share /text/<slug>/: the Markdown `text` collection (on the Monograph layout) and
@@ -27,6 +29,7 @@ const Content = rendered?.Content;
 {entry ? (
   <Monograph entry={entry} headings={rendered!.headings} sectionLabel="Classical texts" sectionHref="/text/">
     <Content />
+    {CHAPTER_SOURCES[entry.data.slug] && <div class="text-hub"><ChapterList slug={entry.data.slug} /></div>}
   </Monograph>
 ) : (
   <TextHub rec={rec} />

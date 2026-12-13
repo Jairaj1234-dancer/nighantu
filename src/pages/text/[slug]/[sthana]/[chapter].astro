@@ -1,17 +1,18 @@
 ---
 /**
  * One chapter of a samhita, from the chapter records in src/lib/chapters.ts (CHAPTERS). Only records
- * with status "publish" have a page; the template is src/components/texts/ChapterHub.astro.
+ * with status "publish" have a page; a text whose hub is a Markdown page (no TEXTS entry) takes its
+ * title and sections from the chapter file's `meta`; the template is src/components/texts/ChapterHub.astro.
  */
 import ChapterHub from '../../../../components/texts/ChapterHub.astro';
 import { TEXTS } from '../../../../lib/texts';
-import { CHAPTERS } from '../../../../lib/chapters';
+import { CHAPTERS, CHAPTER_SOURCES } from '../../../../lib/chapters';
 
 export function getStaticPaths() {
   return Object.entries(CHAPTERS).flatMap(([slug, chapters]) =>
     chapters.map((c: any, i: number) => ({
       params: { slug, sthana: c.sthana, chapter: String(c.n) },
-      props: { t: TEXTS[slug].data, c, prev: chapters[i - 1] ?? null, next: chapters[i + 1] ?? null },
+      props: { t: TEXTS[slug]?.data ?? CHAPTER_SOURCES[slug].meta, c, prev: chapters[i - 1] ?? null, next: chapters[i + 1] ?? null },
     })));
 }
 

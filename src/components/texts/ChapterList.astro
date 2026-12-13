@@ -1,0 +1,46 @@
+---
+/**
+ * The sections and chapters of a samhita whose chapter file is in src/lib/chapters.ts, each chapter
+ * linked to its page where it has one. Used on a hub that is a Markdown page (the Ashtanga Hridaya)
+ * and on a data-built chapter index. Chapters fold in native <details>, as on the Charaka hub.
+ */
+import { rel } from '../../lib/site';
+import { CHAPTER_SOURCES, chapterOf } from '../../lib/chapters';
+
+interface Props { slug: string }
+const { slug } = Astro.props;
+const src = CHAPTER_SOURCES[slug];
+const m = src.meta;
+const total = m.sthanas.reduce((n: number, s: any) => n + s.chapters.length, 0);
+const pages = m.sthanas.reduce((n: number, s: any) => n + s.chapters.filter((c: any) => chapterOf(slug, s.slug, c.n)).length, 0);
+const verses = src.chapters.reduce((n: number, c: any) => n + (c.verses ?? 0), 0);
+---
+<h2 id="chapters">Sections and chapters</h2>
+<p>
+  The SARIT e-text of {src.editionShort} divides the {m.title} into {m.sthanas.length} sections and {total} chapters,
+  {verses.toLocaleString('en-IN')} numbered verses in all. {pages} chapters have their own page, with the verse count, the chapter's
+  topics with verse ranges written for this site from the Sanskrit, and the pages here that cite it. Chapter names are
+  read from the e-text; each chapter page says where.
+</p>
+<div class="sthanas">
+  {m.sthanas.map((s: any, i: number) => (
+    <details class="sthana" open={i === 0}>
+      <summary>
+        <span class="sthana-name" lang="sa-Latn">{s.name}</span>
+        <span class="sthana-meta">{s.chapters.length} chapters</span>
+      </summary>
+      <ol class="chapters">
+        {s.chapters.map((c: any) => {
+          const page = chapterOf(slug, s.slug, c.n);
+          const label = <span lang="sa-Latn">{c.iast.replace(/ Adhyāya$/, '')}</span>;
+          return (
+            <li value={c.n}>
+              <span class="loc">{src.loc} {s.abbr} {c.n}</span>
+              {page ? <a href={rel(`/text/${slug}/${s.slug}/${c.n}/`)}>{label}</a> : label}
+            </li>
+          );
+        })}
+      </ol>
+    </details>
+  ))}
+</div>

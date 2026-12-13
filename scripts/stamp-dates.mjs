@@ -296,6 +296,21 @@ if (fs.existsSync(TEXTS_TS)) {
     }
   }
 }
+/**
+ * Chapter pages of a text whose hub is a Markdown page in content/text/ (the Ashtanga Hridaya): the
+ * loop above only sees the data-built hubs, so these keys are added here, dated the same way. The
+ * hub itself is a file source; the main loop adds its published chapter keys to its hash, because
+ * the hub lists and links them.
+ */
+const HUB_SLUGS = new Set(DATA_TEXT_KEYS.size ? [...DATA_TEXT_KEYS].filter((k) => k.split('/').length === 2).map((k) => k.slice(5)) : []);
+for (const [slug, chapters] of Object.entries(CHAPTERS)) {
+  if (HUB_SLUGS.has(slug)) continue;
+  for (const c of chapters) {
+    const key = `text/${slug}/${c.key}`;
+    sources.push({ key, text: stable(c), since: c.checkedOn });
+    DATA_TEXT_KEYS.add(key);
+  }
+}
 
 /**
  * THE PRACTITIONER DIRECTORY, rendered from src/data/practitioners.json with no file per page, so
@@ -538,7 +553,10 @@ for (const { key, file, text, since, astro, extra: astroData } of sources) {
      * page is unchanged by this definition.
      */
     const extra = rawFields(raw, AUTHORED);
-    h = hash(`${front} ${body.trim()} ${dataFor(key, slug)}${extra ? ` ${extra}` : ''}`);
+    // A Markdown text hub that lists chapter pages (see the chapter note above) also hashes their keys.
+    const listed = key.startsWith('text/') ? CHAPTERS[slug] : null;
+    const chapterKeys = listed?.length ? ` chapters=${listed.map((c) => c.key).join(',')}` : '';
+    h = hash(`${front} ${body.trim()} ${dataFor(key, slug)}${extra ? ` ${extra}` : ''}${chapterKeys}`);
   } else {
     // A data-backed page: its record IS its content, already stably stringified. dataFor is still
     // consulted so a citation added to one of these pages counts as a revision, exactly as it does
