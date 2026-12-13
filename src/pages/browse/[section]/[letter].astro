@@ -1,0 +1,59 @@
+---
+/**
+ * One browse page per section and first letter: /browse/herb/a/, /browse/formulation/b/ ...
+ * The section front pages (/herb/, /formulation/) link here instead of listing every entry.
+ */
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { SITE_NAME, abs, rel } from '../../../lib/site';
+import { BROWSE_SECTIONS, letterGroups, type BrowseSection, type LetterGroup } from '../../../lib/browse';
+
+export async function getStaticPaths() {
+  const out: any[] = [];
+  for (const section of Object.keys(BROWSE_SECTIONS) as BrowseSection[]) {
+    const groups = await letterGroups(section);
+    for (const g of groups) out.push({ params: { section, letter: g.slug }, props: { section, group: g, groups } });
+  }
+  return out;
+}
+
+const { section, group, groups } = Astro.props as { section: BrowseSection; group: LetterGroup; groups: LetterGroup[] };
+const meta = BROWSE_SECTIONS[section];
+const canonical = `/browse/${section}/${group.slug}/`;
+const heading = `${meta.label}: ${group.label}`;
+const total = groups.reduce((n, g) => n + g.items.length, 0);
+const description = `${group.items.length} ${meta.label.toLowerCase()} in the Nighantu whose names begin with ${group.label}, out of ${total}, each linking to its page.`;
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `${heading} · ${SITE_NAME}`,
+  description,
+  url: abs(canonical),
+  isPartOf: { '@id': `${abs('/')}#website` },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: group.items.length,
+    itemListElement: group.items.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.title, url: abs(e.href) })),
+  },
+};
+---
+<Base title={`${heading} · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+  <Crumbs trail={[{ label: 'Browse', href: '/browse/' }, { label: meta.label, href: meta.href }, { label: group.label }]} />
+  <h1>{heading}</h1>
+  <p class="lede">
+    {group.items.length} of the {total} {meta.label.toLowerCase()} in the Nighantu begin with {group.label}. The list is in
+    alphabetical order of the page title; a Sanskrit name with diacritics is filed under its plain first letter.
+  </p>
+  <ul class="az" aria-label="Letters">
+    {groups.map((g) => <li>{g.slug === group.slug ? <strong>{g.label}</strong> : <a href={rel(`/browse/${section}/${g.slug}/`)}>{g.label}</a>}</li>)}
+  </ul>
+  <ul class="grid">
+    {group.items.map((e) => (
+      <li class="card">
+        <a href={rel(e.href)}>{e.title}</a>
+        {e.note && <p>{section === 'herb' ? <i>{e.note}</i> : e.note}</p>}
+      </li>
+    ))}
+  </ul>
+  <p><a href={rel(meta.href)}>{meta.label}: all letters</a> · <a href={rel('/browse/')}>Browse every section</a></p>
+</Base>

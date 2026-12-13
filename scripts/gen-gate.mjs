@@ -12,6 +12,9 @@
  * formulations that live under /herb/: a record that repeats one of them by name or by formulary
  * entry fails, so one preparation never gets two pages.
  *
+ * Herb records are also checked against the hand-written pages, at the level of species and synonyms,
+ * so that a plant the site already has does not get a second page.
+ *
  * It also checks the two link tables that change existing pages, src/data/cso-cites.json (verse
  * links to Charaka Samhita Online) and src/data/codes-crosswalk.json (official terminology codes on
  * lexicon pages): every code row carries a code, an official term, a release and an official URL.
@@ -170,6 +173,70 @@ let formulationDupChecks = 0;
   }
 }
 
+// ------------------------------------------------------------------ herb records: no second page for a plant
+/**
+ * A herb record may not duplicate a page the site already has. It is compared, at the level of
+ * species and of synonyms, with every botanical name the hand-written herb and formulation pages
+ * carry (src/data/taxonomy.json holds each one as published, with its GBIF canonical and accepted
+ * name), and its slug, title and Sanskrit name with the herb pages' slugs, titles and Sanskrit names.
+ * Two distinct drugs of the Pharmacopoeia can share a species with an existing page (Kulanjana and
+ * the Rasna page, which lists Alpinia galanga among its plants); such a record names that page in
+ * links.see, which records the decision on the page itself, and is then allowed.
+ */
+let herbChecked = 0;
+{
+  const species = (s) => (String(s ?? '').match(/\b([A-Z][a-z]+) (?:x )?([a-z][a-z-]{2,})/) ?? []).slice(1, 3).join(' ');
+  const fold = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+    .replace(/sh/g, 's').replace(/ch/g, 'c').replace(/[^a-z]/g, '');
+  const TAX = path.join('src', 'data', 'taxonomy.json');
+  const bySpecies = new Map();
+  const addSp = (sp, slug) => { if (!sp) return; if (!bySpecies.has(sp)) bySpecies.set(sp, new Set()); bySpecies.get(sp).add(slug); };
+  if (fs.existsSync(TAX)) {
+    for (const t of JSON.parse(fs.readFileSync(TAX, 'utf8')).taxa ?? []) {
+      for (const p of t.pages ?? []) {
+        const slug = p.kind === 'herb' ? p.slug : `${p.kind}/${p.slug}`;
+        for (const n of [t.query, t.canonicalName, t.acceptedName]) addSp(species(n), slug);
+        // every binomial a page prints, synonyms included ("Solanum xanthocarpum (syn. S. surattense ...)")
+        let genus = '';
+        for (const m of String(p.asPublished ?? '').matchAll(/\b([A-Z][a-z]+|[A-Z]\.) ([a-z][a-z-]{2,})/g)) {
+          if (!m[1].endsWith('.')) genus = m[1];
+          if (['ex', 'syn', 'var', 'subsp', 'and'].includes(m[2])) continue;
+          addSp(`${m[1].endsWith('.') ? genus : m[1]} ${m[2]}`, slug);
+        }
+      }
+    }
+  }
+  const byName = new Map();
+  const HERB_MD = path.join('content', 'herb');
+  if (fs.existsSync(HERB_MD)) {
+    for (const f of fs.readdirSync(HERB_MD).filter((x) => x.endsWith('.md'))) {
+      const fm = fs.readFileSync(path.join(HERB_MD, f), 'utf8').split('---')[1] ?? '';
+      const get = (k) => (fm.match(new RegExp(`^${k}:\\s*"?(.*?)"?\\s*$`, 'm')) ?? [])[1] ?? '';
+      const slug = get('slug') || f.replace(/\.md$/, '');
+      for (const n of [slug, get('title'), ...get('sanskrit').split(',')]) if (fold(n).length > 2) byName.set(fold(n), slug);
+    }
+  }
+  for (const f of genFiles.filter((x) => /herb/.test(x))) {
+    const rel = path.join(GEN_DIR, f);
+    let arr; try { arr = JSON.parse(fs.readFileSync(rel, 'utf8')); } catch { continue; }
+    for (const r of arr) {
+      herbChecked += 1;
+      const where = `${rel} ${r.id}`;
+      const allowed = new Set((r.links?.see ?? []).map((x) => (typeof x === 'string' ? x : x.slug)));
+      const acc = (r.facts ?? []).find((x) => x.field === 'acceptedName')?.value ?? {};
+      if (r.status === 'publish' && !acc.name) fail(where, 'a herb record names no accepted botanical name');
+      for (const sp of new Set([species(acc.name), species(acc.printedAs)].filter(Boolean))) {
+        const hit = [...(bySpecies.get(sp) ?? [])].filter((s) => !allowed.has(s));
+        if (hit.length) fail(where, `${sp} is already the plant of ${hit.join(', ')}: merge it there, or name the page in links.see if the drug is distinct`);
+      }
+      for (const n of [r.slug, r.title, r.names?.sa]) {
+        const s = byName.get(fold(n));
+        if (s && !allowed.has(s)) fail(where, `the name "${n}" is already the page /herb/${s}/`);
+      }
+    }
+  }
+}
+
 // ------------------------------------------------------------------ CSO link table
 let csoTexts = 0;
 if (fs.existsSync(CSO)) {
@@ -246,6 +313,7 @@ if (DIFF) {
 }
 
 console.log(`generated records  ${records} in ${genFiles.length} file(s), ${published} to publish`);
+console.log(`herb records       ${herbChecked} checked against the site's herb and formulation pages`);
 console.log(`CSO link strings   ${csoTexts}`);
 console.log(`code rows          ${codeRows}`);
 console.log(`formulation dups   ${formulationDupChecks} record(s) checked against herb and formulation pages`);

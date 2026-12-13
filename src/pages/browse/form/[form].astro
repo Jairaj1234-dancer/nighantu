@@ -1,0 +1,56 @@
+---
+/**
+ * Formulations by dosage form: /browse/form/churna/, /browse/form/taila/ ...
+ * Formulary-entry pages are filed under the group the Ayurvedic Formulary of India files them in;
+ * hand-written pages are filed by the form word in their title, and the page says so.
+ */
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import { SITE_NAME, abs, rel } from '../../../lib/site';
+import { formGroups, type FormGroup } from '../../../lib/browse';
+
+export async function getStaticPaths() {
+  const groups = await formGroups();
+  return groups.map((g) => ({ params: { form: g.slug }, props: { group: g, groups } }));
+}
+
+const { group, groups } = Astro.props as { group: FormGroup; groups: FormGroup[] };
+const canonical = `/browse/form/${group.slug}/`;
+const heading = `Formulations by form: ${group.name}`;
+const fromAfi = group.items.filter((e) => e.note?.startsWith('AFI')).length;
+const description = `${group.items.length} formulations in the Nighantu of the ${group.name} form (${group.gloss}), ${fromAfi} of them Ayurvedic Formulary of India entries.`;
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `${heading} · ${SITE_NAME}`,
+  description,
+  url: abs(canonical),
+  isPartOf: { '@id': `${abs('/')}#website` },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: group.items.length,
+    itemListElement: group.items.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.title, url: abs(e.href) })),
+  },
+};
+---
+<Base title={`${heading} · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+  <Crumbs trail={[{ label: 'Browse', href: '/browse/' }, { label: 'Formulations', href: '/formulation/' }, { label: group.name }]} />
+  <h1>{heading}</h1>
+  <p class="lede">
+    {group.name[0].toUpperCase() + group.name.slice(1)}: {group.gloss}. {group.items.length} pages, in alphabetical order.
+    An entry from the Ayurvedic Formulary of India is listed under the group the formulary files it in, and its note gives
+    the part and entry number. A hand-written page is listed here because its name carries the form word.
+  </p>
+  <ul class="az" aria-label="Dosage forms">
+    {groups.map((g) => <li>{g.slug === group.slug ? <strong>{g.name}</strong> : <a href={rel(`/browse/form/${g.slug}/`)}>{g.name}</a>}</li>)}
+  </ul>
+  <ul class="grid">
+    {group.items.map((e) => (
+      <li class="card">
+        <a href={rel(e.href)}>{e.title}</a>
+        {e.note && <p>{e.note}</p>}
+      </li>
+    ))}
+  </ul>
+  <p><a href={rel('/formulation/')}>Formulations: all letters</a> · <a href={rel('/browse/')}>Browse every section</a></p>
+</Base>

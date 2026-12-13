@@ -4,8 +4,8 @@ import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import { SECTION_META, KINDS, initial } from '../../lib/collections';
 import { SITE_NAME, abs, rel } from '../../lib/site';
-import { genFormulations } from '../../lib/gen-formulation';
 import { TEXTS } from '../../lib/texts';
+import { BROWSE_SECTIONS, letterGroups, formGroups, type BrowseSection } from '../../lib/browse';
 
 export async function getStaticPaths() {
   return KINDS.map((kind) => ({ params: { kind } }));
@@ -13,15 +13,24 @@ export async function getStaticPaths() {
 
 const { kind } = Astro.params as { kind: keyof typeof SECTION_META };
 const meta = SECTION_META[kind];
-// Formulary-entry pages built from data records are listed beside the hand-written monographs.
-const genEntries = kind === 'formulation' ? (await genFormulations()).map((r) => ({ title: r.data.title, slug: r.data.slug, botanical: '' }))
-  // Text hubs built from data (src/lib/texts.ts) are listed beside the Markdown text pages.
-  : kind === 'text' ? Object.entries(TEXTS).map(([slug, r]) => ({ title: r.data.title, slug, botanical: '' })) : [];
-const entries = [...(await getCollection(kind)).map((e) => e.data), ...genEntries]
-  .sort((a: any, b: any) => a.title.localeCompare(b.title, 'en'));
 
+/**
+ * The herb and formulation sections are too large for one listing page, so their front pages are
+ * hubs: one link per first letter to /browse/<section>/<letter>/, and for formulations one link per
+ * dosage form. The smaller sections still list every entry here.
+ */
+const isHub = kind in BROWSE_SECTIONS;
+const groupsHub = isHub ? await letterGroups(kind as BrowseSection) : [];
+const forms = kind === 'formulation' ? await formGroups() : [];
+const total = isHub ? groupsHub.reduce((n, g) => n + g.items.length, 0) : 0;
+
+// Text hubs built from data (src/lib/texts.ts) are listed beside the Markdown text pages.
+const genEntries = kind === 'text' ? Object.entries(TEXTS).map(([slug, r]) => ({ title: r.data.title, slug, botanical: '' })) : [];
+const entries = isHub ? [] : [...(await getCollection(kind)).map((e) => e.data), ...genEntries]
+  .sort((a: any, b: any) => a.title.localeCompare(b.title, 'en'));
 const letters = [...new Set(entries.map((e) => initial(e.title)))].sort();
 const groups = letters.map((L) => ({ L, items: entries.filter((e) => initial(e.title) === L) }));
+const count = isHub ? total : entries.length;
 
 const jsonld = {
   '@context': 'https://schema.org',
@@ -30,18 +39,26 @@ const jsonld = {
   description: meta.blurb,
   url: abs(meta.href),
   isPartOf: { '@id': `${abs('/')}#website` },
-  mainEntity: {
-    '@type': 'ItemList',
-    numberOfItems: entries.length,
-    itemListElement: entries.slice(0, 200).map((e, i) => ({
-      '@type': 'ListItem', position: i + 1, name: e.title, url: abs(`${meta.href}${e.slug}/`),
-    })),
-  },
+  mainEntity: isHub
+    ? {
+      '@type': 'ItemList',
+      numberOfItems: groupsHub.length,
+      itemListElement: groupsHub.map((g, i) => ({
+        '@type': 'ListItem', position: i + 1, name: `${meta.label}: ${g.label}`, url: abs(`/browse/${kind}/${g.slug}/`),
+      })),
+    }
+    : {
+      '@type': 'ItemList',
+      numberOfItems: entries.length,
+      itemListElement: entries.slice(0, 200).map((e, i) => ({
+        '@type': 'ListItem', position: i + 1, name: e.title, url: abs(`${meta.href}${e.slug}/`),
+      })),
+    },
 };
 ---
 <Base
   title={`${meta.label} · ${SITE_NAME}`}
-  description={`${entries.length} ${meta.label.toLowerCase()} in the Nighantu. ${meta.blurb}`}
+  description={`${count} ${meta.label.toLowerCase()} in the Nighantu. ${meta.blurb}`}
   canonical={meta.href}
   jsonld={jsonld}
   wide
@@ -49,23 +66,49 @@ const jsonld = {
   <Crumbs trail={[{ label: meta.label }]} />
   <h1>{meta.label}</h1>
   <p class="lede">{meta.blurb}</p>
-  <p><span class="pill">{entries.length} entries</span></p>
+  <p><span class="pill">{count} entries</span></p>
 
-  <ul class="az">
-    {letters.map((L) => <li><a href={`#${L}`}>{L}</a></li>)}
-  </ul>
-
-  {groups.map(({ L, items }) => (
-    <section>
-      <h2 id={L}>{L}</h2>
+  {isHub ? (
+    <>
+      <h2 id="by-letter">By first letter</h2>
+      <p>Each letter opens a page listing every {BROWSE_SECTIONS[kind as BrowseSection].noun} whose name begins with it.</p>
       <ul class="grid">
-        {items.map((e) => (
+        {groupsHub.map((g) => (
           <li class="card">
-            <a href={rel(`${meta.href}${e.slug}/`)}>{e.title}</a>
-            {e.botanical && <p><i>{e.botanical}</i></p>}
+            <a href={rel(`/browse/${kind}/${g.slug}/`)}>{g.label}</a>
+            <p>{g.items.length} {g.items.length === 1 ? 'entry' : 'entries'}: {g.items.slice(0, 3).map((e) => e.title).join(', ')}{g.items.length > 3 ? ' ...' : ''}</p>
           </li>
         ))}
       </ul>
-    </section>
-  ))}
+      {forms.length > 0 && (
+        <>
+          <h2 id="by-form">By dosage form</h2>
+          <ul class="az">
+            {forms.map((g) => <li><a href={rel(`/browse/form/${g.slug}/`)}>{g.name}</a> <span class="muted">{g.items.length}</span></li>)}
+          </ul>
+        </>
+      )}
+      <p><a href={rel('/browse/')}>Browse every section</a></p>
+    </>
+  ) : (
+    <>
+      <ul class="az">
+        {letters.map((L) => <li><a href={`#${L}`}>{L}</a></li>)}
+      </ul>
+
+      {groups.map(({ L, items }) => (
+        <section>
+          <h2 id={L}>{L}</h2>
+          <ul class="grid">
+            {items.map((e) => (
+              <li class="card">
+                <a href={rel(`${meta.href}${e.slug}/`)}>{e.title}</a>
+                {e.botanical && <p><i>{e.botanical}</i></p>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </>
+  )}
 </Base>

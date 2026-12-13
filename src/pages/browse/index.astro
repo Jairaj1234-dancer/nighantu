@@ -1,0 +1,59 @@
+---
+/**
+ * Browse: every section of the reference, by first letter and (formulations) by dosage form.
+ */
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { SITE_NAME, abs, rel } from '../../lib/site';
+import { BROWSE_SECTIONS, letterGroups, formGroups, type BrowseSection } from '../../lib/browse';
+
+const sections = await Promise.all((Object.keys(BROWSE_SECTIONS) as BrowseSection[]).map(async (s) => {
+  const groups = await letterGroups(s);
+  return { s, meta: BROWSE_SECTIONS[s], groups, total: groups.reduce((n, g) => n + g.items.length, 0) };
+}));
+const forms = await formGroups();
+const canonical = '/browse/';
+const description = `Browse the Nighantu by first letter: ${sections.map((x) => `${x.total} ${x.meta.label.toLowerCase()}`).join(' and ')}; formulations also by dosage form.`;
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `Browse · ${SITE_NAME}`,
+  description,
+  url: abs(canonical),
+  isPartOf: { '@id': `${abs('/')}#website` },
+};
+---
+<Base title={`Browse the herbs and formulations A to Z · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+  <Crumbs trail={[{ label: 'Browse' }]} />
+  <h1>Browse</h1>
+  <p class="lede">
+    The herb and formulation sections, one page per first letter. Formulations can also be browsed by dosage form. The
+    classical texts, the lexicon and the glossary have their own indexes, linked at the end.
+  </p>
+  {sections.map(({ s, meta, groups, total }) => (
+    <section>
+      <h2 id={s}>{meta.label} <span class="pill">{total}</span></h2>
+      <ul class="az" aria-label={`${meta.label} by letter`}>
+        {groups.map((g) => <li><a href={rel(`/browse/${s}/${g.slug}/`)}>{g.label}</a> <span class="muted">{g.items.length}</span></li>)}
+      </ul>
+    </section>
+  ))}
+  <section>
+    <h2 id="forms">Formulations by dosage form</h2>
+    <ul class="az" aria-label="Dosage forms">
+      {forms.map((g) => <li><a href={rel(`/browse/form/${g.slug}/`)}>{g.name}</a> <span class="muted">{g.items.length}</span></li>)}
+    </ul>
+  </section>
+  <section>
+    <h2 id="other">Other indexes</h2>
+    <ul class="inline-list">
+      <li><a href={rel('/text/')}>Classical texts</a></li>
+      <li><a href={rel('/chronology/')}>Chronology of the texts</a></li>
+      <li><a href={rel('/nighantus/')}>Nighantus</a></li>
+      <li><a href={rel('/lexicon/')}>Lexicon</a></li>
+      <li><a href={rel('/glossary/')}>Glossary</a></li>
+      <li><a href={rel('/device/')}>Instruments</a></li>
+      <li><a href={rel('/reference/')}>Reference</a></li>
+    </ul>
+  </section>
+</Base>
