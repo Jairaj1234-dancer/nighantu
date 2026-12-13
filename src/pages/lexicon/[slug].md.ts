@@ -13,7 +13,7 @@ import { conceptLinksFor } from '../../lib/concept-links';
 import { termSlug, familyMembers } from '../../lib/lexicon-links';
 import { whoLead } from '../../lib/who-lead';
 import meanings from '../../data/lexicon-meanings.json';
-import { codesFor, CODE_SYSTEMS } from '../../lib/codes-crosswalk';
+import { codesFor, CODE_SYSTEMS, namasteExportNote } from '../../lib/codes-crosswalk';
 
 export function getStaticPaths() {
   return ((lexicon as any).records as any[]).map((r) => ({ params: { slug: r.slug }, props: { r } }));
@@ -78,6 +78,8 @@ export const GET: APIRoute = ({ props }) => {
       out.push(`| ${CODE_SYSTEMS[c.system]?.label ?? c.system} ${c.code} | ${[c.term, c.english ? `(${c.english})` : ''].filter(Boolean).join(' ').replace(/\|/g, '\\|')} | ${c.relation} |`);
     }
     out.push('');
+    const note = namasteExportNote(codes);
+    if (note) out.push(note, '');
   }
 
   if (r.nameAttestation) {
