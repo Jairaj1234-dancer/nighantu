@@ -23,6 +23,10 @@ export const FORM_LABEL: Record<string, { name: string; gloss: string }> = {
   varti: { name: 'varti', gloss: 'preparation for application to the eye' },
   lauha: { name: 'lauha', gloss: 'preparation containing processed iron' },
   'rasa yoga': { name: 'rasa yoga', gloss: 'preparation containing processed minerals or metals' },
+  'lavana kshara': { name: 'lavana or kshara', gloss: 'saline or alkaline preparation obtained from the ash of drugs' },
+  parpati: { name: 'parpati', gloss: 'thin flake prepared from melted kajjali' },
+  arka: { name: 'arka', gloss: 'liquid preparation obtained by distillation' },
+  anjana: { name: 'anjana', gloss: 'very fine powder applied to the eye' },
 };
 
 export type GenRecord = { id: string; data: any };
