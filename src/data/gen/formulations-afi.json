@@ -116,5 +116,1761 @@
   },
   "status": "publish",
   "checkedOn": "2026-12-13"
+ },
+ {
+  "id": "afi-1-7-6",
+  "slug": "karpuradi-churna",
+  "title": "Karpuradi Churna",
+  "names": {
+   "alt": [
+    "Karpuradi Curna"
+   ]
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "7:6",
+     "heading": "KARPURADI CURNA"
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 7:6"
+   },
+   {
+    "field": "dosageForm",
+    "value": "churna",
+    "src": "afi-1",
+    "loc": "Part I, entry 7:6"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Sahasrayoga, Curnaprakarana; 9",
+    "src": "afi-1",
+    "loc": "Part I, entry 7:6"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Karpura",
+      "quantity": "1 part",
+      "part": "Sub. Ext.",
+      "partLabel": "sublimated extract",
+      "read": "the scan text reads \"Karpira\""
+     },
+     {
+      "n": 2,
+      "name": "Coca",
+      "quantity": "1 part",
+      "gloss": "tvak",
+      "part": "St. Bk.",
+      "partLabel": "stem bark"
+     },
+     {
+      "n": 3,
+      "name": "Takkola",
+      "quantity": "1 part",
+      "part": "Rz.",
+      "partLabel": "rhizome"
+     },
+     {
+      "n": 4,
+      "name": "Jatiphala",
+      "quantity": "1 part",
+      "part": "Sd.",
+      "partLabel": "seed",
+      "herb": "jatiphala"
+     },
+     {
+      "n": 5,
+      "name": "Jatidala",
+      "quantity": "1 part",
+      "gloss": "jatiphala",
+      "part": "Ar.",
+      "partLabel": "aril",
+      "herb": "jatiphala"
+     },
+     {
+      "n": 6,
+      "name": "Lavanga",
+      "quantity": "2 part",
+      "part": "Fl. Bd.",
+      "partLabel": "flower bud",
+      "herb": "lavanga"
+     },
+     {
+      "n": 7,
+      "name": "Naga",
+      "quantity": "3 parts",
+      "gloss": "naga kesara",
+      "part": "Stmn.",
+      "partLabel": "stamens"
+     },
+     {
+      "n": 8,
+      "name": "Marica",
+      "quantity": "4 parts",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 9,
+      "name": "Krsna",
+      "quantity": "5 parts",
+      "gloss": "pippali",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "pippali"
+     },
+     {
+      "n": 10,
+      "name": "Sunthi",
+      "quantity": "6 parts",
+      "part": "Rz.",
+      "partLabel": "rhizome"
+     },
+     {
+      "n": 11,
+      "name": "Sita",
+      "quantity": "25 parts"
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 7:6"
+   },
+   {
+    "field": "dose",
+    "value": "1 to 2 g",
+    "src": "afi-1",
+    "loc": "Part I, entry 7:6"
+   },
+   {
+    "field": "anupana",
+    "value": "honey",
+    "src": "afi-1",
+    "loc": "Part I, entry 7:6"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "jatiphala",
+    "lavanga",
+    "pippali"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13",
+  "notes": [
+   "the scan text reads \"Ciirnaprakarana\""
+  ]
+ },
+ {
+  "id": "afi-1-12-15",
+  "slug": "prabhakara-vati",
+  "title": "Prabhakara Vati",
+  "names": {
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "12:15",
+     "heading": "PRABHAKARA VATI"
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 12:15"
+   },
+   {
+    "field": "dosageForm",
+    "value": "vati",
+    "src": "afi-1",
+    "loc": "Part I, entry 12:15"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Bhaisajyaratnavali, Hrdrogadhikara; 66",
+    "src": "afi-1",
+    "loc": "Part I, entry 12:15"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Maksika-bhasma",
+      "quantity": "1 part",
+      "gloss": "svarna maksika"
+     },
+     {
+      "n": 2,
+      "name": "Lauha-bhasma",
+      "quantity": "1 part"
+     },
+     {
+      "n": 3,
+      "name": "Abhra-bhasma",
+      "quantity": "1 part",
+      "gloss": "abhraka"
+     },
+     {
+      "n": 4,
+      "name": "Tugaksiri",
+      "quantity": "1 part",
+      "gloss": "vamsa",
+      "part": "S.C.",
+      "partLabel": "silicaceous concretion"
+     },
+     {
+      "n": 5,
+      "name": "Silajatu-suddha",
+      "quantity": "1 part"
+     },
+     {
+      "n": 6,
+      "name": "Partha vari",
+      "quantity": "Q.S. (for bhavana)",
+      "gloss": "arjuna",
+      "part": "St. Bk.",
+      "partLabel": "stem bark",
+      "herb": "arjuna"
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 12:15"
+   },
+   {
+    "field": "dose",
+    "value": "125 to 250 mg",
+    "src": "afi-1",
+    "loc": "Part I, entry 12:15"
+   },
+   {
+    "field": "anupana",
+    "value": "water, arjuna kvatha, milk",
+    "src": "afi-1",
+    "loc": "Part I, entry 12:15"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "arjuna"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13"
+ },
+ {
+  "id": "afi-1-8-40",
+  "slug": "brhat-saindhavadya-taila",
+  "title": "Brhat Saindhavadya Taila",
+  "names": {
+   "alt": [
+    "Brhat Saindhavadya Taila"
+   ]
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "8:40",
+     "heading": "BRHAT SAINDHAVADYA TAILA"
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 8:40"
+   },
+   {
+    "field": "dosageForm",
+    "value": "taila",
+    "src": "afi-1",
+    "loc": "Part I, entry 8:40"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Bhaisajyaratnavali, Amavatadhikara; 157-159",
+    "src": "afi-1",
+    "loc": "Part I, entry 8:40"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Saindhava lavana",
+      "quantity": "24 g",
+      "herb": "saindhava-lavana"
+     },
+     {
+      "n": 2,
+      "name": "Sreyasi",
+      "quantity": "24 g",
+      "gloss": "gajapippali",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "gajapippali"
+     },
+     {
+      "n": 3,
+      "name": "Rasna",
+      "quantity": "24 g",
+      "part": "Rt./Lf.",
+      "partLabel": "root or leaf",
+      "herb": "rasna"
+     },
+     {
+      "n": 4,
+      "name": "Satapuspa",
+      "quantity": "24 g",
+      "gloss": "satahva",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 5,
+      "name": "Yamanika",
+      "quantity": "24 g",
+      "gloss": "yavani",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "yavani"
+     },
+     {
+      "n": 6,
+      "name": "Sarjika",
+      "quantity": "24 g",
+      "gloss": "svarji ksara"
+     },
+     {
+      "n": 7,
+      "name": "Marica",
+      "quantity": "24 g",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 8,
+      "name": "Kustha",
+      "quantity": "24 g",
+      "part": "Rt.",
+      "partLabel": "root"
+     },
+     {
+      "n": 9,
+      "name": "Sunthi",
+      "quantity": "24 g",
+      "part": "Rz.",
+      "partLabel": "rhizome"
+     },
+     {
+      "n": 10,
+      "name": "Sauvarcala lavana",
+      "quantity": "24 g"
+     },
+     {
+      "n": 11,
+      "name": "Vida lavana",
+      "quantity": "24 g",
+      "herb": "vida-lavana"
+     },
+     {
+      "n": 12,
+      "name": "Vaca",
+      "quantity": "24 g",
+      "part": "Rz.",
+      "partLabel": "rhizome"
+     },
+     {
+      "n": 13,
+      "name": "Ajamoda",
+      "quantity": "24 g",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 14,
+      "name": "Madhuka",
+      "quantity": "24 g",
+      "gloss": "yasti",
+      "part": "Rt.",
+      "partLabel": "root"
+     },
+     {
+      "n": 15,
+      "name": "Jiraka",
+      "quantity": "24 g",
+      "gloss": "sveta jiraka",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 16,
+      "name": "Pauskara",
+      "quantity": "24 g",
+      "gloss": "puskara",
+      "part": "Rt.",
+      "partLabel": "root"
+     },
+     {
+      "n": 17,
+      "name": "Kana",
+      "quantity": "24 g",
+      "gloss": "pippali",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "pippali",
+      "read": "the scan text reads the gloss as \"pippalt\""
+     },
+     {
+      "n": 18,
+      "name": "Eranda taila",
+      "quantity": "768 g",
+      "gloss": "eranda",
+      "part": "Ol.",
+      "partLabel": "oil",
+      "herb": "eranda"
+     },
+     {
+      "n": 19,
+      "name": "Satapuspajambu",
+      "quantity": "768 g",
+      "gloss": "satahva",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 20,
+      "name": "Kanjika",
+      "quantity": "1.536 l",
+      "read": "the scan text reads the unit \"l.\" as \"1.\""
+     },
+     {
+      "n": 21,
+      "name": "Mastu",
+      "quantity": "1.536 l",
+      "gloss": "go dadhi",
+      "read": "the scan text reads the unit \"l.\" as \"1.\""
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 8:40"
+   },
+   {
+    "field": "dose",
+    "value": "6 g",
+    "src": "afi-1",
+    "loc": "Part I, entry 8:40"
+   },
+   {
+    "field": "direction",
+    "value": "Also used externally for abhyanga and vasti",
+    "src": "afi-1",
+    "loc": "Part I, entry 8:40"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "eranda",
+    "gajapippali",
+    "pippali",
+    "rasna",
+    "saindhava-lavana",
+    "vida-lavana",
+    "yavani"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13"
+ },
+ {
+  "id": "afi-1-3-7",
+  "slug": "kusmandaka-rasayana",
+  "title": "Kusmandaka Rasayana",
+  "names": {
+   "alt": [
+    "Kusmanda Khanda"
+   ]
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "3:7",
+     "heading": "KUSMANDAKA RASAYANA"
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 3:7"
+   },
+   {
+    "field": "dosageForm",
+    "value": "avaleha",
+    "src": "afi-1",
+    "loc": "Part I, entry 3:7"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Bhaisajyaratnavali; 45-47½",
+    "src": "afi-1",
+    "loc": "Part I, entry 3:7"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Kusmanda",
+      "quantity": "4.800 kg",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "read": "the scan text reads \"Kiismanda\""
+     },
+     {
+      "n": 2,
+      "name": "Ghrta",
+      "quantity": "768 g"
+     },
+     {
+      "n": 3,
+      "name": "Khanda",
+      "quantity": "4.800 kg"
+     },
+     {
+      "n": 4,
+      "name": "Pippali",
+      "quantity": "96 g",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "pippali"
+     },
+     {
+      "n": 5,
+      "name": "Srngavera",
+      "quantity": "96 g",
+      "gloss": "sunthi",
+      "part": "Rz.",
+      "partLabel": "rhizome",
+      "read": "the scan text reads \"Smgavera\""
+     },
+     {
+      "n": 6,
+      "name": "Jiraka",
+      "quantity": "96 g",
+      "gloss": "sveta jiraka",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 7,
+      "name": "Tvak",
+      "quantity": "24 g",
+      "part": "St. Bk.",
+      "partLabel": "stem bark"
+     },
+     {
+      "n": 8,
+      "name": "Ela",
+      "quantity": "24 g",
+      "gloss": "suksmaila",
+      "part": "Sd.",
+      "partLabel": "seed"
+     },
+     {
+      "n": 9,
+      "name": "Patra",
+      "quantity": "24 g",
+      "gloss": "tejapatra",
+      "part": "Lf.",
+      "partLabel": "leaf",
+      "herb": "tejapatra"
+     },
+     {
+      "n": 10,
+      "name": "Marica",
+      "quantity": "24 g",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 11,
+      "name": "Dhanya",
+      "quantity": "24 g",
+      "gloss": "dhanyaka",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "dhanyaka"
+     },
+     {
+      "n": 12,
+      "name": "Ksaudra",
+      "quantity": "384 g",
+      "gloss": "madhu",
+      "herb": "madhu"
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 3:7"
+   },
+   {
+    "field": "dose",
+    "value": "6 to 12 g",
+    "src": "afi-1",
+    "loc": "Part I, entry 3:7"
+   },
+   {
+    "field": "anupana",
+    "value": "water, milk",
+    "src": "afi-1",
+    "loc": "Part I, entry 3:7"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "dhanyaka",
+    "madhu",
+    "pippali",
+    "tejapatra"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13",
+  "notes": [
+   "the formulary prints the text and verses with no chapter name; it gives Kusmanda Khanda as a synonym; \"%\" in the scan text is read as ½"
+  ]
+ },
+ {
+  "id": "afi-1-11-4",
+  "slug": "grhadhumadi-lepa",
+  "title": "Grhadhumadi Lepa",
+  "names": {
+   "alt": [
+    "Grhadhumadi Lepa"
+   ]
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "11:4",
+     "heading": "GRHADHUMADI LEPA"
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 11:4"
+   },
+   {
+    "field": "dosageForm",
+    "value": "lepa",
+    "src": "afi-1",
+    "loc": "Part I, entry 11:4"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Astangahrdaya, Cikitsasthana, Adhyaya 22; 36",
+    "src": "afi-1",
+    "loc": "Part I, entry 11:4"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Grhadhuma",
+      "quantity": "1 part",
+      "read": "the scan text reads \"Grhadhtma\""
+     },
+     {
+      "n": 2,
+      "name": "Vaca",
+      "quantity": "1 part",
+      "part": "Rz.",
+      "partLabel": "rhizome"
+     },
+     {
+      "n": 3,
+      "name": "Kustha",
+      "quantity": "1 part",
+      "part": "Rt.",
+      "partLabel": "root"
+     },
+     {
+      "n": 4,
+      "name": "Satahva",
+      "quantity": "1 part",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 5,
+      "name": "Haridra",
+      "quantity": "1 part",
+      "part": "Rz.",
+      "partLabel": "rhizome",
+      "herb": "haridra"
+     },
+     {
+      "n": 6,
+      "name": "Daruharidra",
+      "quantity": "1 part",
+      "part": "St.",
+      "partLabel": "stem",
+      "herb": "daruharidra",
+      "read": "the scan text reads \"Dartharidra\""
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 11:4"
+   },
+   {
+    "field": "direction",
+    "value": "to be mixed with water and applied on the affected parts",
+    "src": "afi-1",
+    "loc": "Part I, entry 11:4"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "daruharidra",
+    "haridra"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13",
+  "notes": [
+   "the scan text reads \"Asfangahrdaya\""
+  ]
+ },
+ {
+  "id": "afi-1-11-7",
+  "slug": "pathyadi-lepa",
+  "title": "Pathyadi Lepa",
+  "names": {
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "11:7",
+     "heading": "PATHYADI LEPA"
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 11:7"
+   },
+   {
+    "field": "dosageForm",
+    "value": "lepa",
+    "src": "afi-1",
+    "loc": "Part I, entry 11:7"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Yogaratnakara, Kusthadhikara, page 682",
+    "src": "afi-1",
+    "loc": "Part I, entry 11:7"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Pathya",
+      "quantity": "1 part",
+      "gloss": "haritaki",
+      "part": "P.",
+      "partLabel": "pericarp",
+      "herb": "haritaki"
+     },
+     {
+      "n": 2,
+      "name": "Karanja",
+      "quantity": "1 part",
+      "part": "Sd.",
+      "partLabel": "seed",
+      "herb": "karanja"
+     },
+     {
+      "n": 3,
+      "name": "Siddhartha",
+      "quantity": "1 part",
+      "gloss": "sarsapa",
+      "part": "Sd.",
+      "partLabel": "seed"
+     },
+     {
+      "n": 4,
+      "name": "Nisa",
+      "quantity": "1 part",
+      "gloss": "haridra",
+      "part": "Rz.",
+      "partLabel": "rhizome",
+      "herb": "haridra"
+     },
+     {
+      "n": 5,
+      "name": "Avalguja",
+      "quantity": "1 part",
+      "gloss": "bakuci",
+      "part": "Sd.",
+      "partLabel": "seed"
+     },
+     {
+      "n": 6,
+      "name": "Saindhava lavana",
+      "quantity": "1 part",
+      "herb": "saindhava-lavana"
+     },
+     {
+      "n": 7,
+      "name": "Vidanga",
+      "quantity": "1 part",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "vidanga"
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 11:7"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "haridra",
+    "haritaki",
+    "karanja",
+    "saindhava-lavana",
+    "vidanga"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13"
+ },
+ {
+  "id": "afi-1-13-3",
+  "slug": "candrodaya-varti",
+  "title": "Candrodaya Varti",
+  "names": {
+   "alt": [
+    "Candrodaya Vartti"
+   ]
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "13:3",
+     "heading": "CANDRODAYA VARTTI",
+     "page": 200
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 13:3, page 200"
+   },
+   {
+    "field": "dosageForm",
+    "value": "varti",
+    "src": "afi-1",
+    "loc": "Part I, entry 13:3, page 200"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Bhaisajyaratnavali, Netrarogadhikara; 105",
+    "src": "afi-1",
+    "loc": "Part I, entry 13:3, page 200"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Haritaki",
+      "quantity": "1 part",
+      "part": "P.",
+      "partLabel": "pericarp",
+      "herb": "haritaki"
+     },
+     {
+      "n": 2,
+      "name": "Vaca",
+      "quantity": "1 part",
+      "part": "Rz.",
+      "partLabel": "rhizome"
+     },
+     {
+      "n": 3,
+      "name": "Kustha",
+      "quantity": "1 part",
+      "part": "Rt.",
+      "partLabel": "root"
+     },
+     {
+      "n": 4,
+      "name": "Pippali",
+      "quantity": "1 part",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "pippali"
+     },
+     {
+      "n": 5,
+      "name": "Marica",
+      "quantity": "1 part",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 6,
+      "name": "Bibhitaka-majja",
+      "quantity": "1 part",
+      "part": "Enm.",
+      "partLabel": "endosperm"
+     },
+     {
+      "n": 7,
+      "name": "Sankhanabhi",
+      "quantity": "1 part"
+     },
+     {
+      "n": 8,
+      "name": "Manahsila",
+      "quantity": "1 part"
+     },
+     {
+      "n": 9,
+      "name": "Ajaksira",
+      "quantity": "1 part"
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 13:3, page 200"
+   },
+   {
+    "field": "direction",
+    "value": "mixed with honey and applied to internal eye-lids",
+    "src": "afi-1",
+    "loc": "Part I, entry 13:3, page 200"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "haritaki",
+    "pippali"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13",
+  "notes": [
+   "the verse range is printed 105 to a fraction of 105 that the scan does not show clearly, so verse 105 is given",
+   "page from the section table of contents"
+  ]
+ },
+ {
+  "id": "afi-1-13-7",
+  "slug": "karpuradi-kuzambu-laghu",
+  "title": "Karpuradi Kuzambu (Laghu)",
+  "names": {
+   "alt": [
+    "Karpuradi Kuzambu"
+   ]
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "13:7",
+     "heading": "KARPURADI KUZAMBU (LAGHU)",
+     "page": 202
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 13:7, page 202"
+   },
+   {
+    "field": "dosageForm",
+    "value": "varti",
+    "src": "afi-1",
+    "loc": "Part I, entry 13:7, page 202"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Sahasrayoga, Urdhvangarogacikitsa (netraroga); 1",
+    "src": "afi-1",
+    "loc": "Part I, entry 13:7, page 202"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Karpura",
+      "quantity": "1 part",
+      "part": "Sub. Ext.",
+      "partLabel": "sublimated extract"
+     },
+     {
+      "n": 2,
+      "name": "Saindhava lavana",
+      "quantity": "1 part",
+      "herb": "saindhava-lavana"
+     },
+     {
+      "n": 3,
+      "name": "Purana ghrta",
+      "quantity": "1 part",
+      "gloss": "go ghrta"
+     },
+     {
+      "n": 4,
+      "name": "Upakulya",
+      "quantity": "1 part",
+      "gloss": "pippali",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "pippali"
+     },
+     {
+      "n": 5,
+      "name": "Dhatri phala",
+      "quantity": "1 part",
+      "gloss": "amalaki",
+      "part": "Enm.",
+      "partLabel": "endosperm"
+     },
+     {
+      "n": 6,
+      "name": "Usana",
+      "quantity": "1 part",
+      "gloss": "marica",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 7,
+      "name": "Pitaka rohini",
+      "quantity": "1 part",
+      "gloss": "gambhari",
+      "part": "St. Bk.",
+      "partLabel": "stem bark",
+      "herb": "gambhari"
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 13:7, page 202"
+   },
+   {
+    "field": "direction",
+    "value": "mixed with honey and applied to the inner side of eye lids",
+    "src": "afi-1",
+    "loc": "Part I, entry 13:7, page 202"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "gambhari",
+    "pippali",
+    "saindhava-lavana"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13",
+  "notes": [
+   "page from the section table of contents"
+  ]
+ },
+ {
+  "id": "afi-1-13-8",
+  "slug": "vimala-varti",
+  "title": "Vimala Varti",
+  "names": {
+   "alt": [
+    "Vimala Vartti"
+   ]
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "13:8",
+     "heading": "VIMALA VARTTI",
+     "page": 202
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 13:8, page 202"
+   },
+   {
+    "field": "dosageForm",
+    "value": "varti",
+    "src": "afi-1",
+    "loc": "Part I, entry 13:8, page 202"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Sahasrayoga, Urdhvangarogacikitsa (Netraroga); 71",
+    "src": "afi-1",
+    "loc": "Part I, entry 13:8, page 202"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Madhuka",
+      "quantity": "1 part",
+      "gloss": "yasti",
+      "part": "Rt.",
+      "partLabel": "root"
+     },
+     {
+      "n": 2,
+      "name": "Marica",
+      "quantity": "1 part",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 3,
+      "name": "Pippali",
+      "quantity": "1 part",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "pippali"
+     },
+     {
+      "n": 4,
+      "name": "Lodhra",
+      "quantity": "1 part",
+      "part": "St. Bk.",
+      "partLabel": "stem bark",
+      "herb": "lodhra"
+     },
+     {
+      "n": 5,
+      "name": "Taru rajani",
+      "quantity": "1 part",
+      "gloss": "daruharidra",
+      "part": "St.",
+      "partLabel": "stem",
+      "herb": "daruharidra"
+     },
+     {
+      "n": 6,
+      "name": "Haritaki",
+      "quantity": "1 part",
+      "part": "P.",
+      "partLabel": "pericarp",
+      "herb": "haritaki"
+     },
+     {
+      "n": 7,
+      "name": "Bibhitaka",
+      "quantity": "1 part",
+      "part": "P.",
+      "partLabel": "pericarp"
+     },
+     {
+      "n": 8,
+      "name": "Amalaki",
+      "quantity": "1 part",
+      "part": "P.",
+      "partLabel": "pericarp"
+     },
+     {
+      "n": 9,
+      "name": "Himambu (cold water)",
+      "quantity": "Q.S. (for mardana)",
+      "read": "printed \"Himambu-coldwater\""
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 13:8, page 202"
+   },
+   {
+    "field": "direction",
+    "value": "apply to the inner side of eye lids",
+    "src": "afi-1",
+    "loc": "Part I, entry 13:8, page 202"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "daruharidra",
+    "haritaki",
+    "lodhra",
+    "pippali"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13",
+  "notes": [
+   "page from the section table of contents"
+  ]
+ },
+ {
+  "id": "afi-1-21-9",
+  "slug": "vidanga-lauha",
+  "title": "Vidanga Lauha",
+  "names": {
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "21:9",
+     "heading": "VIDANGA LAUHA",
+     "page": 286
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 21:9, page 286"
+   },
+   {
+    "field": "dosageForm",
+    "value": "lauha",
+    "src": "afi-1",
+    "loc": "Part I, entry 21:9, page 286"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Rasendrasarasangraha, Krmicikitsa; 26-27",
+    "src": "afi-1",
+    "loc": "Part I, entry 21:9, page 286"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Rasa-suddha",
+      "quantity": "1 part",
+      "gloss": "parada"
+     },
+     {
+      "n": 2,
+      "name": "Gandhaka-suddha",
+      "quantity": "1 part"
+     },
+     {
+      "n": 3,
+      "name": "Marica",
+      "quantity": "1 part",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 4,
+      "name": "Jatiphala",
+      "quantity": "1 part",
+      "part": "Sd.",
+      "partLabel": "seed",
+      "herb": "jatiphala"
+     },
+     {
+      "n": 5,
+      "name": "Lavangaka",
+      "quantity": "1 part",
+      "gloss": "lavanga",
+      "part": "Fl. Bd.",
+      "partLabel": "flower bud",
+      "herb": "lavanga",
+      "read": "the scan text reads the part as \"FI.Bd.\""
+     },
+     {
+      "n": 6,
+      "name": "Sunthi",
+      "quantity": "1 part",
+      "part": "Rz.",
+      "partLabel": "rhizome"
+     },
+     {
+      "n": 7,
+      "name": "Tanka-suddha",
+      "quantity": "1 part",
+      "gloss": "tankana"
+     },
+     {
+      "n": 8,
+      "name": "Kana",
+      "quantity": "1 part",
+      "gloss": "pippali",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "pippali"
+     },
+     {
+      "n": 9,
+      "name": "Tala-suddha",
+      "quantity": "1 part",
+      "gloss": "haritala",
+      "read": "the scan text reads the gloss as \"harifala\""
+     },
+     {
+      "n": 10,
+      "name": "Lauha-bhasma",
+      "quantity": "9 parts"
+     },
+     {
+      "n": 11,
+      "name": "Vidanga",
+      "quantity": "18 parts",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "vidanga"
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 21:9, page 286"
+   },
+   {
+    "field": "dose",
+    "value": "500 mg",
+    "src": "afi-1",
+    "loc": "Part I, entry 21:9, page 286"
+   },
+   {
+    "field": "anupana",
+    "value": "kampillaka curna, honey",
+    "src": "afi-1",
+    "loc": "Part I, entry 21:9, page 286"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "jatiphala",
+    "lavanga",
+    "pippali",
+    "vidanga"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13",
+  "notes": [
+   "page from the section table of contents"
+  ]
+ },
+ {
+  "id": "afi-1-20-18",
+  "slug": "jvararyabhra",
+  "title": "Jvararyabhra",
+  "names": {
+   "alt": [
+    "Jvararyabhra Rasa"
+   ]
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "20:18",
+     "heading": "JVARARYABHRA"
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 20:18"
+   },
+   {
+    "field": "dosageForm",
+    "value": "rasa yoga",
+    "src": "afi-1",
+    "loc": "Part I, entry 20:18"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Bhaisajyaratnavali, Jvaradhikara; 921-922",
+    "src": "afi-1",
+    "loc": "Part I, entry 20:18"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Abhra-bhasma",
+      "quantity": "1 part",
+      "gloss": "abhraka"
+     },
+     {
+      "n": 2,
+      "name": "Tamra-bhasma",
+      "quantity": "1 part",
+      "herb": "tamra-bhasma"
+     },
+     {
+      "n": 3,
+      "name": "Rasa-suddha",
+      "quantity": "1 part",
+      "gloss": "parada"
+     },
+     {
+      "n": 4,
+      "name": "Gandha-suddha",
+      "quantity": "1 part",
+      "gloss": "gandhaka"
+     },
+     {
+      "n": 5,
+      "name": "Visa-suddha",
+      "quantity": "1 part",
+      "gloss": "vatsanabha",
+      "part": "Rt. Tr.",
+      "partLabel": "root tuber",
+      "herb": "vatsanabha"
+     },
+     {
+      "n": 6,
+      "name": "Dhurta bija-suddha",
+      "quantity": "1 part",
+      "gloss": "dhattura",
+      "part": "Sd.",
+      "partLabel": "seed",
+      "read": "the scan text reads \"Dhiurta bija (dhattira)\""
+     },
+     {
+      "n": 7,
+      "name": "Sunthi",
+      "quantity": "5 parts",
+      "part": "Rz.",
+      "partLabel": "rhizome"
+     },
+     {
+      "n": 8,
+      "name": "Marica",
+      "quantity": "5 parts",
+      "part": "Fr.",
+      "partLabel": "fruit"
+     },
+     {
+      "n": 9,
+      "name": "Pippali",
+      "quantity": "5 parts",
+      "part": "Fr.",
+      "partLabel": "fruit",
+      "herb": "pippali"
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 20:18"
+   },
+   {
+    "field": "dose",
+    "value": "125 to 250 mg",
+    "src": "afi-1",
+    "loc": "Part I, entry 20:18"
+   },
+   {
+    "field": "anupana",
+    "value": "ardraka rasa, honey",
+    "src": "afi-1",
+    "loc": "Part I, entry 20:18"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "pippali",
+    "tamra-bhasma",
+    "vatsanabha"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13"
+ },
+ {
+  "id": "afi-1-20-9",
+  "slug": "kumarakalyana-rasa",
+  "title": "Kumarakalyana Rasa",
+  "names": {
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "20:9",
+     "heading": "KUMARAKALYANA RASA",
+     "page": 260
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 20:9, page 260"
+   },
+   {
+    "field": "dosageForm",
+    "value": "rasa yoga",
+    "src": "afi-1",
+    "loc": "Part I, entry 20:9, page 260"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Bhaisajyaratnavali, Balarogadhikara; 163-163½",
+    "src": "afi-1",
+    "loc": "Part I, entry 20:9, page 260"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Sindura (parada)-rasasindura",
+      "quantity": "1 part",
+      "read": "the scan text reads \"Sindiira (parada)-rasasindtra\""
+     },
+     {
+      "n": 2,
+      "name": "Mauktika-bhasma",
+      "quantity": "1 part",
+      "gloss": "mukta"
+     },
+     {
+      "n": 3,
+      "name": "Hema-bhasma",
+      "quantity": "1 part",
+      "gloss": "svarna"
+     },
+     {
+      "n": 4,
+      "name": "Vyoma-bhasma",
+      "quantity": "1 part",
+      "gloss": "abhraka"
+     },
+     {
+      "n": 5,
+      "name": "Ayas-bhasma",
+      "quantity": "1 part",
+      "gloss": "lauha"
+     },
+     {
+      "n": 6,
+      "name": "Hema maksika-bhasma",
+      "quantity": "1 part",
+      "gloss": "maksika"
+     },
+     {
+      "n": 7,
+      "name": "Kanya toya rasa",
+      "quantity": "Q.S. (for mardana)",
+      "gloss": "kumari",
+      "part": "Lf.",
+      "partLabel": "leaf"
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 20:9, page 260"
+   },
+   {
+    "field": "dose",
+    "value": "62.5 mg",
+    "src": "afi-1",
+    "loc": "Part I, entry 20:9, page 260"
+   },
+   {
+    "field": "anupana",
+    "value": "milk, honey, sita",
+    "src": "afi-1",
+    "loc": "Part I, entry 20:9, page 260"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": []
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13",
+  "notes": [
+   "the verse range is read from the section table, which prints \"163-163%\", the scan text's rendering of ½",
+   "page from the section table of contents"
+  ]
+ },
+ {
+  "id": "afi-1-20-40",
+  "slug": "lokanatha-rasa",
+  "title": "Lokanatha Rasa",
+  "names": {
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "afiEntry",
+    "value": {
+     "part": "I",
+     "entry": "20:40",
+     "heading": "LOKANATHA RASA",
+     "page": 272
+    },
+    "src": "afi-1",
+    "loc": "Part I, entry 20:40, page 272"
+   },
+   {
+    "field": "dosageForm",
+    "value": "rasa yoga",
+    "src": "afi-1",
+    "loc": "Part I, entry 20:40, page 272"
+   },
+   {
+    "field": "classicalSource",
+    "value": "Rasendrasara Sangraha, Pliha cikitsa; 2-4",
+    "src": "afi-1",
+    "loc": "Part I, entry 20:40, page 272"
+   },
+   {
+    "field": "ingredients",
+    "value": [
+     {
+      "n": 1,
+      "name": "Parada-suddha",
+      "quantity": "12 g"
+     },
+     {
+      "n": 2,
+      "name": "Gandhaka-suddha",
+      "quantity": "12 g"
+     },
+     {
+      "n": 3,
+      "name": "Mrtabhra-bhasma",
+      "quantity": "12 g",
+      "gloss": "abhraka"
+     },
+     {
+      "n": 4,
+      "name": "Loha-bhasma",
+      "quantity": "24 g",
+      "herb": "loha-bhasma"
+     },
+     {
+      "n": 5,
+      "name": "Tamraka-bhasma",
+      "quantity": "24 g",
+      "gloss": "tamra"
+     },
+     {
+      "n": 6,
+      "name": "Varatika bhasma",
+      "quantity": "72 g",
+      "gloss": "kapardika"
+     },
+     {
+      "n": 7,
+      "name": "Nagavalli rasa",
+      "quantity": "Q.S. (for mardana)",
+      "part": "Lf.",
+      "partLabel": "leaf"
+     }
+    ],
+    "src": "afi-1",
+    "loc": "Part I, entry 20:40, page 272"
+   },
+   {
+    "field": "anupana",
+    "value": "honey, gomutra",
+    "src": "afi-1",
+    "loc": "Part I, entry 20:40, page 272"
+   }
+  ],
+  "sources": {
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India, Ministry of Health and Family Welfare, Department of AYUSH), digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   }
+  },
+  "links": {
+   "herbs": [
+    "loha-bhasma"
+   ]
+  },
+  "status": "publish",
+  "checkedOn": "2026-12-13",
+  "notes": [
+   "the entry heading is read \"LAKANATHA RASA\" by the scan text; the section table prints \"Lokanatha Rasa\"",
+   "page from the section table of contents"
+  ]
  }
 ]

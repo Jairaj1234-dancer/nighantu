@@ -580,7 +580,7 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "74a0d7a4e59faecd",
+    "hash": "c2b91a9eb0dea4bd",
     "published": "2026-09-09",
     "modified": "2026-12-13"
   },
@@ -788,11 +788,21 @@
     "modified": "2026-11-26",
     "render": "45e4c321e1fe068b"
   },
+  "formulation/brhat-saindhavadya-taila": {
+    "hash": "c6556b90d358bc7a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "formulation/brihatyadi-kashayam": {
     "hash": "dcf01e74a9545087",
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "94307b3b6d03c8cb"
+  },
+  "formulation/candrodaya-varti": {
+    "hash": "aec36074620b3952",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "formulation/caturjata-churna": {
     "hash": "3de41c72dae59d69",
@@ -949,6 +959,11 @@
     "modified": "2026-11-26",
     "render": "06f3c1c1a470a6f8"
   },
+  "formulation/grhadhumadi-lepa": {
+    "hash": "b0bf3fd8f98ef553",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "formulation/guggulu": {
     "hash": "5a5a5b90b0f59372",
     "published": "2026-09-09",
@@ -1039,6 +1054,11 @@
     "modified": "2026-10-30",
     "render": "bb7d9560380033f3"
   },
+  "formulation/jvararyabhra": {
+    "hash": "c7bea2a01cd9c52a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "formulation/kaishore-guggul": {
     "hash": "f42817e86271a058",
     "published": "2026-09-09",
@@ -1099,6 +1119,16 @@
     "modified": "2026-12-12",
     "render": "546bb0a52e094faa"
   },
+  "formulation/karpuradi-churna": {
+    "hash": "11b9a33629d9c747",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "formulation/karpuradi-kuzambu-laghu": {
+    "hash": "5c8eb6e2f834be97",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "formulation/khadiradi-vati": {
     "hash": "2cdd58a8d8df4686",
     "published": "2026-09-09",
@@ -1129,6 +1159,11 @@
     "modified": "2026-11-30",
     "render": "c09630d874cf4781"
   },
+  "formulation/kumarakalyana-rasa": {
+    "hash": "80b663362b4556a7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "formulation/kumaryasava": {
     "hash": "fcad2a9f45550db7",
     "published": "2026-09-09",
@@ -1147,6 +1182,11 @@
     "modified": "2026-11-30",
     "render": "50a2ad26496bfe00"
   },
+  "formulation/kusmandaka-rasayana": {
+    "hash": "c43fc7a7f4cab56f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "formulation/kutajarishta": {
     "hash": "3f527216a3ce89e9",
     "published": "2026-09-09",
@@ -1164,6 +1204,11 @@
     "published": "2026-09-09",
     "modified": "2026-12-02",
     "render": "f0360522f12b4ff2"
+  },
+  "formulation/lokanatha-rasa": {
+    "hash": "b1d683c2bf7ca15d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "formulation/madhusnuhi-rasayana": {
     "hash": "ba45117c6c6c5aef",
@@ -1246,6 +1291,11 @@
     "modified": "2026-11-26",
     "render": "357fb0f010aee94c"
   },
+  "formulation/pathyadi-lepa": {
+    "hash": "4d0e4e46d64d406d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "formulation/patoladi-kvatha-churna": {
     "hash": "ebd3f8620726c652",
     "published": "2026-12-13",
@@ -1286,6 +1336,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "c8c9ae86881d0610"
+  },
+  "formulation/prabhakara-vati": {
+    "hash": "493a7b3526e673da",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "formulation/punarnavadi-guggulu": {
     "hash": "7347fd5171812ef7",
@@ -1442,6 +1497,11 @@
     "modified": "2026-11-30",
     "render": "fd2c72753138c572"
   },
+  "formulation/vidanga-lauha": {
+    "hash": "bb944e51cb96ced1",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "formulation/vidangarishta": {
     "hash": "aa6a37b56f600a23",
     "published": "2026-09-09",
@@ -1453,6 +1513,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-26",
     "render": "71d95cc7f9f5e3ce"
+  },
+  "formulation/vimala-varti": {
+    "hash": "715a9063f4c5dbfe",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "formulation/vyoshadi-guggulu": {
     "hash": "79bbb67a86f5749b",
