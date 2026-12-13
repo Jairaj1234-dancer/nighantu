@@ -760,7 +760,7 @@
       "https://nighantu.ageayurveda.com/family/zingiberaceae/": "95749fcb9448f0de",
       "https://nighantu.ageayurveda.com/family/zygophyllaceae/": "b399b3c368ca38f0",
       "https://nighantu.ageayurveda.com/formulation/": "1a72946e95f517ee",
-      "https://nighantu.ageayurveda.com/formulation/abhayarishta/": "a4f07d96b3addf75",
+      "https://nighantu.ageayurveda.com/formulation/abhayarishta/": "1bf5816899e3ff51",
       "https://nighantu.ageayurveda.com/formulation/agastya-haritaki-rasayana/": "acff5744293596cf",
       "https://nighantu.ageayurveda.com/formulation/agnitundi-vati/": "374755b0b2669c95",
       "https://nighantu.ageayurveda.com/formulation/ajamoda-arka/": "59632ddc117474a8",
@@ -868,7 +868,7 @@
       "https://nighantu.ageayurveda.com/formulation/narayana-thailam/": "e41e4d09811d09d6",
       "https://nighantu.ageayurveda.com/formulation/neelibringadi-thailam/": "8a25f2df5601e387",
       "https://nighantu.ageayurveda.com/formulation/nyagrodhadi-churna/": "91e4ebfeb0a85fca",
-      "https://nighantu.ageayurveda.com/formulation/nyagrodhadi-kvatha-churna/": "7391309f2e303451",
+      "https://nighantu.ageayurveda.com/formulation/nyagrodhadi-kvatha-churna/": "184759a1b27e5f3e",
       "https://nighantu.ageayurveda.com/formulation/panchagavya-ghrita/": "7de705228433aaeb",
       "https://nighantu.ageayurveda.com/formulation/panchakola-churna/": "a5cc9c25b136cafa",
       "https://nighantu.ageayurveda.com/formulation/panchatikta-ghrita/": "d4c9e89648dc5b80",
@@ -885,7 +885,7 @@
       "https://nighantu.ageayurveda.com/formulation/rohitakarishta/": "4492e08d465aae67",
       "https://nighantu.ageayurveda.com/formulation/sahacharadi-thailam/": "8c156b911e7021a7",
       "https://nighantu.ageayurveda.com/formulation/sanjivani-vati/": "39d774bc0d7653a4",
-      "https://nighantu.ageayurveda.com/formulation/saraswatarishta/": "a9dd3ed75231109e",
+      "https://nighantu.ageayurveda.com/formulation/saraswatarishta/": "bb69e748b661b9de",
       "https://nighantu.ageayurveda.com/formulation/sarivadyasava/": "e4a464da37ca9a23",
       "https://nighantu.ageayurveda.com/formulation/sarshapadi-pralepa/": "e554380a0185c1ec",
       "https://nighantu.ageayurveda.com/formulation/shadbindu-taila/": "72548373eef87074",
@@ -4940,8 +4940,8 @@
       "https://nighantu.ageayurveda.com/verification/safety-pass4/": "1c7639111ff1557c",
       "https://nighantu.ageayurveda.com/verification/safety-repair-02/": "173e1fd06f4a01ef"
     },
-    "lastSubmittedAt": "2026-12-13T00:37:08.407Z",
-    "lastSubmittedCount": 34,
+    "lastSubmittedAt": "2026-12-13T05:04:30.895Z",
+    "lastSubmittedCount": 3,
     "submitted": [
       "https://nighantu.ageayurveda.com/",
       "https://nighantu.ageayurveda.com/about/",
@@ -10706,6 +10706,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-13T00:37:08.407Z",
+  "updatedAt": "2026-12-13T05:04:30.896Z",
   "version": 1
 }
