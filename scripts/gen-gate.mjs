@@ -8,6 +8,10 @@
  * authors', under their own licences) may be linked to, but are never accepted as the source of a
  * fact: a record citing one of them fails here.
  *
+ * Formulation records are also checked against the hand-written pages, including the prepared
+ * formulations that live under /herb/: a record that repeats one of them by name or by formulary
+ * entry fails, so one preparation never gets two pages.
+ *
  * It also checks the two link tables that change existing pages, src/data/cso-cites.json (verse
  * links to Charaka Samhita Online) and src/data/codes-crosswalk.json (official terminology codes on
  * lexicon pages): every code row carries a code, an official term, a release and an official URL.
@@ -104,6 +108,68 @@ for (const f of genFiles) {
   }
 }
 
+// ------------------------------------------------------------------ formulation duplicates
+// A formulary entry may already have a hand-written page, either under /formulation/ or under
+// /herb/, where the bhasma, pishti, lauha, parpati and rasa preparations live. A slug check alone
+// misses those (Dhatri Lauha against /herb/dhatri-loha/), so a published formulation record fails
+// here when (a) its title, slug or an alternative name has the same consonant skeleton as the
+// title, slug or an alias of any herb or formulation page, or (b) a formulation-kind page already
+// cites the same formulary part and entry.
+const MD_DIRS = [path.join('content', 'formulation'), path.join('content', 'herb')];
+/** Herb-section subcategories that hold prepared formulations rather than single substances. */
+const PREP_SUBCATS = new Set(['Mineral-Metal-Preparations', 'Rasa-Shastra-Alchemical-Preparations']);
+const AFI_CITE = /(?:Formulary of India|AFI)[^\n]{0,60}?Part[- ]?(III|II|I|3|2|1)\b[^\n]{0,40}?(?:entry|no\.|number)?\s*(\d{1,2})\s*[:.]\s*(\d{1,3})/g;
+const ROMAN = { 1: 'I', 2: 'II', 3: 'III', I: 'I', II: 'II', III: 'III' };
+/** Spelling-blind key: no diacritics, vowels or h, w as v (Lauha = Loha, Pisti = Pishti). */
+const skeleton = (s) => String(s ?? '').normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase()
+  .replace(/w/g, 'v').replace(/[^a-z]/g, '').replace(/[aeiouh]/g, '');
+const frontValue = (text, key) => {
+  const m = new RegExp(`^${key}:\\s*(.*)$`, 'm').exec(text);
+  return m ? m[1].trim() : '';
+};
+const unquote = (v) => v.replace(/^"(.*)"$/, '$1');
+let formulationDupChecks = 0;
+{
+  const names = new Map(); // skeleton -> page URL
+  const entries = new Map(); // "I 18:1" -> page URL
+  for (const dir of MD_DIRS) {
+    if (!fs.existsSync(dir)) continue;
+    const section = path.basename(dir);
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.md'))) {
+      const text = fs.readFileSync(path.join(dir, f), 'utf8');
+      const slug = unquote(frontValue(text, 'slug')) || f.replace(/\.md$/, '');
+      const url = `/${section}/${slug}/`;
+      let aliases = [];
+      try { aliases = JSON.parse(frontValue(text, 'aliases') || '[]'); } catch { aliases = []; }
+      for (const n of [slug, unquote(frontValue(text, 'title')), ...aliases]) {
+        const k = skeleton(n);
+        if (k.length >= 3 && !names.has(k)) names.set(k, url);
+      }
+      const prep = section === 'formulation' || PREP_SUBCATS.has(unquote(frontValue(text, 'subcategory')));
+      if (prep) for (const m of text.matchAll(AFI_CITE)) entries.set(`${ROMAN[m[1]]} ${Number(m[2])}:${Number(m[3])}`, url);
+    }
+  }
+  const file = path.join(GEN_DIR, 'formulations-afi.json');
+  const recs = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
+  const seenEntry = new Map();
+  for (const r of recs) {
+    if (r?.status !== 'publish') continue;
+    formulationDupChecks += 1;
+    const where = `${file} ${r.id}`;
+    for (const n of [r.title, r.slug, ...(r.names?.alt ?? [])]) {
+      const hit = names.get(skeleton(n));
+      if (hit) { fail(where, `"${n}" is the name of ${hit}: extend that page instead`); break; }
+    }
+    const e = (r.facts ?? []).find((x) => x.field === 'afiEntry')?.value;
+    if (e?.part && e?.entry) {
+      const key = `${e.part} ${e.entry.split(':').map(Number).join(':')}`;
+      if (entries.has(key)) fail(where, `formulary Part ${key} is already the subject of ${entries.get(key)}`);
+      if (seenEntry.has(key)) fail(where, `formulary Part ${key} is also record ${seenEntry.get(key)}`);
+      seenEntry.set(key, r.id);
+    }
+  }
+}
+
 // ------------------------------------------------------------------ CSO link table
 let csoTexts = 0;
 if (fs.existsSync(CSO)) {
@@ -182,6 +248,7 @@ if (DIFF) {
 console.log(`generated records  ${records} in ${genFiles.length} file(s), ${published} to publish`);
 console.log(`CSO link strings   ${csoTexts}`);
 console.log(`code rows          ${codeRows}`);
+console.log(`formulation dups   ${formulationDupChecks} record(s) checked against herb and formulation pages`);
 if (changed !== null) console.log(`changed vs ${DIFF}  ${changed} (limit ${MAX})`);
 if (failures.length) {
   console.error(`\nFAIL: ${failures.length} problem(s)`);
