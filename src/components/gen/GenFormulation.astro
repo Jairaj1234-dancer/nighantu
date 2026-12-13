@@ -16,7 +16,7 @@ import LinksOut from '../LinksOut.astro';
 import { pageDates } from '../../lib/dates';
 import { SITE_NAME, abs, rel } from '../../lib/site';
 import { show } from '../../lib/show';
-import { FORM_LABEL, fact, afiLocator, genAnswer, type GenRecord } from '../../lib/gen-formulation';
+import { FORM_LABEL, fact, factRow, afiLocator, genAnswer, type GenRecord } from '../../lib/gen-formulation';
 
 interface Props { rec: GenRecord; siblings: GenRecord[]; herbTitles: Record<string, string> }
 const { rec, siblings, herbTitles } = Astro.props;
@@ -33,7 +33,10 @@ const anupana = show(fact(rec, 'anupana'));
 const direction = show(fact(rec, 'direction'));
 const praksepa = show(fact(rec, 'praksepa'));
 const loc = afiLocator(rec);
-const src = d.sources['afi-1'];
+const src = d.sources[factRow(rec, 'afiEntry')?.src ?? 'afi-1'];
+/** Records read from the page images name the scan canvases in builtFrom ("page images: b32232184_0062"). */
+const fromImages = /^page images?:/.test(d.builtFrom ?? '');
+const canvases = fromImages ? d.builtFrom.replace(/^page images?:\s*/, '') : '';
 const answer = genAnswer(rec);
 const hasPart = rows.some((r) => r.part);
 const readNotes = rows.filter((r) => r.read).map((r) => `row ${r.n}: ${r.read}`);
@@ -122,13 +125,16 @@ const groups = [
     <table>
       <thead><tr><th scope="col">#</th><th scope="col">Ingredient</th>{hasPart && <th scope="col">Part</th>}<th scope="col">Quantity</th></tr></thead>
       <tbody>
-        {rows.map((r) => (
+        {rows.map((r, i) => (
+          <>
+          {r.group && r.group !== rows[i - 1]?.group && <tr><th scope="rowgroup" colspan={hasPart ? 4 : 3}>{r.group}</th></tr>}
           <tr>
             <td>{r.n}</td>
             <td>{r.herb ? <a href={rel(`/herb/${r.herb}/`)}>{r.name}</a> : r.name}{r.gloss && <span class="muted"> ({r.gloss})</span>}</td>
             {hasPart && <td>{r.part ? <abbr title={r.partLabel}>{r.part}</abbr> : <span class="muted">none printed</span>}</td>}
             <td>{r.quantity}</td>
           </tr>
+          </>
         ))}
       </tbody>
     </table>
@@ -152,9 +158,9 @@ const groups = [
 
   <h2 id="source">Where this comes from</h2>
   <p>
-    {src.label}, <a href={src.url} rel="noopener">{src.url.replace(/^https?:\/\//, '')}</a>. The entry was read from the
-    digitised text of the scan and checked line by line; a reading that differs from the characters of that text is listed
-    here so it can be checked against the page.{entry.page ? ' The page number is the one the formulary prints in its section table of contents.' : ' The page number is not given because the scan text does not show it reliably for this entry.'}
+    {src.label}, <a href={src.url} rel="noopener">{src.url.replace(/^https?:\/\//, '')}</a>.{fromImages
+      ? ` The entry was read from the page images of the scan (Wellcome Collection image ${canvases}) and checked row by row against them.${entry.page ? ' The page number is the one printed on the page where the entry begins.' : ' The page number is not given because it is not legible on the image.'}`
+      : ` The entry was read from the digitised text of the scan and checked line by line; a reading that differs from the characters of that text is listed here so it can be checked against the page.${entry.page ? ' The page number is the one the formulary prints in its section table of contents.' : ' The page number is not given because the scan text does not show it reliably for this entry.'}`}
   </p>
   {(readNotes.length > 0 || (d.notes ?? []).length > 0) && (
     <ul class="facts-list">

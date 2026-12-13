@@ -47,6 +47,7 @@ function genTwin(rec: any): string {
   const form = FORM_LABEL[fact(rec, 'dosageForm')] ?? { name: fact(rec, 'dosageForm'), gloss: '' };
   const rows: any[] = fact(rec, 'ingredients') ?? [];
   const cell = (v: string) => String(v).replace(/\|/g, '\\|');
+  const src = d.sources[d.facts.find((f: any) => f.field === 'afiEntry')?.src ?? 'afi-1'];
   const hasPart = rows.some((r) => r.part);
   const printed = [
     ['Dosage', fact(rec, 'dose')],
@@ -72,9 +73,10 @@ function genTwin(rec: any): string {
     '',
     hasPart ? '| # | Ingredient | Part | Quantity |' : '| # | Ingredient | Quantity |',
     hasPart ? '| --- | --- | --- | --- |' : '| --- | --- | --- |',
-    ...rows.map((r) => {
+    ...rows.flatMap((r, i) => {
       const name = `${r.herb ? `[${cell(r.name)}](${abs(`/herb/${r.herb}/`)})` : cell(r.name)}${r.gloss ? ` (${cell(r.gloss)})` : ''}`;
-      return hasPart ? `| ${r.n} | ${name} | ${r.part ? `${r.part} (${r.partLabel})` : 'none printed'} | ${cell(r.quantity)} |` : `| ${r.n} | ${name} | ${cell(r.quantity)} |`;
+      const head = r.group && r.group !== rows[i - 1]?.group ? [hasPart ? `| | **${cell(r.group)}** | | |` : `| | **${cell(r.group)}** | |`] : [];
+      return [...head, hasPart ? `| ${r.n} | ${name} | ${r.part ? `${r.part} (${r.partLabel})` : 'none printed'} | ${cell(r.quantity)} |` : `| ${r.n} | ${name} | ${cell(r.quantity)} |`];
     }),
     '',
     ...(printed.length ? ['## Dose and use, as the formulary prints them', '', ...printed.map(([k, v]) => `- **${k}:** ${v}`), ''] : []),
@@ -84,7 +86,7 @@ function genTwin(rec: any): string {
     '',
     '## Sources',
     '',
-    `- ${d.sources['afi-1'].label}, ${d.sources['afi-1'].url}`,
+    `- ${src.label}, ${src.url}`,
     '',
     'Published by Age Ayurveda in the Nighantu. Educational reference only, not medical advice.',
   ].join('\n');
