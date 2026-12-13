@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Pinda Thailam is a classical Ayurvedic taila, a medicated oil. Listed in Ayurvedic Formulary of India (AFI). Bhaishajya Ratnavali (Vatavyadhi Chikitsa); also referenced in Sahasrayogam. A specialized Pitta-Vata pacifying formulation notable for its simplicity, traditionally used for inflammatory skin and joint conditions."
+answer: "Pinda Thailam is a classical Ayurvedic taila, a medicated oil. The Ayurvedic Formulary of India, Part I, entry 8:28 (pages 140-141), takes it from the Ashtanga Hridaya, Cikitsasthana 22.22, a verse that gives it as an oil massage (abhyanga) for the pain of vatarakta."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI). Referenced in Bhaishajya Ratnavali and Sahasrayogam. Manufactured by licensed Ayurvedic pharmacies under GMP standards. Quality markers include presence of anthraquinones from Manjistha."
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 8:28 (Ashtanga Hridaya, Cikitsasthana 22.22)"
 aliases: ["Pinda Thailam", "PindaThailam"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Pinda-Thail
 
 ## Where is it described in the classical texts?
 
-Bhaishajya Ratnavali (Vatavyadhi Chikitsa); also referenced in Sahasrayogam. A specialized Pitta-Vata pacifying formulation notable for its simplicity, traditionally used for inflammatory skin and joint conditions.
+The Ayurvedic Formulary of India, Part I, entry 8:28 (PINDA TAILA), gives the Ashtanga Hridaya, Cikitsasthana 22.22, as its source, not the Bhaishajya Ratnavali. The verse (Cikitsasthana 22.21-22 in the Digital Corpus of Sanskrit e-text) reads *samadhūcchiṣṭamañjiṣṭhaṃ sasarjarasaśārivam / piṇḍatailaṃ tad abhyaṅgād vātaraktarujāpaham*: an oil cooked with beeswax (madhucchishta), [manjistha](/herb/manjistha/), sarja resin (sarjarasa) and [sariva](/herb/sariva/), named Pinda taila, used as abhyanga for the pain of vatarakta. The formulary's recipe has six rows: beeswax 280 g, manjistha 455 g, sarja resin 186 g, sariva 455 g, sesame oil 6 l and water 24 l, with a note that the quantities follow current practice. The oil is filtered onto the powdered resin and the beeswax and stirred until they dissolve.
 
 ## How does it work?
 
@@ -40,8 +40,7 @@ Bhaishajya Ratnavali (Vatavyadhi Chikitsa); also referenced in Sahasrayogam. A s
 
 *These summaries come from the source notes, which do not name the studies behind them.*
 
-- Inflammatory skin conditions (psoriasis, eczema): traditionally used for these conditions. Pharmacological studies have reported anti-inflammatory anthraquinones and [phytosterols](/glossary/compounds-o-q/#phytosterols) in [Manjistha](/herb/manjistha/) and [Sariva](/herb/sariva/).
-- Gout and inflammatory joint conditions: traditionally used for these conditions. A clinical study of oil-based therapy reported reduced pain in knee osteoarthritis.
+- Vatarakta: the Ashtanga Hridaya verse gives it as abhyanga for the pain of vatarakta (vataraktaruja), and the formulary lists vataraktaruja and daha (burning sensation) as its uses. No clinical study of the oil was traced.
 
 ## What do recent studies show?
 
@@ -56,7 +55,7 @@ Bhaishajya Ratnavali (Vatavyadhi Chikitsa); also referenced in Sahasrayogam. A s
 
 **Dosage Forms:** Thailam (medicated [sesame oil](/glossary/concepts-m-y/#tila-taila)), External application
 
-**Standard Dosage:** External for eczema
+**Standard Dosage:** External use only, as abhyanga (Ayurvedic Formulary of India, Part I, entry 8:28)
 
 **Optimal Timing:** External: before bath or at bedtime
 
