@@ -1,5 +1,5 @@
 import { defineCollection, z } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 
 const pageSchema = z.object({
   title: z.string(),
@@ -111,6 +111,27 @@ const guide = defineCollection({
   schema: guideSchema,
 });
 
+/**
+ * Pages built from data records rather than markdown (src/data/gen/*.json, one array per section).
+ * Every printed fact is a row in `facts` naming a key of `sources` and a locator; a record that
+ * cannot reach its section's minimum stays `hold`, which keeps the data and builds no page.
+ * scripts/gen-gate.mjs checks the same rules before the build with readable messages.
+ */
+const genRecordSchema = z.object({
+  id: z.string(),
+  slug: z.string(),
+  title: z.string(),
+  names: z.object({ sa: z.string().optional(), dev: z.string().optional(), alt: z.array(z.string()).default([]) }).default({}),
+  facts: z.array(z.object({ field: z.string(), value: z.any(), src: z.string(), loc: z.string() })).default([]),
+  sources: z.record(z.object({ label: z.string(), url: z.string().optional(), ledger: z.string().optional() })).default({}),
+  links: z.record(z.array(z.string())).default({}),
+  codes: z.array(z.any()).default([]),
+  status: z.enum(['publish', 'hold']),
+  builtFrom: z.string().optional(),
+  checkedOn: z.string().optional(),
+});
+const gen = (name: string) => defineCollection({ loader: file(`src/data/gen/${name}.json`), schema: genRecordSchema });
+
 export const collections = {
   guide,
   herb: mk('herb', pageSchema),
@@ -121,4 +142,7 @@ export const collections = {
   glossary: mk('glossary', glossarySchema),
   practice: mk('practice', practiceSchema),
   choosing: mk('choosing', choosingSchema),
+  herbGen: gen('herbs-gen'),
+  formulationGen: gen('formulations-afi'),
+  chapterGen: gen('samhita-chapters'),
 };

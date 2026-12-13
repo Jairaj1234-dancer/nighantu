@@ -87,6 +87,10 @@ jobs:
       - name: Grounding checks
         run: node scripts/test/grounding.test.mjs
 
+      # Pages built from data records must carry sourced facts; link tables must be well formed.
+      - name: Generated pages carry their facts
+        run: node scripts/gen-gate.mjs
+
       # The audit gates the build: a compliance violation fails the deploy.
       - name: Compliance audit (pre-build)
         run: node scripts/audit.mjs
