@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Arishtas-Asavas-Fermented"
-answer: "Saraswatarishta is a classical Ayurvedic fermented arishta or asava. Listed in the Ayurvedic Formulary of India (AFI), Parts I and II. The Ayurvedic Formulary of India attributes it to Bhaisajyaratnavali, Rasayanadhikara."
+answer: "Saraswatarishta is a classical Ayurvedic fermented arishta. The Ayurvedic Formulary of India attributes it to Bhaisajyaratnavali, Rasayanadhikara."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Formulary of India (AFI), Parts I and II. Referenced in Bhaishajya Ratnavali. Recognized by PCIM&H. Available in AYUSH-approved manufacturing standards."
+whoStatus: "Listed in the Ayurvedic Formulary of India (AFI), Part I, entry 1:36. Referenced in Bhaishajya Ratnavali. Recognized by PCIM&H. Available in AYUSH-approved manufacturing standards."
 aliases: []
 tags: ["ayurveda", "formulation", "arishta", "rasayana", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Arishtas-Asavas-Fermented/Saraswa
 
 ## Where is it described in the classical texts?
 
-Charaka Samhita and Sushruta Samhita. Originally classified as a Medhya [Rasayana](/reference/rasayana/) (mind rejuvenator) from the Vedic period (circa 1000 BCE). Used in classical texts for neurological imbalances including neurosis, psychosis, epilepsy, and stuttering.
+Bhaishajya Ratnavali, Rasayanadhikara, verses 178-184, the source the Ayurvedic Formulary of India (Part I, entry 1:36) gives. The formula is not found in the Charaka Samhita or the Sushruta Samhita.
 
 ## How does it work?
 
