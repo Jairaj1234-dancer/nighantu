@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Ghritams-Medicated-Ghee"
-answer: "Varanadi Ghritam is a classical Ayurvedic ghrita, a medicated ghee. Referenced in Pharmacopoeia Commission for Indian Medicine & Homoeopathy publications (1986, 2004); listed in Ayurvedic Formulary of India."
+answer: "Varanadi Ghritam is a classical Ayurvedic ghrita, a medicated ghee. The group of drugs headed by Varuna that gives it its name, the Varunadi gana, is listed in the Ashtanga Hridaya, Sutrasthana 15.21-22."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Referenced in Pharmacopoeia Commission for Indian Medicine & Homoeopathy publications (1986, 2004); listed in Ayurvedic Formulary of India"
+whoStatus: ""
 aliases: ["Varanadi Ghritam", "VaranadiGhritam"]
 tags: ["ayurveda", "formulation", "ghritam", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -42,7 +42,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Ghritams-Medicated-Ghee/Varanadi-
 
 ## Where is it described in the classical texts?
 
-Ashtanga Hridayam (Varunadi Gana by Vagbhata Acharya); Bhaishajya Ratnavali (Uttmanaga/head diseases context)
+The Ashtanga Hridaya, Sutrasthana 15.21-22, lists the Varunadi gana, the group of drugs headed by [Varuna](/herb/varuna/). This ghrita is not among the ghritas of the Ayurvedic Formulary of India, Part I (entries 6:1 to 6:44) or Part II (entries 6:1 to 6:4).
 
 ## How does it work?
 
