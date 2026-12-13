@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Rasayanas-Rejuvenatives/Brahma-Ra
 
 ## Where is it described in the classical texts?
 
-Charaka Samhita Chikitsa Sthana ([Rasayana](/reference/rasayana/) Adhyaya - two formulations described); Rasatarangini by Govind Das (16th century CE); Bhavaprakasha Nighantu; classified under Medhya Rasayana
+The Charaka Samhita, Cikitsasthana 1.1 (the first quarter of the [Rasayana](/reference/rasayana/) chapter), gives two Brahma Rasayanas, at verses 41-57 and 58-61 (Trikamji numbering). The Ayurvedic Formulary of India, Part I, entry 3:20, takes its recipe from the Ashtanga Hridaya, Uttarasthana 39.15-19½.
 
 ## How does it work?
 
