@@ -24,6 +24,7 @@ import { whoLead } from '../../lib/who-lead';
 import meanings from '../../data/lexicon-meanings.json';
 import LexiconCorpus from '../../components/LexiconCorpus.astro';
 import { LEXICON_CORPUS } from '../../lib/texts';
+import { lexiconNameCount } from '../../lib/graph';
 
 export function getStaticPaths() {
   return ((lexicon as any).records as any[]).map((r) => ({ params: { slug: r.slug }, props: { r } }));
@@ -54,7 +55,7 @@ const siblings = familyMembers(r);
  * So where a transliteration is not unique, the family it is filed under disambiguates it. The
  * page body already explains the sense; this is only about making the title say which page it is.
  */
-const sharesName = (lexicon as any).records.filter((x: any) => (x.iast ?? x.slug) === name).length > 1;
+const sharesName = (lexiconNameCount.get(name) ?? 0) > 1;
 const qualifier = sharesName ? (family?.label ?? r.category ?? null) : null;
 const displayName = qualifier ? `${name} (${String(qualifier).toLowerCase().split(':')[0]})` : name;
 const first = r.renderings?.[0]?.english ?? null;

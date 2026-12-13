@@ -18,10 +18,9 @@ import Disclosure from '../components/Disclosure.astro';
 import CiteThis from '../components/CiteThis.astro';
 import Related from '../components/Related.astro';
 import duplicates from '../data/duplicates.json';
-import bhavaprakasha from '../data/bhavaprakasha.json';
-import plates from '../data/plates.json';
 import citations from '../data/citations.json';
-import taxonomy from '../data/taxonomy.json';
+import bhavaprakasha from '../data/bhavaprakasha.json';
+import { bpBySlug, plateByHerb, taxonByPage, taxonByQuery } from '../lib/graph';
 import Crumbs from '../components/Crumbs.astro';
 import { SITE_NAME, PUBLISHER, abs, rel } from '../lib/site';
 import { pageDates } from '../lib/dates';
@@ -34,9 +33,9 @@ const toc = headings.filter((h) => h.depth === 2);
 const d = entry.data;
 const hasRefs = ((citations as any).pages?.[`${d.kind}/${d.slug}`]?.citations ?? []).length > 0;
 /** Where the Bhavaprakasha Nighantu describes this dravya, when the match has been checked. */
-const bp = d.kind === 'herb' ? (bhavaprakasha as any).herbs.find((h: any) => h.slug === d.slug) : null;
+const bp = d.kind === 'herb' ? bpBySlug.get(d.slug) ?? null : null;
 /** A public-domain botanical plate of this herb's species, when one has been licence-checked (src/data/plates.json). */
-const plate = d.kind === 'herb' ? (plates as any).plates.find((p: any) => p.pages.includes(d.slug)) : null;
+const plate = d.kind === 'herb' ? plateByHerb.get(d.slug) ?? null : null;
 const lead = formularySentence(d);
 const description = lead ? `${d.answer} ${lead}` : d.answer;
 
@@ -52,9 +51,7 @@ const externalIds = (() => {
   const sameAs: string[] = [];
   const identifier: { '@type': string; propertyID: string; value: string }[] = [];
   if (!d.botanical) return { sameAs, identifier };
-  const taxa = (taxonomy as any).taxa ?? [];
-  const t = taxa.find((x: any) => x.pages?.some((p: any) => p.kind === d.kind && p.slug === d.slug))
-    ?? taxa.find((x: any) => String(x.query ?? '').toLowerCase() === String(d.botanical).toLowerCase());
+  const t = taxonByPage.get(`${d.kind}/${d.slug}`) ?? taxonByQuery.get(String(d.botanical).toLowerCase());
   if (!t) return { sameAs, identifier };
   const exact = /^(EXACT|ACCEPTED)$/i.test(String(t.matchType ?? ''));
   if (t.wikidata) { sameAs.push(`https://www.wikidata.org/wiki/${t.wikidata}`); identifier.push({ '@type': 'PropertyValue', propertyID: 'Wikidata', value: t.wikidata }); }
