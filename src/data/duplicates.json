@@ -111,12 +111,6 @@
    "registeredOn": "2026-10-08",
    "reason": "Not a near-duplicate but the same drug twice: both pages carry Ayurvedic Formulary of India Part I, entry 8:6, heading KARPASASTHYADI TAILA, with the same 18-ingredient composition. The two slugs are transliteration variants of one preparation. karpasasthyadi-thailam is the primary because the formulary heading's own orthography agrees with it and it carries more inbound links. Established by comparing part, entry number, heading and row count, not by name similarity."
   },
-  "kumkumadi-thailam": {
-   "primary": "kumkumadi-tailam",
-   "why": "The same formulation spelled two ways. The primary carries the spelling the Ayurvedic Formulary of India prints, KUNKUMADI TAILA (8:8). Both pages keep their URL and their content; the alias declares the primary as its canonical so the two stop competing.",
-   "registeredOn": "2026-10-08",
-   "reason": "Not a near-duplicate but the same drug twice: both pages carry Ayurvedic Formulary of India Part I, entry 8:8, heading KUNKUMADI TAILA, with the same 29-ingredient composition. The two slugs are transliteration variants of one preparation. kumkumadi-tailam is the primary because the formulary heading's own orthography agrees with it and it carries more inbound links. Established by comparing part, entry number, heading and row count, not by name similarity."
-  },
   "laung": {
    "primary": "lavanga",
    "taxon": "Syzygium aromaticum",

@@ -431,14 +431,13 @@ answer: "Phytochemical compounds (Q-T) is a reference glossary of 73 entries dra
 
 ### Safranal {#safranal}
 
-*Found in 7 entries across the catalogue*
+*Found in 6 entries across the catalogue*
 
 #### Ayurveda
 
 - [Cumin](/herb/cumin/)
 - [Jeeraka](/herb/jeeraka/), *Cuminum cyminum L.*
 - [Kumkumadi Tailam](/formulation/kumkumadi-tailam/), *Polyherbal formulation ([Kumkumadi Tailam](/formulation/kumkumadi-tailam/)) - primary ingredient: Crocus sativus L. ([Saffron](/herb/saffron/)/Kumkuma)*
-- [Kumkumadi Thailam](/formulation/kumkumadi-thailam/)
 - [Saffron](/herb/saffron/), *Crocus sativus*
 
 #### Often Found With

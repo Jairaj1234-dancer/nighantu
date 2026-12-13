@@ -1416,12 +1416,11 @@ answer: "Phytochemical compounds (O-Q) is a reference glossary of 73 entries dra
 
 ### Purpurin {#purpurin}
 
-*Found in 7 entries across the catalogue*
+*Found in 6 entries across the catalogue*
 
 #### Ayurveda
 
 - [Kumkumadi Tailam](/formulation/kumkumadi-tailam/), *Polyherbal formulation ([Kumkumadi Tailam](/formulation/kumkumadi-tailam/)) - primary ingredient: Crocus sativus L. ([Saffron](/herb/saffron/)/Kumkuma)*
-- [Kumkumadi Thailam](/formulation/kumkumadi-thailam/)
 - [Mahamanjishthadi](/herb/mahamanjishthadi/), *Polyherbal formulation: Rubia cordifolia L. ([Manjistha](/herb/manjistha/)) as principal herb with multiple supporting herbs*
 - [Manjishtha](/herb/manjishtha/)
 - [Manjisthadi Kwath](/glossary/concepts-a-m/#manjisthadi-kwath)

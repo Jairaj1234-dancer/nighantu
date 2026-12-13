@@ -93,6 +93,6 @@ Sahasrayogam (Taila Prakarana), specifically referencing the Eladi Gana - a trad
 
 ### Synergistic Combinations
 
-- [Kumkumadi Thailam](/formulation/kumkumadi-thailam/)
+- [Kumkumadi Tailam](/formulation/kumkumadi-tailam/)
 - Nalpamaradi Thailam
 - Chandanadi Thailam

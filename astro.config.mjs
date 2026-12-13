@@ -12,10 +12,14 @@ export default defineConfig({
   base: BASE,
   trailingSlash: 'always',
   build: { format: 'directory' },
-  /** Listings that moved because the practice corrected its address; the old URLs keep working. */
+  /**
+   * Old URLs that keep working. Listings that moved because the practice corrected its address,
+   * and a second spelling of one formulation (AFI Part I 8:8, KUNKUMADI TAILA) folded into its page.
+   */
   redirects: {
     '/practitioners/jodhpur/air-force-area/l-n-ayurveda-and-kshar-sutra-clinic/': '/practitioners/jodhpur/basani/l-n-ayurveda-and-kshar-sutra-clinic/',
     '/practitioners/jodhpur/air-force-area/': '/practitioners/jodhpur/basani/',
+    '/formulation/kumkumadi-thailam/': '/formulation/kumkumadi-tailam/',
   },
   /**
    * The sitemap carries a real lastmod per URL, from the date ledger.

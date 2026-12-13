@@ -11,38 +11,38 @@
     "checked-against-the-formulary": "the name-based match pointed at a different plant; the row was checked against the botanical identity the formulary or the pharmacopoeia gives and linked to the page for that drug"
   },
   "summary": {
-    "entries": 111,
-    "ingredientRows": 2259,
-    "rowsCorrectedByHand": 132,
-    "rowsResolved": 1768,
-    "rowsResolvedViaAPrintedGloss": 608,
-    "rowsResolvedOnAnApproximateName": 641,
-    "plantRows": 2028,
-    "plantRowsResolved": 1708,
+    "entries": 110,
+    "ingredientRows": 2230,
+    "rowsCorrectedByHand": 129,
+    "rowsResolved": 1747,
+    "rowsResolvedViaAPrintedGloss": 600,
+    "rowsResolvedOnAnApproximateName": 636,
+    "plantRows": 2001,
+    "plantRowsResolved": 1689,
     "distinctNames": 704,
     "namesResolved": 475,
     "namesAmbiguous": 19,
     "namesUnresolved": 210,
     "byClass": {
       "plant": {
-        "rows": 2028,
-        "resolved": 1708
+        "rows": 2001,
+        "resolved": 1689
       },
       "vehicle": {
         "rows": 61,
         "resolved": 6
       },
       "sweetener": {
-        "rows": 52,
-        "resolved": 17
+        "rows": 51,
+        "resolved": 16
       },
       "animal-or-shell": {
         "rows": 8,
         "resolved": 6
       },
       "fat": {
-        "rows": 46,
-        "resolved": 21
+        "rows": 45,
+        "resolved": 20
       },
       "mineral-or-metal": {
         "rows": 32,
@@ -177,13 +177,13 @@
     },
     {
       "name": "Patra",
-      "formularyRows": 26,
+      "formularyRows": 25,
       "substanceClass": "plant",
       "resolvesTo": [
         {
           "monograph": "/herb/tejapatra/",
           "binomial": "Cinnamomum tamala",
-          "rows": 25
+          "rows": 24
         }
       ],
       "ambiguous": false,
@@ -202,14 +202,6 @@
       ],
       "ambiguous": false,
       "status": "resolved"
-    },
-    {
-      "name": "Kustha",
-      "formularyRows": 22,
-      "substanceClass": "plant",
-      "resolvesTo": [],
-      "ambiguous": false,
-      "status": "unresolved"
     },
     {
       "name": "Madhuka",
@@ -243,6 +235,14 @@
       ],
       "ambiguous": false,
       "status": "resolved"
+    },
+    {
+      "name": "Kustha",
+      "formularyRows": 21,
+      "substanceClass": "plant",
+      "resolvesTo": [],
+      "ambiguous": false,
+      "status": "unresolved"
     },
     {
       "name": "Bilva",
@@ -281,20 +281,6 @@
       "status": "unresolved"
     },
     {
-      "name": "Manjistha",
-      "formularyRows": 19,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/manjistha/",
-          "binomial": "Rubia cordifolia",
-          "rows": 19
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
       "name": "Salaparni",
       "formularyRows": 19,
       "substanceClass": "plant",
@@ -323,6 +309,20 @@
       "status": "resolved"
     },
     {
+      "name": "Manjistha",
+      "formularyRows": 18,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/manjistha/",
+          "binomial": "Rubia cordifolia",
+          "rows": 18
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
       "name": "Prsniparni",
       "formularyRows": 18,
       "substanceClass": "plant",
@@ -330,34 +330,6 @@
         {
           "monograph": "/herb/prishniparni/",
           "binomial": "Uraria picta",
-          "rows": 18
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
-      "name": "Taila",
-      "formularyRows": 18,
-      "substanceClass": "fat",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/tila-patra/",
-          "binomial": "Sesamum indicum",
-          "rows": 18
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
-      "name": "Vaca",
-      "formularyRows": 18,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/vacha/",
-          "binomial": "Acorus calamus",
           "rows": 18
         }
       ],
@@ -393,6 +365,34 @@
       "status": "resolved"
     },
     {
+      "name": "Taila",
+      "formularyRows": 17,
+      "substanceClass": "fat",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/tila-patra/",
+          "binomial": "Sesamum indicum",
+          "rows": 17
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
+      "name": "Vaca",
+      "formularyRows": 17,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/vacha/",
+          "binomial": "Acorus calamus",
+          "rows": 17
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
       "name": "Bala",
       "formularyRows": 16,
       "substanceClass": "plant",
@@ -406,25 +406,6 @@
           "monograph": "/herb/hrivera/",
           "binomial": null,
           "rows": 1
-        }
-      ],
-      "ambiguous": true,
-      "status": "ambiguous"
-    },
-    {
-      "name": "Candana",
-      "formularyRows": 16,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/chandana/",
-          "binomial": "Santalum album",
-          "rows": 10
-        },
-        {
-          "monograph": "/herb/rakta-chandana/",
-          "binomial": "Pterocarpus santalinus",
-          "rows": 6
         }
       ],
       "ambiguous": true,
@@ -459,32 +440,23 @@
       "status": "resolved"
     },
     {
-      "name": "Padmaka",
-      "formularyRows": 16,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/padmaka/",
-          "binomial": "Prunus cerasoides",
-          "rows": 16
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
-      "name": "Lodhra",
+      "name": "Candana",
       "formularyRows": 15,
       "substanceClass": "plant",
       "resolvesTo": [
         {
-          "monograph": "/herb/lodhra/",
-          "binomial": "Symplocos racemosa",
-          "rows": 15
+          "monograph": "/herb/chandana/",
+          "binomial": "Santalum album",
+          "rows": 9
+        },
+        {
+          "monograph": "/herb/rakta-chandana/",
+          "binomial": "Pterocarpus santalinus",
+          "rows": 6
         }
       ],
-      "ambiguous": false,
-      "status": "resolved"
+      "ambiguous": true,
+      "status": "ambiguous"
     },
     {
       "name": "Musta",
@@ -501,13 +473,13 @@
       "status": "resolved"
     },
     {
-      "name": "Nagakesara",
+      "name": "Padmaka",
       "formularyRows": 15,
       "substanceClass": "plant",
       "resolvesTo": [
         {
-          "monograph": "/herb/nagakesara/",
-          "binomial": "Mesua ferrea",
+          "monograph": "/herb/padmaka/",
+          "binomial": "Prunus cerasoides",
           "rows": 15
         }
       ],
@@ -522,20 +494,6 @@
         {
           "monograph": "/herb/rasna/",
           "binomial": "Pluchea lanceolata",
-          "rows": 15
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
-      "name": "Usira",
-      "formularyRows": 15,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/ushira/",
-          "binomial": "Vetiveria zizanioides",
           "rows": 15
         }
       ],
@@ -565,6 +523,34 @@
       "status": "unresolved"
     },
     {
+      "name": "Lodhra",
+      "formularyRows": 14,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/lodhra/",
+          "binomial": "Symplocos racemosa",
+          "rows": 14
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
+      "name": "Nagakesara",
+      "formularyRows": 14,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/nagakesara/",
+          "binomial": "Mesua ferrea",
+          "rows": 14
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
       "name": "Syonaka",
       "formularyRows": 14,
       "substanceClass": "plant",
@@ -572,6 +558,20 @@
         {
           "monograph": "/herb/shyonaka/",
           "binomial": "Oroxylum indicum",
+          "rows": 14
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
+      "name": "Usira",
+      "formularyRows": 14,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/ushira/",
+          "binomial": "Vetiveria zizanioides",
           "rows": 14
         }
       ],
@@ -773,20 +773,6 @@
       "status": "unresolved"
     },
     {
-      "name": "Priyangu",
-      "formularyRows": 10,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/priyangu/",
-          "binomial": "Callicarpa macrophylla",
-          "rows": 10
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
       "name": "Water",
       "formularyRows": 10,
       "substanceClass": "vehicle",
@@ -856,6 +842,20 @@
       "status": "ambiguous"
     },
     {
+      "name": "Priyangu",
+      "formularyRows": 9,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/priyangu/",
+          "binomial": "Callicarpa macrophylla",
+          "rows": 9
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
       "name": "Rsabhaka",
       "formularyRows": 9,
       "substanceClass": "plant",
@@ -913,20 +913,6 @@
         {
           "monograph": "/herb/ginger/",
           "binomial": "Zingiber officinale",
-          "rows": 8
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
-      "name": "Rakta candana",
-      "formularyRows": 8,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/rakta-chandana/",
-          "binomial": "Pterocarpus santalinus",
           "rows": 8
         }
       ],
@@ -1031,25 +1017,6 @@
       "status": "resolved"
     },
     {
-      "name": "Madhu",
-      "formularyRows": 7,
-      "substanceClass": "sweetener",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/madhu/",
-          "binomial": null,
-          "rows": 5
-        },
-        {
-          "monograph": "/herb/yashtimadhu/",
-          "binomial": "Glycyrrhiza glabra",
-          "rows": 2
-        }
-      ],
-      "ambiguous": true,
-      "status": "ambiguous"
-    },
-    {
       "name": "Masaparni",
       "formularyRows": 7,
       "substanceClass": "plant",
@@ -1099,6 +1066,20 @@
         {
           "monograph": "/herb/haritaki/",
           "binomial": "Terminalia chebula",
+          "rows": 7
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
+      "name": "Rakta candana",
+      "formularyRows": 7,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/rakta-chandana/",
+          "binomial": "Pterocarpus santalinus",
           "rows": 7
         }
       ],
@@ -1188,20 +1169,6 @@
       "status": "resolved"
     },
     {
-      "name": "Daruharidra",
-      "formularyRows": 6,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/daruharidra/",
-          "binomial": "Berberis aristata",
-          "rows": 6
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
       "name": "Ghana",
       "formularyRows": 6,
       "substanceClass": "plant",
@@ -1216,12 +1183,23 @@
       "status": "resolved"
     },
     {
-      "name": "Laksa",
+      "name": "Madhu",
       "formularyRows": 6,
-      "substanceClass": "plant",
-      "resolvesTo": [],
-      "ambiguous": false,
-      "status": "unresolved"
+      "substanceClass": "sweetener",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/madhu/",
+          "binomial": null,
+          "rows": 5
+        },
+        {
+          "monograph": "/herb/yashtimadhu/",
+          "binomial": "Glycyrrhiza glabra",
+          "rows": 1
+        }
+      ],
+      "ambiguous": true,
+      "status": "ambiguous"
     },
     {
       "name": "Mahameda",
@@ -1244,14 +1222,6 @@
       ],
       "ambiguous": false,
       "status": "resolved"
-    },
-    {
-      "name": "Sarsapa",
-      "formularyRows": 6,
-      "substanceClass": "plant",
-      "resolvesTo": [],
-      "ambiguous": false,
-      "status": "unresolved"
     },
     {
       "name": "Sati",
@@ -1324,6 +1294,20 @@
       "status": "resolved"
     },
     {
+      "name": "Daruharidra",
+      "formularyRows": 5,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/daruharidra/",
+          "binomial": "Berberis aristata",
+          "rows": 5
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
       "name": "Dhanya",
       "formularyRows": 5,
       "substanceClass": "plant",
@@ -1358,14 +1342,6 @@
       ],
       "ambiguous": false,
       "status": "resolved"
-    },
-    {
-      "name": "Gairika",
-      "formularyRows": 5,
-      "substanceClass": "plant",
-      "resolvesTo": [],
-      "ambiguous": false,
-      "status": "unresolved"
     },
     {
       "name": "Guggulu-suddha",
@@ -1454,6 +1430,14 @@
       "status": "unresolved"
     },
     {
+      "name": "Laksa",
+      "formularyRows": 5,
+      "substanceClass": "plant",
+      "resolvesTo": [],
+      "ambiguous": false,
+      "status": "unresolved"
+    },
+    {
       "name": "Nimba",
       "formularyRows": 5,
       "substanceClass": "plant",
@@ -1480,6 +1464,14 @@
       ],
       "ambiguous": false,
       "status": "resolved"
+    },
+    {
+      "name": "Sarsapa",
+      "formularyRows": 5,
+      "substanceClass": "plant",
+      "resolvesTo": [],
+      "ambiguous": false,
+      "status": "unresolved"
     },
     {
       "name": "Satahva",
@@ -1606,6 +1598,14 @@
       "status": "unresolved"
     },
     {
+      "name": "Gairika",
+      "formularyRows": 4,
+      "substanceClass": "plant",
+      "resolvesTo": [],
+      "ambiguous": false,
+      "status": "unresolved"
+    },
+    {
       "name": "Gajapippali",
       "formularyRows": 4,
       "substanceClass": "plant",
@@ -1656,14 +1656,6 @@
       ],
       "ambiguous": true,
       "status": "ambiguous"
-    },
-    {
-      "name": "Kaliyaka",
-      "formularyRows": 4,
-      "substanceClass": "plant",
-      "resolvesTo": [],
-      "ambiguous": false,
-      "status": "unresolved"
     },
     {
       "name": "Karpura",
@@ -1786,20 +1778,6 @@
       "status": "unresolved"
     },
     {
-      "name": "Nisa",
-      "formularyRows": 4,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/haridra/",
-          "binomial": "Curcuma longa",
-          "rows": 4
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
       "name": "Nyagrodha",
       "formularyRows": 4,
       "substanceClass": "plant",
@@ -1807,20 +1785,6 @@
         {
           "monograph": "/herb/nyagrodha/",
           "binomial": "Ficus benghalensis",
-          "rows": 4
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
-      "name": "Padma",
-      "formularyRows": 4,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/kamala-kesara/",
-          "binomial": "Nelumbo nucifera",
           "rows": 4
         }
       ],
@@ -2164,6 +2128,14 @@
       "status": "resolved"
     },
     {
+      "name": "Kaliyaka",
+      "formularyRows": 3,
+      "substanceClass": "plant",
+      "resolvesTo": [],
+      "ambiguous": false,
+      "status": "unresolved"
+    },
+    {
       "name": "Kana",
       "formularyRows": 3,
       "substanceClass": "plant",
@@ -2290,14 +2262,6 @@
       "status": "resolved"
     },
     {
-      "name": "Madhucchista",
-      "formularyRows": 3,
-      "substanceClass": "plant",
-      "resolvesTo": [],
-      "ambiguous": false,
-      "status": "unresolved"
-    },
-    {
       "name": "Mahausadha",
       "formularyRows": 3,
       "substanceClass": "plant",
@@ -2319,6 +2283,34 @@
         {
           "monograph": "/herb/shalmali/",
           "binomial": "Bombax ceiba",
+          "rows": 3
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
+      "name": "Nisa",
+      "formularyRows": 3,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/haridra/",
+          "binomial": "Curcuma longa",
+          "rows": 3
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
+      "name": "Padma",
+      "formularyRows": 3,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/kamala-kesara/",
+          "binomial": "Nelumbo nucifera",
           "rows": 3
         }
       ],
@@ -2348,20 +2340,6 @@
           "monograph": "/herb/paribhadra/",
           "binomial": "Erythrina variegata",
           "rows": 3
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
-      "name": "Payas",
-      "formularyRows": 3,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/godugdha/",
-          "binomial": null,
-          "rows": 2
         }
       ],
       "ambiguous": false,
@@ -2452,20 +2430,6 @@
         {
           "monograph": "/herb/ushira/",
           "binomial": "Vetiveria zizanioides",
-          "rows": 3
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
-      "name": "Surabhi",
-      "formularyRows": 3,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/rasna/",
-          "binomial": "Pluchea lanceolata",
           "rows": 3
         }
       ],
@@ -2824,14 +2788,6 @@
       "status": "resolved"
     },
     {
-      "name": "Gorocana",
-      "formularyRows": 2,
-      "substanceClass": "plant",
-      "resolvesTo": [],
-      "ambiguous": false,
-      "status": "unresolved"
-    },
-    {
       "name": "Guggulu-sodhita",
       "formularyRows": 2,
       "substanceClass": "plant",
@@ -3101,14 +3057,6 @@
       "status": "resolved"
     },
     {
-      "name": "Kunkuma",
-      "formularyRows": 2,
-      "substanceClass": "plant",
-      "resolvesTo": [],
-      "ambiguous": false,
-      "status": "unresolved"
-    },
-    {
       "name": "Kutaja",
       "formularyRows": 2,
       "substanceClass": "plant",
@@ -3126,6 +3074,14 @@
       "name": "Lauha-bhasma",
       "formularyRows": 2,
       "substanceClass": "mineral-or-metal",
+      "resolvesTo": [],
+      "ambiguous": false,
+      "status": "unresolved"
+    },
+    {
+      "name": "Madhucchista",
+      "formularyRows": 2,
+      "substanceClass": "plant",
       "resolvesTo": [],
       "ambiguous": false,
       "status": "unresolved"
@@ -3165,20 +3121,6 @@
         {
           "monograph": "/herb/pippali/",
           "binomial": "Piper longum",
-          "rows": 2
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
-      "name": "Malati",
-      "formularyRows": 2,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/jati/",
-          "binomial": "Jasminum officinale",
           "rows": 2
         }
       ],
@@ -3258,20 +3200,6 @@
       "status": "resolved"
     },
     {
-      "name": "Palasa kusuma",
-      "formularyRows": 2,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/palasha/",
-          "binomial": "Butea monosperma",
-          "rows": 2
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
       "name": "Pancangula",
       "formularyRows": 2,
       "substanceClass": "plant",
@@ -3293,20 +3221,6 @@
         {
           "monograph": "/herb/arjuna/",
           "binomial": "Terminalia arjuna",
-          "rows": 2
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
-      "name": "Patanga",
-      "formularyRows": 2,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/pattanga/",
-          "binomial": "Caesalpinia sappan",
           "rows": 2
         }
       ],
@@ -3336,6 +3250,20 @@
           "monograph": "/herb/pattanga/",
           "binomial": "Caesalpinia sappan",
           "rows": 2
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
+      "name": "Payas",
+      "formularyRows": 2,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/godugdha/",
+          "binomial": null,
+          "rows": 1
         }
       ],
       "ambiguous": false,
@@ -3526,6 +3454,20 @@
       "status": "resolved"
     },
     {
+      "name": "Surabhi",
+      "formularyRows": 2,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/rasna/",
+          "binomial": "Pluchea lanceolata",
+          "rows": 2
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
       "name": "Sveta sariva",
       "formularyRows": 2,
       "substanceClass": "plant",
@@ -3644,20 +3586,6 @@
         {
           "monograph": "/herb/varuna/",
           "binomial": "Crateva nurvala",
-          "rows": 2
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
-      "name": "Vatankura",
-      "formularyRows": 2,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/nyagrodha/",
-          "binomial": "Ficus benghalensis",
           "rows": 2
         }
       ],
@@ -4995,6 +4923,14 @@
       "status": "resolved"
     },
     {
+      "name": "Gorocana",
+      "formularyRows": 1,
+      "substanceClass": "plant",
+      "resolvesTo": [],
+      "ambiguous": false,
+      "status": "unresolved"
+    },
+    {
       "name": "Granthi",
       "formularyRows": 1,
       "substanceClass": "plant",
@@ -6143,6 +6079,14 @@
       "status": "resolved"
     },
     {
+      "name": "Kunkuma",
+      "formularyRows": 1,
+      "substanceClass": "plant",
+      "resolvesTo": [],
+      "ambiguous": false,
+      "status": "unresolved"
+    },
+    {
       "name": "Kusa-mula",
       "formularyRows": 1,
       "substanceClass": "plant",
@@ -6349,6 +6293,20 @@
       "resolvesTo": [],
       "ambiguous": false,
       "status": "unresolved"
+    },
+    {
+      "name": "Malati",
+      "formularyRows": 1,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/jati/",
+          "binomial": "Jasminum officinale",
+          "rows": 1
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
     },
     {
       "name": "Mandukaparni",
@@ -6769,6 +6727,20 @@
       "status": "unresolved"
     },
     {
+      "name": "Palasa kusuma",
+      "formularyRows": 1,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/palasha/",
+          "binomial": "Butea monosperma",
+          "rows": 1
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
       "name": "Pariisa",
       "formularyRows": 1,
       "substanceClass": "plant",
@@ -6814,6 +6786,20 @@
         {
           "monograph": "/herb/patala/",
           "binomial": "Stereospermum chelonoides",
+          "rows": 1
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
+      "name": "Patanga",
+      "formularyRows": 1,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/pattanga/",
+          "binomial": "Caesalpinia sappan",
           "rows": 1
         }
       ],
@@ -8332,6 +8318,20 @@
         {
           "monograph": "/herb/vasa/",
           "binomial": "Adhatoda vasica",
+          "rows": 1
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
+    },
+    {
+      "name": "Vatankura",
+      "formularyRows": 1,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/nyagrodha/",
+          "binomial": "Ficus benghalensis",
           "rows": 1
         }
       ],
@@ -28632,424 +28632,6 @@
     },
     {
       "formulation": "kumkumadi-tailam",
-      "printedIn": "Part I, 8:8",
-      "n": 29,
-      "name": "Taila",
-      "printedGloss": "tila",
-      "substanceClass": "fat",
-      "monograph": "/herb/tila-patra/",
-      "matchedOn": "tila",
-      "binomial": "Sesamum indicum",
-      "family": "Pedaliaceae",
-      "basis": "printed-gloss, then monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 1,
-      "name": "Kunkuma",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": null,
-      "matchedOn": null,
-      "binomial": null,
-      "family": null,
-      "basis": "unresolved",
-      "exactName": null
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 2,
-      "name": "Candana",
-      "printedGloss": "sveta candana",
-      "substanceClass": "plant",
-      "monograph": "/herb/chandana/",
-      "matchedOn": "sveta candana",
-      "binomial": "Santalum album",
-      "family": "Santalaceae",
-      "basis": "printed-gloss, then monograph-name-approximate",
-      "exactName": false
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 3,
-      "name": "Lodhra",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/lodhra/",
-      "matchedOn": "Lodhra",
-      "binomial": "Symplocos racemosa",
-      "family": "Symplocaceae",
-      "basis": "monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 4,
-      "name": "Patanga",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/pattanga/",
-      "matchedOn": "Patanga",
-      "binomial": "Caesalpinia sappan",
-      "family": "Fabaceae",
-      "basis": "monograph-name-approximate",
-      "exactName": false
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 5,
-      "name": "Rakta candana",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/rakta-chandana/",
-      "matchedOn": "Rakta candana",
-      "binomial": "Pterocarpus santalinus",
-      "family": "Fabaceae",
-      "basis": "monograph-name-approximate",
-      "exactName": false
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 6,
-      "name": "Kaliyaka",
-      "printedGloss": "agaru",
-      "substanceClass": "plant",
-      "monograph": null,
-      "matchedOn": null,
-      "binomial": null,
-      "family": null,
-      "basis": "unresolved",
-      "exactName": null,
-      "correction": {
-        "previously": "/herb/apamarga/",
-        "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
-      }
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 7,
-      "name": "Usira",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/ushira/",
-      "matchedOn": "Usira",
-      "binomial": "Vetiveria zizanioides",
-      "family": "Poaceae",
-      "basis": "monograph-name-approximate",
-      "exactName": false
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 8,
-      "name": "Manjistha",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/manjistha/",
-      "matchedOn": "Manjistha",
-      "binomial": "Rubia cordifolia",
-      "family": "Rubiaceae",
-      "basis": "monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 9,
-      "name": "Madhu",
-      "printedGloss": "yasti",
-      "substanceClass": "sweetener",
-      "monograph": "/herb/yashtimadhu/",
-      "matchedOn": "yasti",
-      "binomial": "Glycyrrhiza glabra",
-      "family": "Fabaceae",
-      "basis": "checked-against-the-formulary",
-      "exactName": true,
-      "correction": {
-        "previously": "/herb/madhu/",
-        "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhu (honey) on the bare name."
-      }
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 10,
-      "name": "Patra",
-      "printedGloss": "tejapatra",
-      "substanceClass": "plant",
-      "monograph": "/herb/tejapatra/",
-      "matchedOn": "tejapatra",
-      "binomial": "Cinnamomum tamala",
-      "family": "Lauraceae",
-      "basis": "printed-gloss, then monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 11,
-      "name": "Padmaka",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/padmaka/",
-      "matchedOn": "Padmaka",
-      "binomial": "Prunus cerasoides",
-      "family": "Rosaceae",
-      "basis": "monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 12,
-      "name": "Padma",
-      "printedGloss": "kamala",
-      "substanceClass": "plant",
-      "monograph": "/herb/kamala-kesara/",
-      "matchedOn": "kamala",
-      "binomial": "Nelumbo nucifera",
-      "family": "Nelumbonaceae",
-      "basis": "printed-gloss, then monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 13,
-      "name": "Kustha",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": null,
-      "matchedOn": null,
-      "binomial": null,
-      "family": null,
-      "basis": "unresolved",
-      "exactName": null
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 14,
-      "name": "Gorocana",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": null,
-      "matchedOn": null,
-      "binomial": null,
-      "family": null,
-      "basis": "unresolved",
-      "exactName": null
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 15,
-      "name": "Nisa",
-      "printedGloss": "haridra",
-      "substanceClass": "plant",
-      "monograph": "/herb/haridra/",
-      "matchedOn": "haridra",
-      "binomial": "Curcuma longa",
-      "family": "Zingiberaceae",
-      "basis": "printed-gloss, then monograph-sanskrit",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 16,
-      "name": "Laksa",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": null,
-      "matchedOn": null,
-      "binomial": null,
-      "family": null,
-      "basis": "unresolved",
-      "exactName": null
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 17,
-      "name": "Daruharidra",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/daruharidra/",
-      "matchedOn": "Daruharidra",
-      "binomial": "Berberis aristata",
-      "family": "Berberidaceae",
-      "basis": "monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 18,
-      "name": "Gairika",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": null,
-      "matchedOn": null,
-      "binomial": null,
-      "family": null,
-      "basis": "unresolved",
-      "exactName": null
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 19,
-      "name": "Nagakesara",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/nagakesara/",
-      "matchedOn": "Nagakesara",
-      "binomial": "Mesua ferrea",
-      "family": "Calophyllaceae",
-      "basis": "monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 20,
-      "name": "Palasa kusuma",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/palasha/",
-      "matchedOn": "Palasa kusuma",
-      "binomial": "Butea monosperma",
-      "family": "Fabaceae",
-      "basis": "monograph-name-approximate",
-      "exactName": false
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 21,
-      "name": "Priyangu",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/priyangu/",
-      "matchedOn": "Priyangu",
-      "binomial": "Callicarpa macrophylla",
-      "family": "Lamiaceae",
-      "basis": "monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 22,
-      "name": "Vatankura",
-      "printedGloss": "nyagrodha",
-      "substanceClass": "plant",
-      "monograph": "/herb/nyagrodha/",
-      "matchedOn": "nyagrodha",
-      "binomial": "Ficus benghalensis",
-      "family": "Moraceae",
-      "basis": "printed-gloss, then monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 23,
-      "name": "Malati",
-      "printedGloss": "jati",
-      "substanceClass": "plant",
-      "monograph": "/herb/jati/",
-      "matchedOn": "jati",
-      "binomial": "Jasminum officinale",
-      "family": "Oleaceae",
-      "basis": "printed-gloss, then monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 24,
-      "name": "Madhucchista",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": null,
-      "matchedOn": null,
-      "binomial": null,
-      "family": null,
-      "basis": "unresolved",
-      "exactName": null
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 25,
-      "name": "Sarsapa",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": null,
-      "matchedOn": null,
-      "binomial": null,
-      "family": null,
-      "basis": "unresolved",
-      "exactName": null
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 26,
-      "name": "Surabhi",
-      "printedGloss": "rasna",
-      "substanceClass": "plant",
-      "monograph": "/herb/rasna/",
-      "matchedOn": "rasna",
-      "binomial": "Pluchea lanceolata",
-      "family": "Asteraceae",
-      "basis": "printed-gloss, then monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 27,
-      "name": "Vaca",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/vacha/",
-      "matchedOn": "Vaca",
-      "binomial": "Acorus calamus",
-      "family": "Acoraceae",
-      "basis": "monograph-name",
-      "exactName": true
-    },
-    {
-      "formulation": "kumkumadi-thailam",
-      "printedIn": "Part I, 8:8",
-      "n": 28,
-      "name": "Payas",
-      "printedGloss": "godugdha",
-      "substanceClass": "plant",
-      "monograph": "/herb/godugdha/",
-      "matchedOn": "godugdha",
-      "binomial": null,
-      "family": null,
-      "basis": "checked-against-the-formulary",
-      "exactName": true,
-      "correction": {
-        "previously": "/herb/gavedhuka/",
-        "evidence": "Printed gloss godugdha (cow milk). The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match; the godugdha page is cow milk."
-      }
-    },
-    {
-      "formulation": "kumkumadi-thailam",
       "printedIn": "Part I, 8:8",
       "n": 29,
       "name": "Taila",

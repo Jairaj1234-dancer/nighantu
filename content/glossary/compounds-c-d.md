@@ -853,12 +853,11 @@ answer: "Phytochemical compounds (C-D) is a reference glossary of 73 entries dra
 
 ### Crocetin {#crocetin}
 
-*Found in 4 entries across the catalogue*
+*Found in 3 entries across the catalogue*
 
 #### Ayurveda
 
 - [Kumkumadi Tailam](/formulation/kumkumadi-tailam/), *Polyherbal formulation ([Kumkumadi Tailam](/formulation/kumkumadi-tailam/)) - primary ingredient: Crocus sativus L. ([Saffron](/herb/saffron/)/Kumkuma)*
-- [Kumkumadi Thailam](/formulation/kumkumadi-thailam/)
 - [Saffron](/herb/saffron/), *Crocus sativus*
 
 #### Often Found With
@@ -874,12 +873,11 @@ answer: "Phytochemical compounds (C-D) is a reference glossary of 73 entries dra
 
 ### Crocin {#crocin}
 
-*Found in 4 entries across the catalogue*
+*Found in 3 entries across the catalogue*
 
 #### Ayurveda
 
 - [Kumkumadi Tailam](/formulation/kumkumadi-tailam/), *Polyherbal formulation ([Kumkumadi Tailam](/formulation/kumkumadi-tailam/)) - primary ingredient: Crocus sativus L. ([Saffron](/herb/saffron/)/Kumkuma)*
-- [Kumkumadi Thailam](/formulation/kumkumadi-thailam/)
 - [Saffron](/herb/saffron/), *Crocus sativus*
 
 #### Often Found With

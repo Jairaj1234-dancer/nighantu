@@ -883,36 +883,6 @@
    "evidence": "Printed gloss godugdha (cow milk). The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match; the godugdha page is cow milk."
   },
   {
-   "formulation": "kumkumadi-thailam",
-   "n": 6,
-   "name": "Kaliyaka",
-   "wrong": [
-    "/herb/apamarga/"
-   ],
-   "monograph": null,
-   "evidence": "AFI Part I list of plant drugs: agaru = Aquilaria agallocha (OCR lines 38080, 41912); API Vol. IV Agaru = Aquilaria agallocha. The link went to apamarga (Achyranthes aspera) on an approximate name match. No Aquilaria page exists here."
-  },
-  {
-   "formulation": "kumkumadi-thailam",
-   "n": 9,
-   "name": "Madhu",
-   "wrong": [
-    "/herb/madhu/"
-   ],
-   "monograph": "/herb/yashtimadhu/",
-   "evidence": "Printed gloss yasti; AFI Part I list of plant drugs: yastimadhu = Glycyrrhiza glabra; part printed Rt. The link went to madhu (honey) on the bare name."
-  },
-  {
-   "formulation": "kumkumadi-thailam",
-   "n": 28,
-   "name": "Payas",
-   "wrong": [
-    "/herb/gavedhuka/"
-   ],
-   "monograph": "/herb/godugdha/",
-   "evidence": "Printed gloss godugdha (cow milk). The link went to gavedhuka (Coix lacryma-jobi) on an approximate name match; the godugdha page is cow milk."
-  },
-  {
    "formulation": "madhusnuhi-rasayana",
    "n": 16,
    "name": "Krsna jiraka",
