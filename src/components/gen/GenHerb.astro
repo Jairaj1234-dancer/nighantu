@@ -3,10 +3,11 @@
  * Page for one plant built from its data record (src/data/gen/herbs-gen.json, read through
  * src/lib/gen-herb.ts).
  *
- * The page reports what its sources print: the accepted botanical name (Plants of the World Online,
- * World Flora Online), the Pharmacopoeia monographs for each part with the rasa, guna, virya,
- * vipaka and karma they give, the formulations they name and the dose they print, and the classical
- * nighantu verses that name the plant. Pharmacopoeia values are given as printed, part by part; a
+ * The page reports what its sources print: the accepted botanical name (World Flora Online), the
+ * Pharmacopoeia monographs for each part with the rasa, guna, virya, vipaka and karma they give, the
+ * formulations they name, the dose they print with any caution or processing note the monograph
+ * prints beside it (quoted in the monograph's own words), and the classical nighantu verses that
+ * name the plant. Pharmacopoeia values are given as printed, part by part; a
  * value the scan text does not give legibly is left out rather than guessed. It adds no statement of
  * what the plant is for. A block with nothing in it is not printed.
  */
@@ -15,7 +16,7 @@ import Crumbs from '../Crumbs.astro';
 import LinksOut from '../LinksOut.astro';
 import { pageDates } from '../../lib/dates';
 import { SITE_NAME, abs, rel } from '../../lib/site';
-import { rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, type GenRecord } from '../../lib/gen-herb';
+import { rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, cautionText, afiPhrase, synNotShown, NO_DOSE_SHOWN, type GenRecord } from '../../lib/gen-herb';
 
 interface Props { rec: GenRecord; familyHref?: string; sameFamily: { href: string; label: string }[] }
 const { rec, familyHref, sameFamily } = Astro.props;
@@ -32,11 +33,11 @@ const sat = rowsOf(rec, 'satGana');
 const afi = rowsOf(rec, 'afiPlantList');
 const alt = (d.names?.alt ?? []).filter((n: string) => n !== d.title && n !== d.names?.sa);
 const answer = herbAnswer(rec);
-const lsid = acc.powo.replace(/^.*names:/, '');
+const synMore = synNotShown(rec);
 const hasProps = rows.some((r) => r.rasa || r.guna || r.virya || r.vipaka);
 const withKarma = rows.filter((r) => r.karma?.length);
 const withForms = rows.filter((r) => r.formulations?.length);
-const withDose = rows.filter((r) => r.dose);
+const withDose = rows.filter((r) => r.dose || r.cautions?.length);
 const withCons = rows.filter((r) => r.constituents);
 const cell = (xs?: string[]) => (xs?.length ? xs.join(', ') : '');
 const description = `${d.title}${d.names?.sa && d.names.sa !== d.title ? ` (${d.names.sa})` : ''}, ${acc.name}${acc.family ? ` (${acc.family})` : ''}: ${mons.length ? `the Ayurvedic Pharmacopoeia of India monograph${mons.length > 1 ? 's' : ''} for the ${mons.map((r) => r.part).join(', ')}, with rasa, guna, virya and vipaka as printed` : 'its official identity'}${locs.length ? ', and the classical nighantu verses that name it' : ''}.`;
@@ -51,11 +52,8 @@ const jsonld = [
     description: answer,
     url: abs(canonical),
     inDefinedTermSet: { '@type': 'DefinedTermSet', name: SITE_NAME, url: abs('/') },
-    identifier: [
-      { '@type': 'PropertyValue', propertyID: 'IPNI', value: lsid },
-      { '@type': 'PropertyValue', propertyID: 'WFO', value: wfo.id },
-    ],
-    about: { '@type': 'Taxon', name: acc.name, taxonRank: 'species', sameAs: [acc.powo, wfo.url] },
+    identifier: [{ '@type': 'PropertyValue', propertyID: 'WFO', value: wfo.id }],
+    about: { '@type': 'Taxon', name: acc.name, taxonRank: 'species', sameAs: [wfo.url] },
     citation: Object.values(d.sources).filter((s: any) => s.url).map((s: any) => ({ '@type': 'CreativeWork', name: s.label, url: s.url })),
   },
   {
@@ -111,12 +109,12 @@ const groups = [
     <caption>Key facts</caption>
     <tbody>
       {d.names?.sa && <tr><th scope="row">Sanskrit name</th><td>{d.names.sa}{alt.length > 0 && <span class="date-src">Also: {alt.join(', ')}</span>}</td></tr>}
-      <tr><th scope="row">Accepted botanical name</th><td><i>{acc.withAuthor}</i><span class="date-src"><a href={acc.powo} rel="noopener">Plants of the World Online</a> · <a href={wfo.url} rel="noopener">World Flora Online</a></span></td></tr>
+      <tr><th scope="row">Accepted botanical name</th><td><i>{acc.withAuthor}</i><span class="date-src"><a href={wfo.url} rel="noopener">World Flora Online</a></span></td></tr>
       {acc.family && <tr><th scope="row">Family</th><td>{familyHref ? <a href={rel(familyHref)}>{acc.family}</a> : acc.family}</td></tr>}
-      {acc.printedAs && <tr><th scope="row">Name printed in the Pharmacopoeia</th><td><i>{acc.printedAs}</i>; the botanical checklists accept the name <i>{acc.name}</i></td></tr>}
+      {acc.printedAs && <tr><th scope="row">Name printed in the Pharmacopoeia</th><td><i>{acc.printedAs}</i>; World Flora Online accepts the name <i>{acc.name}</i></td></tr>}
       {mons.length > 0 && <tr><th scope="row">Pharmacopoeia monographs</th><td>Ayurvedic Pharmacopoeia of India, Part I: {mons.map((r) => `${r.title} (${r.part}), Vol ${r.vol}`).join('; ')}</td></tr>}
-      {syn.length > 0 && <tr><th scope="row">Sanskrit synonyms, as the Pharmacopoeia prints them</th><td>{syn.join(', ')}</td></tr>}
-      {afi.length > 0 && <tr><th scope="row">Ayurvedic Formulary of India</th><td>{afi.map((a) => `Part ${a.value.part}, list of plant drugs used in the formulations, serial ${a.value.sl} (printed as ${a.value.printedName})`).join('; ')}</td></tr>}
+      {syn.length > 0 && <tr><th scope="row">Sanskrit synonyms, as the Pharmacopoeia prints them</th><td>{syn.join(', ')}{synMore && <span class="muted"> ({synMore})</span>}</td></tr>}
+      {afi.length > 0 && <tr><th scope="row">Ayurvedic Formulary of India</th><td>{afi.map((a) => afiPhrase(a.value)).join('; ')}</td></tr>}
       {locs.length > 0 && <tr><th scope="row">Classical texts that name it</th><td>{[...new Set(locs.map((l) => l.value.text))].join(', ')}</td></tr>}
     </tbody>
   </table>
@@ -179,9 +177,20 @@ const groups = [
   {withDose.length > 0 && (
     <>
       <h2 id="dose">Dose, as printed</h2>
-      <p>The Pharmacopoeia's figures, reported as text. They are not advice.</p>
+      <p>
+        The Pharmacopoeia's figures, reported as text. They are not advice. Where the monograph prints a caution or a
+        processing note for the drug, it is quoted beside the figure in the monograph's own words.
+      </p>
       <dl class="facts-list">
-        {withDose.map((r) => <><dt>{r.part[0].toUpperCase() + r.part.slice(1)} (Vol {r.vol})</dt><dd>{r.dose}</dd></>)}
+        {withDose.map((r) => (
+          <>
+            <dt>{r.part[0].toUpperCase() + r.part.slice(1)} (Vol {r.vol})</dt>
+            <dd>
+              {r.dose ?? <span class="muted">{NO_DOSE_SHOWN}</span>}
+              {(r.cautions?.length ?? 0) > 0 && <span class="src-quote"> {cautionText(r)} <span class="muted">(Ayurvedic Pharmacopoeia of India, Part I, Vol {r.vol}, {r.title}, {r.part})</span></span>}
+            </dd>
+          </>
+        ))}
       </dl>
     </>
   )}
@@ -250,4 +259,5 @@ const groups = [
   .gen-herb dl.facts-list dt { font-weight: 600; margin-top: .5rem; }
   .gen-herb dl.facts-list dd { margin: 0 0 .35rem; }
   .gen-herb tbody th { text-align: left; font-weight: 600; }
+  .gen-herb .src-quote { display: block; margin-top: .25rem; }
 </style>

@@ -2,7 +2,7 @@
  * Herb pages built from data records (src/data/gen/herbs-gen.json): one record per plant, built
  * from its official identity (an Ayurvedic Pharmacopoeia of India monograph, the Ayurvedic Formulary
  * of India list of plant drugs, or NAMASTE Standard Ayurveda Terminology), its accepted botanical
- * name, and the classical nighantu verses that describe it. The templates read records only through
+ * name as World Flora Online gives it, and the classical nighantu verses that describe it. The templates read records only through
  * this module.
  *
  * Every printed fact is a row of `facts` naming its source and locator. Pharmacopoeia facts carry the
@@ -31,6 +31,8 @@ export interface PartRow {
   karma?: string[]; formulations?: { name: string; href?: string }[]; notLegible?: number; dose?: string; constituents?: string;
   /** Terms of a property cell that the scan text garbles: counted, never guessed. */
   illegible?: Record<string, number>;
+  /** Cautions and processing notes the monograph itself prints, quoted line by line, with where they stand. */
+  cautions?: { where: string; lines: string[] }[];
   /** Set on a row for one part inside a monograph that covers several parts and prints values for each (root, stem). */
   sub?: { part: string; of: string };
 }
@@ -66,6 +68,7 @@ export function partRows(rec: GenRecord): PartRow[] {
     if (f.field === 'formulations') { r.formulations = v.names; r.notLegible = v.notLegible; }
     if (f.field === 'dose') r.dose = v.text;
     if (f.field === 'constituents') r.constituents = v.text;
+    if (f.field === 'caution') r.cautions = [...(r.cautions ?? []), { where: v.where, lines: v.lines }];
   }
   return mons.flatMap((m) => [m, ...[...subs.values()].filter((s) => s.loc.startsWith(`${m.loc}, `))]);
 }
@@ -80,6 +83,29 @@ export function propCell(r: PartRow, field: 'rasa' | 'guna' | 'virya' | 'vipaka'
   const more = n ? `${n} more ${n === 1 ? 'term' : 'terms'} not legible in the scan text` : '';
   if (xs?.length) return more ? `${xs.join(', ')} (${more})` : xs.join(', ');
   return more ? `${n === 1 ? 'one term' : `${n} terms`}, not legible in the scan text` : 'none in the scan text';
+}
+
+/** The monograph's own cautions for a part, as one sentence of quoted lines: printed under the dose: "…" "…". */
+export function cautionText(r: PartRow): string {
+  return (r.cautions ?? []).map((c) => `The monograph prints, ${c.where}: ${c.lines.map((l) => `\u201C${l}\u201D`).join(' ')}`).join(' ');
+}
+
+/** What stands in the dose cell of a part whose monograph prints a caution but whose dose figure is not shown. */
+export const NO_DOSE_SHOWN = 'No dose figure is shown here: the scan text does not give it with certainty.';
+
+/** One Formulary list row: "Part I, list of plant drugs used in the formulations, serial 497 (printed as kucila, main name visamusti)". */
+export function afiPhrase(v: { part: string; sl: string; printedName?: string | null; mainName?: string }): string {
+  const bits = [
+    v.printedName ? `printed as ${v.printedName}` : 'entry name not legible in the scan text',
+    v.mainName ? `main name ${v.mainName}` : '',
+  ].filter(Boolean);
+  return `Part ${v.part}, list of plant drugs used in the formulations, serial ${v.sl} (${bits.join(', ')})`;
+}
+
+/** "(1 more name is not shown: the scan text does not give it with certainty)" for a synonym row, or ''. */
+export function synNotShown(rec: GenRecord): string {
+  const n = valueOf(rec, 'sanskritSynonymsNotShown')?.count ?? 0;
+  return n ? `${n} more ${n === 1 ? 'name is not shown: the scan text does not give it' : 'names are not shown: the scan text does not give them'} with certainty` : '';
 }
 
 /** "leaf (Vol I) and root (Vol III)" */

@@ -66,11 +66,8 @@ function herbDoc(rec: any): Record<string, unknown> {
     url: abs(selfUrl),
     description: herbAnswer(rec),
     inDefinedTermSet: { '@type': 'DefinedTermSet', name: SITE_NAME, url: abs('/') },
-    identifier: [
-      { '@type': 'PropertyValue', propertyID: 'IPNI', value: String(acc.powo).replace(/^.*names:/, '') },
-      { '@type': 'PropertyValue', propertyID: 'WFO', value: wfo.id },
-    ],
-    about: { '@type': 'Taxon', name: acc.name, taxonRank: 'species', sameAs: [acc.powo, wfo.url] },
+    identifier: [{ '@type': 'PropertyValue', propertyID: 'WFO', value: wfo.id }],
+    about: { '@type': 'Taxon', name: acc.name, taxonRank: 'species', sameAs: [wfo.url] },
     mainEntityOfPage: {
       '@type': 'WebPage',
       url: abs(selfUrl),

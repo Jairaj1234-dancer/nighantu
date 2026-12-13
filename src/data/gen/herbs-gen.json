@@ -108,6 +108,19 @@
     "loc": "Part I, Vol I, monograph Karavira (leaf)"
    },
    {
+    "field": "caution",
+    "value": {
+     "part": "leaf",
+     "where": "under the dose",
+     "lines": [
+      "*Dose should not exceed the higher limit",
+      "NOTE-Sodhana of this drug is to be done before use as described in the appendix."
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Karavira (leaf)"
+   },
+   {
     "field": "constituents",
     "value": {
      "part": "leaf",
@@ -228,6 +241,16 @@
     "loc": "Part I, Vol III, monograph Karavira (root)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Hayamaraka",
+     "Harapriya",
+     "Asvamara"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Karavira (leaf)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -256,7 +279,7 @@
     "value": {
      "part": "II",
      "sl": "52",
-     "printedName": "karavira"
+     "printedName": "Karavira"
     },
     "src": "afi-2",
     "loc": "Part II, list of plant drugs, Sl. 52"
@@ -277,20 +300,19 @@
      "name": "Nerium oleander",
      "withAuthor": "Nerium oleander L.",
      "family": "Apocynaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80460-1",
      "printedAs": "Nerium indicum"
     },
-    "src": "powo",
-    "loc": "IPNI 80460-1"
+    "src": "wfo",
+    "loc": "wfo-0000251577, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000251577-2025-12",
+     "id": "wfo-0000251577-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000251577"
     },
     "src": "wfo",
-    "loc": "wfo-0000251577-2025-12"
+    "loc": "wfo-0000251577-2026-06"
    }
   ],
   "sources": {
@@ -315,19 +337,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-bhallataka",
@@ -444,11 +462,32 @@
     "loc": "Part I, Vol II, monograph Bhallataka (fruit)"
    },
    {
+    "field": "caution",
+    "value": {
+     "part": "fruit",
+     "where": "with the dose",
+     "lines": [
+      "Note - For Bhallataka sodhan see A.F.I., Part-I"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Bhallataka (fruit)"
+   },
+   {
     "field": "constituents",
     "value": {
      "part": "fruit",
      "text": "A Tarry Oil containing Anacardic Acid, Non-Volatile Alcohol (Cardol)"
     },
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Bhallataka (fruit)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Aruskara",
+     "Bhallata"
+    ],
     "src": "api",
     "loc": "Part I, Vol II, monograph Bhallataka (fruit)"
    },
@@ -525,20 +564,19 @@
      "name": "Semecarpus anacardium",
      "withAuthor": "Semecarpus anacardium L.f.",
      "family": "Anacardiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71196-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 71196-1"
+    "src": "wfo",
+    "loc": "wfo-0000434831, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000434831-2025-12",
+     "id": "wfo-0000434831-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000434831"
     },
     "src": "wfo",
-    "loc": "wfo-0000434831-2025-12"
+    "loc": "wfo-0000434831-2026-06"
    }
   ],
   "sources": {
@@ -558,19 +596,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-gunja",
@@ -671,6 +705,28 @@
       }
      ],
      "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Gunja (seed)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "seed",
+     "text": "60-180 mg of the drug in powder form*"
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Gunja (seed)"
+   },
+   {
+    "field": "caution",
+    "value": {
+     "part": "seed",
+     "where": "under the dose",
+     "lines": [
+      "Note: Sodhana of this drug is to be done before use as described in the Appendix.",
+      "* The dose should not exceed the higher limits."
+     ]
     },
     "src": "api",
     "loc": "Part I, Vol I, monograph Gunja (seed)"
@@ -788,6 +844,15 @@
     "loc": "Part I, Vol II, monograph Gunja (root)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Raktika",
+     "Kakananti"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Gunja (seed)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -828,7 +893,8 @@
     "value": {
      "part": "I",
      "sl": "510",
-     "printedName": "kunni"
+     "printedName": "kunni",
+     "mainName": "gunja"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 510"
@@ -839,20 +905,19 @@
      "name": "Abrus precatorius",
      "withAuthor": "Abrus precatorius L.",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:469605-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 469605-1"
+    "src": "wfo",
+    "loc": "wfo-0000178702, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000178702-2025-12",
+     "id": "wfo-0000178702-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000178702"
     },
     "src": "wfo",
-    "loc": "wfo-0000178702-2025-12"
+    "loc": "wfo-0000178702-2026-06"
    }
   ],
   "sources": {
@@ -873,19 +938,15 @@
     "url": "https://archive.org/details/b32232184",
     "ledger": "S044"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-kasha",
@@ -1017,6 +1078,15 @@
     "loc": "Part I, Vol III, monograph Kasa (root stock)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Kasa",
+     "Svetacamara"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Kasa (root stock)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -1045,7 +1115,7 @@
     "value": {
      "part": "II",
      "sl": "63",
-     "printedName": "kasa"
+     "printedName": "Kasa"
     },
     "src": "afi-2",
     "loc": "Part II, list of plant drugs, Sl. 63"
@@ -1076,20 +1146,19 @@
      "name": "Saccharum spontaneum",
      "withAuthor": "Saccharum spontaneum L.",
      "family": "Poaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:420031-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 420031-1"
+    "src": "wfo",
+    "loc": "wfo-0000896738, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000896738-2025-12",
+     "id": "wfo-0000896738-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000896738"
     },
     "src": "wfo",
-    "loc": "wfo-0000896738-2025-12"
+    "loc": "wfo-0000896738-2026-06"
    }
   ],
   "sources": {
@@ -1114,19 +1183,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-agaru",
@@ -1144,7 +1209,7 @@
      "title": "Agaru",
      "part": "heart wood",
      "printedName": "Aquilaria agallocha",
-     "family": "Thymelacaceae"
+     "family": "Thymelaeaceae"
     },
     "src": "api",
     "loc": "Part I, Vol IV, monograph Agaru (heart wood)"
@@ -1270,6 +1335,16 @@
     "loc": "Part I, Vol IV, monograph Agaru (heart wood)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Aguru",
+     "Lauha",
+     "Krmija"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol IV, monograph Agaru (heart wood)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -1309,7 +1384,8 @@
     "value": {
      "part": "I",
      "sl": "12",
-     "printedName": "aguru"
+     "printedName": "aguru",
+     "mainName": "agaru"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 12"
@@ -1319,7 +1395,8 @@
     "value": {
      "part": "I",
      "sl": "26",
-     "printedName": "agaru"
+     "printedName": null,
+     "mainName": "agaru"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 26"
@@ -1350,20 +1427,19 @@
      "name": "Aquilaria malaccensis",
      "withAuthor": "Aquilaria malaccensis Lam.",
      "family": "Thymelaeaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:830835-1",
      "printedAs": "Aquilaria agallocha"
     },
-    "src": "powo",
-    "loc": "IPNI 830835-1"
+    "src": "wfo",
+    "loc": "wfo-0001142510, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001142510-2025-12",
+     "id": "wfo-0001142510-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001142510"
     },
     "src": "wfo",
-    "loc": "wfo-0001142510-2025-12"
+    "loc": "wfo-0001142510-2026-06"
    }
   ],
   "sources": {
@@ -1388,19 +1464,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-nicula",
@@ -1498,7 +1570,7 @@
        "href": "/formulation/maha-pancagavya-ghrita/"
       },
       {
-       "name": "Laksmi Vilasa Rasa"
+       "name": "Laksmi Vilasa Rasa (Naradiya)"
       },
       {
        "name": "Nyagrodhadi Gana Kvatha"
@@ -1524,6 +1596,15 @@
      "part": "fruit",
      "text": "Saponins and Sapogenins"
     },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Nicula (fruit)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Hijjala",
+     "Vidula"
+    ],
     "src": "api",
     "loc": "Part I, Vol III, monograph Nicula (fruit)"
    },
@@ -1576,20 +1657,19 @@
      "name": "Barringtonia acutangula",
      "withAuthor": "Barringtonia acutangula Gaertn.",
      "family": "Lecythidaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:591177-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 591177-1"
+    "src": "wfo",
+    "loc": "wfo-0000774811, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000774811-2025-12",
+     "id": "wfo-0000774811-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000774811"
     },
     "src": "wfo",
-    "loc": "wfo-0000774811-2025-12"
+    "loc": "wfo-0000774811-2026-06"
    }
   ],
   "sources": {
@@ -1610,19 +1690,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-sarala",
@@ -1962,6 +2038,15 @@
     "loc": "Part I, Vol V, monograph Sarala (exudate)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Pita Vrksa",
+     "Surabhidaruka"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarala (root)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -2014,20 +2099,19 @@
      "name": "Pinus roxburghii",
      "withAuthor": "Pinus roxburghii Sarg.",
      "family": "Pinaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:677098-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 677098-1"
+    "src": "wfo",
+    "loc": "wfo-0000481557, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000481557-2025-12",
+     "id": "wfo-0000481557-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000481557"
     },
     "src": "wfo",
-    "loc": "wfo-0000481557-2025-12"
+    "loc": "wfo-0000481557-2026-06"
    }
   ],
   "sources": {
@@ -2039,12 +2123,8 @@
     "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
     "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "dcs": {
@@ -2055,7 +2135,7 @@
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-amrataka",
@@ -2269,6 +2349,16 @@
     "loc": "Part I, Vol III, monograph Amrata (stem)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Amrataka",
+     "Markatamrah",
+     "Kapitana"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Amrata (stem)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -2308,20 +2398,19 @@
      "name": "Spondias pinnata",
      "withAuthor": "Spondias pinnata (L.f.) Kurz",
      "family": "Anacardiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71489-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 71489-1"
+    "src": "wfo",
+    "loc": "wfo-0001049363, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001049363-2025-12",
+     "id": "wfo-0001049363-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001049363"
     },
     "src": "wfo",
-    "loc": "wfo-0001049363-2025-12"
+    "loc": "wfo-0001049363-2026-06"
    }
   ],
   "sources": {
@@ -2341,19 +2430,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-dhattura",
@@ -2616,6 +2701,18 @@
     "loc": "Part I, Vol IV, monograph Dhattura (whole plant)"
    },
    {
+    "field": "caution",
+    "value": {
+     "part": "whole plant",
+     "where": "in the description of the seed",
+     "lines": [
+      "taste, bitter and acrid (warning -poisonous)."
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol IV, monograph Dhattura (whole plant)"
+   },
+   {
     "field": "constituents",
     "value": {
      "part": "whole plant",
@@ -2651,7 +2748,8 @@
     "value": {
      "part": "I",
      "sl": "939",
-     "printedName": "unmatta"
+     "printedName": "unmatta",
+     "mainName": "dhattura"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 939"
@@ -2662,20 +2760,19 @@
      "name": "Datura metel",
      "withAuthor": "Datura metel L.",
      "family": "Solanaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:314739-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 314739-2"
+    "src": "wfo",
+    "loc": "wfo-0001021339, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001021339-2025-12",
+     "id": "wfo-0001021339-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001021339"
     },
     "src": "wfo",
-    "loc": "wfo-0001021339-2025-12"
+    "loc": "wfo-0001021339-2026-06"
    }
   ],
   "sources": {
@@ -2692,19 +2789,15 @@
     "url": "https://archive.org/details/b32232184",
     "ledger": "S044"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-karamarda",
@@ -2722,7 +2815,7 @@
      "title": "Karamarda",
      "part": "stem bark",
      "printedName": "Carissa carandas",
-     "family": null
+     "family": "Apocynaceae"
     },
     "src": "api",
     "loc": "Part I, Vol II, monograph Karamarda (stem bark)"
@@ -2889,6 +2982,15 @@
     "loc": "Part I, Vol III, monograph Karamarda (root)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Karamla",
+     "Karamardaka"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Karamarda (root)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -2928,20 +3030,19 @@
      "name": "Carissa carandas",
      "withAuthor": "Carissa carandas L.",
      "family": "Apocynaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77691-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 77691-1"
+    "src": "wfo",
+    "loc": "wfo-0000803077, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000803077-2025-12",
+     "id": "wfo-0000803077-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000803077"
     },
     "src": "wfo",
-    "loc": "wfo-0000803077-2025-12"
+    "loc": "wfo-0000803077-2026-06"
    }
   ],
   "sources": {
@@ -2961,19 +3062,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-phalgu",
@@ -3187,6 +3284,16 @@
     "loc": "Part I, Vol III, monograph Phalgu (root)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Kakodumbur",
+     "Malayu",
+     "Malpu"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Phalgu (fruit)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Amarakośa",
@@ -3234,20 +3341,19 @@
      "name": "Ficus hispida",
      "withAuthor": "Ficus hispida L.f.",
      "family": "Moraceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:852981-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 852981-1"
+    "src": "wfo",
+    "loc": "wfo-0000688701, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000688701-2025-12",
+     "id": "wfo-0000688701-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000688701"
     },
     "src": "wfo",
-    "loc": "wfo-0000688701-2025-12"
+    "loc": "wfo-0000688701-2026-06"
    }
   ],
   "sources": {
@@ -3268,19 +3374,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-sahacara",
@@ -3424,22 +3526,23 @@
     "field": "locator",
     "value": {
      "text": "Madanapāla Nighaṇṭu",
-     "place": "Abhayādivarga",
+     "place": "Abhayādi varga (1)",
      "verses": "301",
-     "numbering": "DCS"
+     "numbering": "DCS",
+     "href": "/text/madanapala-nighantu/abhayadi/"
     },
     "src": "dcs",
-    "loc": "MPālNigh, Abhayādivarga, counters 301"
+    "loc": "MPālNigh, Abhayādi varga, counters 301"
    },
    {
     "field": "afiPlantList",
     "value": {
      "part": "II",
-     "sl": "271",
-     "printedName": "sarsapa"
+     "sl": "260",
+     "printedName": "Sahacara"
     },
     "src": "afi-2",
-    "loc": "Part II, list of plant drugs, Sl. 271"
+    "loc": "Part II, list of plant drugs, Sl. 260"
    },
    {
     "field": "acceptedName",
@@ -3447,20 +3550,19 @@
      "name": "Barleria prionitis",
      "withAuthor": "Barleria prionitis L.",
      "family": "Acanthaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:46147-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 46147-1"
+    "src": "wfo",
+    "loc": "wfo-0000560485, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000560485-2025-12",
+     "id": "wfo-0000560485-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000560485"
     },
     "src": "wfo",
-    "loc": "wfo-0000560485-2025-12"
+    "loc": "wfo-0000560485-2026-06"
    }
   ],
   "sources": {
@@ -3477,19 +3579,15 @@
     "url": "https://archive.org/details/b32232172",
     "ledger": "S045"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-trayamana",
@@ -3654,7 +3752,8 @@
     "value": {
      "part": "I",
      "sl": "656",
-     "printedName": "palani"
+     "printedName": "palani",
+     "mainName": "trayamana"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 656"
@@ -3665,20 +3764,19 @@
      "name": "Gentiana kurroo",
      "withAuthor": "Gentiana kurroo Royle",
      "family": "Gentianaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368382-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 368382-1"
+    "src": "wfo",
+    "loc": "wfo-0000697800, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000697800-2025-12",
+     "id": "wfo-0000697800-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000697800"
     },
     "src": "wfo",
-    "loc": "wfo-0000697800-2025-12"
+    "loc": "wfo-0000697800-2026-06"
    }
   ],
   "sources": {
@@ -3699,28 +3797,24 @@
     "url": "https://archive.org/details/b32232184",
     "ledger": "S044"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-ajagandha",
   "slug": "ajagandha",
   "title": "Ajagandha",
   "names": {
-   "sa": "ajagandhā",
+   "sa": "Ajagandhā",
    "alt": [
-    "ajagandhā"
+    "Ajagandhā"
    ]
   },
   "facts": [
@@ -3830,6 +3924,14 @@
     "loc": "Part I, Vol I, monograph Ajagandha (seed)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Pasugandha"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Ajagandha (seed)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -3868,7 +3970,8 @@
     "value": {
      "part": "I",
      "sl": "670",
-     "printedName": "pasugandha"
+     "printedName": "pasugandha",
+     "mainName": "ajagandha"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 670"
@@ -3899,20 +4002,19 @@
      "name": "Cleome gynandra",
      "withAuthor": "Cleome gynandra L.",
      "family": "Cleomaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60518-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 60518-2"
+    "src": "wfo",
+    "loc": "wfo-0000611317, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000611317-2025-12",
+     "id": "wfo-0000611317-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000611317"
     },
     "src": "wfo",
-    "loc": "wfo-0000611317-2025-12"
+    "loc": "wfo-0000611317-2026-06"
    }
   ],
   "sources": {
@@ -3933,19 +4035,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13",
+  "checkedOn": "2026-12-14",
   "sourceNotes": [
    "Family as World Flora Online places Cleome gynandra L. (wfo-0000611317): Cleomaceae. The Pharmacopoeia prints the older family name Capparidaceae."
   ]
@@ -3955,9 +4053,9 @@
   "slug": "jayanti",
   "title": "Jayanti",
   "names": {
-   "sa": "jayantī",
+   "sa": "Jayantī",
    "alt": [
-    "jayantī"
+    "Jayantī"
    ]
   },
   "facts": [
@@ -4086,20 +4184,19 @@
      "name": "Sesbania sesban",
      "withAuthor": "Sesbania sesban (L.) Merr.",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518533-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 518533-1"
+    "src": "wfo",
+    "loc": "wfo-0000178461, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000178461-2025-12",
+     "id": "wfo-0000178461-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000178461"
     },
     "src": "wfo",
-    "loc": "wfo-0000178461-2025-12"
+    "loc": "wfo-0000178461-2026-06"
    }
   ],
   "sources": {
@@ -4111,19 +4208,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-shami",
@@ -4271,20 +4364,19 @@
      "name": "Prosopis cineraria",
      "withAuthor": "Prosopis cineraria (L.) Druce",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:515801-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 515801-1"
+    "src": "wfo",
+    "loc": "wfo-0000185047, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000185047-2025-12",
+     "id": "wfo-0000185047-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000185047"
     },
     "src": "wfo",
-    "loc": "wfo-0000185047-2025-12"
+    "loc": "wfo-0000185047-2026-06"
    }
   ],
   "sources": {
@@ -4300,19 +4392,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-ativisha",
@@ -4332,7 +4420,7 @@
      "title": "Ativisa",
      "part": "root",
      "printedName": "Aconitum heterophyllum",
-     "family": null
+     "family": "Ranunculaceae"
     },
     "src": "api",
     "loc": "Part I, Vol I, monograph Ativisa (root)"
@@ -4453,6 +4541,16 @@
     "loc": "Part I, Vol I, monograph Ativisa (root)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Aruna",
+     "Ghunapriya",
+     "Visa"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Ativisa (root)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -4525,20 +4623,19 @@
      "name": "Aconitum heterophyllum",
      "withAuthor": "Aconitum heterophyllum Wall.",
      "family": "Ranunculaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:707427-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 707427-1"
+    "src": "wfo",
+    "loc": "wfo-0000517373, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000517373-2025-12",
+     "id": "wfo-0000517373-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000517373"
     },
     "src": "wfo",
-    "loc": "wfo-0000517373-2025-12"
+    "loc": "wfo-0000517373-2026-06"
    }
   ],
   "sources": {
@@ -4558,19 +4655,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-darbha",
@@ -4700,6 +4793,18 @@
     "loc": "Part I, Vol V, monograph Darbha (root)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Yajnamula",
+     "Ulu",
+     "Kutuka",
+     "Kharadarbha",
+     "Svetadarbha"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Darbha (root)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Amarakośa",
@@ -4737,20 +4842,19 @@
      "name": "Imperata cylindrica",
      "withAuthor": "Imperata cylindrica (L.) Raeusch.",
      "family": "Poaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30138371-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 30138371-2"
+    "src": "wfo",
+    "loc": "wfo-0000875631, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000875631-2025-12",
+     "id": "wfo-0000875631-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000875631"
     },
     "src": "wfo",
-    "loc": "wfo-0000875631-2025-12"
+    "loc": "wfo-0000875631-2026-06"
    }
   ],
   "sources": {
@@ -4767,19 +4871,15 @@
     "url": "https://archive.org/details/b32232184",
     "ledger": "S044"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-kakajangha",
@@ -4798,7 +4898,7 @@
      "vol": "III",
      "title": "Kakajangha",
      "part": "root",
-     "printedName": "Peristrophe bicalyculala",
+     "printedName": "Peristrophe bicalyculata",
      "family": "Acanthaceae"
     },
     "src": "api",
@@ -4992,6 +5092,18 @@
     "loc": "Part I, Vol V, monograph Kakajangha (seed)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Nadikanta",
+     "Kakatikta",
+     "Pracibala",
+     "Sulomasa",
+     "Vayasajangha"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kakajangha (seed)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -5033,20 +5145,19 @@
      "name": "Dicliptera paniculata",
      "withAuthor": "Dicliptera paniculata (Forssk.) I.Darbysh.",
      "family": "Acanthaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77079550-1",
-     "printedAs": "Peristrophe bicalyculala"
+     "printedAs": "Peristrophe bicalyculata"
     },
-    "src": "powo",
-    "loc": "IPNI 77079550-1"
+    "src": "wfo",
+    "loc": "wfo-0000506990, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000506990-2025-12",
+     "id": "wfo-0000506990-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000506990"
     },
     "src": "wfo",
-    "loc": "wfo-0000506990-2025-12"
+    "loc": "wfo-0000506990-2026-06"
    }
   ],
   "sources": {
@@ -5062,28 +5173,24 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-kshirakakoli",
   "slug": "kshirakakoli",
   "title": "Kshirakakoli",
   "names": {
-   "sa": "kṣīrakākolī",
+   "sa": "Kṣīrakākolī",
    "alt": [
-    "kṣīrakākolī"
+    "Kṣīrakākolī"
    ]
   },
   "facts": [
@@ -5214,6 +5321,15 @@
     "loc": "Part I, Vol V, monograph Ksirakakoli (bulb)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Sukla",
+     "Ksirvallika"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Ksirakakoli (bulb)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -5252,7 +5368,8 @@
     "value": {
      "part": "I",
      "sl": "493",
-     "printedName": "ksirasukla"
+     "printedName": "ksirasukla",
+     "mainName": "ksirakakoli"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 493"
@@ -5283,20 +5400,19 @@
      "name": "Fritillaria cirrhosa",
      "withAuthor": "Fritillaria cirrhosa D.Don",
      "family": "Liliaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535094-1",
      "printedAs": "Fritillaria roylei"
     },
-    "src": "powo",
-    "loc": "IPNI 535094-1"
+    "src": "wfo",
+    "loc": "wfo-0000767733, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000767733-2025-12",
+     "id": "wfo-0000767733-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000767733"
     },
     "src": "wfo",
-    "loc": "wfo-0000767733-2025-12"
+    "loc": "wfo-0000767733-2026-06"
    }
   ],
   "sources": {
@@ -5317,12 +5433,8 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "bhpr": {
@@ -5341,16 +5453,16 @@
   },
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-vrishchikali",
   "slug": "vrishchikali",
   "title": "Vrishchikali",
   "names": {
-   "sa": "vṛścikālī",
+   "sa": "Vṛścikālī",
    "alt": [
-    "vṛścikālī"
+    "Vṛścikālī"
    ]
   },
   "facts": [
@@ -5361,7 +5473,7 @@
      "title": "Vrscikali",
      "part": "whole plant",
      "printedName": "Tragia involucrata",
-     "family": "Euphorbiaceaee"
+     "family": "Euphorbiaceae"
     },
     "src": "api",
     "loc": "Part I, Vol IV, monograph Vrscikali (whole plant)"
@@ -5480,7 +5592,7 @@
     "value": {
      "part": "I",
      "sl": "1030",
-     "printedName": "vyscikali"
+     "printedName": "vrscikali"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 1030"
@@ -5491,20 +5603,19 @@
      "name": "Tragia involucrata",
      "withAuthor": "Tragia involucrata L.",
      "family": "Euphorbiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:357775-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 357775-1"
+    "src": "wfo",
+    "loc": "wfo-0000326735, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000326735-2025-12",
+     "id": "wfo-0000326735-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000326735"
     },
     "src": "wfo",
-    "loc": "wfo-0000326735-2025-12"
+    "loc": "wfo-0000326735-2026-06"
    }
   ],
   "sources": {
@@ -5521,28 +5632,24 @@
     "url": "https://archive.org/details/b32232184",
     "ledger": "S044"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-shali",
   "slug": "shali",
   "title": "Shali",
   "names": {
-   "sa": "śāli",
+   "sa": "Śāli",
    "alt": [
-    "śāli"
+    "Śāli"
    ]
   },
   "facts": [
@@ -5787,6 +5894,16 @@
     "loc": "Part I, Vol III, monograph Sali (fruit)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Dhanya",
+     "Vrihi",
+     "Nivara"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Sali (root)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -5826,20 +5943,19 @@
      "name": "Oryza sativa",
      "withAuthor": "Oryza sativa L.",
      "family": "Poaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316812-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 316812-2"
+    "src": "wfo",
+    "loc": "wfo-0000882438, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000882438-2025-12",
+     "id": "wfo-0000882438-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000882438"
     },
     "src": "wfo",
-    "loc": "wfo-0000882438-2025-12"
+    "loc": "wfo-0000882438-2026-06"
    }
   ],
   "sources": {
@@ -5859,19 +5975,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-campaka",
@@ -6022,20 +6134,19 @@
      "name": "Magnolia champaca",
      "withAuthor": "Magnolia champaca (L.) Baill. ex Pierre",
      "family": "Magnoliaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554657-1",
      "printedAs": "Michelia champaca"
     },
-    "src": "powo",
-    "loc": "IPNI 554657-1"
+    "src": "wfo",
+    "loc": "wfo-0000233054, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000233054-2025-12",
+     "id": "wfo-0000233054-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000233054"
     },
     "src": "wfo",
-    "loc": "wfo-0000233054-2025-12"
+    "loc": "wfo-0000233054-2026-06"
    }
   ],
   "sources": {
@@ -6051,19 +6162,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-chanaka",
@@ -6176,7 +6283,7 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "Curna (powder) : 5 to 20 g"
+     "text": "Curna (powder): 5 to 20 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Canaka (whole plant)"
@@ -6230,20 +6337,19 @@
      "name": "Cicer arietinum",
      "withAuthor": "Cicer arietinum L.",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:486336-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 486336-1"
+    "src": "wfo",
+    "loc": "wfo-0000196617, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000196617-2025-12",
+     "id": "wfo-0000196617-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000196617"
     },
     "src": "wfo",
-    "loc": "wfo-0000196617-2025-12"
+    "loc": "wfo-0000196617-2026-06"
    }
   ],
   "sources": {
@@ -6259,19 +6365,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-elavalukam",
@@ -6536,7 +6638,7 @@
     "field": "dose",
     "value": {
      "part": "stem bark",
-     "text": "Curna (powder) : 1 to 3 g"
+     "text": "Curna (powder): 1 to 3 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Elavalukam (stem bark)"
@@ -6591,7 +6693,8 @@
     "value": {
      "part": "I",
      "sl": "15",
-     "printedName": "elavaluka"
+     "printedName": null,
+     "mainName": "elavaluka"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 15"
@@ -6612,20 +6715,19 @@
      "name": "Prunus avium",
      "withAuthor": "Prunus avium (L.) L.",
      "family": "Rosaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30093848-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 30093848-2"
+    "src": "wfo",
+    "loc": "wfo-0001006607, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001006607-2025-12",
+     "id": "wfo-0001006607-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001006607"
     },
     "src": "wfo",
-    "loc": "wfo-0001006607-2025-12"
+    "loc": "wfo-0001006607-2026-06"
    }
   ],
   "sources": {
@@ -6642,12 +6744,8 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "dcs": {
@@ -6662,7 +6760,7 @@
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13",
+  "checkedOn": "2026-12-14",
   "sourceNotes": [
    "NAMASTE SAT-F.207 pairs elavaluka with Prunus cerasus; the Pharmacopoeia monograph names Prunus avium, which this page follows."
   ]
@@ -6682,7 +6780,7 @@
      "vol": "II",
      "title": "Ervaru",
      "part": "seed",
-     "printedName": "Cucumis melo",
+     "printedName": "Cucumis melo var. utilissimus",
      "family": "Cucurbitaceae"
     },
     "src": "api",
@@ -6786,6 +6884,17 @@
     "loc": "Part I, Vol II, monograph Ervaru (seed)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Bahukanda",
+     "Brhatphala",
+     "Hastipani",
+     "Karkati"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Ervaru (seed)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -6814,20 +6923,11 @@
     "value": {
      "part": "I",
      "sl": "944",
-     "printedName": "urvaru"
+     "printedName": "urvaru",
+     "mainName": "ervaru"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 944"
-   },
-   {
-    "field": "afiPlantList",
-    "value": {
-     "part": "I",
-     "sl": "945",
-     "printedName": "urvaru"
-    },
-    "src": "afi-1",
-    "loc": "Part I, list of plant drugs, Sl. 945"
    },
    {
     "field": "acceptedName",
@@ -6835,20 +6935,19 @@
      "name": "Cucumis melo",
      "withAuthor": "Cucumis melo L.",
      "family": "Cucurbitaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292238-1",
-     "printedAs": null
+     "printedAs": "Cucumis melo var. utilissimus"
     },
-    "src": "powo",
-    "loc": "IPNI 292238-1"
+    "src": "wfo",
+    "loc": "wfo-0000628914, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000628914-2025-12",
+     "id": "wfo-0000628914-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000628914"
     },
     "src": "wfo",
-    "loc": "wfo-0000628914-2025-12"
+    "loc": "wfo-0000628914-2026-06"
    }
   ],
   "sources": {
@@ -6865,19 +6964,15 @@
     "url": "https://archive.org/details/b32232184",
     "ledger": "S044"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-jalapippali",
@@ -7007,6 +7102,18 @@
     "loc": "Part I, Vol V, monograph Jalapippali (whole plant)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Jalapippalika",
+     "Toyavallari",
+     "Saradi",
+     "Matsyadani",
+     "Matsyagandha"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Jalapippali (whole plant)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -7036,20 +7143,19 @@
      "name": "Phyla nodiflora",
      "withAuthor": "Phyla nodiflora (L.) Greene",
      "family": "Verbenaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:194567-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 194567-2"
+    "src": "wfo",
+    "loc": "wfo-0000270345, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000270345-2025-12",
+     "id": "wfo-0000270345-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000270345"
     },
     "src": "wfo",
-    "loc": "wfo-0000270345-2025-12"
+    "loc": "wfo-0000270345-2026-06"
    }
   ],
   "sources": {
@@ -7065,19 +7171,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-kulanjana",
@@ -7209,6 +7311,18 @@
     "loc": "Part I, Vol V, monograph Kulanjana (rhizome)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Sugandhamula",
+     "Malaya Vaca",
+     "Sthulagranthih",
+     "Mahabhari Vaca",
+     "Rasna (South)"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kulanjana (rhizome)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -7238,20 +7352,19 @@
      "name": "Alpinia galanga",
      "withAuthor": "Alpinia galanga (L.) Willd.",
      "family": "Zingiberaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:795279-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 795279-1"
+    "src": "wfo",
+    "loc": "wfo-0000338490, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000338490-2025-12",
+     "id": "wfo-0000338490-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000338490"
     },
     "src": "wfo",
-    "loc": "wfo-0000338490-2025-12"
+    "loc": "wfo-0000338490-2026-06"
    }
   ],
   "sources": {
@@ -7267,12 +7380,8 @@
     "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
     "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
@@ -7287,7 +7396,7 @@
   },
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-kaliyaka",
@@ -7492,7 +7601,8 @@
     "value": {
      "part": "I",
      "sl": "698",
-     "printedName": "pitacandana"
+     "printedName": null,
+     "mainName": "pitacandana"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 698"
@@ -7503,20 +7613,19 @@
      "name": "Coscinium fenestratum",
      "withAuthor": "Coscinium fenestratum (Gaertn.) Colebr.",
      "family": "Menispermaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:580661-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 580661-1"
+    "src": "wfo",
+    "loc": "wfo-0000623526, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000623526-2025-12",
+     "id": "wfo-0000623526-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000623526"
     },
     "src": "wfo",
-    "loc": "wfo-0000623526-2025-12"
+    "loc": "wfo-0000623526-2026-06"
    }
   ],
   "sources": {
@@ -7533,12 +7642,8 @@
     "url": "https://archive.org/details/b32232184",
     "ledger": "S044"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "dcs": {
@@ -7549,7 +7654,7 @@
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13",
+  "checkedOn": "2026-12-14",
   "sourceNotes": [
    "The Kaliyaka monograph prints its Karma list for the stem and then the word Kaphamedohara once more on a line of its own; it is shown once, in the stem list."
   ]
@@ -7657,6 +7762,15 @@
     "loc": "Part I, Vol III, monograph Masura (seed)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Supya",
+     "Pittabhesaja"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Masura (seed)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -7686,20 +7800,19 @@
      "name": "Vicia lens",
      "withAuthor": "Vicia lens (L.) Coss. & Germ.",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:524872-1",
      "printedAs": "Lens culinaris"
     },
-    "src": "powo",
-    "loc": "IPNI 524872-1"
+    "src": "wfo",
+    "loc": "wfo-0000212728, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000212728-2025-12",
+     "id": "wfo-0000212728-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000212728"
     },
     "src": "wfo",
-    "loc": "wfo-0000212728-2025-12"
+    "loc": "wfo-0000212728-2026-06"
    }
   ],
   "sources": {
@@ -7715,19 +7828,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-mura",
@@ -7848,6 +7957,17 @@
     "loc": "Part I, Vol II, monograph Mura (root)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Surabhi",
+     "Daitya",
+     "Gandhakuti",
+     "Gandhavati"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Mura (root)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -7885,23 +8005,22 @@
    {
     "field": "acceptedName",
     "value": {
-     "name": "Ligusticopsis wallichiana",
-     "withAuthor": "Ligusticopsis wallichiana (DC.) Pimenov & Kljuykov",
+     "name": "Oreocome candolleana",
+     "withAuthor": "Oreocome candolleana Edgew.",
      "family": "Apiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20000765-1",
      "printedAs": "Selinum candollei"
     },
-    "src": "powo",
-    "loc": "IPNI 20000765-1"
+    "src": "wfo",
+    "loc": "wfo-0000385533, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000360670-2025-12",
-     "url": "https://list.worldfloraonline.org/wfo-0000360670"
+     "id": "wfo-0000385533-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000385533"
     },
     "src": "wfo",
-    "loc": "wfo-0000360670-2025-12"
+    "loc": "wfo-0000385533-2026-06"
    }
   ],
   "sources": {
@@ -7917,19 +8036,18 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "The monograph prints the plant as Selinum candollei DC., with the synonym S. tenuifolium Wall. ex DC. World Flora Online lists Selinum candollei DC. (wfo-1000051076) as a synonym of Oreocome candolleana Edgew. (wfo-0000385533), the name this page follows. It lists Selinum tenuifolium Wall. ex C.B.Clarke and Selinum candollei Edgew. under another species, Ligusticopsis wallichiana (DC.) Pimenov & Kljuykov (wfo-0000360670), so the two names the monograph prints do not point to one accepted species there."
+  ]
  },
  {
   "id": "h1-madhavi",
@@ -8045,6 +8163,14 @@
     "loc": "Part I, Vol VI, monograph Madhavi (flower)"
    },
    {
+    "field": "sanskritSynonymsNotShown",
+    "value": {
+     "count": 1
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Madhavi (flower)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -8074,20 +8200,19 @@
      "name": "Hiptage benghalensis",
      "withAuthor": "Hiptage benghalensis (L.) Kurz",
      "family": "Malpighiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:556690-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 556690-1"
+    "src": "wfo",
+    "loc": "wfo-0001076167, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001076167-2025-12",
+     "id": "wfo-0001076167-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001076167"
     },
     "src": "wfo",
-    "loc": "wfo-0001076167-2025-12"
+    "loc": "wfo-0001076167-2026-06"
    }
   ],
   "sources": {
@@ -8103,19 +8228,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-satahva",
@@ -8242,6 +8363,14 @@
     "loc": "Part I, Vol II, monograph Satahva (fruit)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Satapuspa"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Satahva (fruit)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa",
@@ -8281,20 +8410,19 @@
      "name": "Anethum graveolens",
      "withAuthor": "Anethum graveolens L.",
      "family": "Apiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837530-1",
      "printedAs": "Anethum sowa"
     },
-    "src": "powo",
-    "loc": "IPNI 837530-1"
+    "src": "wfo",
+    "loc": "wfo-0000536042, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000536042-2025-12",
+     "id": "wfo-0000536042-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000536042"
     },
     "src": "wfo",
-    "loc": "wfo-0000536042-2025-12"
+    "loc": "wfo-0000536042-2026-06"
    }
   ],
   "sources": {
@@ -8306,19 +8434,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-sprikka",
@@ -8489,20 +8613,19 @@
      "name": "Anisomeles malabarica",
      "withAuthor": "Anisomeles malabarica (L.) R.Br.",
      "family": "Lamiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:444834-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 444834-1"
+    "src": "wfo",
+    "loc": "wfo-0000982269, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000982269-2025-12",
+     "id": "wfo-0000982269-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000982269"
     },
     "src": "wfo",
-    "loc": "wfo-0000982269-2025-12"
+    "loc": "wfo-0000982269-2026-06"
    }
   ],
   "sources": {
@@ -8518,19 +8641,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-vanda",
@@ -8742,6 +8861,15 @@
     "loc": "Part I, Vol V, monograph Vanda (flower)"
    },
    {
+    "field": "dose",
+    "value": {
+     "part": "flower",
+     "text": "10 - 20 ml juice"
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Vanda (flower)"
+   },
+   {
     "field": "apiMonograph",
     "value": {
      "vol": "V",
@@ -8817,6 +8945,15 @@
       "Sramahara",
       "Grahanasana"
      ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Vanda (fruit)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "fruit",
+     "text": "10 - 20 ml"
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Vanda (fruit)"
@@ -8901,6 +9038,15 @@
       "Mangalakara",
       "Garbhasthapana"
      ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Vanda (leaf)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "leaf",
+     "text": "10 - 20 ml juice"
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Vanda (leaf)"
@@ -8999,6 +9145,15 @@
     "loc": "Part I, Vol V, monograph Vanda (stem)"
    },
    {
+    "field": "dose",
+    "value": {
+     "part": "stem",
+     "text": "10 - 20 ml juice"
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Vanda (stem)"
+   },
+   {
     "field": "sanskritSynonyms",
     "value": [
      "Bandaka",
@@ -9047,20 +9202,19 @@
      "name": "Dendrophthoe falcata",
      "withAuthor": "Dendrophthoe falcata (L.f.) Ettingsh.",
      "family": "Loranthaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:112395-3",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 112395-3"
+    "src": "wfo",
+    "loc": "wfo-0000641204, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000641204-2025-12",
+     "id": "wfo-0000641204-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000641204"
     },
     "src": "wfo",
-    "loc": "wfo-0000641204-2025-12"
+    "loc": "wfo-0000641204-2026-06"
    }
   ],
   "sources": {
@@ -9076,28 +9230,24 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-nagavalli",
   "slug": "nagavalli",
   "title": "Nagavalli",
   "names": {
-   "sa": "nāgavallī",
+   "sa": "Nāgavallī",
    "alt": [
-    "nāgavallī"
+    "Nāgavallī"
    ]
   },
   "facts": [
@@ -9228,6 +9378,14 @@
     "loc": "Part I, Vol III, monograph Nagavalli (leaf)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Tambuli"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Nagavalli (leaf)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -9244,7 +9402,8 @@
     "value": {
      "part": "I",
      "sl": "14",
-     "printedName": "ahivalli"
+     "printedName": "ahivalli",
+     "mainName": "nagavalli"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 14"
@@ -9255,20 +9414,19 @@
      "name": "Piper betle",
      "withAuthor": "Piper betle L.",
      "family": "Piperaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:680605-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 680605-1"
+    "src": "wfo",
+    "loc": "wfo-0000479518, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000479518-2025-12",
+     "id": "wfo-0000479518-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000479518"
     },
     "src": "wfo",
-    "loc": "wfo-0000479518-2025-12"
+    "loc": "wfo-0000479518-2026-06"
    }
   ],
   "sources": {
@@ -9285,28 +9443,24 @@
     "url": "https://archive.org/details/b32232184",
     "ledger": "S044"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-vishamushti",
   "slug": "vishamushti",
   "title": "Vishamushti",
   "names": {
-   "sa": "viṣamuṣṭi",
+   "sa": "Viṣamuṣṭi",
    "alt": [
-    "viṣamuṣṭi"
+    "Viṣamuṣṭi"
    ]
   },
   "facts": [
@@ -9434,6 +9588,18 @@
     "loc": "Part I, Vol IV, monograph Visamusti (seed)"
    },
    {
+    "field": "caution",
+    "value": {
+     "part": "seed",
+     "where": "in the opening description of the drug",
+     "lines": [
+      "Seed is poisonous and can produce ill effects."
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol IV, monograph Visamusti (seed)"
+   },
+   {
     "field": "sanskritSynonyms",
     "value": [
      "Karaskara",
@@ -9460,7 +9626,8 @@
     "value": {
      "part": "I",
      "sl": "497",
-     "printedName": "kucila"
+     "printedName": "kucila",
+     "mainName": "visamusti"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 497"
@@ -9470,7 +9637,8 @@
     "value": {
      "part": "I",
      "sl": "511",
-     "printedName": "visamusti"
+     "printedName": null,
+     "mainName": "visamusti"
     },
     "src": "afi-1",
     "loc": "Part I, list of plant drugs, Sl. 511"
@@ -9481,20 +9649,19 @@
      "name": "Strychnos nux-vomica",
      "withAuthor": "Strychnos nux-vomica L.",
      "family": "Loganiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:547371-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 547371-1"
+    "src": "wfo",
+    "loc": "wfo-0000502880, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000502880-2025-12",
+     "id": "wfo-0000502880-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000502880"
     },
     "src": "wfo",
-    "loc": "wfo-0000502880-2025-12"
+    "loc": "wfo-0000502880-2026-06"
    }
   ],
   "sources": {
@@ -9511,19 +9678,18 @@
     "url": "https://archive.org/details/b32232184",
     "ledger": "S044"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "The Visamusti monograph prints the family as Fabaceae. World Flora Online places Strychnos nux-vomica L. (wfo-0000502880) in Loganiaceae, which this page follows."
+  ]
  },
  {
   "id": "h1-shakhota",
@@ -9641,6 +9807,17 @@
     "loc": "Part I, Vol III, monograph Sakhotaka (stem bark)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Kharacchada",
+     "Sakhota",
+     "Pitaphalaka",
+     "Bhutavasa"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sakhotaka (stem bark)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -9670,20 +9847,19 @@
      "name": "Streblus asper",
      "withAuthor": "Streblus asper Lour.",
      "family": "Moraceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856662-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 856662-1"
+    "src": "wfo",
+    "loc": "wfo-0001230839, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001230839-2025-12",
+     "id": "wfo-0001230839-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001230839"
     },
     "src": "wfo",
-    "loc": "wfo-0001230839-2025-12"
+    "loc": "wfo-0001230839-2026-06"
    }
   ],
   "sources": {
@@ -9699,28 +9875,24 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-shleshmataka",
   "slug": "shleshmataka",
   "title": "Shleshmataka",
   "names": {
-   "sa": "śleṣmātaka",
+   "sa": "Śleṣmātaka",
    "alt": [
-    "śleṣmātaka"
+    "Śleṣmātaka"
    ]
   },
   "facts": [
@@ -9929,20 +10101,19 @@
      "name": "Cordia dichotoma",
      "withAuthor": "Cordia dichotoma G.Forst.",
      "family": "Cordiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:114098-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 114098-1"
+    "src": "wfo",
+    "loc": "wfo-0000620417, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000620417-2025-12",
+     "id": "wfo-0000620417-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000620417"
     },
     "src": "wfo",
-    "loc": "wfo-0000620417-2025-12"
+    "loc": "wfo-0000620417-2026-06"
    }
   ],
   "sources": {
@@ -9958,19 +10129,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-aklari",
@@ -10118,20 +10285,19 @@
      "name": "Lodoicea maldivica",
      "withAuthor": "Lodoicea maldivica (J.F.Gmel.) Pers.",
      "family": "Arecaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668084-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 668084-1"
+    "src": "wfo",
+    "loc": "wfo-0000230541, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000230541-2025-12",
+     "id": "wfo-0000230541-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000230541"
     },
     "src": "wfo",
-    "loc": "wfo-0000230541-2025-12"
+    "loc": "wfo-0000230541-2026-06"
    }
   ],
   "sources": {
@@ -10144,19 +10310,15 @@
     "url": "https://archive.org/details/b32232184",
     "ledger": "S044"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-arimeda",
@@ -10264,6 +10426,15 @@
     "loc": "Part I, Vol II, monograph Arimeda (stem bark)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Irimeda",
+     "Vidkhadir"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Arimeda (stem bark)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -10281,20 +10452,19 @@
      "name": "Vachellia leucophloea",
      "withAuthor": "Vachellia leucophloea (Roxb.) Maslin, Seigler & Ebinger",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77132539-1",
      "printedAs": "Acacia leucophloea"
     },
-    "src": "powo",
-    "loc": "IPNI 77132539-1"
+    "src": "wfo",
+    "loc": "wfo-0001337094, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001337094-2025-12",
+     "id": "wfo-0001337094-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001337094"
     },
     "src": "wfo",
-    "loc": "wfo-0001337094-2025-12"
+    "loc": "wfo-0001337094-2026-06"
    }
   ],
   "sources": {
@@ -10306,19 +10476,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-canda",
@@ -10442,20 +10608,19 @@
      "name": "Angelica archangelica",
      "withAuthor": "Angelica archangelica L.",
      "family": "Apiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837560-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 837560-1"
+    "src": "wfo",
+    "loc": "wfo-0000536100, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000536100-2025-12",
+     "id": "wfo-0000536100-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000536100"
     },
     "src": "wfo",
-    "loc": "wfo-0000536100-2025-12"
+    "loc": "wfo-0000536100-2026-06"
    }
   ],
   "sources": {
@@ -10463,19 +10628,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13",
+  "checkedOn": "2026-12-14",
   "sourceNotes": [
    "The Ayurvedic Formulary of India, Part II, list of plant drugs pairs canda with two species (Angelica archangelica and A. glauca), so the identity here rests on the Pharmacopoeia monograph alone."
   ]
@@ -10599,6 +10760,15 @@
     "loc": "Part I, Vol V, monograph Corakah (root stock)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Taskarah",
+     "Ksemakah"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Corakah (root stock)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -10637,20 +10807,19 @@
      "name": "Angelica glauca",
      "withAuthor": "Angelica glauca Edgew.",
      "family": "Apiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837632-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 837632-1"
+    "src": "wfo",
+    "loc": "wfo-0000536202, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000536202-2025-12",
+     "id": "wfo-0000536202-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000536202"
     },
     "src": "wfo",
-    "loc": "wfo-0000536202-2025-12"
+    "loc": "wfo-0000536202-2026-06"
    }
   ],
   "sources": {
@@ -10662,12 +10831,8 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "dcs": {
@@ -10678,7 +10843,7 @@
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-itkata",
@@ -10913,7 +11078,7 @@
     "value": {
      "part": "II",
      "sl": "29",
-     "printedName": "iitkata"
+     "printedName": "Itkata"
     },
     "src": "afi-2",
     "loc": "Part II, list of plant drugs, Sl. 29"
@@ -10924,20 +11089,19 @@
      "name": "Sesbania bispinosa",
      "withAuthor": "Sesbania bispinosa (Jacq.) W.Wight",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518441-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 518441-1"
+    "src": "wfo",
+    "loc": "wfo-0000186833, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000186833-2025-12",
+     "id": "wfo-0000186833-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000186833"
     },
     "src": "wfo",
-    "loc": "wfo-0000186833-2025-12"
+    "loc": "wfo-0000186833-2026-06"
    }
   ],
   "sources": {
@@ -10950,19 +11114,15 @@
     "url": "https://archive.org/details/b32232172",
     "ledger": "S045"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-jalakumbhi",
@@ -11094,20 +11254,19 @@
      "name": "Pistia stratiotes",
      "withAuthor": "Pistia stratiotes L.",
      "family": "Araceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317684-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 317684-2"
+    "src": "wfo",
+    "loc": "wfo-0000273956, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000273956-2025-12",
+     "id": "wfo-0000273956-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000273956"
     },
     "src": "wfo",
-    "loc": "wfo-0000273956-2025-12"
+    "loc": "wfo-0000273956-2026-06"
    }
   ],
   "sources": {
@@ -11115,19 +11274,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-kapitana",
@@ -11255,20 +11410,19 @@
      "name": "Thespesia populnea",
      "withAuthor": "Thespesia populnea Sol. ex Corrêa",
      "family": "Malvaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:564713-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 564713-1"
+    "src": "wfo",
+    "loc": "wfo-0000455933, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000455933-2025-12",
+     "id": "wfo-0000455933-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000455933"
     },
     "src": "wfo",
-    "loc": "wfo-0000455933-2025-12"
+    "loc": "wfo-0000455933-2026-06"
    }
   ],
   "sources": {
@@ -11276,19 +11430,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-mahameda",
@@ -11491,20 +11641,19 @@
      "name": "Polygonatum cirrhifolium",
      "withAuthor": "Polygonatum cirrhifolium (Wall.) Royle",
      "family": "Asparagaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540106-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 540106-1"
+    "src": "wfo",
+    "loc": "wfo-0000716172, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000716172-2025-12",
+     "id": "wfo-0000716172-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000716172"
     },
     "src": "wfo",
-    "loc": "wfo-0000716172-2025-12"
+    "loc": "wfo-0000716172-2026-06"
    }
   ],
   "sources": {
@@ -11516,12 +11665,8 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "dcs": {
@@ -11544,7 +11689,7 @@
   },
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-mudga",
@@ -11686,20 +11831,19 @@
      "name": "Vigna radiata",
      "withAuthor": "Vigna radiata (L.) R.Wilczek",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:525492-1",
      "printedAs": "Phaseolus radiatus"
     },
-    "src": "powo",
-    "loc": "IPNI 525492-1"
+    "src": "wfo",
+    "loc": "wfo-0000183493, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000183493-2025-12",
+     "id": "wfo-0000183493-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000183493"
     },
     "src": "wfo",
-    "loc": "wfo-0000183493-2025-12"
+    "loc": "wfo-0000183493-2026-06"
    }
   ],
   "sources": {
@@ -11711,19 +11855,15 @@
     "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
     "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-parasikayavani",
@@ -11846,6 +11986,17 @@
     "loc": "Part I, Vol V, monograph Parasikayavani (seed)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Khurasani Yavani",
+     "Yavani",
+     "Turusaka",
+     "Madakarini"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Parasikayavani (seed)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -11863,20 +12014,19 @@
      "name": "Hyoscyamus niger",
      "withAuthor": "Hyoscyamus niger L.",
      "family": "Solanaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:815932-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 815932-1"
+    "src": "wfo",
+    "loc": "wfo-0001021850, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001021850-2025-12",
+     "id": "wfo-0001021850-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001021850"
     },
     "src": "wfo",
-    "loc": "wfo-0001021850-2025-12"
+    "loc": "wfo-0001021850-2026-06"
    }
   ],
   "sources": {
@@ -11888,19 +12038,15 @@
     "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
     "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-rakta-citraka",
@@ -11990,7 +12136,7 @@
     "field": "dose",
     "value": {
      "part": "root",
-     "text": "Curna (powder) : 0.5 to 2 g"
+     "text": "Curna (powder): 0.5 to 2 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Rakta Citraka (root)"
@@ -12030,20 +12176,19 @@
      "name": "Plumbago indica",
      "withAuthor": "Plumbago indica L.",
      "family": "Plumbaginaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:687077-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 687077-1"
+    "src": "wfo",
+    "loc": "wfo-0001095164, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001095164-2025-12",
+     "id": "wfo-0001095164-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001095164"
     },
     "src": "wfo",
-    "loc": "wfo-0001095164-2025-12"
+    "loc": "wfo-0001095164-2026-06"
    }
   ],
   "sources": {
@@ -12055,12 +12200,8 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
@@ -12075,7 +12216,10 @@
   },
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "The monograph prints the vipaka as \"Katu, Tikta\". It is given here as printed."
+  ]
  },
  {
   "id": "h1-saka",
@@ -12190,6 +12334,16 @@
     "loc": "Part I, Vol III, monograph Saka (heart wood)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Bhumisaha",
+     "Dwaradaru",
+     "Kharacchada"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Saka (heart wood)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -12207,20 +12361,19 @@
      "name": "Tectona grandis",
      "withAuthor": "Tectona grandis L.f.",
      "family": "Lamiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:864923-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 864923-1"
+    "src": "wfo",
+    "loc": "wfo-0000321229, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000321229-2025-12",
+     "id": "wfo-0000321229-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000321229"
     },
     "src": "wfo",
-    "loc": "wfo-0000321229-2025-12"
+    "loc": "wfo-0000321229-2026-06"
    }
   ],
   "sources": {
@@ -12232,19 +12385,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-saurabhanimba",
@@ -12374,20 +12523,19 @@
      "name": "Bergera koenigii",
      "withAuthor": "Bergera koenigii L.",
      "family": "Rutaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:771522-1",
      "printedAs": "Murraya koenigii"
     },
-    "src": "powo",
-    "loc": "IPNI 771522-1"
+    "src": "wfo",
+    "loc": "wfo-0000564266, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000564266-2025-12",
+     "id": "wfo-0000564266-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000564266"
     },
     "src": "wfo",
-    "loc": "wfo-0000564266-2025-12"
+    "loc": "wfo-0000564266-2026-06"
    }
   ],
   "sources": {
@@ -12399,19 +12547,15 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-sitivaraka",
@@ -12537,20 +12681,19 @@
      "name": "Celosia argentea",
      "withAuthor": "Celosia argentea L.",
      "family": "Amaranthaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316350-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 316350-2"
+    "src": "wfo",
+    "loc": "wfo-0000593019, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000593019-2025-12",
+     "id": "wfo-0000593019-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000593019"
     },
     "src": "wfo",
-    "loc": "wfo-0000593019-2025-12"
+    "loc": "wfo-0000593019-2026-06"
    }
   ],
   "sources": {
@@ -12558,19 +12701,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-tuni",
@@ -12690,6 +12829,17 @@
     "loc": "Part I, Vol V, monograph Tuni (stem bark)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Nandivrksa",
+     "Tuni",
+     "Tuna",
+     "Nandi"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Tuni (stem bark)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -12730,20 +12880,19 @@
      "name": "Toona ciliata",
      "withAuthor": "Toona ciliata M.Roem.",
      "family": "Meliaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:579299-1",
      "printedAs": "Cedrela toona"
     },
-    "src": "powo",
-    "loc": "IPNI 579299-1"
+    "src": "wfo",
+    "loc": "wfo-0000455531, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000455531-2025-12",
+     "id": "wfo-0000455531-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000455531"
     },
     "src": "wfo",
-    "loc": "wfo-0000455531-2025-12"
+    "loc": "wfo-0000455531-2026-06"
    }
   ],
   "sources": {
@@ -12755,12 +12904,8 @@
     "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
     "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "dcs": {
@@ -12771,16 +12916,16 @@
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-chincha",
   "slug": "chincha",
   "title": "Chincha",
   "names": {
-   "sa": "ciñcā",
+   "sa": "Ciñcā",
    "alt": [
-    "ciñcā"
+    "Ciñcā"
    ]
   },
   "facts": [
@@ -12896,6 +13041,15 @@
     "loc": "Part I, Vol IV, monograph Cinca (fruit pulp)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Amlika",
+     "Tintidika"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol IV, monograph Cinca (fruit pulp)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -12913,20 +13067,19 @@
      "name": "Tamarindus indica",
      "withAuthor": "Tamarindus indica L.",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:520167-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 520167-1"
+    "src": "wfo",
+    "loc": "wfo-0000170926, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000170926-2025-12",
+     "id": "wfo-0000170926-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000170926"
     },
     "src": "wfo",
-    "loc": "wfo-0000170926-2025-12"
+    "loc": "wfo-0000170926-2026-06"
    }
   ],
   "sources": {
@@ -12938,28 +13091,24 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-dravanti",
   "slug": "dravanti",
   "title": "Dravanti",
   "names": {
-   "sa": "dravantī",
+   "sa": "Dravantī",
    "alt": [
-    "dravantī"
+    "Dravantī"
    ]
   },
   "facts": [
@@ -13098,20 +13247,19 @@
      "name": "Jatropha glandulifera",
      "withAuthor": "Jatropha glandulifera Roxb.",
      "family": "Euphorbiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:350252-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 350252-1"
+    "src": "wfo",
+    "loc": "wfo-0000219641, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000219641-2025-12",
+     "id": "wfo-0000219641-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000219641"
     },
     "src": "wfo",
-    "loc": "wfo-0000219641-2025-12"
+    "loc": "wfo-0000219641-2026-06"
    }
   ],
   "sources": {
@@ -13123,28 +13271,24 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-ghonta",
   "slug": "ghonta",
   "title": "Ghonta",
   "names": {
-   "sa": "ghoṇṭā",
+   "sa": "Ghoṇṭā",
    "alt": [
-    "ghoṇṭā"
+    "Ghoṇṭā"
    ]
   },
   "facts": [
@@ -13251,6 +13395,15 @@
     "loc": "Part I, Vol V, monograph Ghonta (fruit)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Ghoti",
+     "Gotika"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Ghonta (fruit)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -13268,20 +13421,19 @@
      "name": "Ziziphus xylopyrus",
      "withAuthor": "Ziziphus xylopyrus (Retz.) Willd.",
      "family": "Rhamnaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719451-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 719451-1"
+    "src": "wfo",
+    "loc": "wfo-0000430400, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000430400-2025-12",
+     "id": "wfo-0000430400-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000430400"
     },
     "src": "wfo",
-    "loc": "wfo-0000430400-2025-12"
+    "loc": "wfo-0000430400-2026-06"
    }
   ],
   "sources": {
@@ -13293,28 +13445,24 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-hastishundi",
   "slug": "hastishundi",
   "title": "Hastishundi",
   "names": {
-   "sa": "hastiśuṇḍī",
+   "sa": "Hastiśuṇḍī",
    "alt": [
-    "hastiśuṇḍī"
+    "Hastiśuṇḍī"
    ]
   },
   "facts": [
@@ -13398,6 +13546,15 @@
     "loc": "Part I, Vol VI, monograph Hastisundi (aerial part)"
    },
    {
+    "field": "constituents",
+    "value": {
+     "part": "aerial part",
+     "text": "Pyrrolizidine alkaloids (heliotrine, indicine N-oxide), tannins"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Hastisundi (aerial part)"
+   },
+   {
     "field": "sanskritSynonyms",
     "value": [
      "Bhurandi",
@@ -13426,20 +13583,19 @@
      "name": "Heliotropium indicum",
      "withAuthor": "Heliotropium indicum L.",
      "family": "Heliotropiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:116938-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 116938-1"
+    "src": "wfo",
+    "loc": "wfo-0000718658, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000718658-2025-12",
+     "id": "wfo-0000718658-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000718658"
     },
     "src": "wfo",
-    "loc": "wfo-0000718658-2025-12"
+    "loc": "wfo-0000718658-2026-06"
    }
   ],
   "sources": {
@@ -13451,19 +13607,15 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-indivara",
@@ -13551,7 +13703,16 @@
     "field": "dose",
     "value": {
      "part": "rhizome",
-     "text": "Curna (powder) : 3 to 6 g"
+     "text": "Curna (powder): 3 to 6 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Indivara (rhizome)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "rhizome",
+     "text": "Stigmasterol 3-O-beta-D-glucopyranoside"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Indivara (rhizome)"
@@ -13570,20 +13731,19 @@
      "name": "Pontederia vaginalis",
      "withAuthor": "Pontederia vaginalis Burm.f.",
      "family": "Pontederiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327395-2",
      "printedAs": "Monochoria vaginalis"
     },
-    "src": "powo",
-    "loc": "IPNI 327395-2"
+    "src": "wfo",
+    "loc": "wfo-0000501333, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000501333-2025-12",
+     "id": "wfo-0000501333-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000501333"
     },
     "src": "wfo",
-    "loc": "wfo-0000501333-2025-12"
+    "loc": "wfo-0000501333-2026-06"
    }
   ],
   "sources": {
@@ -13591,28 +13751,24 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-sthulaila",
   "slug": "sthulaila",
   "title": "Sthulaila",
   "names": {
-   "sa": "sthūlailā",
+   "sa": "Sthūlailā",
    "alt": [
-    "sthūlailā",
+    "Sthūlailā",
     "Bṛhadelā"
    ]
   },
@@ -13827,7 +13983,7 @@
     "field": "constituents",
     "value": {
      "part": "fruit",
-     "text": "Volatile oil, predominantly cineole"
+     "text": "Volatile oil predominantly containing cineol"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Sthulaila (fruit)"
@@ -13836,7 +13992,7 @@
     "field": "sanskritSynonyms",
     "value": [
      "Brhadela",
-     "Brhat Ela",
+     "Brhat ela",
      "Bhadraila"
     ],
     "src": "api",
@@ -13872,20 +14028,19 @@
      "name": "Amomum subulatum",
      "withAuthor": "Amomum subulatum Roxb.",
      "family": "Zingiberaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872166-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 872166-1"
+    "src": "wfo",
+    "loc": "wfo-0000339263, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000339263-2025-12",
+     "id": "wfo-0000339263-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000339263"
     },
     "src": "wfo",
-    "loc": "wfo-0000339263-2025-12"
+    "loc": "wfo-0000339263-2026-06"
    }
   ],
   "sources": {
@@ -13897,12 +14052,8 @@
     "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
     "url": "https://github.com/OliverHellwig/sanskrit"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "bhpr": {
@@ -13921,7 +14072,7 @@
   },
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-adari",
@@ -14027,20 +14178,19 @@
      "name": "Senegalia pennata",
      "withAuthor": "Senegalia pennata (L.) Maslin",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77125575-1",
      "printedAs": "Acacia pennata"
     },
-    "src": "powo",
-    "loc": "IPNI 77125575-1"
+    "src": "wfo",
+    "loc": "wfo-0001335076, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001335076-2025-12",
+     "id": "wfo-0001335076-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001335076"
     },
     "src": "wfo",
-    "loc": "wfo-0001335076-2025-12"
+    "loc": "wfo-0001335076-2026-06"
    }
   ],
   "sources": {
@@ -14048,19 +14198,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-aranya-surana",
@@ -14179,20 +14325,19 @@
      "name": "Amorphophallus sylvaticus",
      "withAuthor": "Amorphophallus sylvaticus (Roxb.) Kunth",
      "family": "Araceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:84452-1",
      "printedAs": "Synantherias sylvatica"
     },
-    "src": "powo",
-    "loc": "IPNI 84452-1"
+    "src": "wfo",
+    "loc": "wfo-0000965715, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000965715-2025-12",
+     "id": "wfo-0000965715-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000965715"
     },
     "src": "wfo",
-    "loc": "wfo-0000965715-2025-12"
+    "loc": "wfo-0000965715-2026-06"
    }
   ],
   "sources": {
@@ -14200,12 +14345,8 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "dcs": {
@@ -14224,7 +14365,7 @@
   },
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-asphota",
@@ -14346,20 +14487,19 @@
      "name": "Vallaris solanacea",
      "withAuthor": "Vallaris solanacea (Roth ex Roem. & Schult.) Kuntze",
      "family": "Apocynaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82660-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 82660-1"
+    "src": "wfo",
+    "loc": "wfo-0000330951, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000330951-2025-12",
+     "id": "wfo-0000330951-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000330951"
     },
     "src": "wfo",
-    "loc": "wfo-0000330951-2025-12"
+    "loc": "wfo-0000330951-2026-06"
    }
   ],
   "sources": {
@@ -14367,19 +14507,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-bijapatra",
@@ -14489,20 +14625,19 @@
      "name": "Adiantum capillus-veneris",
      "withAuthor": "Adiantum capillus-veneris L.",
      "family": "Pteridaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325030-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 325030-2"
+    "src": "wfo",
+    "loc": "wfo-0001109469, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001109469-2025-12",
+     "id": "wfo-0001109469-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001109469"
     },
     "src": "wfo",
-    "loc": "wfo-0001109469-2025-12"
+    "loc": "wfo-0001109469-2026-06"
    }
   ],
   "sources": {
@@ -14510,19 +14645,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-erandakarkati",
@@ -14622,7 +14753,7 @@
     "field": "dose",
     "value": {
      "part": "root",
-     "text": "Curna (powder) : 2 to 6 g"
+     "text": "Curna (powder): 2 to 6 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Erandakarkati (root)"
@@ -14728,7 +14859,7 @@
     "field": "dose",
     "value": {
      "part": "fruit",
-     "text": "Curna (powder) : 10 to 20 g"
+     "text": "Curna (powder): 10 to 20 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Erandakarkati (fruit)"
@@ -14748,20 +14879,19 @@
      "name": "Carica papaya",
      "withAuthor": "Carica papaya L.",
      "family": "Caricaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30011248-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 30011248-2"
+    "src": "wfo",
+    "loc": "wfo-0000588009, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000588009-2025-12",
+     "id": "wfo-0000588009-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000588009"
     },
     "src": "wfo",
-    "loc": "wfo-0000588009-2025-12"
+    "loc": "wfo-0000588009-2026-06"
    }
   ],
   "sources": {
@@ -14769,19 +14899,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-brhat-dugdhika",
@@ -14901,20 +15027,19 @@
      "name": "Euphorbia hirta",
      "withAuthor": "Euphorbia hirta L.",
      "family": "Euphorbiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:101651-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 101651-2"
+    "src": "wfo",
+    "loc": "wfo-0000962575, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000962575-2025-12",
+     "id": "wfo-0000962575-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000962575"
     },
     "src": "wfo",
-    "loc": "wfo-0000962575-2025-12"
+    "loc": "wfo-0000962575-2026-06"
    }
   ],
   "sources": {
@@ -14922,19 +15047,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-dvipantara-damanaka",
@@ -15041,25 +15162,32 @@
     "loc": "Part I, Vol VI, monograph Dvipantara Damanaka (whole plant)"
    },
    {
+    "field": "sanskritSynonymsNotShown",
+    "value": {
+     "count": 1
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Dvipantara Damanaka (whole plant)"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Artemisia absinthium",
      "withAuthor": "Artemisia absinthium L.",
      "family": "Asteraceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300106-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 300106-2"
+    "src": "wfo",
+    "loc": "wfo-0000134589, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000134589-2025-12",
+     "id": "wfo-0000134589-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000134589"
     },
     "src": "wfo",
-    "loc": "wfo-0000134589-2025-12"
+    "loc": "wfo-0000134589-2026-06"
    }
   ],
   "sources": {
@@ -15067,19 +15195,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-gundrah",
@@ -15206,20 +15330,19 @@
      "name": "Typha domingensis",
      "withAuthor": "Typha domingensis Pers.",
      "family": "Typhaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836837-1",
      "printedAs": "Typha australis"
     },
-    "src": "powo",
-    "loc": "IPNI 836837-1"
+    "src": "wfo",
+    "loc": "wfo-0000594910, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000594910-2025-12",
+     "id": "wfo-0000594910-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000594910"
     },
     "src": "wfo",
-    "loc": "wfo-0000594910-2025-12"
+    "loc": "wfo-0000594910-2026-06"
    }
   ],
   "sources": {
@@ -15227,19 +15350,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-kakanaja",
@@ -15361,20 +15480,19 @@
      "name": "Alkekengi officinarum",
      "withAuthor": "Alkekengi officinarum Moench",
      "family": "Solanaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:814247-1",
      "printedAs": "Physalis alkekengi"
     },
-    "src": "powo",
-    "loc": "IPNI 814247-1"
+    "src": "wfo",
+    "loc": "wfo-0001019236, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001019236-2025-12",
+     "id": "wfo-0001019236-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001019236"
     },
     "src": "wfo",
-    "loc": "wfo-0001019236-2025-12"
+    "loc": "wfo-0001019236-2026-06"
    }
   ],
   "sources": {
@@ -15382,19 +15500,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-kakanasika",
@@ -15512,20 +15626,19 @@
      "name": "Martynia annua",
      "withAuthor": "Martynia annua L.",
      "family": "Martyniaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675840-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 675840-1"
+    "src": "wfo",
+    "loc": "wfo-0000448611, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000448611-2025-12",
+     "id": "wfo-0000448611-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000448611"
     },
     "src": "wfo",
-    "loc": "wfo-0000448611-2025-12"
+    "loc": "wfo-0000448611-2026-06"
    }
   ],
   "sources": {
@@ -15533,19 +15646,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-karkasa",
@@ -15713,20 +15822,19 @@
      "name": "Momordica dioica",
      "withAuthor": "Momordica dioica Roxb. ex Willd.",
      "family": "Cucurbitaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293438-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 293438-1"
+    "src": "wfo",
+    "loc": "wfo-0001300886, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001300886-2025-12",
+     "id": "wfo-0001300886-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001300886"
     },
     "src": "wfo",
-    "loc": "wfo-0001300886-2025-12"
+    "loc": "wfo-0001300886-2026-06"
    }
   ],
   "sources": {
@@ -15734,12 +15842,8 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "dcs": {
@@ -15750,7 +15854,7 @@
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-kitamari",
@@ -15865,20 +15969,19 @@
      "name": "Aristolochia bracteolata",
      "withAuthor": "Aristolochia bracteolata Lam.",
      "family": "Aristolochiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:92786-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 92786-1"
+    "src": "wfo",
+    "loc": "wfo-0000547595, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000547595-2025-12",
+     "id": "wfo-0000547595-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000547595"
     },
     "src": "wfo",
-    "loc": "wfo-0000547595-2025-12"
+    "loc": "wfo-0000547595-2026-06"
    }
   ],
   "sources": {
@@ -15886,19 +15989,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-kumarivetra",
@@ -15998,20 +16097,19 @@
      "name": "Calamus thwaitesii",
      "withAuthor": "Calamus thwaitesii Becc.",
      "family": "Arecaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665453-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 665453-1"
+    "src": "wfo",
+    "loc": "wfo-0000760718, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000760718-2025-12",
+     "id": "wfo-0000760718-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000760718"
     },
     "src": "wfo",
-    "loc": "wfo-0000760718-2025-12"
+    "loc": "wfo-0000760718-2026-06"
    }
   ],
   "sources": {
@@ -16019,19 +16117,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-laghu-haritamanjari",
@@ -16140,20 +16234,19 @@
      "name": "Acalypha fruticosa",
      "withAuthor": "Acalypha fruticosa Forssk.",
      "family": "Euphorbiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:337407-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 337407-1"
+    "src": "wfo",
+    "loc": "wfo-0000938659, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000938659-2025-12",
+     "id": "wfo-0000938659-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000938659"
     },
     "src": "wfo",
-    "loc": "wfo-0000938659-2025-12"
+    "loc": "wfo-0000938659-2026-06"
    }
   ],
   "sources": {
@@ -16161,19 +16254,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-laghupatravarsabhu",
@@ -16258,7 +16347,7 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "Curna (powder) : 3 to 6 g"
+     "text": "Curna (powder): 3 to 6 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Laghupatravarsabhu (whole plant)"
@@ -16286,20 +16375,19 @@
      "name": "Zaleya decandra",
      "withAuthor": "Zaleya decandra (L.) Burm.f.",
      "family": "Aizoaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:96643-3",
      "printedAs": "Trianthema decandra"
     },
-    "src": "powo",
-    "loc": "IPNI 96643-3"
+    "src": "wfo",
+    "loc": "wfo-0000418141, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000418141-2025-12",
+     "id": "wfo-0000418141-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000418141"
     },
     "src": "wfo",
-    "loc": "wfo-0000418141-2025-12"
+    "loc": "wfo-0000418141-2026-06"
    }
   ],
   "sources": {
@@ -16307,19 +16395,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-lavaliphala",
@@ -16417,6 +16501,17 @@
     "loc": "Part I, Vol V, monograph Lavaliphala (fruit)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Sugandhamula",
+     "Lavali",
+     "Panduh",
+     "Komala Valkala"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Lavaliphala (fruit)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Bhāvaprakāśa Nighaṇṭu",
@@ -16434,20 +16529,19 @@
      "name": "Phyllanthus acidus",
      "withAuthor": "Phyllanthus acidus (L.) Skeels",
      "family": "Phyllanthaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:194610-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 194610-2"
+    "src": "wfo",
+    "loc": "wfo-0000270405, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000270405-2025-12",
+     "id": "wfo-0000270405-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000270405"
     },
     "src": "wfo",
-    "loc": "wfo-0000270405-2025-12"
+    "loc": "wfo-0000270405-2026-06"
    }
   ],
   "sources": {
@@ -16455,12 +16549,8 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "bhpr": {
@@ -16471,7 +16561,7 @@
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-lohitaniryasa",
@@ -16570,25 +16660,32 @@
     "loc": "Part I, Vol VI, monograph Lohitaniryasa (exudate)"
    },
    {
+    "field": "sanskritSynonymsNotShown",
+    "value": {
+     "count": 1
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Lohitaniryasa (exudate)"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Dracaena cinnabari",
      "withAuthor": "Dracaena cinnabari Balf.f.",
      "family": "Asparagaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534145-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 534145-1"
+    "src": "wfo",
+    "loc": "wfo-0000765713, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000765713-2025-12",
+     "id": "wfo-0000765713-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000765713"
     },
     "src": "wfo",
-    "loc": "wfo-0000765713-2025-12"
+    "loc": "wfo-0000765713-2026-06"
    }
   ],
   "sources": {
@@ -16596,19 +16693,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-madhulika",
@@ -16743,20 +16836,19 @@
      "name": "Eleusine coracana",
      "withAuthor": "Eleusine coracana (L.) Gaertn.",
      "family": "Poaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:399945-1",
      "printedAs": "Eleusine corocana"
     },
-    "src": "powo",
-    "loc": "IPNI 399945-1"
+    "src": "wfo",
+    "loc": "wfo-0000865686, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000865686-2025-12",
+     "id": "wfo-0000865686-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000865686"
     },
     "src": "wfo",
-    "loc": "wfo-0000865686-2025-12"
+    "loc": "wfo-0000865686-2026-06"
    }
   ],
   "sources": {
@@ -16764,19 +16856,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-nahi",
@@ -16878,7 +16966,16 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "Curna (powder) : 1 to 3 g"
+     "text": "Curna (powder): 1 to 3 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Nahi (whole plant)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "whole plant",
+     "text": "Flavonoids like genkwanin, apigenin, isovitexin, swertisin, saponarin, swertiamarin, betulin, enicoflavin, gentiocrucine, gentianine, erythrocentaurine, ephelic acid glycoside, sylswertisioside, isoswertisin-5-O-glucoside; sylswertisin-5-O-glucoside"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Nahi (whole plant)"
@@ -16898,20 +16995,19 @@
      "name": "Enicostema axillare",
      "withAuthor": "Enicostema axillare (Poir. ex Lam.) A.Raynal",
      "family": "Gentianaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:367187-1",
      "printedAs": "Enicostemma axillare"
     },
-    "src": "powo",
-    "loc": "IPNI 367187-1"
+    "src": "wfo",
+    "loc": "wfo-0000668038, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000668038-2025-12",
+     "id": "wfo-0000668038-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000668038"
     },
     "src": "wfo",
-    "loc": "wfo-0000668038-2025-12"
+    "loc": "wfo-0000668038-2026-06"
    }
   ],
   "sources": {
@@ -16919,19 +17015,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-papatah",
@@ -16948,7 +17040,7 @@
      "vol": "VI",
      "title": "Papatah",
      "part": "root",
-     "printedName": "Pavetta indica",
+     "printedName": "Pavetta indica var. tomentosa",
      "family": "Rubiaceae"
     },
     "src": "api",
@@ -17043,23 +17135,22 @@
    {
     "field": "acceptedName",
     "value": {
-     "name": "Pavetta indica",
-     "withAuthor": "Pavetta indica L.",
+     "name": "Pavetta tomentosa",
+     "withAuthor": "Pavetta tomentosa Roxb. ex Sm.",
      "family": "Rubiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:759752-1",
-     "printedAs": null
+     "printedAs": "Pavetta indica var. tomentosa"
     },
-    "src": "powo",
-    "loc": "IPNI 759752-1"
+    "src": "wfo",
+    "loc": "wfo-0000265947, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000265475-2025-12",
-     "url": "https://list.worldfloraonline.org/wfo-0000265475"
+     "id": "wfo-0000265947-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000265947"
     },
     "src": "wfo",
-    "loc": "wfo-0000265475-2025-12"
+    "loc": "wfo-0000265947-2026-06"
    }
   ],
   "sources": {
@@ -17067,19 +17158,18 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14",
+  "sourceNotes": [
+   "The monograph prints the plant as Pavetta indica var. tomentosa Hook., with the synonym P. tomentosa Roxb. World Flora Online lists Pavetta indica var. tomentosa (Roxb. ex Sm.) Hook.f. (wfo-0000265495) as a synonym of Pavetta tomentosa Roxb. ex Sm. (wfo-0000265947), the name this page follows. It is a species apart from Pavetta indica L."
+  ]
  },
  {
   "id": "h1-patrasnuhi",
@@ -17182,25 +17272,32 @@
     "loc": "Part I, Vol VI, monograph Patrasnuhi (latex)"
    },
    {
+    "field": "sanskritSynonymsNotShown",
+    "value": {
+     "count": 1
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Patrasnuhi (latex)"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Euphorbia nivulia",
      "withAuthor": "Euphorbia nivulia Buch.-Ham.",
      "family": "Euphorbiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:347506-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 347506-1"
+    "src": "wfo",
+    "loc": "wfo-0000963597, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000963597-2025-12",
+     "id": "wfo-0000963597-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000963597"
     },
     "src": "wfo",
-    "loc": "wfo-0000963597-2025-12"
+    "loc": "wfo-0000963597-2026-06"
    }
   ],
   "sources": {
@@ -17208,19 +17305,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-pindatagara",
@@ -17311,7 +17404,7 @@
     "field": "dose",
     "value": {
      "part": "rhizome",
-     "text": "Curna (powder) : 1 to 3 g"
+     "text": "Curna (powder): 1 to 3 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Pindatagara (rhizome)"
@@ -17332,20 +17425,19 @@
      "name": "Asarum europaeum",
      "withAuthor": "Asarum europaeum L.",
      "family": "Aristolochiaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302682-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 302682-2"
+    "src": "wfo",
+    "loc": "wfo-0000550828, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000550828-2025-12",
+     "id": "wfo-0000550828-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000550828"
     },
     "src": "wfo",
-    "loc": "wfo-0000550828-2025-12"
+    "loc": "wfo-0000550828-2026-06"
    }
   ],
   "sources": {
@@ -17353,19 +17445,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-pita-kancanara",
@@ -17480,20 +17568,19 @@
      "name": "Bauhinia racemosa",
      "withAuthor": "Bauhinia racemosa Lam.",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:481612-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 481612-1"
+    "src": "wfo",
+    "loc": "wfo-0000213166, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000213166-2025-12",
+     "id": "wfo-0000213166-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000213166"
     },
     "src": "wfo",
-    "loc": "wfo-0000213166-2025-12"
+    "loc": "wfo-0000213166-2026-06"
    }
   ],
   "sources": {
@@ -17501,19 +17588,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-potagala",
@@ -17629,20 +17712,19 @@
      "name": "Typha elephantina",
      "withAuthor": "Typha elephantina Roxb.",
      "family": "Typhaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836843-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 836843-1"
+    "src": "wfo",
+    "loc": "wfo-0000595006, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000595006-2025-12",
+     "id": "wfo-0000595006-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000595006"
     },
     "src": "wfo",
-    "loc": "wfo-0000595006-2025-12"
+    "loc": "wfo-0000595006-2026-06"
    }
   ],
   "sources": {
@@ -17650,19 +17732,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-pullani",
@@ -17740,6 +17818,20 @@
       "Bhedini",
       "Vibandhahara"
      ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Pullani (leaf)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "leaf",
+     "names": [
+      {
+       "name": "Marma Gutika"
+      }
+     ],
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Pullani (leaf)"
@@ -17959,20 +18051,19 @@
      "name": "Getonia floribunda",
      "withAuthor": "Getonia floribunda Roxb.",
      "family": "Combretaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170625-1",
      "printedAs": "Calycopteris floribunda"
     },
-    "src": "powo",
-    "loc": "IPNI 170625-1"
+    "src": "wfo",
+    "loc": "wfo-0000702472, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000702472-2025-12",
+     "id": "wfo-0000702472-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000702472"
     },
     "src": "wfo",
-    "loc": "wfo-0000702472-2025-12"
+    "loc": "wfo-0000702472-2026-06"
    }
   ],
   "sources": {
@@ -17980,19 +18071,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-ramasitalika",
@@ -18106,25 +18193,33 @@
     "loc": "Part I, Vol III, monograph Ramasitalika (whole plant)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Marisarakta",
+     "Aramasitalika"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Ramasitalika (whole plant)"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Amaranthus tricolor",
      "withAuthor": "Amaranthus tricolor L.",
      "family": "Amaranthaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327386-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 327386-2"
+    "src": "wfo",
+    "loc": "wfo-0000530523, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000530523-2025-12",
+     "id": "wfo-0000530523-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000530523"
     },
     "src": "wfo",
-    "loc": "wfo-0000530523-2025-12"
+    "loc": "wfo-0000530523-2026-06"
    }
   ],
   "sources": {
@@ -18132,19 +18227,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-sahadevi",
@@ -18263,25 +18354,33 @@
     "loc": "Part I, Vol III, monograph Sahadevi (whole plant)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Uttamkanyaka",
+     "Dandotpala"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sahadevi (whole plant)"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Cyanthillium cinereum",
      "withAuthor": "Cyanthillium cinereum (L.) H.Rob.",
      "family": "Asteraceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:962413-1",
      "printedAs": "Vernonia cinerea"
     },
-    "src": "powo",
-    "loc": "IPNI 962413-1"
+    "src": "wfo",
+    "loc": "wfo-0000051035, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000051035-2025-12",
+     "id": "wfo-0000051035-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000051035"
     },
     "src": "wfo",
-    "loc": "wfo-0000051035-2025-12"
+    "loc": "wfo-0000051035-2026-06"
    }
   ],
   "sources": {
@@ -18289,19 +18388,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-slipadarikanda",
@@ -18391,7 +18486,7 @@
     "field": "dose",
     "value": {
      "part": "tuber",
-     "text": "Curna (powder) : 5 to 10 g daily dose after Sodhana"
+     "text": "Curna (powder): 5 to 10 g daily dose after Sodhana"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Slipadarikanda (tuber)"
@@ -18402,20 +18497,19 @@
      "name": "Typhonium trilobatum",
      "withAuthor": "Typhonium trilobatum (L.) Schott",
      "family": "Araceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89268-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 89268-1"
+    "src": "wfo",
+    "loc": "wfo-0000328982, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000328982-2025-12",
+     "id": "wfo-0000328982-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000328982"
     },
     "src": "wfo",
-    "loc": "wfo-0000328982-2025-12"
+    "loc": "wfo-0000328982-2026-06"
    }
   ],
   "sources": {
@@ -18423,19 +18517,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-sruvavrksa",
@@ -18737,25 +18827,33 @@
     "loc": "Part I, Vol VI, monograph Sruvavrksa (fruit)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Vikankata",
+     "Gopakanta"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol IV, monograph Sruvavrksa (leaf)"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Flacourtia indica",
      "withAuthor": "Flacourtia indica (Burm.f.) Merr.",
      "family": "Salicaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:365348-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 365348-1"
+    "src": "wfo",
+    "loc": "wfo-0000925655, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000925655-2025-12",
+     "id": "wfo-0000925655-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000925655"
     },
     "src": "wfo",
-    "loc": "wfo-0000925655-2025-12"
+    "loc": "wfo-0000925655-2026-06"
    }
   ],
   "sources": {
@@ -18763,19 +18861,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-sukanasa",
@@ -18908,20 +19002,19 @@
      "name": "Corallocarpus epigaeus",
      "withAuthor": "Corallocarpus epigaeus (Rottler) Hook.f.",
      "family": "Cucurbitaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60452642-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 60452642-2"
+    "src": "wfo",
+    "loc": "wfo-0000619910, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000619910-2025-12",
+     "id": "wfo-0000619910-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000619910"
     },
     "src": "wfo",
-    "loc": "wfo-0000619910-2025-12"
+    "loc": "wfo-0000619910-2026-06"
    }
   ],
   "sources": {
@@ -18929,12 +19022,8 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
@@ -18949,7 +19038,7 @@
   },
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-takkola",
@@ -19061,20 +19150,19 @@
      "name": "Illicium verum",
      "withAuthor": "Illicium verum Hook.f.",
      "family": "Schisandraceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554553-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 554553-1"
+    "src": "wfo",
+    "loc": "wfo-0000730107, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000730107-2025-12",
+     "id": "wfo-0000730107-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000730107"
     },
     "src": "wfo",
-    "loc": "wfo-0000730107-2025-12"
+    "loc": "wfo-0000730107-2026-06"
    }
   ],
   "sources": {
@@ -19082,19 +19170,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-tinisah",
@@ -19213,6 +19297,16 @@
     "loc": "Part I, Vol V, monograph Tinisah (wood)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Tinih",
+     "Syandanah",
+     "Rathadru"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Tinisah (wood)"
+   },
+   {
     "field": "locator",
     "value": {
      "text": "Rāja Nighaṇṭu",
@@ -19242,20 +19336,19 @@
      "name": "Ougeinia oojeinensis",
      "withAuthor": "Ougeinia oojeinensis (Roxb.) Hochr.",
      "family": "Fabaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:511136-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 511136-1"
+    "src": "wfo",
+    "loc": "wfo-0000186403, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000186403-2025-12",
+     "id": "wfo-0000186403-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000186403"
     },
     "src": "wfo",
-    "loc": "wfo-0000186403-2025-12"
+    "loc": "wfo-0000186403-2026-06"
    }
   ],
   "sources": {
@@ -19263,12 +19356,8 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    },
    "dcs": {
@@ -19283,7 +19372,7 @@
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-tripaksi",
@@ -19370,7 +19459,7 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "Curna (powder) : 3 to 6 g"
+     "text": "Curna (powder): 3 to 6 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Tripaksi (whole plant)"
@@ -19390,20 +19479,19 @@
      "name": "Coldenia procumbens",
      "withAuthor": "Coldenia procumbens L.",
      "family": "Coldeniaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:113918-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 113918-1"
+    "src": "wfo",
+    "loc": "wfo-0000614607, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000614607-2025-12",
+     "id": "wfo-0000614607-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000614607"
     },
     "src": "wfo",
-    "loc": "wfo-0000614607-2025-12"
+    "loc": "wfo-0000614607-2026-06"
    }
   ],
   "sources": {
@@ -19411,19 +19499,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-tuvaraka",
@@ -19553,20 +19637,19 @@
      "name": "Hydnocarpus pentandrus",
      "withAuthor": "Hydnocarpus pentandrus (Buch.-Ham.) Oken",
      "family": "Achariaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:365635-1",
      "printedAs": "Hydnocarpus pentandra"
     },
-    "src": "powo",
-    "loc": "IPNI 365635-1"
+    "src": "wfo",
+    "loc": "wfo-0001257146, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001257146-2025-12",
+     "id": "wfo-0001257146-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001257146"
     },
     "src": "wfo",
-    "loc": "wfo-0001257146-2025-12"
+    "loc": "wfo-0001257146-2026-06"
    }
   ],
   "sources": {
@@ -19574,19 +19657,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-usandi",
@@ -19675,7 +19754,7 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "Curna (powder) : 3 to 6 g"
+     "text": "Curna (powder): 3 to 6 g"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Usandi (whole plant)"
@@ -19695,20 +19774,19 @@
      "name": "Glinus lotoides",
      "withAuthor": "Glinus lotoides L.",
      "family": "Molluginaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327312-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 327312-2"
+    "src": "wfo",
+    "loc": "wfo-0000703708, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000703708-2025-12",
+     "id": "wfo-0000703708-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000703708"
     },
     "src": "wfo",
-    "loc": "wfo-0000703708-2025-12"
+    "loc": "wfo-0000703708-2026-06"
    }
   ],
   "sources": {
@@ -19716,19 +19794,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-vanya-asvagola",
@@ -19840,25 +19914,32 @@
     "loc": "Part I, Vol VI, monograph Vanya Asvagola (fresh leaf)"
    },
    {
+    "field": "sanskritSynonymsNotShown",
+    "value": {
+     "count": 1
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Vanya Asvagola (fresh leaf)"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Plantago lanceolata",
      "withAuthor": "Plantago lanceolata L.",
      "family": "Plantaginaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321285-2",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 321285-2"
+    "src": "wfo",
+    "loc": "wfo-0000486603, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000486603-2025-12",
+     "id": "wfo-0000486603-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000486603"
     },
     "src": "wfo",
-    "loc": "wfo-0000486603-2025-12"
+    "loc": "wfo-0000486603-2026-06"
    }
   ],
   "sources": {
@@ -19866,19 +19947,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-virala",
@@ -19998,25 +20075,33 @@
     "loc": "Part I, Vol V, monograph Virala (stem bark)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Tindukah",
+     "Tinduki"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Virala (stem bark)"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Diospyros exsculpta",
      "withAuthor": "Diospyros exsculpta Buch.-Ham.",
      "family": "Ebenaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322385-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 322385-1"
+    "src": "wfo",
+    "loc": "wfo-0000648857, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000648857-2025-12",
+     "id": "wfo-0000648857-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000648857"
     },
     "src": "wfo",
-    "loc": "wfo-0000648857-2025-12"
+    "loc": "wfo-0000648857-2026-06"
    }
   ],
   "sources": {
@@ -20024,19 +20109,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-visala",
@@ -20147,25 +20228,33 @@
     "loc": "Part I, Vol V, monograph Visala (root)"
    },
    {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Mahakala",
+     "Gavadani"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Visala (root)"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Trichosanthes bracteata",
      "withAuthor": "Trichosanthes bracteata (Lam.) Voigt",
      "family": "Cucurbitaceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294157-1",
      "printedAs": null
     },
-    "src": "powo",
-    "loc": "IPNI 294157-1"
+    "src": "wfo",
+    "loc": "wfo-0001301184, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0001301184-2025-12",
+     "id": "wfo-0001301184-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0001301184"
     },
     "src": "wfo",
-    "loc": "wfo-0001301184-2025-12"
+    "loc": "wfo-0001301184-2026-06"
    }
   ],
   "sources": {
@@ -20173,19 +20262,15 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  },
  {
   "id": "h1-vrscikakanda",
@@ -20293,20 +20378,19 @@
      "name": "Nannoglottis hookeri",
      "withAuthor": "Nannoglottis hookeri (Clarke ex Hook.f.) Kitam.",
      "family": "Asteraceae",
-     "powo": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:234092-1",
      "printedAs": "Doronicum hookeri"
     },
-    "src": "powo",
-    "loc": "IPNI 234092-1"
+    "src": "wfo",
+    "loc": "wfo-0000135431, classification 2026-06"
    },
    {
     "field": "wfoName",
     "value": {
-     "id": "wfo-0000135431-2025-12",
+     "id": "wfo-0000135431-2026-06",
      "url": "https://list.worldfloraonline.org/wfo-0000135431"
     },
     "src": "wfo",
-    "loc": "wfo-0000135431-2025-12"
+    "loc": "wfo-0000135431-2026-06"
    }
   ],
   "sources": {
@@ -20314,18 +20398,14 @@
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
    },
-   "powo": {
-    "label": "Plants of the World Online, Royal Botanic Gardens, Kew (World Checklist of Vascular Plants)",
-    "url": "https://powo.science.kew.org/"
-   },
    "wfo": {
-    "label": "World Flora Online, Plant List 2025-12",
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
     "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
-  "checkedOn": "2026-12-13"
+  "checkedOn": "2026-12-14"
  }
 ]

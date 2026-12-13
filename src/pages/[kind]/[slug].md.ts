@@ -9,7 +9,7 @@ import { formularySentence } from '../../lib/lead';
 import { related } from '../../lib/related';
 import { identityRows } from '../../lib/identity-rows';
 import { genFormulations, fact, afiLocator, genAnswer, FORM_LABEL } from '../../lib/gen-formulation';
-import { genHerbs, rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer } from '../../lib/gen-herb';
+import { genHerbs, rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, cautionText, afiPhrase, synNotShown, NO_DOSE_SHOWN } from '../../lib/gen-herb';
 
 /**
  * Plain-Markdown twin of every monograph. Several crawlers and agents prefer a
@@ -52,14 +52,16 @@ function herbTwin(rec: any): string {
   const wfo = valueOf(rec, 'wfoName');
   const rows = partRows(rec);
   const syn: string[] = valueOf(rec, 'sanskritSynonyms') ?? [];
+  const afi = rowsOf(rec, 'afiPlantList');
   const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
   const key = [
     d.names?.sa ? `- **Sanskrit name:** ${d.names.sa}` : '',
-    `- **Accepted botanical name:** ${acc.withAuthor} (${acc.powo}; ${wfo.url})`,
+    `- **Accepted botanical name:** ${acc.withAuthor} (World Flora Online, ${wfo.url})`,
     acc.family ? `- **Family:** ${acc.family}` : '',
-    acc.printedAs ? `- **Name printed in the Pharmacopoeia:** ${acc.printedAs}` : '',
+    acc.printedAs ? `- **Name printed in the Pharmacopoeia:** ${acc.printedAs}; World Flora Online accepts the name ${acc.name}` : '',
     monographRows(rows).length ? `- **Pharmacopoeia monographs:** Ayurvedic Pharmacopoeia of India, Part I: ${monographRows(rows).map((r) => `${r.title} (${r.part}), Vol ${r.vol}`).join('; ')}` : '',
-    syn.length ? `- **Sanskrit synonyms, as printed:** ${syn.join(', ')}` : '',
+    syn.length ? `- **Sanskrit synonyms, as printed:** ${syn.join(', ')}${synNotShown(rec) ? ` (${synNotShown(rec)})` : ''}` : '',
+    afi.length ? `- **Ayurvedic Formulary of India:** ${afi.map((a: any) => afiPhrase(a.value)).join('; ')}` : '',
   ].filter(Boolean);
   const props = rows.filter((r) => r.rasa || r.guna || r.virya || r.vipaka);
   const locs = rowsOf(rec, 'locator');
@@ -85,7 +87,7 @@ function herbTwin(rec: any): string {
     ] : []),
     ...(rows.some((r) => r.karma?.length) ? ['## Karma, as printed', '', ...rows.filter((r) => r.karma?.length).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.karma!.join(', ')}`), ''] : []),
     ...(rows.some((r) => r.formulations?.length) ? ['## Formulations the Pharmacopoeia names', '', ...rows.filter((r) => r.formulations?.length).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.formulations!.map((f) => (f.href ? `[${f.name}](${abs(f.href)})` : f.name)).join(', ')}`), ''] : []),
-    ...(rows.some((r) => r.dose) ? ['## Dose, as printed (not advice)', '', ...rows.filter((r) => r.dose).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.dose}`), ''] : []),
+    ...(rows.some((r) => r.dose || r.cautions?.length) ? ['## Dose, as printed (not advice)', '', 'Where the monograph prints a caution or a processing note for the drug, it is quoted beside the figure in the monograph\'s own words.', '', ...rows.filter((r) => r.dose || r.cautions?.length).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.dose ?? NO_DOSE_SHOWN}${r.cautions?.length ? ` ${cautionText(r)} (Ayurvedic Pharmacopoeia of India, Part I, Vol ${r.vol}, ${r.title}, ${r.part})` : ''}`), ''] : []),
     ...(rows.some((r) => r.constituents) ? ['## Constituents named in the monograph', '', ...rows.filter((r) => r.constituents).map((r) => `- **${cap(r.part)} (Vol ${r.vol}):** ${r.constituents}`), ''] : []),
     ...((locs.length || sat.length) ? ['## Classical and official references', '',
       ...locs.map((l) => `- ${l.value.text}, ${l.value.place}, verse${/-/.test(l.value.verses) ? 's' : ''} ${l.value.verses} (${l.value.numbering === 'DCS' ? 'Digital Corpus of Sanskrit numbering' : 'e-Nighantu numbering'})`),
