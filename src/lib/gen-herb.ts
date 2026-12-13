@@ -29,6 +29,8 @@ export interface PartRow {
   part: string; vol: string; title: string; loc: string;
   rasa?: string[]; anurasa?: string[]; guna?: string[]; virya?: string[]; vipaka?: string[]; prabhava?: string[];
   karma?: string[]; formulations?: { name: string; href?: string }[]; notLegible?: number; dose?: string; constituents?: string;
+  /** Lines of the printed DOSE entry that the scan text does not give with certainty: counted, never guessed. */
+  doseNotShown?: number;
   /** Terms of a property cell that the scan text garbles: counted, never guessed. */
   illegible?: Record<string, number>;
   /** Cautions and processing notes the monograph itself prints, quoted line by line, with where they stand. */
@@ -66,7 +68,7 @@ export function partRows(rec: GenRecord): PartRow[] {
     }
     if (f.field === 'rasa' && v.anurasa) r.anurasa = v.anurasa;
     if (f.field === 'formulations') { r.formulations = v.names; r.notLegible = v.notLegible; }
-    if (f.field === 'dose') r.dose = v.text;
+    if (f.field === 'dose') { r.dose = v.text; if (v.notShown) r.doseNotShown = v.notShown; }
     if (f.field === 'constituents') r.constituents = v.text;
     if (f.field === 'caution') r.cautions = [...(r.cautions ?? []), { where: v.where, lines: v.lines }];
   }
@@ -92,6 +94,12 @@ export function cautionText(r: PartRow): string {
 
 /** What stands in the dose cell of a part whose monograph prints a caution but whose dose figure is not shown. */
 export const NO_DOSE_SHOWN = 'No dose figure is shown here: the scan text does not give it with certainty.';
+
+/** "1 more printed line is not shown: the scan text does not give it with certainty" for a dose row that shows part of the entry, or ''. */
+export function doseMore(r: PartRow): string {
+  const n = r.dose ? r.doseNotShown ?? 0 : 0;
+  return n ? `${n} more printed ${n === 1 ? 'line is not shown: the scan text does not give it' : 'lines are not shown: the scan text does not give them'} with certainty` : '';
+}
 
 /** One Formulary list row: "Part I, list of plant drugs used in the formulations, serial 497 (printed as kucila, main name visamusti)". */
 export function afiPhrase(v: { part: string; sl: string; printedName?: string | null; mainName?: string }): string {

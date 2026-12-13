@@ -16,7 +16,7 @@ import Crumbs from '../Crumbs.astro';
 import LinksOut from '../LinksOut.astro';
 import { pageDates } from '../../lib/dates';
 import { SITE_NAME, abs, rel } from '../../lib/site';
-import { rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, cautionText, afiPhrase, synNotShown, NO_DOSE_SHOWN, type GenRecord } from '../../lib/gen-herb';
+import { rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, cautionText, afiPhrase, synNotShown, NO_DOSE_SHOWN, doseMore, type GenRecord } from '../../lib/gen-herb';
 
 interface Props { rec: GenRecord; familyHref?: string; sameFamily: { href: string; label: string }[] }
 const { rec, familyHref, sameFamily } = Astro.props;
@@ -37,7 +37,7 @@ const synMore = synNotShown(rec);
 const hasProps = rows.some((r) => r.rasa || r.guna || r.virya || r.vipaka);
 const withKarma = rows.filter((r) => r.karma?.length);
 const withForms = rows.filter((r) => r.formulations?.length);
-const withDose = rows.filter((r) => r.dose || r.cautions?.length);
+const withDose = rows.filter((r) => r.dose || r.doseNotShown || r.cautions?.length);
 const withCons = rows.filter((r) => r.constituents);
 const cell = (xs?: string[]) => (xs?.length ? xs.join(', ') : '');
 const description = `${d.title}${d.names?.sa && d.names.sa !== d.title ? ` (${d.names.sa})` : ''}, ${acc.name}${acc.family ? ` (${acc.family})` : ''}: ${mons.length ? `the Ayurvedic Pharmacopoeia of India monograph${mons.length > 1 ? 's' : ''} for the ${mons.map((r) => r.part).join(', ')}, with rasa, guna, virya and vipaka as printed` : 'its official identity'}${locs.length ? ', and the classical nighantu verses that name it' : ''}.`;
@@ -187,6 +187,7 @@ const groups = [
             <dt>{r.part[0].toUpperCase() + r.part.slice(1)} (Vol {r.vol})</dt>
             <dd>
               {r.dose ?? <span class="muted">{NO_DOSE_SHOWN}</span>}
+              {doseMore(r) && <span class="muted"> ({doseMore(r)})</span>}
               {(r.cautions?.length ?? 0) > 0 && <span class="src-quote"> {cautionText(r)} <span class="muted">(Ayurvedic Pharmacopoeia of India, Part I, Vol {r.vol}, {r.title}, {r.part})</span></span>}
             </dd>
           </>

@@ -99,6 +99,21 @@
     "loc": "Part I, Vol I, monograph Karavira (leaf)"
    },
    {
+    "field": "formulations",
+    "value": {
+     "part": "leaf",
+     "names": [
+      {
+       "name": "Kasisadi Taila",
+       "href": "/formulation/kasisadi-taila/"
+      }
+     ],
+     "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Karavira (leaf)"
+   },
+   {
     "field": "dose",
     "value": {
      "part": "leaf",
@@ -245,10 +260,14 @@
     "value": [
      "Hayamaraka",
      "Harapriya",
-     "Asvamara"
+     "Asvamara",
+     "Asvamaraka",
+     "Satakumbha",
+     "Divyapuspa",
+     "Hayamara"
     ],
     "src": "api",
-    "loc": "Part I, Vol I, monograph Karavira (leaf)"
+    "loc": "Part I, Vol I, monograph Karavira (leaf); Part I, Vol III, monograph Karavira (root)"
    },
    {
     "field": "locator",
@@ -557,6 +576,16 @@
     },
     "src": "namaste-sat",
     "loc": "SAT-F.200"
+   },
+   {
+    "field": "satGana",
+    "value": {
+     "code": "SAT-F.220",
+     "term": "mūtrasaṁgrahaṇīya-mahākaṣāyaḥ",
+     "listedAs": "bhallātaka"
+    },
+    "src": "namaste-sat",
+    "loc": "SAT-F.220"
    },
    {
     "field": "acceptedName",
@@ -1139,6 +1168,16 @@
     },
     "src": "namaste-sat",
     "loc": "SAT-F.207"
+   },
+   {
+    "field": "satGana",
+    "value": {
+     "code": "SAT-F.222",
+     "term": "mūtravirecanīya-mahākaṣāyaḥ",
+     "listedAs": "kāśa"
+    },
+    "src": "namaste-sat",
+    "loc": "SAT-F.222"
    },
    {
     "field": "acceptedName",
@@ -2041,10 +2080,23 @@
     "field": "sanskritSynonyms",
     "value": [
      "Pita Vrksa",
-     "Surabhidaruka"
+     "Surabhidaruka",
+     "Srih",
+     "Srivestaka",
+     "Srivasah",
+     "Sriniketah",
+     "Vrksadhupakah"
     ],
     "src": "api",
-    "loc": "Part I, Vol III, monograph Sarala (root)"
+    "loc": "Part I, Vol III, monograph Sarala (root); Part I, Vol III, monograph Sarala (heart wood); Part I, Vol V, monograph Sarala (exudate)"
+   },
+   {
+    "field": "sanskritSynonymsNotShown",
+    "value": {
+     "count": 2
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarala (root); Part I, Vol III, monograph Sarala (heart wood); Part I, Vol V, monograph Sarala (exudate)"
    },
    {
     "field": "locator",
@@ -2726,10 +2778,11 @@
     "value": [
      "Kanaka",
      "Dhustura",
-     "Ummatta"
+     "Ummatta",
+     "Unmatta"
     ],
     "src": "api",
-    "loc": "Part I, Vol III, monograph Dhattura (seed)"
+    "loc": "Part I, Vol III, monograph Dhattura (seed); Part I, Vol IV, monograph Dhattura (whole plant)"
    },
    {
     "field": "locator",
@@ -2879,6 +2932,30 @@
     "loc": "Part I, Vol II, monograph Karamarda (stem bark)"
    },
    {
+    "field": "formulations",
+    "value": {
+     "part": "stem bark",
+     "names": [
+      {
+       "name": "Marma Gutika",
+       "href": "/formulation/marma-gutika/"
+      }
+     ],
+     "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Karamarda (stem bark)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "stem bark",
+     "notShown": 1
+    },
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Karamarda (stem bark)"
+   },
+   {
     "field": "apiMonograph",
     "value": {
      "vol": "III",
@@ -2985,10 +3062,11 @@
     "field": "sanskritSynonyms",
     "value": [
      "Karamla",
-     "Karamardaka"
+     "Karamardaka",
+     "Krsnapakphala"
     ],
     "src": "api",
-    "loc": "Part I, Vol III, monograph Karamarda (root)"
+    "loc": "Part I, Vol III, monograph Karamarda (root); Part I, Vol II, monograph Karamarda (stem bark)"
    },
    {
     "field": "locator",
@@ -3261,6 +3339,21 @@
       "Kaphahara",
       "Malastambhaka"
      ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Phalgu (root)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "root",
+     "names": [
+      {
+       "name": "Maha Pancagavya Ghrta",
+       "href": "/formulation/maha-pancagavya-ghrita/"
+      }
+     ],
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Phalgu (root)"
@@ -5395,6 +5488,26 @@
     "loc": "SAT-F.189"
    },
    {
+    "field": "satGana",
+    "value": {
+     "code": "SAT-F.206",
+     "term": "śukrajanana-mahākaṣāyaḥ",
+     "listedAs": "kṣīrakākolī"
+    },
+    "src": "namaste-sat",
+    "loc": "SAT-F.206"
+   },
+   {
+    "field": "satGana",
+    "value": {
+     "code": "SAT-F.208",
+     "term": "snehopaga-mahākaṣāyaḥ",
+     "listedAs": "kṣīrakākolī"
+    },
+    "src": "namaste-sat",
+    "loc": "SAT-F.208"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Fritillaria cirrhosa",
@@ -5433,13 +5546,13 @@
     "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
     "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
-   "wfo": {
-    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
-    "url": "https://www.worldfloraonline.org/"
-   },
    "bhpr": {
     "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
     "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
    }
   },
   "links": {
@@ -5901,7 +6014,15 @@
      "Nivara"
     ],
     "src": "api",
-    "loc": "Part I, Vol II, monograph Sali (root)"
+    "loc": "Part I, Vol II, monograph Sali (root); Part I, Vol III, monograph Sali (fruit)"
+   },
+   {
+    "field": "sanskritSynonymsNotShown",
+    "value": {
+     "count": 1
+    },
+    "src": "api",
+    "loc": "Part I, Vol II, monograph Sali (root); Part I, Vol III, monograph Sali (fruit)"
    },
    {
     "field": "locator",
@@ -6648,10 +6769,13 @@
     "value": [
      "Aluka",
      "Valuka",
-     "Eluka"
+     "Eluka",
+     "Aileyah",
+     "Elavaluh",
+     "Elukakhyah"
     ],
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Elavalukam (root)"
+    "loc": "Part I, Vol VI, monograph Elavalukam (root); Part I, Vol VI, monograph Elavalukam (stem bark); Part I, Vol V, monograph Elavalukam (seed)"
    },
    {
     "field": "locator",
@@ -7087,7 +7211,8 @@
     "field": "dose",
     "value": {
      "part": "whole plant",
-     "text": "2 to 3 g powder"
+     "text": "2 to 3 g powder",
+     "notShown": 1
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Jalapippali (whole plant)"
@@ -8042,7 +8167,7 @@
    }
   },
   "links": {},
-  "status": "publish",
+  "status": "hold",
   "builtFrom": "Pharmacopoeia scan text and held classical texts",
   "checkedOn": "2026-12-14",
   "sourceNotes": [
@@ -10232,10 +10357,12 @@
        "href": "/formulation/gorocanadi-vati/"
       },
       {
-       "name": "Mrtasanjivani Gutika"
+       "name": "Mrtasanjivani Gutika",
+       "href": "/formulation/mrtasanjivani-gutika/"
       },
       {
-       "name": "Javahara Mohara"
+       "name": "Javahara Mohara",
+       "href": "/formulation/javahara-mohara/"
       }
      ],
      "notLegible": 0
@@ -10405,10 +10532,10 @@
      "part": "stem bark",
      "names": [
       {
-       "name": "Khadiradi Gutika"
+       "name": "Khadiradi Gutika (Mukharoga)"
       },
       {
-       "name": "Arimedadi Taila"
+       "name": "Arimedadi Taila (For external use i.e. Kavalagraha and Nasya)"
       }
      ],
      "notLegible": 0
@@ -11038,7 +11165,7 @@
      "part": "stem",
      "names": [
       {
-       "name": "Candanadi Taila"
+       "name": "Candanadi Taila (Caraka)"
       }
      ],
      "notLegible": 0
@@ -13993,10 +14120,11 @@
     "value": [
      "Brhadela",
      "Brhat ela",
-     "Bhadraila"
+     "Bhadraila",
+     "Bhadra"
     ],
     "src": "api",
-    "loc": "Part I, Vol VI, monograph Sthulaila (fruit)"
+    "loc": "Part I, Vol VI, monograph Sthulaila (fruit); Part I, Vol II, monograph Sthulaila (seed)"
    },
    {
     "field": "locator",
@@ -15746,7 +15874,7 @@
        "name": "Hiraka Rasayana"
       },
       {
-       "name": "Visanasaka Yoga"
+       "name": "Visanasaka Yoga (Ayurveda Prakasa)"
       },
       {
        "name": "Kakadani Taila"
@@ -17563,6 +17691,16 @@
     "loc": "Part I, Vol VI, monograph Pita-Kancanara (bud)"
    },
    {
+    "field": "satGana",
+    "value": {
+     "code": "SAT-F.220",
+     "term": "mūtrasaṁgrahaṇīya-mahākaṣāyaḥ",
+     "listedAs": "aśmantaka"
+    },
+    "src": "namaste-sat",
+    "loc": "SAT-F.220"
+   },
+   {
     "field": "acceptedName",
     "value": {
      "name": "Bauhinia racemosa",
@@ -17587,6 +17725,10 @@
    "api": {
     "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
     "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "namaste-sat": {
+    "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
+    "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
    },
    "wfo": {
     "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 14 December 2026)",
@@ -17828,7 +17970,8 @@
      "part": "leaf",
      "names": [
       {
-       "name": "Marma Gutika"
+       "name": "Marma Gutika",
+       "href": "/formulation/marma-gutika/"
       }
      ],
      "notLegible": 0
@@ -18327,7 +18470,7 @@
        "name": "Candrakala Rasa"
       },
       {
-       "name": "Almottadi Kasayam"
+       "name": "Almottadi Kasayam (S.Y.)"
       }
      ],
      "notLegible": 0
@@ -19122,6 +19265,21 @@
       "Kosthavata-samana",
       "Vedanahara"
      ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Takkola (fruit)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "fruit",
+     "names": [
+      {
+       "name": "Karpuradi Curna",
+       "href": "/formulation/karpuradi-churna/"
+      }
+     ],
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Takkola (fruit)"
@@ -20214,6 +20372,15 @@
       }
      ],
      "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Visala (root)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "root",
+     "notShown": 1
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Visala (root)"
