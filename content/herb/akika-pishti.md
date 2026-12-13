@@ -6,7 +6,7 @@ section: "Ayurveda"
 category: "Others"
 subcategory: "Mineral-Metal-Preparations"
 group: "Pishtis"
-answer: "Akika Pishti is a pishti, a preparation of agate finely triturated with rose water without calcination."
+answer: "Akika Pishti is a pishti, a preparation of agate made without calcination. The Ayurvedic Formulary of India, Part II, entry 13:1, triturates purified agate powder in turn with the juices of kumari, ketaki, jalapippali and kadali and dries it in the sun."
 botanical: ""
 family: ""
 sanskrit: ""
@@ -53,12 +53,12 @@ srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Pishtis/Akika-Pishti/meta-an
 
 ## Dosage forms and preparation
 
-**Dosage Forms:** Pishti (fine trituration with rose water)
+**Dosage Forms:** Pishti. The Ayurvedic Formulary of India, Part II, entry 13:1 (from the Rasoddharatantra, Bhasma-pishti prakarana 1-4), triturates purified agate powder in turn with kumari (aloe) juice, ketaki flower juice, jalapippali juice and kadali (banana) juice, and dries it in the sun.
 
-**Standard Dosage:** 125–250 mg twice daily
+**Standard Dosage:** 125-250 mg (Ayurvedic Formulary of India, Part II, entry 13:1)
 
 **Storage:** Airtight container; cool, dry place
 
 **Marker Compounds:** Silicon dioxide (chalcedony), Iron oxide, Trace minerals
 
-**Vehicle (Anupana):** Honey, Gulkand, cream of milk (Malai), or pomegranate juice
+**Vehicle (Anupana):** The Ayurvedic Formulary of India, Part II, entry 13:1 gives madhu (honey), ashvagandha and shringavera (fresh ginger) juice.
