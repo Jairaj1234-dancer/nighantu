@@ -26,7 +26,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { resolveAll, loadCache, saveCache, getJson, getJsonWithBackoff } from './lib/enrich.mjs';
+import { resolveAll, loadCache, saveCache, getJson, getJsonWithBackoff, OFFLINE } from './lib/enrich.mjs';
 import { get } from './lib/fetch.mjs';
 /**
  * The entity decoder is imported rather than rewritten, from the one module in this project that
@@ -84,7 +84,8 @@ const pmcCache = loadCache('pmcid');
 pmcCache.entries ??= {};
 {
   const need = papers.map((p) => String(p.pmid)).filter((id) => id && !pmcCache.entries[id]);
-  const todo = need.slice(0, LIMIT === Infinity ? need.length : LIMIT);
+  // Offline builds read the cache only (see OFFLINE in lib/enrich.mjs).
+  const todo = OFFLINE ? [] : need.slice(0, LIMIT === Infinity ? need.length : LIMIT);
   for (let i = 0; i < todo.length; i += 200) {
     const batch = todo.slice(i, i + 200);
     if (i) await sleep(400);
@@ -105,7 +106,7 @@ pmcCache.entries ??= {};
     process.stdout.write(`\r  PMCID: ${Math.min(i + 200, todo.length)}/${todo.length}   `);
   }
   if (todo.length) console.log();
-  pmcCache.updatedAt = new Date().toISOString().slice(0, 10);
+  if (todo.length) pmcCache.updatedAt = new Date().toISOString().slice(0, 10);
   saveCache('pmcid', pmcCache);
 }
 
@@ -115,7 +116,8 @@ const absCache = loadCache('abstract');
 absCache.entries ??= {};
 {
   const need = papers.map((p) => String(p.pmid)).filter((id) => id && !absCache.entries[id]);
-  const todo = need.slice(0, LIMIT === Infinity ? need.length : LIMIT);
+  // Offline builds read the cache only (see OFFLINE in lib/enrich.mjs).
+  const todo = OFFLINE ? [] : need.slice(0, LIMIT === Infinity ? need.length : LIMIT);
   for (let i = 0; i < todo.length; i += 150) {
     const batch = todo.slice(i, i + 150);
     if (i) await sleep(400);
@@ -140,7 +142,7 @@ absCache.entries ??= {};
     process.stdout.write(`\r  abstracts: ${Math.min(i + 150, todo.length)}/${todo.length}   `);
   }
   if (todo.length) console.log();
-  absCache.updatedAt = new Date().toISOString().slice(0, 10);
+  if (todo.length) absCache.updatedAt = new Date().toISOString().slice(0, 10);
   saveCache('abstract', absCache);
 }
 

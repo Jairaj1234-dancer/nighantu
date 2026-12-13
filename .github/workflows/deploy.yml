@@ -17,6 +17,8 @@ concurrency:
 env:
   ATLAS_SITE: https://nighantu.ageayurveda.com
   ATLAS_BASE: /
+  # Enrichment reads the committed caches under data/enrichment/ and makes no network request.
+  ENRICH_OFFLINE: '1'
 
 jobs:
   build:

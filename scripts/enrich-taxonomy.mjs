@@ -25,7 +25,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseFrontmatter } from './lib.mjs';
-import { resolveAll, saveCache, getJson, RATE } from './lib/enrich.mjs';
+import { resolveAll, saveCache, getJson, RATE, OFFLINE } from './lib/enrich.mjs';
 
 const LIMIT = Number((process.argv.find((a) => a.startsWith('--limit=')) ?? '').split('=')[1]) || Infinity;
 const RETRY = process.argv.includes('--retry-misses');
@@ -128,7 +128,7 @@ const { cache, stats } = await resolveAll('gbif', [...byName.keys()], lookup, {
 {
   const needing = Object.entries(cache.entries)
     .filter(([, e]) => e.status === 'ok' && e.taxonomicStatus && e.taxonomicStatus !== 'ACCEPTED' && !e.acceptedName);
-  if (needing.length) {
+  if (needing.length && !OFFLINE) {
     console.log(`\nresolving accepted names for ${needing.length} synonym(s)`);
     for (const [k, e] of needing) {
       await new Promise((r) => setTimeout(r, RATE.gbif));

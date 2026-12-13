@@ -24,6 +24,16 @@ import { get } from './fetch.mjs';
 
 const DIR = path.join('data', 'enrichment');
 
+/**
+ * Offline mode, set by the deploy workflow and by verify-like-ci.sh (ENRICH_OFFLINE=1).
+ *
+ * The build reads the committed caches and makes no request: a name missing from a cache simply has
+ * no identifier on this build. That keeps a deploy independent of four outside services and their
+ * rate limits, and makes two builds of the same commit produce the same files. New names are
+ * resolved by running the enrichment scripts without the variable and committing the caches.
+ */
+export const OFFLINE = process.env.ENRICH_OFFLINE === '1';
+
 /** Politeness limits, from each provider's own published guidance. */
 export const RATE = {
   pubchem: 220,   // PubChem asks for no more than 5 requests a second
@@ -63,11 +73,19 @@ export async function resolveAll(name, keys, lookup, {
   const cache = loadCache(name);
   cache.entries ??= {};
 
-  const todo = [...new Set(keys)].filter((k) => {
+  const wanted = [...new Set(keys)].filter((k) => {
     const hit = cache.entries[k];
     if (!hit) return true;
     return retryMisses && hit.status === 'not-found';
   }).slice(0, limit);
+
+  if (OFFLINE) {
+    if (wanted.length) console.log(`  ${label}: offline, ${wanted.length} uncached key(s) left without an identifier`);
+    else console.log(`  ${label}: offline, nothing new to resolve (${Object.keys(cache.entries).length} cached)`);
+    // The cache date stays as committed, so an offline build writes the same files every time.
+    return { cache, stats: { requested: keys.length, fetched: 0, found: 0, missing: 0, failed: 0, offline: wanted.length } };
+  }
+  const todo = wanted;
 
   let done = 0;
   let found = 0;

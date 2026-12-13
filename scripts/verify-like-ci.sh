@@ -22,6 +22,10 @@ set -uo pipefail
 WORKFLOW=".github/workflows/deploy.yml"
 LIST_ONLY="${1:-}"
 
+# The workflow sets this at job level, and the step list carries no env, so set it here too:
+# enrichment reads the committed caches only, as it does in CI.
+export ENRICH_OFFLINE="${ENRICH_OFFLINE:-1}"
+
 if [ ! -f "$WORKFLOW" ]; then
   echo "Cannot find $WORKFLOW. Run this from the repository root."
   exit 1
