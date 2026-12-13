@@ -27,13 +27,19 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Murivenna/m
 
 ## Key Ingredients
 
-- [Karanja](/herb/karanja/) patra (Pongamia pinnata leaves / Indian Beech)
-- Sigru patra ([Moringa](/herb/moringa/) oleifera leaves / Drumstick)
-- Kanya (Aloe barbadensis / [Aloe vera](/herb/aloe-vera/))
-- Tambula (Piper betle / Betel leaves)
-- [Palandu](/herb/palandu/) (Allium cepa / Indian Shallots)
-- Tandulambu (Rice water / Tandulodaka)
-- [Coconut oil](/glossary/concepts-a-m/#coconut-oil) ([Narikela](/herb/narikela/) taila) base
+Published recipes differ. A 2025 trial protocol (Shankar and others, *JMIR Research Protocols*, PMID [39899833](https://pubmed.ncbi.nlm.nih.gov/39899833/)) gives this composition, and lists no rice water:
+
+- [Karanja](/herb/karanja/) (Pongamia glabra) bark, 384 g
+- Tambuli (Piper betle) leaf, 384 g
+- Ghritakumari ([Aloe vera](/herb/aloe-vera/)) leaf, 384 g
+- Mura (Erythrina indica) leaf, 384 g
+- [Palandu](/herb/palandu/) (Allium cepa) bulb, 384 g
+- Sobhanjana ([Moringa](/herb/moringa/) oleifera) leaf, 384 g
+- Madanaghanti (Borreria hispida) whole plant, 384 g
+- [Shatavari](/herb/shatavari/) (Asparagus racemosus) rhizome, 192 g
+- [Coconut oil](/glossary/concepts-a-m/#coconut-oil) ([Narikela](/herb/narikela/) taila), 768 ml
+
+The protocol cites no classical text or formulary entry for the recipe.
 
 ## Where is it described in the classical texts?
 
@@ -56,9 +62,8 @@ A signature Kerala Ayurvedic formulation (Chikitsamanjari / Kerala Vaidya tradit
 
 ## What do recent studies show?
 
-
-
-*No study for this section could be traced to a published paper. Classical formulations are researched largely in journals that PubMed does not index, so an absence here reflects the reach of the index rather than the state of the evidence.*
+- Shankar KMP, Puthan Purayil I, Binitha P and others 2025. [Efficacy and Safety of Murivenna Anal Infiltration Compared to Diltiazem Topical Application in Chronic Anal Fissure: Protocol for a Prospective, Randomized, Open-Label Clinical Trial](https://pubmed.ncbi.nlm.nih.gov/39899833/). *JMIR Research Protocols* 14:e63063. PMID [39899833](https://pubmed.ncbi.nlm.nih.gov/39899833/) · [doi:10.2196/63063](https://doi.org/10.2196/63063)  
+  A trial protocol, registered as CTRI/2023/09/057330: 66 people with chronic anal fissure are to be randomised to Murivenna anal infiltration or topical diltiazem for 4 weeks. Recruitment began in December 2023 and 50 people were enrolled by August 2024. No results had been published when this page was checked in December 2026.
 
 ## Recent safety updates
 
