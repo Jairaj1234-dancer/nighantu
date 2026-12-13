@@ -1,6 +1,6 @@
 {
   "note": "Ayurvedic practices admitted to the directory: each has a named practitioner, a practice name, a full address and a business phone published by the practice itself or an official list, with the source URL of each field. Built from measurement/practitioners/ by scripts/build-practitioners.mjs.",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "practices": [
     {
       "practiceName": "Government Ayurveda Dispensary, Mampuram (Abdu Rahiman Nagar Grama Panchayat)",
@@ -390,6 +390,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-12-08",
       "id": "regional-ayurveda-research-institute-ccras-ahmedabad"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Ashram Road, Ahmedabad",
+      "practitioners": [
+        {
+          "name": "Dr Digvijay Singh",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "3rd Floor, S.R. House, Opp. Mount Carmel School, Ashram Road",
+        "locality": "Ashram Road",
+        "city": "Ahmedabad",
+        "pin": "380009",
+        "state": "Gujarat"
+      },
+      "phone": [
+        "+91 79 2657 7393"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": "spur.ah@cghs.nic.in",
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-ashram-road-ahmedabad"
     },
     {
       "practiceName": "Government Akhandanand Ayurved College and Hospital, Bhadra",
@@ -4394,6 +4430,42 @@
       "id": "kottakkal-arya-vaidya-sala-dealer-clinic-gouri-sankara"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Banashankari Ayurvedic, Bengaluru",
+      "practitioners": [
+        {
+          "name": "Dr. NAGASHAYANA NATESH",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "No.4013/4014 Hosakerehally Main Road, Giri Nagar, Banashankari IIIrd Stage, Bengaluru",
+        "locality": "Banashankari",
+        "city": "Bengaluru",
+        "pin": "560085",
+        "state": "Karnataka"
+      },
+      "phone": [
+        "+91 80 2679 3000"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-banashankari-ayurvedic"
+    },
+    {
       "practiceName": "Shathayu Ayurveda Clinic, Banashankari",
       "practitioners": [
         {
@@ -4961,6 +5033,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-26",
       "id": "apollo-ayurvaid-hospitals-domlur"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Domlur Ayurvedic, Bengaluru",
+      "practitioners": [
+        {
+          "name": "Dr. G O SREEKALADEVI",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "First Floor, Community Center GPRA Quarters Domlur",
+        "locality": "Domlur",
+        "city": "Bengaluru",
+        "pin": "560071",
+        "state": "Karnataka"
+      },
+      "phone": [
+        "+91 80 2535 5662"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-domlur-ayurvedic-bengaluru"
     },
     {
       "practiceName": "Shathayu Ayurveda Clinic, Indiranagar",
@@ -10798,6 +10906,42 @@
       "id": "astang-ayurveda"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Ayurvedic WC 1, Bhubaneswar",
+      "practitioners": [
+        {
+          "name": "DR DIPTENDU KUMAR DASH",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Unit IV, Old AG Colony, Bhubaneswar",
+        "locality": "Unit 4",
+        "city": "Bhubaneswar",
+        "pin": "751001",
+        "state": "Odisha"
+      },
+      "phone": [
+        "+91 82900 31344"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-ayurvedic-wc-1-bhubaneswar"
+    },
+    {
       "practiceName": "Prayavi Ayurvedic Hospital and Research Center",
       "practitioners": [
         {
@@ -12491,6 +12635,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "ayurvedic-wellness-center-dr-abhishek-lulla-anna-nagar-east"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Anna Nagar, Chennai",
+      "practitioners": [
+        {
+          "name": "Dr.K.Raja Sekhar",
+          "qualification": "GDMO / Dr",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Central Revenue Qtr No 15 Ranganathan Garden Anna Nagar",
+        "locality": "Anna Nagar",
+        "city": "Chennai",
+        "pin": "600040",
+        "state": "Tamil Nadu"
+      },
+      "phone": [
+        "+91 44 2345 8402"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-anna-nagar-chennai"
     },
     {
       "practiceName": "Kerala Ayurveda Clinic, Anna Nagar",
@@ -15360,6 +15540,42 @@
       "id": "sukhayu-ano-rectal-street"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, P & T Ayurvedic, Dehradun",
+      "practitioners": [
+        {
+          "name": "Dr Himanshu Joshi",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "P & T Colony, Chukhuwala, Chakrata Road, Dehradun",
+        "locality": "Chukhuwala",
+        "city": "Dehradun",
+        "pin": "248001",
+        "state": "Uttarakhand"
+      },
+      "phone": [
+        "+91 135 265 9773"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-p-and-t-ayurvedic-dehradun"
+    },
+    {
       "practiceName": "Vaidyakulam Ayurvedic Chikitsalaya Evam Panchkarma Kendra",
       "practitioners": [
         {
@@ -15630,6 +15846,78 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-26",
       "id": "lok-nayak-hospital-charak-ayur-kendra-charak-panchkarma"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Delhi Cantt, New Delhi",
+      "practitioners": [
+        {
+          "name": "DR RANVIJAY SINGH",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Sadar Bazar, Delhi Cantt, Near Geeta Ashram",
+        "locality": "Delhi Cantt",
+        "city": "Delhi",
+        "pin": "110010",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2569 2914"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-delhi-cantt-new-delhi"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Dev Nagar, New Delhi",
+      "practitioners": [
+        {
+          "name": "T S Shreeja",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Quarter No 224, Second Floor, H2 Block, CPWD Multistorey Govt Quarters",
+        "locality": "Dev Nagar",
+        "city": "Delhi",
+        "pin": "110005",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2872 0275"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-dev-nagar-new-delhi"
     },
     {
       "practiceName": "Ayurvedic Vaidya Shala (Kerala Ayurvedic Vaidyashala), Dwarka",
@@ -16230,6 +16518,42 @@
       "id": "central-ayurveda-research-institute-ccras-ministry-of-ayush"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Janak Puri-I, New Delhi",
+      "practitioners": [
+        {
+          "name": "Dr.Ashwani Kumar Jaiswal",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "C-4A, Janak Puri, beside Janakpuri Superspeciality Hospital",
+        "locality": "Janakpuri",
+        "city": "Delhi",
+        "pin": "110058",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2553 4868"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-janak-puri-i-new-delhi"
+    },
+    {
       "practiceName": "Jiva Ayurveda Clinic, Janakpuri",
       "practitioners": [
         {
@@ -16361,6 +16685,78 @@
       ],
       "checkedOn": "2026-10-26",
       "id": "skk-ayurveda-and-panchakarma-janakpuri"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Jungpura, New Delhi",
+      "practitioners": [
+        {
+          "name": "Dr.SANDEEP TOMAR",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Q.No.46-56, Block No. 8, Jangpura",
+        "locality": "Jangpura",
+        "city": "Delhi",
+        "pin": "110014",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2431 2213"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-jungpura-new-delhi"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Kalibari, New Delhi",
+      "practitioners": [
+        {
+          "name": "Sadasivan Deepa",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "CGHS Building, Kali bari Marg",
+        "locality": "Kali Bari Marg",
+        "city": "Delhi",
+        "pin": "110001",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2336 3178"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-kalibari-new-delhi"
     },
     {
       "practiceName": "Apollo AyurVAID Hospitals, Nehru Enclave",
@@ -16726,6 +17122,42 @@
       "id": "shree-anandam-ayurveda"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Kingsway Camp, Delhi",
+      "practitioners": [
+        {
+          "name": "Dr Hanumant Singh Kathait",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "CGHS Wellness Centre KWC, New Police Line, Kingsway Camp",
+        "locality": "Kingsway Camp",
+        "city": "Delhi",
+        "pin": "110009",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2745 9411"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-kingsway-camp-delhi"
+    },
+    {
       "practiceName": "Jiva Ayurveda Clinic & Panchakarma Centre, Lajpat Nagar",
       "practitioners": [
         {
@@ -16811,6 +17243,42 @@
       "id": "moolchand-institute-of-ayurveda-moolchand-medcity"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Laxmi Nagar (Ayurveda), Delhi",
+      "practitioners": [
+        {
+          "name": "Dr Archana Jain",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "2nd Floor, CGHS Building, H-Block, Vikas Marg, Laxmi Nagar",
+        "locality": "Laxmi Nagar",
+        "city": "Delhi",
+        "pin": "110092",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2121 0276"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-laxmi-nagar-ayurveda-delhi"
+    },
+    {
       "practiceName": "Jeena Sikho HiiMS Clinic, Laxmi Nagar (Shuddhi Ayurveda Panchkarma Clinic, Kundan Nagar)",
       "practitioners": [
         {
@@ -16857,6 +17325,43 @@
       ],
       "checkedOn": "2026-10-26",
       "id": "jeena-sikho-hiims-clinic-laxmi-nagar-shuddhi-ayurveda"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Hospital and Ayurvedic Wellness Centre (Aliganj Lodhi Road 1), Aliganj, New Delhi",
+      "practitioners": [
+        {
+          "name": "Dr.Jayalakshmy Saraswathy",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Ground Floor, CGHS Ayurveda Hospital, CGHS Building, Aliganj, Lodhi Road",
+        "locality": "Lodhi Road",
+        "city": "Delhi",
+        "pin": "110003",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2469 4893"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)",
+        "CGHS Ayurvedic Hospital"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-hospital-and-ayurvedic-wellness-centre"
     },
     {
       "practiceName": "Ayuryog Ayurvedic Clinic & Panchkarma Centre",
@@ -17082,6 +17587,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-26",
       "id": "jiva-ayurveda-clinic-mayur-vihar"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, M.B.Road, New Delhi",
+      "practitioners": [
+        {
+          "name": "Dr.DHARM RAJ SINGH",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "CGHS Wellness Centre Building, Sector 1, M.B. Road",
+        "locality": "MB Road",
+        "city": "Delhi",
+        "pin": "110017",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2956 4988"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-m-b-road-new-delhi"
     },
     {
       "practiceName": "Jiva Ayurveda Clinic and Panchakarma Centre, Model Town",
@@ -17416,6 +17957,42 @@
       "id": "sushruta-ayurvedic-clinic-sushruta-ayurvedic-therapy-center"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, North Avenue, New Delhi",
+      "practitioners": [
+        {
+          "name": "Dr Manjusha Anandavally",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "119,121 North Avenue MP Flats",
+        "locality": "North Avenue",
+        "city": "Delhi",
+        "pin": "110001",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2309 2794"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-north-avenue-new-delhi"
+    },
+    {
       "practiceName": "Holy Family Hospital, Department of Ayurveda",
       "practitioners": [
         {
@@ -17510,6 +18087,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-26",
       "id": "sreedhareeyam-ayurvedic-eye-clinics-and-panchakarma-centre"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Paschim Vihar, New Delhi",
+      "practitioners": [
+        {
+          "name": "DR. Y. LOKAKALYANI",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "BA Block near Tagore Garden bus stand/metro",
+        "locality": "Paschim Vihar",
+        "city": "Delhi",
+        "pin": "110063",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2526 8410"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-paschim-vihar-new-delhi"
     },
     {
       "practiceName": "Nirmal Ayurved, Paschim Vihar",
@@ -18416,6 +19029,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-26",
       "id": "vardham-healthcare-family-clinic-rohini"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Sadiq Nagar, New Delhi",
+      "practitioners": [
+        {
+          "name": "Dr.MANOJ NESARI",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "CGHS Wellness Centre, Sadiq Nagar Sec-3",
+        "locality": "Sadiq Nagar",
+        "city": "Delhi",
+        "pin": "110049",
+        "state": "Delhi"
+      },
+      "phone": [
+        "+91 11 2626 3767"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-sadiq-nagar-new-delhi"
     },
     {
       "practiceName": "Betterway Ayurved Multispeciality Hospital, Ring Road Safdarjung",
@@ -21111,6 +21760,42 @@
       "id": "harjivan-hospital-panchkarma-and-ksharsutra-centre"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Gandhinagar Ayurvedic, Gandhinagar",
+      "practitioners": [
+        {
+          "name": "DR MRITYUNJAY PRASAD TIWARI",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "1st Floor, A 713/1-2, Sec-8, CH-1, Near Post Office, Gandhinagar-382007",
+        "locality": "Sector 8",
+        "city": "Gandhinagar",
+        "pin": "382007",
+        "state": "Gujarat"
+      },
+      "phone": [
+        "+91 79 2324 3433"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-gandhinagar-ayurvedic"
+    },
+    {
       "practiceName": "Regional Ayurveda Research Institute (CCRAS), Gangtok",
       "practitioners": [
         {
@@ -21276,6 +21961,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-12-10",
       "id": "samhita-ayurved-and-wellness-centre"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Ghaziabad, Ghaziabad",
+      "practitioners": [
+        {
+          "name": "Dr Vivek Kumar Singh",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "2nd Floor CGHS Building, Kamla Nehru Nagar",
+        "locality": "Kamla Nehru Nagar",
+        "city": "Ghaziabad",
+        "pin": "201002",
+        "state": "Uttar Pradesh"
+      },
+      "phone": [
+        "+91 120 298 6969"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-ghaziabad-ghaziabad"
     },
     {
       "practiceName": "Healing At Ayurveda (Healing Ayurveda Clinic)",
@@ -21634,6 +22355,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "ayurvedic-opd-primary-health-centre-balli"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Goa Ayurvedic, Bambolim",
+      "practitioners": [
+        {
+          "name": "Dr Nirma Bansal",
+          "qualification": "GDMO / Dr",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "D II (A,B & C) HPT, Air Staff Quarters Complex, Bambolim",
+        "locality": "Bambolim",
+        "city": "Goa",
+        "pin": "403206",
+        "state": "Goa"
+      },
+      "phone": [
+        "+91 832 245 8566"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-goa-ayurvedic-bambolim"
     },
     {
       "practiceName": "Ayur Sparsh, Crasto Mansion",
@@ -27097,6 +27854,42 @@
       "id": "kairali-ayurvedic-centre-sector-46"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Gurgoan, Gurugram",
+      "practitioners": [
+        {
+          "name": "Ram Lakhan Meena",
+          "qualification": "GDMO / Dr",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "409, Sector-5 Gurgaon",
+        "locality": "Sector 5",
+        "city": "Gurugram",
+        "pin": "122001",
+        "state": "Haryana"
+      },
+      "phone": [
+        "+91 124 406 4496"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-gurgoan-gurugram"
+    },
+    {
       "practiceName": "Aadisatya Ayurveda Clinic (Aadisatya Multispeciality & Panchakarma), Sector 50",
       "practitioners": [
         {
@@ -28984,6 +29777,42 @@
       "id": "vardhan-ayurveda-hospital-banjara-hills"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Begumpet WC Ayurveda U1, Hyderabad",
+      "practitioners": [
+        {
+          "name": "Dr Pulluru Kiran Kumar",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Kendriya Swasthya Bhavan, Begumpet",
+        "locality": "Begumpet",
+        "city": "Hyderabad",
+        "pin": "500016",
+        "state": "Telangana"
+      },
+      "phone": [
+        "+91 40 2790 4259"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-begumpet-wc-ayurveda-u1"
+    },
+    {
       "practiceName": "Amrutham Ayurveda Hospital, Dilsukhnagar",
       "practitioners": [
         {
@@ -29643,6 +30472,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-26",
       "id": "travancore-ayurveda-kondapur"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Kachiguda WC U2 Ayu, Hyderabad",
+      "practitioners": [
+        {
+          "name": "Dr.S RAMREDDY",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Kendriya Sadan, Sultan Bazar Koti",
+        "locality": "Koti",
+        "city": "Hyderabad",
+        "pin": "500095",
+        "state": "Telangana"
+      },
+      "phone": [
+        "+91 40 2473 4901"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-kachiguda-wc-u2-ayu-hyderabad"
     },
     {
       "practiceName": "Sai Ayush Ayurveda Hospital, KPHB",
@@ -31189,6 +32054,42 @@
       "id": "madhavbaug-ayurvedic-clinic-mahadev-totla-nagar"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Indore Ayurvedic unit, Indore",
+      "practitioners": [
+        {
+          "name": "DR RAHUL JAIN",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Type III Malcom Quarters, Navratan Bagh, Manorama Ganj, Indore",
+        "locality": "Manorama Ganj",
+        "city": "Indore",
+        "pin": "452001",
+        "state": "Madhya Pradesh"
+      },
+      "phone": [
+        "+91 70241 09245"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-indore-ayurvedic-unit-indore"
+    },
+    {
       "practiceName": "Madhavbaug Ayurvedic Clinic, Rambagh",
       "practitioners": [
         {
@@ -31602,6 +32503,42 @@
       "id": "poornayu-ayurved-chikitsalaya-evam-anusandhan-vidyapeeth"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Vaidyanathan Nagar AYUR, Jabalpur",
+      "practitioners": [
+        {
+          "name": "Dr.JYOTI SINGH",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Block 2 & 5, J-Type Quarter, Vaidyanath Nagar, Ranjhi Main Road",
+        "locality": "Vaidyanath Nagar",
+        "city": "Jabalpur",
+        "pin": "482011",
+        "state": "Madhya Pradesh"
+      },
+      "phone": [
+        "+91 761 243 1721"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-vaidyanathan-nagar-ayur"
+    },
+    {
       "practiceName": "Vijayshree Ayurvedic Medical College & Hospital (VAMCH)",
       "practitioners": [
         {
@@ -31871,6 +32808,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "national-institute-of-ayurveda-hospital-nia-arogyashala"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, BajajNagar Ayurvedic, Jaipur",
+      "practitioners": [
+        {
+          "name": "Dr. Trivendra Kumar Sharma",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "A.G.Colony, Bajaj Nagar, Jaipur",
+        "locality": "Bajaj Nagar",
+        "city": "Jaipur",
+        "pin": "302015",
+        "state": "Rajasthan"
+      },
+      "phone": [
+        "+91 141 271 0021"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-bajajnagar-ayurvedic-jaipur"
     },
     {
       "practiceName": "Kerala Ayurveda Kendra",
@@ -32828,6 +33801,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-12-08",
       "id": "regional-ayurveda-research-institute-ccras-jammu"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Jammu Ayu WC JTAY, Jammu",
+      "practitioners": [
+        {
+          "name": "Jitender Kumar",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "First Floor, CGHS Wellness Centre-2 Building, Sector 4, Trikuta Nagar, Jammu",
+        "locality": "Trikuta Nagar",
+        "city": "Jammu",
+        "pin": "180020",
+        "state": "Jammu and Kashmir"
+      },
+      "phone": [
+        "+91 191 796 7929"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-jammu-ayu-wc-jtay-jammu"
     },
     {
       "practiceName": "ITRA Hospital, Institute of Teaching and Research in Ayurveda (Institution of National Importance)",
@@ -37591,6 +38600,42 @@
       "id": "sriveda-rajarhat"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Polyclinic Ayurvedic, Kolkata",
+      "practitioners": [
+        {
+          "name": "Dr Ajay Kumar Tripathy",
+          "qualification": "GDMO / Dr",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "IC Block, CGHS Complex Salt Lake (Near Tank No.14)",
+        "locality": "Salt Lake",
+        "city": "Kolkata",
+        "pin": "700106",
+        "state": "West Bengal"
+      },
+      "phone": [
+        "+91 33 2335 2801"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-polyclinic-ayurvedic-kolkata"
+    },
+    {
       "practiceName": "Central Ayurveda Research Institute (CCRAS), Kolkata",
       "practitioners": [
         {
@@ -40177,6 +41222,42 @@
       "id": "gangotri-ayurveda-panchkarma-and-wellness-center"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Polyclinic Ayurveda, Lucknow",
+      "practitioners": [
+        {
+          "name": "Dr.BHUVESH GUPTA",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "B-1, H Road, Mahanagar Extension",
+        "locality": "Mahanagar",
+        "city": "Lucknow",
+        "pin": "226020",
+        "state": "Uttar Pradesh"
+      },
+      "phone": [
+        "+91 522 404 7533"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-polyclinic-ayurveda-lucknow"
+    },
+    {
       "practiceName": "Karma Ayurveda, Vikas Nagar",
       "practitioners": [
         {
@@ -42720,6 +43801,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "jeena-sikho-hiims-hospital-meerut-jagriti-vihar"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Abulane Meerut Ayurvedic, Meerut",
+      "practitioners": [
+        {
+          "name": "Dr. Sanjay Kumar",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "171/V, Abu Lane, Meerut Cantt",
+        "locality": "Meerut Cantt",
+        "city": "Meerut",
+        "pin": "250001",
+        "state": "Uttar Pradesh"
+      },
+      "phone": [
+        "+91 121 266 1739"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-abulane-meerut-ayurvedic"
     },
     {
       "practiceName": "Shree Ram Hospital, Ayurveda and Panchakarma (teaching hospital of Shree Ram Ayurvedic Medical College & Hospital)",
@@ -46704,6 +47821,42 @@
       "id": "madhavbaug-ayurvedic-clinic-khar-west"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Koliwada Ayurvedic, Mumbai",
+      "practitioners": [
+        {
+          "name": "Dr.Gunjan Rawal",
+          "qualification": "GDMO / Dr",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Shaikh Mistry, S.M. Plot, Koliwada",
+        "locality": "Koliwada",
+        "city": "Mumbai",
+        "pin": "400037",
+        "state": "Maharashtra"
+      },
+      "phone": [
+        "+91 22 2401 5758"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-koliwada-ayurvedic-mumbai"
+    },
+    {
       "practiceName": "Madhavbaug Ayurvedic Clinic, Kurla East",
       "practitioners": [
         {
@@ -47308,6 +48461,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-26",
       "id": "kerala-ayurvedic-marma-chikitsalayam-ayur-arogya-panchakarma"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Santacruz Ayurvedic, Mumbai",
+      "practitioners": [
+        {
+          "name": "Dr.POONAM SONGRA",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Near Airport Colony, Bamanawada, Santacruz (W)",
+        "locality": "Santacruz West",
+        "city": "Mumbai",
+        "pin": "400029",
+        "state": "Maharashtra"
+      },
+      "phone": [
+        "+91 22 2821 0971"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-santacruz-ayurvedic-mumbai"
     },
     {
       "practiceName": "K.J. Somaiya Ayurved & Panchakarma Center (K.J. Somaiya Hospital and Research Centre)",
@@ -48777,6 +49966,42 @@
       "id": "madhavbaug-ayurvedic-clinic-byramji-town"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Civil Lines Ayurvedic I, Nagpur",
+      "practitioners": [
+        {
+          "name": "Dr AMIT NAPHADE",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Opposite CBI Quarters, Civil Lines",
+        "locality": "Civil Lines",
+        "city": "Nagpur",
+        "pin": "440001",
+        "state": "Maharashtra"
+      },
+      "phone": [
+        "+91 712 295 5004"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-civil-lines-ayurvedic-i"
+    },
+    {
       "practiceName": "Madhavbaug Ayurvedic Clinic, Dhantoli",
       "practitioners": [
         {
@@ -49099,6 +50324,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "abhyudaya-piles-ayurveda-and-laser-hospital"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Medical Square Ayu U2, Nagpur",
+      "practitioners": [
+        {
+          "name": "Dr.Asmita Singh",
+          "qualification": "GDMO / Dr",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Plot No. 79, Ajit Apartment, 1st Floor, Rambagh Layout, Medical Square",
+        "locality": "Medical Square",
+        "city": "Nagpur",
+        "pin": "440024",
+        "state": "Maharashtra"
+      },
+      "phone": [
+        "+91 712 274 4490"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-medical-square-ayu-u2-nagpur"
     },
     {
       "practiceName": "Sai Krupa Ayurveda (Dr. Padole's), Medical Square",
@@ -53664,6 +54925,42 @@
       "id": "jp-institute-of-ayurveda-and-medical-sciences-ayurveda"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Kankarbagh Ayurvedic, Patna",
+      "practitioners": [
+        {
+          "name": "Dr.RAKESH GUPTA",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "G-3, People's Cooperative Colony, Kankarbagh",
+        "locality": "Kankarbagh",
+        "city": "Patna",
+        "pin": "800020",
+        "state": "Bihar"
+      },
+      "phone": [
+        "+91 612 235 1484"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-kankarbagh-ayurvedic-patna"
+    },
+    {
       "practiceName": "Bhardwaj Ayurveda",
       "practitioners": [
         {
@@ -55551,6 +56848,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "jeena-sikho-hiims-hospital-prayagraj"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Sangam Place Ayurvedic, Prayagraj",
+      "practitioners": [
+        {
+          "name": "DR. ASHOK KUMAR",
+          "qualification": "CMO (D)",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "2nd Floor, Sangam Place, Civil Lines",
+        "locality": "Civil Lines",
+        "city": "Prayagraj",
+        "pin": "211001",
+        "state": "Uttar Pradesh"
+      },
+      "phone": [
+        "+91 532 256 1310"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-sangam-place-ayurvedic"
     },
     {
       "practiceName": "Jiva Ayurveda Clinic, Prayagraj",
@@ -59742,6 +61075,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-28",
       "id": "rk-aarogyam-ayurvedic-centre"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Pandri Ayurvedic Unit (Raipur), Raipur",
+      "practitioners": [
+        {
+          "name": "Dr.Puspa Rai",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "In front of District hospital, Hanuman mandir Chowk, Pandri, Raipur",
+        "locality": "Pandri",
+        "city": "Raipur",
+        "pin": "492004",
+        "state": "Chhattisgarh"
+      },
+      "phone": [
+        "+91 771 258 2844"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-pandri-ayurvedic-unit-raipur"
     },
     {
       "practiceName": "Shree Ayurveda",
@@ -66089,6 +67458,42 @@
       "id": "bethsaida-hermitage-ayurveda-ayurbirth-healing-centre"
     },
     {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Sasthamangalam Ayurvedic, Thiruvananthapuram",
+      "practitioners": [
+        {
+          "name": "Dr.PRIYA M SUNDARAM",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "TC 9/1580 Mangalya, Hospital Road, Sasthamangalam",
+        "locality": "Sasthamangalam",
+        "city": "Thiruvananthapuram",
+        "pin": "695010",
+        "state": "Kerala"
+      },
+      "phone": [
+        "+91 471 272 8110"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-sasthamangalam-ayurvedic"
+    },
+    {
       "practiceName": "Elixir Ayurveda Hospital and Wellness Centre",
       "practitioners": [
         {
@@ -69792,6 +71197,42 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "shanmuga-ayur"
+    },
+    {
+      "practiceName": "CGHS Ayurvedic Wellness Centre, Visakhapatnam Ayu, Visakhapatnam",
+      "practitioners": [
+        {
+          "name": "Dr GUPTESWAR MISHRA",
+          "qualification": "CMO I/C",
+          "registration": null
+        }
+      ],
+      "address": {
+        "line": "Door No. 8-5-1, Govt Mental Care Hospital premises, Chinawaltair, Visakhapatnam",
+        "locality": "Chinawaltair",
+        "city": "Visakhapatnam",
+        "pin": "530017",
+        "state": "Andhra Pradesh"
+      },
+      "phone": [
+        "+91 891 255 6673"
+      ],
+      "website": "https://cghs.mohfw.gov.in/",
+      "email": null,
+      "hours": null,
+      "services": [
+        "Ayurveda OPD (CGHS government wellness centre, for CGHS beneficiaries)"
+      ],
+      "sources": {
+        "practiceName": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "practitioners": "https://cghs.mohfw.gov.in/ (Know your Wellness Centre panel, CMO Details tab)",
+        "address": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)",
+        "phone": "https://cghs.mohfw.gov.in/ (public Wellness Centres list, type Ayurveda)"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-13",
+      "id": "cghs-ayurvedic-wellness-centre-visakhapatnam-ayu"
     },
     {
       "practiceName": "Travancore Ayurveda, Dasapalla Hills",

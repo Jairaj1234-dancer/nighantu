@@ -7377,7 +7377,7 @@
   "practitioners": {
     "hash": "f5703f7eb53ebe82",
     "published": "2026-10-26",
-    "modified": "2026-12-11",
+    "modified": "2026-12-13",
     "render": "14935a81d1095875"
   },
   "practitioners/abdu-rahiman-nagar": {
@@ -7495,9 +7495,9 @@
     "render": "9e6d22bf4dcbf431"
   },
   "practitioners/ahmedabad": {
-    "hash": "79a95ebdcbf3577f",
+    "hash": "ba406efa509c0aff",
     "published": "2026-10-26",
-    "modified": "2026-12-09",
+    "modified": "2026-12-13",
     "render": "8e2d4a531891ddee"
   },
   "practitioners/ahmedabad/ambawadi": {
@@ -7521,6 +7521,16 @@
     "hash": "05b23b7ba63096d9",
     "published": "2026-12-08",
     "modified": "2026-12-08"
+  },
+  "practitioners/ahmedabad/ashram-road": {
+    "hash": "d055616451e2e5c6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/ahmedabad/ashram-road/cghs-ayurvedic-wellness-centre-ashram-road-ahmedabad": {
+    "hash": "d055616451e2e5c6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/ahmedabad/bhadra": {
     "hash": "d3e61c7d4e4f2a95",
@@ -8622,9 +8632,9 @@
     "render": "ba219e67761a84bd"
   },
   "practitioners/bengaluru": {
-    "hash": "cc3e7fe462ace06a",
+    "hash": "c0361c844ad3db64",
     "published": "2026-10-26",
-    "modified": "2026-12-09",
+    "modified": "2026-12-13",
     "render": "73f48044915c42b6"
   },
   "practitioners/bengaluru/bagalur-road": {
@@ -8640,10 +8650,15 @@
     "render": "bf2b44eed6620c4e"
   },
   "practitioners/bengaluru/banashankari": {
-    "hash": "fa2eb8da460b3852",
+    "hash": "0b164ed0041eae27",
     "published": "2026-10-26",
-    "modified": "2026-10-26",
+    "modified": "2026-12-13",
     "render": "7c8b75d4ab8177ee"
+  },
+  "practitioners/bengaluru/banashankari/cghs-ayurvedic-wellness-centre-banashankari-ayurvedic": {
+    "hash": "3144dc91e1d066bc",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/bengaluru/banashankari/shathayu-ayurveda-clinic-banashankari": {
     "hash": "fa2eb8da460b3852",
@@ -8748,9 +8763,9 @@
     "render": "256c1ec1caa2a5da"
   },
   "practitioners/bengaluru/domlur": {
-    "hash": "2f5658b2c5aacd08",
+    "hash": "92b9b6e63a8fe91d",
     "published": "2026-10-26",
-    "modified": "2026-10-28",
+    "modified": "2026-12-13",
     "render": "10718adcd34ca965"
   },
   "practitioners/bengaluru/domlur/apollo-ayurvaid-hospitals-domlur": {
@@ -8758,6 +8773,11 @@
     "published": "2026-10-26",
     "modified": "2026-10-26",
     "render": "1263b2eff79babdf"
+  },
+  "practitioners/bengaluru/domlur/cghs-ayurvedic-wellness-centre-domlur-ayurvedic-bengaluru": {
+    "hash": "a9a3cd85625625a3",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/bengaluru/domlur/shathayu-ayurveda-clinic-indiranagar": {
     "hash": "587e168bf50ac708",
@@ -9754,9 +9774,9 @@
     "render": "67beef8a8bded246"
   },
   "practitioners/bhubaneswar": {
-    "hash": "8a5d7a1f731c9f32",
+    "hash": "e519f99e6a5e4606",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-13",
     "render": "b70019b48cfedddd"
   },
   "practitioners/bhubaneswar/bharatpur": {
@@ -9818,6 +9838,16 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "51f3607f7560ca58"
+  },
+  "practitioners/bhubaneswar/unit-4": {
+    "hash": "52bfab909c9f5a71",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/bhubaneswar/unit-4/cghs-ayurvedic-wellness-centre-ayurvedic-wc-1-bhubaneswar": {
+    "hash": "52bfab909c9f5a71",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/bidar": {
     "hash": "2355ec26d2018043",
@@ -10255,9 +10285,9 @@
     "modified": "2026-12-07"
   },
   "practitioners/chennai": {
-    "hash": "bd5cdafddb78179e",
+    "hash": "9b67b857dddc1797",
     "published": "2026-10-27",
-    "modified": "2026-11-10",
+    "modified": "2026-12-13",
     "render": "f1d3d74e00705d51"
   },
   "practitioners/chennai/adyar": {
@@ -10309,9 +10339,9 @@
     "render": "967952a50c93699f"
   },
   "practitioners/chennai/anna-nagar": {
-    "hash": "4a912a2fc9bca78d",
+    "hash": "bed19a447bae650b",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-13",
     "render": "fff1a1a260f4c20a"
   },
   "practitioners/chennai/anna-nagar/ayura-wellness-centre-anna-nagar-west": {
@@ -10331,6 +10361,11 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "298b54a4d8cf3e8f"
+  },
+  "practitioners/chennai/anna-nagar/cghs-ayurvedic-wellness-centre-anna-nagar-chennai": {
+    "hash": "a18fdf9c059d873c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/chennai/anna-nagar/kerala-ayurveda-clinic-anna-nagar": {
     "hash": "8370081cee1fd5fc",
@@ -11102,9 +11137,9 @@
     "render": "611400ec6eed7429"
   },
   "practitioners/dehradun": {
-    "hash": "d3e44b6d140b3699",
+    "hash": "45ac13dca0f4fdac",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-13",
     "render": "0a294b01a31438a6"
   },
   "practitioners/dehradun/balliwala": {
@@ -11136,6 +11171,16 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "cba0c2de6fef028c"
+  },
+  "practitioners/dehradun/chukhuwala": {
+    "hash": "538eaf8f8f0d20b4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/dehradun/chukhuwala/cghs-ayurvedic-wellness-centre-p-and-t-ayurvedic-dehradun": {
+    "hash": "538eaf8f8f0d20b4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/dehradun/dehrakhas": {
     "hash": "6a1c9afe117d4401",
@@ -11180,9 +11225,9 @@
     "render": "b54a69252331bc96"
   },
   "practitioners/delhi": {
-    "hash": "19b2288933502afa",
+    "hash": "932654c9d97ced84",
     "published": "2026-10-26",
-    "modified": "2026-12-11",
+    "modified": "2026-12-13",
     "render": "6e69f82063a328d6"
   },
   "practitioners/delhi/anand-vihar": {
@@ -11208,6 +11253,26 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "0b0939020d652443"
+  },
+  "practitioners/delhi/delhi-cantt": {
+    "hash": "908b912e06971b77",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/delhi/delhi-cantt/cghs-ayurvedic-wellness-centre-delhi-cantt-new-delhi": {
+    "hash": "908b912e06971b77",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/delhi/dev-nagar": {
+    "hash": "41571d7292643e83",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/delhi/dev-nagar/cghs-ayurvedic-wellness-centre-dev-nagar-new-delhi": {
+    "hash": "41571d7292643e83",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/delhi/dwarka": {
     "hash": "890536cd2fd39965",
@@ -11293,9 +11358,9 @@
     "render": "e9d0c0fc4835a9ad"
   },
   "practitioners/delhi/janakpuri": {
-    "hash": "3d91c7fe0f49c544",
+    "hash": "b66eac6e57f32a8d",
     "published": "2026-10-26",
-    "modified": "2026-10-27",
+    "modified": "2026-12-13",
     "render": "84d4f1e57aaf4b74"
   },
   "practitioners/delhi/janakpuri/central-ayurveda-research-institute-ccras-ministry-of-ayush": {
@@ -11303,6 +11368,11 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "485a4e999b58e055"
+  },
+  "practitioners/delhi/janakpuri/cghs-ayurvedic-wellness-centre-janak-puri-i-new-delhi": {
+    "hash": "8405b3bde0a62c05",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/delhi/janakpuri/jiva-ayurveda-clinic-janakpuri": {
     "hash": "133b03560c4d7539",
@@ -11321,6 +11391,26 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "c63292052469a9ef"
+  },
+  "practitioners/delhi/jangpura": {
+    "hash": "bc5993830d9432c5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/delhi/jangpura/cghs-ayurvedic-wellness-centre-jungpura-new-delhi": {
+    "hash": "bc5993830d9432c5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/delhi/kali-bari-marg": {
+    "hash": "fbce200db26a80be",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/delhi/kali-bari-marg/cghs-ayurvedic-wellness-centre-kalibari-new-delhi": {
+    "hash": "fbce200db26a80be",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/delhi/kalkaji": {
     "hash": "8f6825d1e1e45449",
@@ -11358,6 +11448,16 @@
     "modified": "2026-10-28",
     "render": "c96db744d634b04d"
   },
+  "practitioners/delhi/kingsway-camp": {
+    "hash": "be9368cbe94637a5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/delhi/kingsway-camp/cghs-ayurvedic-wellness-centre-kingsway-camp-delhi": {
+    "hash": "be9368cbe94637a5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "practitioners/delhi/lajpat-nagar": {
     "hash": "82be82598a550c3f",
     "published": "2026-10-26",
@@ -11377,16 +11477,31 @@
     "render": "2caba2571f3f1a14"
   },
   "practitioners/delhi/laxmi-nagar": {
-    "hash": "ecd21a2b76f5c8ea",
+    "hash": "75ac2590f0a12652",
     "published": "2026-10-26",
-    "modified": "2026-10-26",
+    "modified": "2026-12-13",
     "render": "2602ce4fd277fe1b"
+  },
+  "practitioners/delhi/laxmi-nagar/cghs-ayurvedic-wellness-centre-laxmi-nagar-ayurveda-delhi": {
+    "hash": "3a143d1fe47daeae",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/delhi/laxmi-nagar/jeena-sikho-hiims-clinic-laxmi-nagar-shuddhi-ayurveda": {
     "hash": "ecd21a2b76f5c8ea",
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "f7a5e8b3ffee89e9"
+  },
+  "practitioners/delhi/lodhi-road": {
+    "hash": "b770bd67e3919552",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/delhi/lodhi-road/cghs-ayurvedic-hospital-and-ayurvedic-wellness-centre": {
+    "hash": "b770bd67e3919552",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/delhi/malviya-nagar": {
     "hash": "a3dbb69ea0b4e516",
@@ -11429,6 +11544,16 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "fa34da9e21571767"
+  },
+  "practitioners/delhi/mb-road": {
+    "hash": "ca60985e4a368654",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/delhi/mb-road/cghs-ayurvedic-wellness-centre-m-b-road-new-delhi": {
+    "hash": "ca60985e4a368654",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/delhi/model-town": {
     "hash": "b18253d00e2434f9",
@@ -11500,6 +11625,16 @@
     "modified": "2026-10-28",
     "render": "a7c9115d1238783d"
   },
+  "practitioners/delhi/north-avenue": {
+    "hash": "5e9df437ec2933cf",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/delhi/north-avenue/cghs-ayurvedic-wellness-centre-north-avenue-new-delhi": {
+    "hash": "5e9df437ec2933cf",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "practitioners/delhi/okhla": {
     "hash": "4ab13797d63a26bc",
     "published": "2026-10-26",
@@ -11525,10 +11660,15 @@
     "render": "e1c23fa790becf1d"
   },
   "practitioners/delhi/paschim-vihar": {
-    "hash": "b39e520b37c41e51",
+    "hash": "7911c9282ac18a21",
     "published": "2026-10-26",
-    "modified": "2026-10-26",
+    "modified": "2026-12-13",
     "render": "3e546527a93d6d2f"
+  },
+  "practitioners/delhi/paschim-vihar/cghs-ayurvedic-wellness-centre-paschim-vihar-new-delhi": {
+    "hash": "a28676bcd8d9e902",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/delhi/paschim-vihar/nirmal-ayurved-paschim-vihar": {
     "hash": "b39e520b37c41e51",
@@ -11667,6 +11807,16 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "d56914cce77ea9be"
+  },
+  "practitioners/delhi/sadiq-nagar": {
+    "hash": "d81df9f179a13813",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/delhi/sadiq-nagar/cghs-ayurvedic-wellness-centre-sadiq-nagar-new-delhi": {
+    "hash": "d81df9f179a13813",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/delhi/safdarjung-enclave": {
     "hash": "d774bc15e4cae378",
@@ -12380,9 +12530,9 @@
     "modified": "2026-12-07"
   },
   "practitioners/gandhinagar": {
-    "hash": "19e540b949834abf",
+    "hash": "01e65e8fca015dde",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-13",
     "render": "2e51062a2ed502f1"
   },
   "practitioners/gandhinagar/kolavada": {
@@ -12439,6 +12589,16 @@
     "modified": "2026-10-28",
     "render": "01f6c4f0f52cd00f"
   },
+  "practitioners/gandhinagar/sector-8": {
+    "hash": "336d9cbf2cc3ee0f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/gandhinagar/sector-8/cghs-ayurvedic-wellness-centre-gandhinagar-ayurvedic": {
+    "hash": "336d9cbf2cc3ee0f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "practitioners/gangtok": {
     "hash": "9a0fdb471c30139c",
     "published": "2026-12-08",
@@ -12473,9 +12633,9 @@
     "render": "4b27f4e589bbc3b1"
   },
   "practitioners/ghaziabad": {
-    "hash": "cb24cb27950b4b0b",
+    "hash": "2a644e7ab2d7d68a",
     "published": "2026-10-26",
-    "modified": "2026-12-10",
+    "modified": "2026-12-13",
     "render": "261fa4d5be5a978a"
   },
   "practitioners/ghaziabad/indirapuram": {
@@ -12495,6 +12655,16 @@
     "published": "2026-10-26",
     "modified": "2026-12-10",
     "render": "964315f801c49284"
+  },
+  "practitioners/ghaziabad/kamla-nehru-nagar": {
+    "hash": "f5ff60b9d0cc5471",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/ghaziabad/kamla-nehru-nagar/cghs-ayurvedic-wellness-centre-ghaziabad-ghaziabad": {
+    "hash": "f5ff60b9d0cc5471",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/ghaziabad/raj-nagar": {
     "hash": "4cfc576bc37ba2f1",
@@ -12527,9 +12697,9 @@
     "render": "87e43de4e43bd72c"
   },
   "practitioners/goa": {
-    "hash": "ba3bcde41cabcc87",
+    "hash": "429ac1a62ce82eef",
     "published": "2026-10-27",
-    "modified": "2026-12-11",
+    "modified": "2026-12-13",
     "render": "3ac1ab9d5ab7c0d1"
   },
   "practitioners/goa/agarwada": {
@@ -12591,6 +12761,16 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "92afc58bf0d2ce4a"
+  },
+  "practitioners/goa/bambolim": {
+    "hash": "4ea38a42a9f0f843",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/goa/bambolim/cghs-ayurvedic-wellness-centre-goa-ayurvedic-bambolim": {
+    "hash": "4ea38a42a9f0f843",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/goa/benaulim": {
     "hash": "6a23d0c1bbbd9c5f",
@@ -13765,9 +13945,9 @@
     "render": "0b01f3a88ffdd5bf"
   },
   "practitioners/gurugram": {
-    "hash": "c283cab94570a8cc",
+    "hash": "4ed6d73ef461f494",
     "published": "2026-10-26",
-    "modified": "2026-11-10",
+    "modified": "2026-12-13",
     "render": "6f175249a8117256"
   },
   "practitioners/gurugram/dlf-phase-1": {
@@ -13889,6 +14069,16 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "f18574b61d3d9186"
+  },
+  "practitioners/gurugram/sector-5": {
+    "hash": "e1641062a62a49e5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/gurugram/sector-5/cghs-ayurvedic-wellness-centre-gurgoan-gurugram": {
+    "hash": "e1641062a62a49e5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/gurugram/sector-50": {
     "hash": "c763f395f1ab192b",
@@ -14305,9 +14495,9 @@
     "render": "5bcc9fe02b1c9036"
   },
   "practitioners/hyderabad": {
-    "hash": "42012743d208156b",
+    "hash": "1b5173fed6b2ccf3",
     "published": "2026-10-26",
-    "modified": "2026-12-08",
+    "modified": "2026-12-13",
     "render": "b51a615844aa05ab"
   },
   "practitioners/hyderabad/abids": {
@@ -14363,6 +14553,16 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "b4d346e897a551de"
+  },
+  "practitioners/hyderabad/begumpet": {
+    "hash": "55eeada9b45b07c2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/hyderabad/begumpet/cghs-ayurvedic-wellness-centre-begumpet-wc-ayurveda-u1": {
+    "hash": "55eeada9b45b07c2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/hyderabad/dilsukhnagar": {
     "hash": "39fcd19546f65168",
@@ -14483,6 +14683,16 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "7edfd2e0188064b6"
+  },
+  "practitioners/hyderabad/koti": {
+    "hash": "5e0c4c4b99f94cfd",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/hyderabad/koti/cghs-ayurvedic-wellness-centre-kachiguda-wc-u2-ayu-hyderabad": {
+    "hash": "5e0c4c4b99f94cfd",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/hyderabad/kphb-colony": {
     "hash": "373a409ede6fb789",
@@ -14753,9 +14963,9 @@
     "render": "a753631538e52d0a"
   },
   "practitioners/indore": {
-    "hash": "5d18fb92a990e966",
+    "hash": "dc97cfba6c08150f",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-13",
     "render": "d1483fd326176198"
   },
   "practitioners/indore/jhalaria": {
@@ -14793,6 +15003,16 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "9aaeb69cdc48988d"
+  },
+  "practitioners/indore/manorama-ganj": {
+    "hash": "09e7b91c7df33c99",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/indore/manorama-ganj/cghs-ayurvedic-wellness-centre-indore-ayurvedic-unit-indore": {
+    "hash": "09e7b91c7df33c99",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/indore/rambagh": {
     "hash": "65756da3e96050d2",
@@ -14885,9 +15105,9 @@
     "render": "e58ce5d4ad643b4e"
   },
   "practitioners/jabalpur": {
-    "hash": "c81908a7f3059bc3",
+    "hash": "aa16f2e3b46d5a58",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-13",
     "render": "2c92514708dc8a5c"
   },
   "practitioners/jabalpur/gwarighat": {
@@ -14926,6 +15146,16 @@
     "modified": "2026-10-28",
     "render": "f53003b290ac679b"
   },
+  "practitioners/jabalpur/vaidyanath-nagar": {
+    "hash": "8c306ceeb92d9800",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/jabalpur/vaidyanath-nagar/cghs-ayurvedic-wellness-centre-vaidyanathan-nagar-ayur": {
+    "hash": "8c306ceeb92d9800",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "practitioners/jabalpur/vijay-nagar": {
     "hash": "1e97451681d315e3",
     "published": "2026-10-28",
@@ -14939,9 +15169,9 @@
     "render": "36e27a4f7485d7dd"
   },
   "practitioners/jaipur": {
-    "hash": "ace0147606f8557f",
+    "hash": "b11fc21862606ac1",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-13",
     "render": "91bb3aa1aa2dbbe9"
   },
   "practitioners/jaipur/amer-road": {
@@ -14955,6 +15185,16 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "191f0132bd17417e"
+  },
+  "practitioners/jaipur/bajaj-nagar": {
+    "hash": "ed6db18f8fc966c7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/jaipur/bajaj-nagar/cghs-ayurvedic-wellness-centre-bajajnagar-ayurvedic-jaipur": {
+    "hash": "ed6db18f8fc966c7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/jaipur/bani-park": {
     "hash": "d5e71d09f463445e",
@@ -15207,9 +15447,9 @@
     "render": "c203e3999baeaffe"
   },
   "practitioners/jammu": {
-    "hash": "afb7f1f510d6c4b9",
+    "hash": "6c044e46bc1a9a42",
     "published": "2026-12-08",
-    "modified": "2026-12-08"
+    "modified": "2026-12-13"
   },
   "practitioners/jammu/ban-talab": {
     "hash": "afb7f1f510d6c4b9",
@@ -15220,6 +15460,16 @@
     "hash": "afb7f1f510d6c4b9",
     "published": "2026-12-08",
     "modified": "2026-12-08"
+  },
+  "practitioners/jammu/trikuta-nagar": {
+    "hash": "d4e793adeaeebe56",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/jammu/trikuta-nagar/cghs-ayurvedic-wellness-centre-jammu-ayu-wc-jtay-jammu": {
+    "hash": "d4e793adeaeebe56",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/jamnagar": {
     "hash": "fb27a94445ee24d6",
@@ -16549,9 +16799,9 @@
     "render": "ec46946153872d85"
   },
   "practitioners/kolkata": {
-    "hash": "546e37a9d1c235ab",
+    "hash": "469f73575caa5ffd",
     "published": "2026-10-27",
-    "modified": "2026-12-09",
+    "modified": "2026-12-13",
     "render": "15377421477f3e30"
   },
   "practitioners/kolkata/baranagar": {
@@ -16620,6 +16870,11 @@
     "modified": "2026-10-28",
     "render": "7d030d2a140b3e80"
   },
+  "practitioners/kolkata/salt-lake": {
+    "hash": "51a0eeeb91da25d6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "practitioners/kolkata/salt-lake-sector-v": {
     "hash": "68fdabfde105051c",
     "published": "2026-10-26",
@@ -16637,6 +16892,11 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "ae8cdeb450b7b96c"
+  },
+  "practitioners/kolkata/salt-lake/cghs-ayurvedic-wellness-centre-polyclinic-ayurvedic-kolkata": {
+    "hash": "51a0eeeb91da25d6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/kollam": {
     "hash": "33cd9058a080ba37",
@@ -17167,9 +17427,9 @@
     "render": "57746088fd81f030"
   },
   "practitioners/lucknow": {
-    "hash": "a11394eabdc48161",
+    "hash": "d9e2ea77168d6896",
     "published": "2026-10-27",
-    "modified": "2026-12-09",
+    "modified": "2026-12-13",
     "render": "1b6c6aff6f8d9d9a"
   },
   "practitioners/lucknow/alambagh": {
@@ -17346,6 +17606,16 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "96744308d9e5e8a4"
+  },
+  "practitioners/lucknow/mahanagar": {
+    "hash": "3eb6729b43f3ac02",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/lucknow/mahanagar/cghs-ayurvedic-wellness-centre-polyclinic-ayurveda-lucknow": {
+    "hash": "3eb6729b43f3ac02",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/lucknow/vikas-nagar": {
     "hash": "9c6b9b4569c45568",
@@ -18014,9 +18284,9 @@
     "render": "fbb8509b51c818a1"
   },
   "practitioners/meerut": {
-    "hash": "b2ce0cdd1afad554",
+    "hash": "831c1daba2883540",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-13",
     "render": "72bb735302d19dcd"
   },
   "practitioners/meerut/ganga-nagar": {
@@ -18042,6 +18312,16 @@
     "published": "2026-10-28",
     "modified": "2026-10-28",
     "render": "e49c3e00f21e6143"
+  },
+  "practitioners/meerut/meerut-cantt": {
+    "hash": "7dae2cfc80dd16bd",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/meerut/meerut-cantt/cghs-ayurvedic-wellness-centre-abulane-meerut-ayurvedic": {
+    "hash": "7dae2cfc80dd16bd",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/meerut/partapur": {
     "hash": "21793fdcff96c1e4",
@@ -18382,9 +18662,9 @@
     "modified": "2026-12-07"
   },
   "practitioners/mumbai": {
-    "hash": "dba2d0a64b158af1",
+    "hash": "b80753345b231605",
     "published": "2026-10-26",
-    "modified": "2026-11-02",
+    "modified": "2026-12-13",
     "render": "bf666407fce5e0e1"
   },
   "practitioners/mumbai/andheri-east": {
@@ -18909,6 +19189,16 @@
     "modified": "2026-10-28",
     "render": "9f129675a4833389"
   },
+  "practitioners/mumbai/koliwada": {
+    "hash": "ca165762a6d9abba",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/mumbai/koliwada/cghs-ayurvedic-wellness-centre-koliwada-ayurvedic-mumbai": {
+    "hash": "ca165762a6d9abba",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "practitioners/mumbai/kurla-east": {
     "hash": "63a0e7ca87f407f9",
     "published": "2026-10-26",
@@ -19052,6 +19342,16 @@
     "published": "2026-10-26",
     "modified": "2026-10-28",
     "render": "d877e7a286e1dab3"
+  },
+  "practitioners/mumbai/santacruz-west": {
+    "hash": "396dad58d479a8b0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/mumbai/santacruz-west/cghs-ayurvedic-wellness-centre-santacruz-ayurvedic-mumbai": {
+    "hash": "396dad58d479a8b0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/mumbai/sion": {
     "hash": "c9025120ff856f4f",
@@ -19387,9 +19687,9 @@
     "render": "98fd478f298b6e9c"
   },
   "practitioners/nagpur": {
-    "hash": "0e6639a3c747cd63",
+    "hash": "b04e76bf3c610045",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-13",
     "render": "f4524a025eea5f4d"
   },
   "practitioners/nagpur/byramji-town": {
@@ -19403,6 +19703,16 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "482b309bbd12d544"
+  },
+  "practitioners/nagpur/civil-lines": {
+    "hash": "8b4eb9484e2319b4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/nagpur/civil-lines/cghs-ayurvedic-wellness-centre-civil-lines-ayurvedic-i": {
+    "hash": "8b4eb9484e2319b4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/nagpur/dhantoli": {
     "hash": "3085700d3314cb52",
@@ -19477,10 +19787,15 @@
     "render": "98a30418de373915"
   },
   "practitioners/nagpur/medical-square": {
-    "hash": "2ed6b18b9c94c98a",
+    "hash": "c5bd14e472481c3f",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-13",
     "render": "0c9fe0302b9dd1b4"
+  },
+  "practitioners/nagpur/medical-square/cghs-ayurvedic-wellness-centre-medical-square-ayu-u2-nagpur": {
+    "hash": "527e38fe4518fcd1",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/nagpur/medical-square/sai-krupa-ayurveda-dr-padole-s-medical-square": {
     "hash": "2ed6b18b9c94c98a",
@@ -20680,9 +20995,9 @@
     "modified": "2026-12-08"
   },
   "practitioners/patna": {
-    "hash": "62ba6aff87fe6edd",
+    "hash": "45517d2b23e3b37a",
     "published": "2026-10-27",
-    "modified": "2026-12-09",
+    "modified": "2026-12-13",
     "render": "d8131ed5bfa51954"
   },
   "practitioners/patna/agam-kuan": {
@@ -20730,6 +21045,16 @@
     "published": "2026-10-27",
     "modified": "2026-10-28",
     "render": "6e5a2ad840816761"
+  },
+  "practitioners/patna/kankarbagh": {
+    "hash": "176f4d519be0b86a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/patna/kankarbagh/cghs-ayurvedic-wellness-centre-kankarbagh-ayurvedic-patna": {
+    "hash": "176f4d519be0b86a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/patna/rukanpura": {
     "hash": "7d62d974872e3b5e",
@@ -21197,9 +21522,9 @@
     "modified": "2026-12-07"
   },
   "practitioners/prayagraj": {
-    "hash": "3d0a22d862f6887b",
+    "hash": "e67e2028d9de23e0",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-13",
     "render": "7ad285379539e7ea"
   },
   "practitioners/prayagraj/allenganj": {
@@ -21213,6 +21538,16 @@
     "published": "2026-10-28",
     "modified": "2026-10-28",
     "render": "8c91231c9c900750"
+  },
+  "practitioners/prayagraj/civil-lines": {
+    "hash": "3972dca6374dbaf7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/prayagraj/civil-lines/cghs-ayurvedic-wellness-centre-sangam-place-ayurvedic": {
+    "hash": "3972dca6374dbaf7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/prayagraj/kanpur-road": {
     "hash": "4f07703c751fbb8d",
@@ -22084,9 +22419,9 @@
     "render": "1a286763e555f2be"
   },
   "practitioners/raipur": {
-    "hash": "3e8f06e2e271743e",
+    "hash": "6470a0e2bf2e21f9",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-13",
     "render": "dcb23df0b6c5925f"
   },
   "practitioners/raipur/changurabhata": {
@@ -22112,6 +22447,16 @@
     "published": "2026-10-28",
     "modified": "2026-10-28",
     "render": "db0204f80c654677"
+  },
+  "practitioners/raipur/pandri": {
+    "hash": "cb616f8c73c117c9",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/raipur/pandri/cghs-ayurvedic-wellness-centre-pandri-ayurvedic-unit-raipur": {
+    "hash": "cb616f8c73c117c9",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/raipur/shankar-nagar": {
     "hash": "7e4fba167e6c804b",
@@ -23170,9 +23515,9 @@
     "render": "9bd64a6f9155351d"
   },
   "practitioners/state/andhra-pradesh": {
-    "hash": "8fd8bdcf4c4d1080",
+    "hash": "dc244c5c5652ab4b",
     "published": "2026-10-27",
-    "modified": "2026-10-28"
+    "modified": "2026-12-13"
   },
   "practitioners/state/assam": {
     "hash": "da8cacbfd5aef200",
@@ -23180,9 +23525,9 @@
     "modified": "2026-10-27"
   },
   "practitioners/state/bihar": {
-    "hash": "98d9347d2bb1668f",
+    "hash": "abe3acb7ef8a0ac0",
     "published": "2026-10-27",
-    "modified": "2026-12-09"
+    "modified": "2026-12-13"
   },
   "practitioners/state/chandigarh": {
     "hash": "25f0eb4980b1fe32",
@@ -23190,29 +23535,29 @@
     "modified": "2026-10-27"
   },
   "practitioners/state/chhattisgarh": {
-    "hash": "0bc4ed6bde818492",
+    "hash": "e7c40adbe4faf638",
     "published": "2026-10-28",
-    "modified": "2026-11-10"
+    "modified": "2026-12-13"
   },
   "practitioners/state/delhi": {
-    "hash": "ac27fb14a95694d8",
+    "hash": "e294ae301027a974",
     "published": "2026-10-26",
-    "modified": "2026-12-11"
+    "modified": "2026-12-13"
   },
   "practitioners/state/goa": {
-    "hash": "73eba249aae0d11b",
+    "hash": "77394d9cb0d98811",
     "published": "2026-10-27",
-    "modified": "2026-12-11"
+    "modified": "2026-12-13"
   },
   "practitioners/state/gujarat": {
-    "hash": "782bd83ba0013589",
+    "hash": "5a24d4a80ecfcc0c",
     "published": "2026-10-26",
-    "modified": "2026-12-09"
+    "modified": "2026-12-13"
   },
   "practitioners/state/haryana": {
-    "hash": "508edfa038745755",
+    "hash": "1fac9cb1f1e4a5a5",
     "published": "2026-10-26",
-    "modified": "2026-11-10"
+    "modified": "2026-12-13"
   },
   "practitioners/state/himachal-pradesh": {
     "hash": "c904e918cb036fce",
@@ -23220,9 +23565,9 @@
     "modified": "2026-12-08"
   },
   "practitioners/state/jammu-and-kashmir": {
-    "hash": "c4f67d2efcbb82e1",
+    "hash": "863cc2c31b56fe6c",
     "published": "2026-12-08",
-    "modified": "2026-12-08"
+    "modified": "2026-12-13"
   },
   "practitioners/state/jharkhand": {
     "hash": "28bfe11f894e90e7",
@@ -23230,29 +23575,29 @@
     "modified": "2026-10-27"
   },
   "practitioners/state/karnataka": {
-    "hash": "1928214bba92c023",
+    "hash": "1f476b00a0b525cf",
     "published": "2026-10-26",
-    "modified": "2026-12-09"
+    "modified": "2026-12-13"
   },
   "practitioners/state/kerala": {
-    "hash": "9d8d7dec9d8b683a",
+    "hash": "d0584e2642cbf0dd",
     "published": "2026-10-26",
-    "modified": "2026-12-11"
+    "modified": "2026-12-13"
   },
   "practitioners/state/madhya-pradesh": {
-    "hash": "cb4ca9bc322e7868",
+    "hash": "5652aebdfb8e26e8",
     "published": "2026-10-27",
-    "modified": "2026-10-28"
+    "modified": "2026-12-13"
   },
   "practitioners/state/maharashtra": {
-    "hash": "3b4703b237ddc005",
+    "hash": "f632f721f6d2e225",
     "published": "2026-10-26",
-    "modified": "2026-12-08"
+    "modified": "2026-12-13"
   },
   "practitioners/state/odisha": {
-    "hash": "cbf944379bf3fef1",
+    "hash": "f55c2af7fd053b19",
     "published": "2026-10-27",
-    "modified": "2026-12-07"
+    "modified": "2026-12-13"
   },
   "practitioners/state/punjab": {
     "hash": "e5a1b13a7ee68610",
@@ -23260,9 +23605,9 @@
     "modified": "2026-12-08"
   },
   "practitioners/state/rajasthan": {
-    "hash": "d421724cd91ee386",
+    "hash": "fc2f5941d9297a55",
     "published": "2026-10-27",
-    "modified": "2026-12-02"
+    "modified": "2026-12-13"
   },
   "practitioners/state/sikkim": {
     "hash": "257a90fefd578868",
@@ -23270,29 +23615,29 @@
     "modified": "2026-12-08"
   },
   "practitioners/state/tamil-nadu": {
-    "hash": "5872f6711f1bf084",
+    "hash": "f58eb9f3b0733609",
     "published": "2026-10-27",
-    "modified": "2026-12-02"
+    "modified": "2026-12-13"
   },
   "practitioners/state/telangana": {
-    "hash": "8d2f0b0749e666c8",
+    "hash": "ef00fbd86d44e5ae",
     "published": "2026-10-26",
-    "modified": "2026-12-08"
+    "modified": "2026-12-13"
   },
   "practitioners/state/uttar-pradesh": {
-    "hash": "b5d9c0565de7ab79",
+    "hash": "4b7948b7f13d62cc",
     "published": "2026-10-26",
-    "modified": "2026-12-10"
+    "modified": "2026-12-13"
   },
   "practitioners/state/uttarakhand": {
-    "hash": "b8298e3689ca87e6",
+    "hash": "6df097e1b22825b4",
     "published": "2026-10-27",
-    "modified": "2026-12-08"
+    "modified": "2026-12-13"
   },
   "practitioners/state/west-bengal": {
-    "hash": "2ec9952e05819e9e",
+    "hash": "eba1c0acba0cfdad",
     "published": "2026-10-26",
-    "modified": "2026-12-09"
+    "modified": "2026-12-13"
   },
   "practitioners/submit": {
     "hash": "d91965a7e5e9e3ef",
@@ -23790,9 +24135,9 @@
     "render": "a2b475e83f0a818d"
   },
   "practitioners/thiruvananthapuram": {
-    "hash": "383db939bc229414",
+    "hash": "760912823fab0114",
     "published": "2026-10-27",
-    "modified": "2026-11-10",
+    "modified": "2026-12-13",
     "render": "93c0def82ff0078f"
   },
   "practitioners/thiruvananthapuram/chowara": {
@@ -24012,10 +24357,15 @@
     "render": "b9ea111aa2618201"
   },
   "practitioners/thiruvananthapuram/sasthamangalam": {
-    "hash": "e8a218e956c391a4",
+    "hash": "6704e45c102a10bb",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-13",
     "render": "3fa16db30c0c0b60"
+  },
+  "practitioners/thiruvananthapuram/sasthamangalam/cghs-ayurvedic-wellness-centre-sasthamangalam-ayurvedic": {
+    "hash": "65c041c5a94fddb6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/thiruvananthapuram/sasthamangalam/elixir-ayurveda-hospital-and-wellness-centre": {
     "hash": "b3e0fcbc85679839",
@@ -25051,10 +25401,20 @@
     "render": "246445d0acedf15f"
   },
   "practitioners/visakhapatnam": {
-    "hash": "904f0ca226ba5c6c",
+    "hash": "063265a1965ae9e3",
     "published": "2026-10-27",
-    "modified": "2026-10-28",
+    "modified": "2026-12-13",
     "render": "461337b3591f3dc4"
+  },
+  "practitioners/visakhapatnam/chinawaltair": {
+    "hash": "c2120d9744ddc8fe",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "practitioners/visakhapatnam/chinawaltair/cghs-ayurvedic-wellness-centre-visakhapatnam-ayu": {
+    "hash": "c2120d9744ddc8fe",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "practitioners/visakhapatnam/dasapalla-hills": {
     "hash": "6d5dd0271ffe6676",
