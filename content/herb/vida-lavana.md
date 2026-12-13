@@ -23,7 +23,9 @@ srcRel: "Ayurveda/Others/Salts-Minerals-Metals/Vida-Lavana/meta-analysis.md"
 
 | Language | Name |
 |----------|------|
-| English | [Vida Lavana](/herb/vida-lavana/) Black Salt |
+| English | No English name is given in the Ayurvedic Formulary of India glossary of minerals (Part I, p. 303); the same glossary gives "black salt" for [Sauvarcala lavana](/herb/souvarchala-lavana/) (p. 302) |
+
+The Sushruta Samhita (Sutrasthana 46.316, Trikamji numbering) describes vida as alkaline (sakshara), appetising (dipana, rochana), subtle (sukshma), sharp (tikshna), hot (ushna) and vatanulomana, moving vata downward.
 
 ## Key Phytochemical Constituents
 
