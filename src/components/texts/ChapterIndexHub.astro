@@ -20,6 +20,8 @@ const NL = '\n';
 const NL2 = '\n  ';
 const IND = '  ';
 const unit = src.units?.one ?? 'verse';
+/** The citation example: the hub record's citeExample where the first chapter is not in the e-text. */
+const cite = t.citeExample ?? `${m.sthanas[0].abbr} 1.1`;
 /** A work with no commentary on record (the Bhela Samhita) has no Commentaries section. */
 ---
 
@@ -41,7 +43,7 @@ const unit = src.units?.one ?? 'verse';
       </tr>
     ))}
     <tr><th scope="row">Structure</th><td>{m.sthanas.length} sections, {total} chapters, in the order of the SARIT e-text</td></tr>
-    <tr><th scope="row">Citation form</th><td>{src.loc} <i>section</i> <i>chapter</i>.<i>{unit}</i>, for example {src.loc} {m.sthanas[0].abbr} 1.1</td></tr>
+    <tr><th scope="row">Citation form</th><td>{src.loc} <i>section</i> <i>chapter</i>.<i>{unit}</i>, for example {src.loc} {cite}</td></tr>
   </tbody>
 </table>
 
@@ -81,6 +83,6 @@ const unit = src.units?.one ?? 'verse';
 
 <aside class="cite" id="cite">
   <strong>How to cite</strong>
-  Cite by section, chapter and {unit}, for example {src.loc} {m.sthanas[0].abbr} 1.1, and name the edition, because{NL2}{unit} numbers differ between printings. For this page: Age Ayurveda. &ldquo;{t.title}.&rdquo;
+  Cite by section, chapter and {unit}, for example {src.loc} {cite}, and name the edition, because{NL2}{unit} numbers differ between printings. For this page: Age Ayurveda. &ldquo;{t.title}.&rdquo;
   <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
 </aside>

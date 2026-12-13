@@ -123,11 +123,17 @@ TEXTS['bhela-samhita'] = {
     'units': {'one': 'passage', 'many': 'passages'},
     'rows': 'names', 'topicsDir': 'topics-bs', 'minUnits': 10,
     'idRe': r'BS\.(\d+)\.(\d+)\.(\d+)$',
+    # Six passages whose xml:id is mistyped in the e-text (a trailing dot, or the chapter number
+    # dropped); each is read where it sits, after the passage before it.
+    'idFix': {'BS.2.2.': 'BS.5.2.2', 'BS.6.2.2.': 'BS.6.2.2', 'BS.6.12.': 'BS.6.16.12',
+              'BS.6.22.2.': 'BS.6.22.2', 'BS.7.6.12.': 'BS.7.6.12', 'BS.8.6.12.': 'BS.8.6.12'},
     'sthanas': [('sutrasthana', 'Sūtrasthāna', 'Sū'), ('nidanasthana', 'Nidānasthāna', 'Ni'),
                 ('vimanasthana', 'Vimānasthāna', 'Vi'), ('sarirasthana', 'Śārīrasthāna', 'Śā'),
                 ('indriyasthana', 'Indriyasthāna', 'In'), ('cikitsasthana', 'Cikitsāsthāna', 'Ci'),
                 ('kalpasthana', 'Kalpasthāna', 'Ka'), ('siddhisthana', 'Siddhisthāna', 'Si')],
     # The contents list of the work (Sū 17.7 to 9, as Meulenbeld gives it, vol. IIA p. 13).
+    # The name of a chapter is lost with its opening formula; the hub says so rather than "not yet read".
+    'unnamedLabel': 'name not kept in the e-text',
     'sectionTotals': {'sutrasthana': 30, 'nidanasthana': 8, 'vimanasthana': 8, 'sarirasthana': 8,
                       'indriyasthana': 12, 'cikitsasthana': 30, 'kalpasthana': 12, 'siddhisthana': 12},
     'edition': 'V. S. Venkatasubramania Sastri and C. Raja Rajeswara Sarma (eds.), Bhelasaṃhitā, Central Council for Research in Indian Medicine and Homoeopathy, New Delhi, 1977',
@@ -355,9 +361,11 @@ def sarit_chapters(cfg):
     body = root.find(f'.//{NS}body')
     rx = re.compile(cfg.get('idRe') or rf"{cfg['code']}\.(\d+)\.(\d+)\.0*(\d+)")
     tok = cfg.get('idTok')
+    fix = cfg.get('idFix', {})
     out, cur = {}, None
     for e in body.iter():
-        m = rx.match(e.get(XID) or '')
+        xid = e.get(XID) or ''
+        m = rx.match(fix.get(xid, xid))
         if m and (not tok or m.group(1) in tok):
             si = tok[m.group(1)] if tok else int(m.group(1))
             cur = (f'{si}/{int(m.group(2))}', int(m.group(3)))
@@ -591,6 +599,7 @@ def main():
         **({'units': cfg['units']} if cfg.get('units') else {}),
         **({'structure': cfg['structure']} if cfg.get('structure') else {}),
         **({'sectionTotals': cfg['sectionTotals']} if cfg.get('sectionTotals') else {}),
+        **({'unnamedLabel': cfg['unnamedLabel']} if cfg.get('unnamedLabel') else {}),
         'sarit': {'url': 'http://sarit.indology.info/', 'licence': 'CC BY-SA 3.0'},
         'meta': {
             'slug': slug, 'title': cfg['title'], 'iast': cfg['iast'], 'devanagari': deva(cfg['iast']),

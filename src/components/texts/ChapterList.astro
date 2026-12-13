@@ -36,8 +36,8 @@ const flat = src.structure === 'flat';
       <ol class="chapters">
         {s.chapters.map((c: any) => {
           const page = chapterOf(slug, s.slug, c.n);
-          // A chapter whose name has not been read yet is listed by number only.
-          const label = c.iast ? <span lang="sa-Latn">{c.iast.replace(/ Adhyāya$/, '')}</span> : <span class="muted">name not yet read</span>;
+          // A chapter with no name is listed by number only; the chapter file may say why (unnamedLabel).
+          const label = c.iast ? <span lang="sa-Latn">{c.iast.replace(/ Adhyāya$/, '')}</span> : <span class="muted">{src.unnamedLabel ?? 'name not yet read'}</span>;
           return (
             <li value={c.n}>
               <span class="loc">{src.loc} {s.abbr} {c.n}</span>

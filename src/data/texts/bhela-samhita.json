@@ -8,11 +8,12 @@
  "layers": "The work's own list of contents (Sū 17.7 to 9) gives 120 chapters in the same eight sections as the Charaka Samhita; parts of 98 survive, many with gaps, and Meulenbeld dates the completion of the manuscript to about 1650 CE (Meulenbeld, vol. IIA, p. 13, 24).",
  "dates": [
   {
-   "display": "extant (Tanjore MS) text completed c.7th c. CE or somewhat later, after Vagbhata; a version existed before the 10th c.",
+   "display": "text of the Tanjore manuscript after Vāgbhaṭa, about the 7th c. CE or somewhat later",
    "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 13-14 (single Tanjore manuscript, school of Ātreya, Bhela as a pupil of Ātreya), 23-24 (date)",
    "url": "https://archive.org/details/Meulenbeld-HIML"
   }
  ],
+ "citeExample": "Sū 5.1",
  "commentaries": [],
  "editions": [
   {

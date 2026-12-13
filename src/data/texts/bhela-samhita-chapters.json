@@ -19,6 +19,7 @@
   "kalpasthana": 12,
   "siddhisthana": 12
  },
+ "unnamedLabel": "name not kept in the e-text",
  "sarit": {
   "url": "http://sarit.indology.info/",
   "licence": "CC BY-SA 3.0"
@@ -3056,26 +3057,6 @@
      "herbTitle": "Triphala"
     },
     {
-     "name": "tinduka",
-     "herb": "tinduka",
-     "herbTitle": "Tinduka"
-    },
-    {
-     "name": "palāśa",
-     "herb": "palasha",
-     "herbTitle": "Palasha"
-    },
-    {
-     "name": "aśvattha",
-     "herb": "ashwattha",
-     "herbTitle": "Ashwattha"
-    },
-    {
-     "name": "bilva",
-     "herb": "bilva",
-     "herbTitle": "Bilva"
-    },
-    {
      "name": "sarṣapa"
     },
     {
@@ -3138,11 +3119,6 @@
    "cso": null,
    "citedBy": [],
    "checkedOn": "2026-12-14",
-   "gap": {
-    "from": 2,
-    "to": 2,
-    "count": 6
-   },
    "status": "hold",
    "held": [
     "chapter name not yet read",
@@ -3486,7 +3462,7 @@
      "pada": null,
      "from": 5,
      "to": 8,
-     "text": "Flesh fallen from the temples with dusky eyes and powder on the face; flesh fallen from the hand in a kuṣṭha patient; food staying as eaten, with cough, breathlessness and fever, for which the text gives no cikitsita; a sign at the heart first after bathing, not beyond half a month."
+     "text": "Flesh fallen from the temples with dusky eyes and powder on the face; flesh fallen from the hand in a kuṣṭha patient; food staying as eaten, digested or not, in one beset by cough, breathlessness and fever, a patient the text says has no cikitsita; a sign at the heart first after bathing, not beyond half a month."
     },
     {
      "pada": null,
@@ -3495,13 +3471,7 @@
      "text": "Upward breathing with vomiting of blood, or colic with loose bowels; inner burning with outer chill, or sensing the sky as filled; lips like ripe, blue jambū fruit with a swollen head; swollen middle, thin shoulders, distending again after purgation. Closing praise of this knowledge; Ātreya speaks."
     }
    ],
-   "named": [
-    {
-     "name": "jambū",
-     "herb": "jambu",
-     "herbTitle": "Jambu"
-    }
-   ],
+   "named": [],
    "cso": null,
    "citedBy": [],
    "checkedOn": "2026-12-14",
@@ -3591,13 +3561,7 @@
      "text": "The wise physician should not undertake a patient bearing these and similar signs; the one who knows these ariṣṭas knows the life span. Ātreya closes as speaker, and the Indriyasthāna ends."
     }
    ],
-   "named": [
-    {
-     "name": "candana",
-     "herb": "chandana",
-     "herbTitle": "Chandana"
-    }
-   ],
+   "named": [],
    "cso": null,
    "citedBy": [],
    "checkedOn": "2026-12-14",
@@ -3696,7 +3660,7 @@
      "pada": null,
      "from": 1,
      "to": 5,
-     "text": "Physicians differ: some call viṣamajvara vāta born, some sannipāta, others pitta; the author argues for sannipāta. Vāyu in the pakvāśaya, bone and marrow provokes kapha and pitta and, from a deep seat, produces anyedyuṣka, alternate-day and caturthaka fevers."
+     "text": "Physicians differ: some call viṣamajvara vāta born, some sannipāta, others pitta or kapha, others born of bhūtas, and those who study the gods ascribe it to afflictions of the birth star; the author argues for sannipāta. Vāyu in the pakvāśaya, bone and marrow provokes kapha and pitta and, from a deep seat, produces anyedyuṣka, alternate-day and caturthaka fevers."
     },
     {
      "pada": null,
@@ -3819,11 +3783,6 @@
    "cso": null,
    "citedBy": [],
    "checkedOn": "2026-12-14",
-   "gap": {
-    "from": 2,
-    "to": 2,
-    "count": 40
-   },
    "status": "publish"
   },
   {
@@ -4604,9 +4563,9 @@
     },
     {
      "pada": null,
-     "from": 13,
+     "from": 12,
      "to": 18,
-     "text": "Shared signs: aruci, poor digestion, loss of body and strength, pallor, joint pain, eye socket swelling, prolapse and gripping of the anus; the vātika kind with black, dry, frothy or hard stool, pain in thighs, back and waist, thirst, giddiness, colic and spoiled grahaṇī."
+     "text": "Signs: altered stool, poor colour, colic, straining, a cracking pain, thirst, burning and fever; shared signs: aruci, poor digestion, loss of body and strength, pallor, joint pain, eye socket swelling, prolapse and gripping of the anus; the vātika kind with black, dry, frothy or hard stool, pain in thighs, back and waist, thirst, giddiness, colic and spoiled grahaṇī."
     },
     {
      "pada": null,
@@ -4763,11 +4722,6 @@
    "cso": null,
    "citedBy": [],
    "checkedOn": "2026-12-14",
-   "gap": {
-    "from": 12,
-    "to": 12,
-    "count": 86
-   },
    "status": "publish"
   },
   {
@@ -5208,11 +5162,6 @@
    "cso": null,
    "citedBy": [],
    "checkedOn": "2026-12-14",
-   "gap": {
-    "from": 2,
-    "to": 2,
-    "count": 12
-   },
    "status": "hold",
    "held": [
     "chapter name not yet read",
@@ -6028,7 +5977,7 @@
    "padaNames": null,
    "verses": 24,
    "padaVerses": null,
-   "summary": "Chapter on caturaṅgula as a purgative: a linctus with triphalā fruits, a gruel, the khaṇḍāmalaka formula, a damaged rasāyana style preparation with large claims, sudhā latex mixtures, and the timing of administration.",
+   "summary": "Chapter on caturaṅgula as a purgative: a linctus with triphalā fruits, a gruel, the khaṇḍāmalaka formula, a bhallātaka preparation with large claims, sudhā latex mixtures, and the timing of administration.",
    "topics": [
     {
      "pada": null,
@@ -6050,9 +5999,9 @@
     },
     {
      "pada": null,
-     "from": 13,
+     "from": 12,
      "to": 15,
-     "text": "Passage 12 is missing, so the dried, halved drug is not named: boiled in four parts water to a quarter, cooked with equal milk, then equal ghee, with sugar, loha, abhayā and vyoṣa powders, churned, with two prastha of āmalakī and honey, then grain."
+     "text": "An āḍhaka of bhallātaka fruits felled by the wind and fallen from the stalk, rubbed with brick powder, washed and dried in the wind; the dried, halved nuts boiled in four parts water to a quarter, cooked with equal milk, then equal ghee, with sugar, loha, abhayā and vyoṣa powders, churned, with two prastha of āmalakī and honey, then grain."
     },
     {
      "pada": null,
@@ -6126,6 +6075,9 @@
      "herbTitle": "Trivrit"
     },
     {
+     "name": "bhallātaka"
+    },
+    {
      "name": "dantī",
      "herb": "danti",
      "herbTitle": "Danti"
@@ -6137,11 +6089,6 @@
    "cso": null,
    "citedBy": [],
    "checkedOn": "2026-12-14",
-   "gap": {
-    "from": 12,
-    "to": 12,
-    "count": 23
-   },
    "status": "publish"
   },
   {
@@ -6807,7 +6754,7 @@
      "pada": null,
      "from": 9,
      "to": 13,
-     "text": "A basti staying past its time is brought back with a sharp āsthāpana, kept ready; one who knows time, disease and nirūha strength is not confused; a basti that returns is said to remove disease at once, one that does not to endanger life."
+     "text": "A basti staying past its time is brought back with a sharp āsthāpana, kept ready; one who knows time, disease and nirūha strength is not confused; the text says neither thunderbolt nor fire takes life as fast as a misapplied basti; a basti that returns is said to remove disease at once, one that does not to endanger life."
     },
     {
      "pada": null,
@@ -6838,11 +6785,6 @@
    "cso": null,
    "citedBy": [],
    "checkedOn": "2026-12-14",
-   "gap": {
-    "from": 12,
-    "to": 12,
-    "count": 32
-   },
    "status": "publish"
   },
   {
