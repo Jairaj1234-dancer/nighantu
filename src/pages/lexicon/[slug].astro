@@ -94,8 +94,16 @@ const ownText = own
   ? `${String(own.meaning).replace(/\.\s*$/, '')}${own.cite ? ` (${own.cite})` : ''}.`
   : null;
 
+/**
+ * A record with no assessed rendering yet (the entries added from the official morbidity and
+ * terminology codes) carries our own meaning, its classical locators and its official codes, so its
+ * title says that rather than promising translations the page does not have.
+ */
+const codesOnly = (r.renderings ?? []).length === 0;
 const title = who
   ? `What is ${displayName} in Ayurveda? Meaning, WHO ${who.description ? 'definition' : 'term'} and translations`
+  : codesOnly
+  ? `What is ${displayName} in Ayurveda? Meaning, classical sources and official codes`
   : `What is ${displayName} in Ayurveda? Meaning and translations`;
 const description = ownText
   ? ownText
@@ -151,14 +159,14 @@ const jsonld = [
     Ayurvedic technical term.</>}
     {distinct.length === 1 && <> It is rendered into English as "{r.renderings[0].english}".</>}
     {distinct.length > 1 && <> It is rendered into English in {distinct.length} different ways{r.renderings.length > distinct.length && <> across {r.renderings.length} sources</>}, which is the reason this page exists: the renderings do not agree, and the difference between them changes what the term is taken to mean.</>}
-    {distinct.length === 0 && <> No published English rendering was found for it.</>}
+    {distinct.length === 0 && !codesOnly && <> No published English rendering was found for it.</>}{codesOnly && <> No translation of it is assessed here yet; the English labels that official terminologies give it are listed under Official codes, and the classical passages that use it are listed below.</>}{r.senseNote && <>{' '}{r.senseNote}</>}
   </p>
 
   <table class="facts">
     <caption>Identification</caption>
     <tbody>
       <tr><th scope="row">Transliteration</th><td>{r.iast ?? '—'}</td></tr>
-      {r.devanagari && <tr><th scope="row">Devanagari</th><td class="deva">{r.devanagari}</td></tr>}
+      {r.devanagari && <tr><th scope="row">Devanagari</th><td class="deva">{r.devanagari}</td></tr>}{r.mw && <tr><th scope="row">Monier-Williams, <cite>A Sanskrit-English Dictionary</cite> (1899)</th><td>page {r.mw.page}, column {r.mw.col}{r.mw.headword && <>, under {r.mw.headword}</>}</td></tr>}
       {(r.alternates ?? []).length > 0 && <tr><th scope="row">Also written</th><td>{r.alternates.join(', ')}</td></tr>}
       {r.category && <tr><th scope="row">Category, as gathered</th><td>{r.category}</td></tr>}
       {family && <tr><th scope="row">Grouped here under</th><td><a href={rel('/lexicon/')}>{family.label}</a></td></tr>}

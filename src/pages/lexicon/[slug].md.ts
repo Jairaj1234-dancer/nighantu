@@ -13,6 +13,7 @@ import { conceptLinksFor } from '../../lib/concept-links';
 import { termSlug, familyMembers } from '../../lib/lexicon-links';
 import { whoLead } from '../../lib/who-lead';
 import meanings from '../../data/lexicon-meanings.json';
+import { codesFor, CODE_SYSTEMS } from '../../lib/codes-crosswalk';
 
 export function getStaticPaths() {
   return ((lexicon as any).records as any[]).map((r) => ({ params: { slug: r.slug }, props: { r } }));
@@ -46,19 +47,38 @@ export const GET: APIRoute = ({ props }) => {
       'to mean.', '');
   } else if (distinct.length === 1) {
     out.push(`An Ayurvedic technical term, rendered into English as "${r.renderings[0].english}".`, '');
+  } else if ((r.renderings ?? []).length === 0 && codesFor(r.slug).length) {
+    // An entry added from the official codes: our meaning above, its codes and its classical locators.
+    out.push('An Ayurvedic technical term. No translation of it is assessed here yet; the English labels',
+      'that official terminologies give it are listed under Official codes.', '');
   } else {
     out.push('An Ayurvedic technical term. No published English rendering was found for it.', '');
+  }
+  if (r.senseNote) {
+    out.push(String(r.senseNote), '');
   }
 
   out.push('## Identification', '', '| Field | Value |', '| --- | --- |',
     `| Transliteration | ${r.iast ?? '—'} |`);
   if (r.devanagari) out.push(`| Devanagari | ${r.devanagari} |`);
+  if (r.mw) out.push(`| Monier-Williams, A Sanskrit-English Dictionary (1899) | page ${r.mw.page}, column ${r.mw.col}${r.mw.headword ? `, under ${r.mw.headword}` : ''} |`);
   if ((r.alternates ?? []).length) out.push(`| Also written | ${r.alternates.join(', ')} |`);
   if (r.category) out.push(`| Category, as gathered | ${String(r.category).replace(/\|/g, '\\|')} |`);
   if (family) out.push(`| Grouped under | ${family.label} |`);
   out.push(`| Classical citations | ${(r.classical ?? []).length} |`);
   if (r.verifiedOn) out.push(`| Citations checked | ${r.verifiedOn} |`);
   out.push('');
+
+  // Official codes, printed here for the entries added from the codes (the page prints them for every entry).
+  const codes = (r.renderings ?? []).length === 0 ? codesFor(r.slug) : [];
+  if (codes.length) {
+    out.push('## Official codes', '', 'Where official terminologies file this term, with the term as its publisher writes it; definitions are not reproduced.', '',
+      '| Code | Official term | Relation |', '| --- | --- | --- |');
+    for (const c of codes) {
+      out.push(`| ${CODE_SYSTEMS[c.system]?.label ?? c.system} ${c.code} | ${[c.term, c.english ? `(${c.english})` : ''].filter(Boolean).join(' ').replace(/\|/g, '\\|')} | ${c.relation} |`);
+    }
+    out.push('');
+  }
 
   if (r.nameAttestation) {
     out.push('## Is the name itself classical?', '', `**${r.nameAttestation.finding}**`, '', r.nameAttestation.detail, '');

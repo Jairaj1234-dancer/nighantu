@@ -24,10 +24,16 @@ import { abs, rel, datasetIdentity } from '../../lib/site';
 const data = lexicon as any;
 const records = data.records as any[];
 const families = data.families as { id: string; label: string }[];
+/** Entries added from the official codes, which carry no assessed rendering yet. */
+const codedOnly = records.filter((r) => (r.renderings ?? []).length === 0);
 const sum = data.summary;
 
 const title = 'Ayurvedic terminology: how each term is rendered into English';
-const description = `${records.length} Ayurvedic technical terms with every English rendering found `
+const description = codedOnly.length
+  ? `${records.length} Ayurvedic technical terms. For ${records.length - codedOnly.length}, every English rendering found, `
+    + `with its source and an assessment of whether it holds; for ${codedOnly.length} more, a short meaning, the `
+    + 'classical passages and the official codes. Every classical citation checked against its source.'
+  : `${records.length} Ayurvedic technical terms with every English rendering found `
   + 'for each, the source that uses it, an assessment of whether the rendering holds, and the '
   + 'classical passages that bear on the term. Every quoted classical citation checked against its source.';
 const canonical = '/lexicon/';
@@ -100,6 +106,10 @@ const jsonld = [
     equivalent found in the WHO standard terminologies, the published Samhita translations and the
     secondary literature, each with the source that uses it and an assessment of whether it
     survives the classical passage it claims to render.
+    {codedOnly.length > 0 && <> {n(codedOnly.length)} further terms, taken from the official morbidity and
+    terminology codes, carry a short meaning in our own words, the classical passages that use them,
+    each read against the text, their official codes and a dictionary reference; no rendering of
+    them is assessed yet.</>}
   </p>
 
   <p class="lede">
@@ -112,6 +122,7 @@ const jsonld = [
     <caption>What is here</caption>
     <tbody>
       <tr><th scope="row">Terms</th><td>{n(records.length)}</td></tr>
+      {codedOnly.length > 0 && <tr><th scope="row">Of which, terms with official codes and classical passages, no rendering assessed yet</th><td>{n(codedOnly.length)}</td></tr>}
       <tr><th scope="row">English renderings recorded</th><td>{n(sum.renderings)}</td></tr>
       <tr><th scope="row">Classical citations</th><td>{n(sum.citations)}</td></tr>
       <tr><th scope="row">Quotations published</th><td>{n(sum.quotesPublished)}</td></tr>
