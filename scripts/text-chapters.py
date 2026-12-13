@@ -321,7 +321,7 @@ def main():
         if r['note'] and 'typo' in r['note']:
             basis += ', where the e-text misspells it'
         if r['note'] and 'colophon repeats' in r['note']:
-            basis += ' (the closing colophon repeats the previous chapter\'s name)'
+            basis = BASIS['opening formula (SARIT)'] + ' (its closing colophon repeats the previous chapter\'s name)'
         if not sa or not sa['verses']:
             why.append('no verse count in the SARIT file')
         elif str(sa['verses']) != r['verse_count']:
