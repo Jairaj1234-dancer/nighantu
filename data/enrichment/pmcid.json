@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-10-12",
- "count": 4051,
+ "updatedAt": "2026-12-13",
+ "count": 4149,
  "entries": {
   "570877": {
    "status": "not-found"
@@ -49,7 +49,13 @@
   "2844661": {
    "status": "not-found"
   },
+  "3215975": {
+   "status": "not-found"
+  },
   "3222382": {
+   "status": "not-found"
+  },
+  "3240519": {
    "status": "not-found"
   },
   "3613609": {
@@ -67,6 +73,9 @@
   "4609865": {
    "status": "not-found"
   },
+  "4719153": {
+   "status": "not-found"
+  },
   "4743116": {
    "status": "not-found"
   },
@@ -74,6 +83,9 @@
    "status": "not-found"
   },
   "5037482": {
+   "status": "not-found"
+  },
+  "5050377": {
    "status": "not-found"
   },
   "5166547": {
@@ -93,6 +105,9 @@
   "6036055": {
    "status": "not-found"
   },
+  "6262351": {
+   "status": "not-found"
+  },
   "6361223": {
    "status": "not-found"
   },
@@ -107,6 +122,11 @@
   },
   "7197579": {
    "status": "not-found"
+  },
+  "7325983": {
+   "status": "ok",
+   "pmcid": "PMC1163191",
+   "live": true
   },
   "7529306": {
    "status": "not-found"
@@ -153,6 +173,9 @@
    "status": "not-found"
   },
   "9659289": {
+   "status": "not-found"
+  },
+  "9692201": {
    "status": "not-found"
   },
   "9715310": {
@@ -224,6 +247,9 @@
   "11484978": {
    "status": "not-found"
   },
+  "11507739": {
+   "status": "not-found"
+  },
   "11510128": {
    "status": "not-found"
   },
@@ -281,6 +307,9 @@
   "12472966": {
    "status": "not-found"
   },
+  "12498581": {
+   "status": "not-found"
+  },
   "12498629": {
    "status": "not-found"
   },
@@ -306,6 +335,9 @@
    "status": "not-found"
   },
   "12803284": {
+   "status": "not-found"
+  },
+  "12834009": {
    "status": "not-found"
   },
   "12895670": {
@@ -348,6 +380,9 @@
    "status": "not-found"
   },
   "14696625": {
+   "status": "not-found"
+  },
+  "14724953": {
    "status": "not-found"
   },
   "14765284": {
@@ -395,6 +430,9 @@
    "live": true
   },
   "15476301": {
+   "status": "not-found"
+  },
+  "15501482": {
    "status": "not-found"
   },
   "15507346": {
@@ -579,6 +617,9 @@
    "status": "not-found"
   },
   "17340317": {
+   "status": "not-found"
+  },
+  "17340523": {
    "status": "not-found"
   },
   "17380550": {
@@ -779,6 +820,9 @@
   "19387768": {
    "status": "not-found"
   },
+  "19429358": {
+   "status": "not-found"
+  },
   "19429359": {
    "status": "not-found"
   },
@@ -893,6 +937,9 @@
    "status": "ok",
    "pmcid": "PMC2810055",
    "live": true
+  },
+  "20183316": {
+   "status": "not-found"
   },
   "20199861": {
    "status": "not-found"
@@ -1062,6 +1109,9 @@
    "pmcid": "PMC3904063",
    "live": true
   },
+  "21094237": {
+   "status": "not-found"
+  },
   "21106356": {
    "status": "not-found"
   },
@@ -1132,6 +1182,9 @@
    "status": "ok",
    "pmcid": "PMC3038305",
    "live": true
+  },
+  "21404431": {
+   "status": "not-found"
   },
   "21409720": {
    "status": "not-found"
@@ -1367,6 +1420,11 @@
    "pmcid": "PMC3193623",
    "live": true
   },
+  "22025860": {
+   "status": "ok",
+   "pmcid": "PMC3198527",
+   "live": true
+  },
   "22038488": {
    "status": "not-found"
   },
@@ -1490,6 +1548,11 @@
   "22362056": {
    "status": "not-found"
   },
+  "22405321": {
+   "status": "ok",
+   "pmcid": "PMC3324389",
+   "live": true
+  },
   "22408301": {
    "status": "ok",
    "pmcid": "PMC3296339",
@@ -1511,6 +1574,9 @@
    "status": "not-found"
   },
   "22476735": {
+   "status": "not-found"
+  },
+  "22514883": {
    "status": "not-found"
   },
   "22522493": {
@@ -1726,6 +1792,9 @@
   "22808523": {
    "status": "not-found"
   },
+  "22821231": {
+   "status": "not-found"
+  },
   "22821661": {
    "status": "not-found"
   },
@@ -1893,6 +1962,9 @@
   "23336629": {
    "status": "not-found"
   },
+  "23345066": {
+   "status": "not-found"
+  },
   "23371463": {
    "status": "not-found"
   },
@@ -1982,6 +2054,9 @@
    "status": "not-found"
   },
   "23605675": {
+   "status": "not-found"
+  },
+  "23611729": {
    "status": "not-found"
   },
   "23625885": {
@@ -2103,6 +2178,11 @@
   "23894984": {
    "status": "not-found"
   },
+  "23901165": {
+   "status": "ok",
+   "pmcid": "PMC3719154",
+   "live": true
+  },
   "23905120": {
    "status": "ok",
    "pmcid": "PMC3708215",
@@ -2137,6 +2217,9 @@
   "23971720": {
    "status": "not-found"
   },
+  "23986976": {
+   "status": "not-found"
+  },
   "24008587": {
    "status": "not-found"
   },
@@ -2147,6 +2230,9 @@
    "status": "ok",
    "pmcid": "PMC3758080",
    "live": true
+  },
+  "24035223": {
+   "status": "not-found"
   },
   "24041220": {
    "status": "ok",
@@ -2379,6 +2465,9 @@
    "status": "ok",
    "pmcid": "PMC3781273",
    "live": true
+  },
+  "24455866": {
+   "status": "not-found"
   },
   "24456898": {
    "status": "not-found"
@@ -2619,6 +2708,9 @@
   "25015442": {
    "status": "not-found"
   },
+  "25026645": {
+   "status": "not-found"
+  },
   "25026715": {
    "status": "not-found"
   },
@@ -2639,6 +2731,9 @@
    "status": "not-found"
   },
   "25074887": {
+   "status": "not-found"
+  },
+  "25088294": {
    "status": "not-found"
   },
   "25115105": {
@@ -2844,6 +2939,11 @@
   "25473360": {
    "status": "ok",
    "pmcid": "PMC4250507",
+   "live": true
+  },
+  "25489172": {
+   "status": "ok",
+   "pmcid": "PMC4248345",
    "live": true
   },
   "25496022": {
@@ -3422,12 +3522,22 @@
   "26709145": {
    "status": "not-found"
   },
+  "26709822": {
+   "status": "ok",
+   "pmcid": "PMC4692392",
+   "live": true
+  },
   "26718299": {
    "status": "not-found"
   },
   "26721553": {
    "status": "ok",
    "pmcid": "PMC5871198",
+   "live": true
+  },
+  "26727889": {
+   "status": "ok",
+   "pmcid": "PMC4700779",
    "live": true
   },
   "26729599": {
@@ -3744,6 +3854,9 @@
   "27381079": {
    "status": "not-found"
   },
+  "27396185": {
+   "status": "not-found"
+  },
   "27400482": {
    "status": "not-found"
   },
@@ -3824,6 +3937,11 @@
   "27507917": {
    "status": "ok",
    "pmcid": "PMC4968173",
+   "live": true
+  },
+  "27515456": {
+   "status": "ok",
+   "pmcid": "PMC5086671",
    "live": true
   },
   "27529277": {
@@ -4150,6 +4268,11 @@
    "pmcid": "PMC5330104",
    "live": true
   },
+  "28265545": {
+   "status": "ok",
+   "pmcid": "PMC5329175",
+   "live": true
+  },
   "28273640": {
    "status": "not-found"
   },
@@ -4158,7 +4281,13 @@
    "pmcid": "PMC5295114",
    "live": true
   },
+  "28278663": {
+   "status": "not-found"
+  },
   "28288320": {
+   "status": "not-found"
+  },
+  "28306860": {
    "status": "not-found"
   },
   "28310824": {
@@ -4294,6 +4423,9 @@
   "28480505": {
    "status": "not-found"
   },
+  "28480734": {
+   "status": "not-found"
+  },
   "28491247": {
    "status": "ok",
    "pmcid": "PMC5420391",
@@ -4303,6 +4435,9 @@
    "status": "ok",
    "pmcid": "PMC5429327",
    "live": true
+  },
+  "28502855": {
+   "status": "not-found"
   },
   "28512988": {
    "status": "not-found"
@@ -4327,6 +4462,11 @@
   },
   "28581822": {
    "status": "not-found"
+  },
+  "28584491": {
+   "status": "ok",
+   "pmcid": "PMC5450468",
+   "live": true
   },
   "28588366": {
    "status": "ok",
@@ -4461,6 +4601,9 @@
    "status": "ok",
    "pmcid": "PMC5538165",
    "live": true
+  },
+  "28814124": {
+   "status": "not-found"
   },
   "28816550": {
    "status": "not-found"
@@ -4682,6 +4825,11 @@
   "29232416": {
    "status": "not-found"
   },
+  "29234602": {
+   "status": "ok",
+   "pmcid": "PMC5721210",
+   "live": true
+  },
   "29237302": {
    "status": "not-found"
   },
@@ -4751,6 +4899,9 @@
    "status": "not-found"
   },
   "29332190": {
+   "status": "not-found"
+  },
+  "29339280": {
    "status": "not-found"
   },
   "29341952": {
@@ -5448,6 +5599,9 @@
   "30481644": {
    "status": "not-found"
   },
+  "30486940": {
+   "status": "not-found"
+  },
   "30532346": {
    "status": "ok",
    "pmcid": "PMC6245110",
@@ -5561,6 +5715,9 @@
   "30740986": {
    "status": "not-found"
   },
+  "30753472": {
+   "status": "not-found"
+  },
   "30755219": {
    "status": "ok",
    "pmcid": "PMC6373163",
@@ -5578,6 +5735,9 @@
    "status": "not-found"
   },
   "30772794": {
+   "status": "not-found"
+  },
+  "30772798": {
    "status": "not-found"
   },
   "30780621": {
@@ -5602,6 +5762,9 @@
    "live": true
   },
   "30790614": {
+   "status": "not-found"
+  },
+  "30799249": {
    "status": "not-found"
   },
   "30800242": {
@@ -5780,6 +5943,9 @@
    "status": "not-found"
   },
   "31129308": {
+   "status": "not-found"
+  },
+  "31135214": {
    "status": "not-found"
   },
   "31149894": {
@@ -6018,6 +6184,9 @@
   "31595424": {
    "status": "not-found"
   },
+  "31600560": {
+   "status": "not-found"
+  },
   "31605258": {
    "status": "not-found"
   },
@@ -6073,6 +6242,9 @@
    "status": "ok",
    "pmcid": "PMC8039356",
    "live": true
+  },
+  "31724078": {
+   "status": "not-found"
   },
   "31726325": {
    "status": "not-found"
@@ -6162,6 +6334,9 @@
    "pmcid": "PMC6940996",
    "live": true
   },
+  "31848915": {
+   "status": "not-found"
+  },
   "31858613": {
    "status": "not-found"
   },
@@ -6224,6 +6399,9 @@
    "status": "not-found"
   },
   "31952579": {
+   "status": "not-found"
+  },
+  "31962203": {
    "status": "not-found"
   },
   "31963590": {
@@ -6332,6 +6510,11 @@
   "32127968": {
    "status": "ok",
    "pmcid": "PMC7048346",
+   "live": true
+  },
+  "32130690": {
+   "status": "ok",
+   "pmcid": "PMC7176790",
    "live": true
   },
   "32131631": {
@@ -6633,6 +6816,11 @@
   "32633009": {
    "status": "not-found"
   },
+  "32640706": {
+   "status": "ok",
+   "pmcid": "PMC7412496",
+   "live": true
+  },
   "32647411": {
    "status": "ok",
    "pmcid": "PMC7326862",
@@ -6890,6 +7078,9 @@
    "status": "not-found"
   },
   "32990535": {
+   "status": "not-found"
+  },
+  "32991040": {
    "status": "not-found"
   },
   "33011369": {
@@ -7249,6 +7440,11 @@
    "pmcid": "PMC7811065",
    "live": true
   },
+  "33490553": {
+   "status": "ok",
+   "pmcid": "PMC7800251",
+   "live": true
+  },
   "33503995": {
    "status": "ok",
    "pmcid": "PMC7912126",
@@ -7266,6 +7462,9 @@
    "status": "not-found"
   },
   "33527713": {
+   "status": "not-found"
+  },
+  "33533247": {
    "status": "not-found"
   },
   "33534103": {
@@ -7381,6 +7580,9 @@
    "live": true
   },
   "33661700": {
+   "status": "not-found"
+  },
+  "33663272": {
    "status": "not-found"
   },
   "33669341": {
@@ -7506,6 +7708,9 @@
    "status": "ok",
    "pmcid": "PMC8036487",
    "live": true
+  },
+  "33823691": {
+   "status": "not-found"
   },
   "33823870": {
    "status": "ok",
@@ -7788,6 +7993,9 @@
   "34181958": {
    "status": "not-found"
   },
+  "34184408": {
+   "status": "not-found"
+  },
   "34190692": {
    "status": "not-found"
   },
@@ -8039,6 +8247,9 @@
   "34476606": {
    "status": "not-found"
   },
+  "34477938": {
+   "status": "not-found"
+  },
   "34480995": {
    "status": "not-found"
   },
@@ -8080,6 +8291,9 @@
    "live": true
   },
   "34544351": {
+   "status": "not-found"
+  },
+  "34546728": {
    "status": "not-found"
   },
   "34554518": {
@@ -8158,10 +8372,18 @@
   "34633763": {
    "status": "not-found"
   },
+  "34635729": {
+   "status": "ok",
+   "pmcid": "PMC8505412",
+   "live": true
+  },
   "34639173": {
    "status": "ok",
    "pmcid": "PMC8509772",
    "live": true
+  },
+  "34656025": {
+   "status": "not-found"
   },
   "34659288": {
    "status": "ok",
@@ -8552,6 +8774,9 @@
    "pmcid": "PMC8789449",
    "live": true
   },
+  "35091011": {
+   "status": "not-found"
+  },
   "35092065": {
    "status": "not-found"
   },
@@ -8591,6 +8816,11 @@
   "35140606": {
    "status": "ok",
    "pmcid": "PMC8819599",
+   "live": true
+  },
+  "35141416": {
+   "status": "ok",
+   "pmcid": "PMC8820791",
    "live": true
   },
   "35143934": {
@@ -8640,6 +8870,11 @@
   "35161330": {
    "status": "ok",
    "pmcid": "PMC8840401",
+   "live": true
+  },
+  "35163898": {
+   "status": "ok",
+   "pmcid": "PMC8838119",
    "live": true
   },
   "35164040": {
@@ -8813,6 +9048,9 @@
    "status": "ok",
    "pmcid": "PMC8903352",
    "live": true
+  },
+  "35292327": {
+   "status": "not-found"
   },
   "35292687": {
    "status": "ok",
@@ -9014,6 +9252,11 @@
   "35478377": {
    "status": "not-found"
   },
+  "35480829": {
+   "status": "ok",
+   "pmcid": "PMC9034224",
+   "live": true
+  },
   "35487935": {
    "status": "ok",
    "pmcid": "PMC9055044",
@@ -9150,7 +9393,15 @@
    "pmcid": "PMC9098950",
    "live": true
   },
+  "35574507": {
+   "status": "ok",
+   "pmcid": "PMC9070628",
+   "live": true
+  },
   "35579221": {
+   "status": "not-found"
+  },
+  "35597521": {
    "status": "not-found"
   },
   "35606481": {
@@ -9289,12 +9540,20 @@
    "pmcid": "PMC9220215",
    "live": true
   },
+  "35743309": {
+   "status": "ok",
+   "pmcid": "PMC9225120",
+   "live": true
+  },
   "35747880": {
    "status": "ok",
    "pmcid": "PMC9209774",
    "live": true
   },
   "35751598": {
+   "status": "not-found"
+  },
+  "35753722": {
    "status": "not-found"
   },
   "35757248": {
@@ -9369,6 +9628,11 @@
   "35813364": {
    "status": "ok",
    "pmcid": "PMC9261989",
+   "live": true
+  },
+  "35815214": {
+   "status": "ok",
+   "pmcid": "PMC9263540",
    "live": true
   },
   "35820316": {
@@ -9462,6 +9726,11 @@
   "35889273": {
    "status": "ok",
    "pmcid": "PMC9319031",
+   "live": true
+  },
+  "35889498": {
+   "status": "ok",
+   "pmcid": "PMC9325028",
    "live": true
   },
   "35893648": {
@@ -9833,6 +10102,9 @@
   "36206551": {
    "status": "not-found"
   },
+  "36214059": {
+   "status": "not-found"
+  },
   "36214554": {
    "status": "not-found"
   },
@@ -9980,6 +10252,11 @@
   },
   "36323350": {
    "status": "not-found"
+  },
+  "36330257": {
+   "status": "ok",
+   "pmcid": "PMC9623264",
+   "live": true
   },
   "36330658": {
    "status": "not-found"
@@ -10131,9 +10408,17 @@
    "pmcid": "PMC9930967",
    "live": true
   },
+  "36448248": {
+   "status": "not-found"
+  },
   "36454094": {
    "status": "ok",
    "pmcid": "PMC9911056",
+   "live": true
+  },
+  "36457365": {
+   "status": "ok",
+   "pmcid": "PMC9676667",
    "live": true
   },
   "36461234": {
@@ -10198,6 +10483,11 @@
   },
   "36515031": {
    "status": "not-found"
+  },
+  "36518143": {
+   "status": "ok",
+   "pmcid": "PMC9722408",
+   "live": true
   },
   "36524912": {
    "status": "not-found"
@@ -10304,6 +10594,9 @@
    "pmcid": "PMC9768859",
    "live": true
   },
+  "36586624": {
+   "status": "not-found"
+  },
   "36587515": {
    "status": "not-found"
   },
@@ -10391,6 +10684,11 @@
   "36677754": {
    "status": "ok",
    "pmcid": "PMC9864992",
+   "live": true
+  },
+  "36677882": {
+   "status": "ok",
+   "pmcid": "PMC9861044",
    "live": true
   },
   "36678501": {
@@ -10734,6 +11032,11 @@
    "pmcid": "PMC10025005",
    "live": true
   },
+  "36959600": {
+   "status": "ok",
+   "pmcid": "PMC10035269",
+   "live": true
+  },
   "36963300": {
    "status": "not-found"
   },
@@ -10938,6 +11241,9 @@
    "status": "ok",
    "pmcid": "PMC10124115",
    "live": true
+  },
+  "37102725": {
+   "status": "not-found"
   },
   "37107427": {
    "status": "ok",
@@ -11276,6 +11582,11 @@
   "37375892": {
    "status": "ok",
    "pmcid": "PMC10301705",
+   "live": true
+  },
+  "37376674": {
+   "status": "ok",
+   "pmcid": "PMC10303568",
    "live": true
   },
   "37381682": {
@@ -12370,6 +12681,9 @@
   "38280221": {
    "status": "not-found"
   },
+  "38280683": {
+   "status": "not-found"
+  },
   "38284718": {
    "status": "not-found"
   },
@@ -13079,6 +13393,9 @@
    "pmcid": "PMC11094545",
    "live": true
   },
+  "38753976": {
+   "status": "not-found"
+  },
   "38754645": {
    "status": "not-found"
   },
@@ -13629,6 +13946,9 @@
    "pmcid": "PMC11379659",
    "live": true
   },
+  "39147484": {
+   "status": "not-found"
+  },
   "39152772": {
    "status": "not-found"
   },
@@ -13802,6 +14122,11 @@
   "39255475": {
    "status": "ok",
    "pmcid": "PMC11422726",
+   "live": true
+  },
+  "39257938": {
+   "status": "ok",
+   "pmcid": "PMC11385790",
    "live": true
   },
   "39258271": {
@@ -14429,6 +14754,11 @@
   "39781725": {
    "status": "not-found"
   },
+  "39791234": {
+   "status": "ok",
+   "pmcid": "PMC11731520",
+   "live": true
+  },
   "39795279": {
    "status": "ok",
    "pmcid": "PMC11723401",
@@ -14912,6 +15242,9 @@
   "40434025": {
    "status": "not-found"
   },
+  "40435094": {
+   "status": "not-found"
+  },
   "40441459": {
    "status": "not-found"
   },
@@ -15144,6 +15477,9 @@
    "status": "ok",
    "pmcid": "PMC12297110",
    "live": true
+  },
+  "40743904": {
+   "status": "not-found"
   },
   "40756981": {
    "status": "ok",
@@ -15493,6 +15829,11 @@
    "pmcid": "PMC12563014",
    "live": true
   },
+  "41157091": {
+   "status": "ok",
+   "pmcid": "PMC12566505",
+   "live": true
+  },
   "41163998": {
    "status": "ok",
    "pmcid": "PMC12558857",
@@ -15687,6 +16028,9 @@
   "41391263": {
    "status": "not-found"
   },
+  "41392849": {
+   "status": "not-found"
+  },
   "41394012": {
    "status": "ok",
    "pmcid": "PMC12695842",
@@ -15753,6 +16097,11 @@
   "41465713": {
    "status": "ok",
    "pmcid": "PMC12733903",
+   "live": true
+  },
+  "41471332": {
+   "status": "ok",
+   "pmcid": "PMC12736028",
    "live": true
   },
   "41487493": {
@@ -15847,6 +16196,11 @@
   "41704690": {
    "status": "ok",
    "pmcid": "PMC12907173",
+   "live": true
+  },
+  "41710148": {
+   "status": "ok",
+   "pmcid": "PMC12912092",
    "live": true
   },
   "41752424": {
@@ -16108,6 +16462,14 @@
   },
   "42843494": {
    "status": "not-found"
+  },
+  "42962935": {
+   "status": "not-found"
+  },
+  "43128989": {
+   "status": "ok",
+   "pmcid": "PMC13824713",
+   "live": true
   }
  }
 }

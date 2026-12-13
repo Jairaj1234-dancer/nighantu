@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-10-12",
- "count": 3849,
+ "updatedAt": "2026-12-13",
+ "count": 3941,
  "entries": {
   "10.1001/jama.294.18.2342": {
    "status": "ok",
@@ -465,6 +465,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1002/cbdv.201000068": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Chemistry & Biodiversity",
+   "publisher": "Wiley",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1002/cbdv.201200383": {
    "status": "ok",
    "isOa": false,
@@ -561,6 +573,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1002/cbdv.202100309": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Chemistry & Biodiversity",
+   "publisher": "Wiley",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1002/cbdv.202200210": {
    "status": "ok",
@@ -2242,6 +2266,18 @@
    "locations": [],
    "checkedAt": "2026-10-10"
   },
+  "10.1002/jobm.201300281": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Basic Microbiology",
+   "publisher": "Wiley",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1002/jobm.202300053": {
    "status": "ok",
    "isOa": true,
@@ -2284,6 +2320,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1002/jps.2600610821": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Pharmaceutical Sciences",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1002/jps.2600620942": {
    "status": "ok",
@@ -2527,6 +2575,18 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.1002/mnfr.202200447": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Molecular Nutrition & Food Research",
+   "publisher": "Wiley",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1002/mnfr.202300104": {
    "status": "ok",
@@ -3700,6 +3760,18 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.1002/ptr.756": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Phytotherapy Research",
+   "publisher": "Wiley",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1002/ptr.7563": {
    "status": "ok",
    "isOa": false,
@@ -4137,6 +4209,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1007/BF00347986": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Oecologia",
+   "publisher": "Springer Science and Business Media LLC",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1007/BF00378564": {
    "status": "ok",
    "isOa": false,
@@ -4245,6 +4329,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1007/s00128-019-02742-7": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Bulletin of Environmental Contamination and Toxicology",
+   "publisher": "Springer Science and Business Media LLC",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1007/s00128-020-02807-y": {
    "status": "ok",
@@ -4543,6 +4639,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1007/s00253-021-11501-w": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Applied Microbiology and Biotechnology",
+   "publisher": "Springer Science and Business Media LLC",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1007/s00253-022-11787-4": {
    "status": "ok",
    "isOa": false,
@@ -4832,6 +4940,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1007/s00436-012-3042-3": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Parasitology Research",
+   "publisher": "Springer Science and Business Media LLC",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1007/s00436-015-4394-2": {
    "status": "ok",
@@ -5825,6 +5945,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1007/s11033-019-04711-z": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Molecular Biology Reports",
+   "publisher": "Springer Science and Business Media LLC",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1007/s11033-019-04927-z": {
    "status": "ok",
    "isOa": false,
@@ -6152,6 +6284,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1007/s11250-013-0365-8": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Tropical Animal Health and Production",
+   "publisher": "Springer Science and Business Media LLC",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1007/s11250-021-02644-z": {
    "status": "ok",
@@ -8597,6 +8741,31 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.1007/s13659-020-00235-3": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Natural Products and Bioprospecting",
+   "publisher": "Springer Science and Business Media LLC",
+   "bestHost": "publisher",
+   "bestPdf": "https://link.springer.com/content/pdf/10.1007/s13659-020-00235-3.pdf",
+   "bestLanding": "https://doi.org/10.1007/s13659-020-00235-3",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://link.springer.com/content/pdf/10.1007/s13659-020-00235-3.pdf",
+     "landing": "https://doi.org/10.1007/s13659-020-00235-3"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7176790/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.1007/s13659-020-00269-7": {
    "status": "ok",
    "isOa": true,
@@ -9183,6 +9352,18 @@
    "locations": [],
    "checkedAt": "2026-10-10"
   },
+  "10.1016/0005-2795(73)90128-1": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Biochimica et Biophysica Acta (BBA) - Protein Structure",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1016/0014-5793(91)80406-s": {
    "status": "ok",
    "isOa": true,
@@ -9213,6 +9394,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1016/0166-0934(81)90028-8": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Virological Methods",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1016/0167-5273(95)02320-v": {
    "status": "ok",
@@ -10261,6 +10454,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1016/j.bioorg.2020.103573": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Bioorganic Chemistry",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1016/j.bioorg.2020.104030": {
    "status": "ok",
@@ -11535,6 +11740,31 @@
    "locations": [],
    "checkedAt": "2026-10-10"
   },
+  "10.1016/j.crmicr.2024.100267": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Current Research in Microbial Sciences",
+   "publisher": "Elsevier BV",
+   "bestHost": "publisher",
+   "bestPdf": "",
+   "bestLanding": "https://doi.org/10.1016/j.crmicr.2024.100267",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://doi.org/10.1016/j.crmicr.2024.100267"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11385790/pdf/main.pdf",
+     "landing": "https://www.ncbi.nlm.nih.gov/pmc/articles/11385790"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.1016/j.crmicr.2024.100307": {
    "status": "ok",
    "isOa": true,
@@ -12804,6 +13034,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1016/j.fitote.2022.105408": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Fitoterapia",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1016/j.fitote.2023.105603": {
    "status": "ok",
    "isOa": false,
@@ -12876,6 +13118,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1016/j.fitote.2024.105834": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Fitoterapia",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1016/j.fitote.2025.106539": {
    "status": "ok",
    "isOa": false,
@@ -12947,6 +13201,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1016/j.fitote.2026.107537": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Fitoterapia",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1016/j.fochms.2025.100298": {
    "status": "ok",
@@ -13380,6 +13646,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-10-10"
+  },
+  "10.1016/j.foodres.2024.114747": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Food Research International",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1016/j.foodres.2024.115580": {
    "status": "ok",
@@ -15279,6 +15557,30 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1016/j.ijbiomac.2017.05.044": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "International Journal of Biological Macromolecules",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
+  "10.1016/j.ijbiomac.2017.12.146": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "International Journal of Biological Macromolecules",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1016/j.ijbiomac.2018.01.201": {
    "status": "ok",
@@ -17922,6 +18224,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1016/j.jep.2009.02.040": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Ethnopharmacology",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1016/j.jep.2009.04.004": {
    "status": "ok",
    "isOa": false,
@@ -18029,6 +18343,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1016/j.jep.2010.11.037": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Ethnopharmacology",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1016/j.jep.2010.12.019": {
    "status": "ok",
@@ -19066,6 +19392,18 @@
    "locations": [],
    "checkedAt": "2026-10-10"
   },
+  "10.1016/j.jep.2019.112280": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Ethnopharmacology",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1016/j.jep.2019.112388": {
    "status": "ok",
    "isOa": false,
@@ -19461,6 +19799,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1016/j.jep.2022.115027": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Ethnopharmacology",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1016/j.jep.2022.115044": {
    "status": "ok",
@@ -20859,6 +21209,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1016/j.joim.2019.02.002": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Chinese Integrative Medicine",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1016/j.joim.2019.03.001": {
    "status": "ok",
    "isOa": false,
@@ -21703,6 +22065,18 @@
    ],
    "checkedAt": "2026-10-10"
   },
+  "10.1016/j.lfs.2004.07.011": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Life Sciences",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1016/j.metop.2025.100407": {
    "status": "ok",
    "isOa": true,
@@ -22221,6 +22595,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-10-10"
+  },
+  "10.1016/j.phymed.2013.08.004": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Phytomedicine",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1016/j.phymed.2013.09.020": {
    "status": "ok",
@@ -22844,6 +23230,30 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.1016/j.phytochem.2021.112973": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Phytochemistry",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
+  "10.1016/j.phytochem.2022.113160": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Phytochemistry",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1016/j.phytochem.2022.113280": {
    "status": "ok",
@@ -23939,6 +24349,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1016/j.toxicon.2022.05.002": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Toxicon",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1016/j.toxicon.2024.107607": {
    "status": "ok",
    "isOa": false,
@@ -24017,6 +24439,31 @@
     }
    ],
    "checkedAt": "2026-10-10"
+  },
+  "10.1016/j.toxrep.2017.11.005": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Toxicology Reports",
+   "publisher": "Elsevier BV",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.sciencedirect.com/science/article/pii/S2214750017300987/pdf",
+   "bestLanding": "https://doi.org/10.1016/j.toxrep.2017.11.005",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.sciencedirect.com/science/article/pii/S2214750017300987/pdf",
+     "landing": "https://doi.org/10.1016/j.toxrep.2017.11.005"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5721210/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.1016/j.toxrep.2017.12.024": {
    "status": "ok",
@@ -24404,6 +24851,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-10-10"
+  },
+  "10.1016/s0021-9673(01)84530-1": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Chromatography A",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1016/s0024-3205(99)00195-2": {
    "status": "ok",
@@ -24795,6 +25254,18 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.1021/acs.jnatprod.0c00884": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Natural Products",
+   "publisher": "American Chemical Society (ACS)",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1021/acs.jnatprod.2c00112": {
    "status": "ok",
    "isOa": false,
@@ -24866,6 +25337,43 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1021/acs.joc.1c01489": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "The Journal of Organic Chemistry",
+   "publisher": "American Chemical Society (ACS)",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
+  "10.1021/acs.orglett.4c04391": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "hybrid",
+   "journal": "Organic Letters",
+   "publisher": "American Chemical Society (ACS)",
+   "bestHost": "publisher",
+   "bestPdf": "https://pubs.acs.org/doi/pdf/10.1021/acs.orglett.4c04391",
+   "bestLanding": "https://doi.org/10.1021/acs.orglett.4c04391",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://pubs.acs.org/doi/pdf/10.1021/acs.orglett.4c04391",
+     "landing": "https://doi.org/10.1021/acs.orglett.4c04391"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11731520/pdf/ol4c04391.pdf",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11731520/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.1021/acs.orglett.7b01813": {
    "status": "ok",
@@ -26318,6 +26826,31 @@
     }
    ],
    "checkedAt": "2026-10-10"
+  },
+  "10.1038/s41598-021-99444-0": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Scientific Reports",
+   "publisher": "Springer Science and Business Media LLC",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.nature.com/articles/s41598-021-99444-0.pdf",
+   "bestLanding": "https://doi.org/10.1038/s41598-021-99444-0",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.nature.com/articles/s41598-021-99444-0.pdf",
+     "landing": "https://doi.org/10.1038/s41598-021-99444-0"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8505412/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.1038/s41598-022-07478-9": {
    "status": "ok",
@@ -28179,6 +28712,31 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1039/d1ra03636j": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "RSC Advances",
+   "publisher": "Royal Society of Chemistry (RSC)",
+   "bestHost": "publisher",
+   "bestPdf": "https://pubs.rsc.org/en/content/articlepdf/2021/ra/d1ra03636j",
+   "bestLanding": "https://doi.org/10.1039/d1ra03636j",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://pubs.rsc.org/en/content/articlepdf/2021/ra/d1ra03636j",
+     "landing": "https://doi.org/10.1039/d1ra03636j"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9034224/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.1039/d1ra06703f": {
    "status": "ok",
    "isOa": true,
@@ -28482,6 +29040,25 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.1042/bj1970751": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "green",
+   "journal": "Biochemical Journal",
+   "publisher": "Portland Press Ltd.",
+   "bestHost": "repository",
+   "bestPdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1163191/pdf/biochemj00394-0220.pdf",
+   "bestLanding": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1163191/",
+   "locations": [
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1163191/pdf/biochemj00394-0220.pdf",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1163191/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.1046/j.1365-2915.1998.00115.x": {
    "status": "ok",
@@ -28929,6 +29506,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1055/s-2007-969501": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Planta Medica",
+   "publisher": "Georg Thieme Verlag KG",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1055/s-2007-969653": {
    "status": "ok",
    "isOa": false,
@@ -29025,6 +29614,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-10-10"
+  },
+  "10.1078/0944-7113-00225": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Phytomedicine",
+   "publisher": "Elsevier BV",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1079/BJN2002719": {
    "status": "ok",
@@ -29741,6 +30342,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1080/10286020903029231": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Asian Natural Products Research",
+   "publisher": "Informa UK Limited",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1080/10408347.2019.1573656": {
    "status": "ok",
@@ -30880,6 +31493,18 @@
    "locations": [],
    "checkedAt": "2026-10-10"
   },
+  "10.1080/14786419.2017.1292270": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Natural Product Research",
+   "publisher": "Informa UK Limited",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1080/14786419.2017.1315576": {
    "status": "ok",
    "isOa": false,
@@ -30892,6 +31517,31 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1080/14786419.2017.1324962": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "green",
+   "journal": "Natural Product Research",
+   "publisher": "Informa UK Limited",
+   "bestHost": "repository",
+   "bestPdf": "",
+   "bestLanding": "https://doi.org/10.60692/az54t-cma65",
+   "locations": [
+    {
+     "host": "repository",
+     "version": "",
+     "pdf": "",
+     "landing": "https://doi.org/10.60692/az54t-cma65"
+    },
+    {
+     "host": "repository",
+     "version": "",
+     "pdf": "",
+     "landing": "https://doi.org/10.60692/h5dmx-5e264"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.1080/14786419.2017.1346648": {
    "status": "ok",
    "isOa": false,
@@ -30903,6 +31553,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1080/14786419.2017.1365069": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Natural Product Research",
+   "publisher": "Informa UK Limited",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1080/14786419.2017.1402319": {
    "status": "ok",
@@ -30999,6 +31661,31 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1080/14786419.2019.1614576": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "green",
+   "journal": "Natural Product Research",
+   "publisher": "Informa UK Limited",
+   "bestHost": "repository",
+   "bestPdf": "",
+   "bestLanding": "https://doi.org/10.60692/6ntwx-yf119",
+   "locations": [
+    {
+     "host": "repository",
+     "version": "",
+     "pdf": "",
+     "landing": "https://doi.org/10.60692/6ntwx-yf119"
+    },
+    {
+     "host": "repository",
+     "version": "",
+     "pdf": "",
+     "landing": "https://doi.org/10.60692/g50as-8gj64"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.1080/14786419.2019.1639180": {
    "status": "ok",
@@ -31170,6 +31857,30 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1080/14786419.2021.1896511": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Natural Product Research",
+   "publisher": "Informa UK Limited",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
+  "10.1080/14786419.2021.1904401": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Natural Product Research",
+   "publisher": "Informa UK Limited",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1080/14786419.2021.1937156": {
    "status": "ok",
@@ -31433,6 +32144,18 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.1080/14786419.2024.2348682": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Natural Product Research",
+   "publisher": "Informa UK Limited",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1080/14786419.2024.2349255": {
    "status": "ok",
    "isOa": true,
@@ -31567,6 +32290,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-09-12"
+  },
+  "10.1080/14786419.2025.2538095": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Natural Product Research",
+   "publisher": "Informa UK Limited",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1080/14786419.2025.2552209": {
    "status": "ok",
@@ -31760,6 +32495,18 @@
    "bestLanding": "",
    "locations": [],
    "checkedAt": "2026-10-10"
+  },
+  "10.1080/15226514.2022.2152424": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "International Journal of Phytoremediation",
+   "publisher": "Informa UK Limited",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1080/15226514.2023.2232861": {
    "status": "ok",
@@ -32053,6 +32800,37 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.1080/23802359.2018.1507653": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Mitochondrial DNA Part B",
+   "publisher": "Informa UK Limited",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.tandfonline.com/doi/pdf/10.1080/23802359.2018.1507653?needAccess=true",
+   "bestLanding": "https://doi.org/10.1080/23802359.2018.1507653",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/23802359.2018.1507653?needAccess=true",
+     "landing": "https://doi.org/10.1080/23802359.2018.1507653"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7800251/pdf/",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7800251/"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://europepmc.org/articles/PMC7800251"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.1080/23802359.2020.1722037": {
    "status": "ok",
    "isOa": true,
@@ -32227,6 +33005,31 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.1080/23802359.2022.2032437": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Mitochondrial DNA Part B",
+   "publisher": "Informa UK Limited",
+   "bestHost": "publisher",
+   "bestPdf": "",
+   "bestLanding": "https://doi.org/10.1080/23802359.2022.2032437",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://doi.org/10.1080/23802359.2022.2032437"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8820791/pdf/",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8820791/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.1080/23802359.2022.2087550": {
    "status": "ok",
@@ -33294,6 +34097,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1093/ee/nvy190": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Environmental Entomology",
+   "publisher": "Oxford University Press (OUP)",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1093/etojnl/vgaf141": {
    "status": "ok",
    "isOa": false,
@@ -33953,6 +34768,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1094/PDIS-09-22-2148-RE": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Plant Disease",
+   "publisher": "Scientific Societies",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1094/PDIS-91-12-1686C": {
    "status": "ok",
    "isOa": false,
@@ -34429,6 +35256,18 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.1111/1541-4337.70358": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Comprehensive Reviews in Food Science and Food Safety",
+   "publisher": "Wiley",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1111/1541-4337.70476": {
    "status": "ok",
    "isOa": false,
@@ -34599,6 +35438,18 @@
    "locations": [],
    "checkedAt": "2026-10-10"
   },
+  "10.1111/and.12100": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Andrologia",
+   "publisher": "Hindawi Limited",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1111/and.13296": {
    "status": "ok",
    "isOa": true,
@@ -34655,6 +35506,30 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.1111/and.13826": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Andrologia",
+   "publisher": "Wiley",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
+  "10.1111/and.14512": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Andrologia",
+   "publisher": "Wiley",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   },
   "10.1111/bcp.16079": {
    "status": "ok",
@@ -40269,6 +41144,18 @@
    "locations": [],
    "checkedAt": "2026-09-12"
   },
+  "10.1166/jnn.2019.15802": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Journal of Nanoscience and Nanotechnology",
+   "publisher": "American Scientific Publishers",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1166/jnn.2021.19007": {
    "status": "ok",
    "isOa": false,
@@ -41138,6 +42025,31 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.1186/1472-6882-12-16": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "BMC Complementary and Alternative Medicine",
+   "publisher": "Springer Science and Business Media LLC",
+   "bestHost": "publisher",
+   "bestPdf": "https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/1472-6882-12-16",
+   "bestLanding": "https://doi.org/10.1186/1472-6882-12-16",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/1472-6882-12-16",
+     "landing": "https://doi.org/10.1186/1472-6882-12-16"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3324389/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.1186/1472-6882-12-166": {
    "status": "ok",
@@ -42118,6 +43030,31 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.1186/s12906-015-0982-z": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "BMC Complementary and Alternative Medicine",
+   "publisher": "Springer Science and Business Media LLC",
+   "bestHost": "publisher",
+   "bestPdf": "https://link.springer.com/content/pdf/10.1186/s12906-015-0982-z.pdf",
+   "bestLanding": "https://doi.org/10.1186/s12906-015-0982-z",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://link.springer.com/content/pdf/10.1186/s12906-015-0982-z.pdf",
+     "landing": "https://doi.org/10.1186/s12906-015-0982-z"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4700779/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.1186/s12906-016-1249-z": {
    "status": "ok",
    "isOa": true,
@@ -42673,6 +43610,31 @@
     }
    ],
    "checkedAt": "2026-10-10"
+  },
+  "10.1186/s12906-023-03915-y": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "BMC Complementary Medicine and Therapies",
+   "publisher": "Springer Science and Business Media LLC",
+   "bestHost": "publisher",
+   "bestPdf": "https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/s12906-023-03915-y",
+   "bestLanding": "https://doi.org/10.1186/s12906-023-03915-y",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/s12906-023-03915-y",
+     "landing": "https://doi.org/10.1186/s12906-023-03915-y"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10035269/pdf/12906_2023_Article_3915.pdf",
+     "landing": "https://www.ncbi.nlm.nih.gov/pmc/articles/10035269"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.1186/s12906-023-04300-5": {
    "status": "ok",
@@ -44530,6 +45492,25 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.1248/cpb.36.3147": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "bronze",
+   "journal": "Chemical and Pharmaceutical Bulletin",
+   "publisher": "Pharmaceutical Society of Japan",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.jstage.jst.go.jp/article/cpb1958/36/8/36_8_3147/_pdf",
+   "bestLanding": "https://doi.org/10.1248/cpb.36.3147",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.jstage.jst.go.jp/article/cpb1958/36/8/36_8_3147/_pdf",
+     "landing": "https://doi.org/10.1248/cpb.36.3147"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.1248/cpb.52.612": {
    "status": "ok",
    "isOa": true,
@@ -44724,6 +45705,18 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.1271/bbb.62.1166": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Bioscience Biotechnology and Biochemistry",
+   "publisher": "Informa UK Limited",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
+  },
   "10.1271/bbb.69.2349": {
    "status": "ok",
    "isOa": false,
@@ -44845,6 +45838,37 @@
     }
    ],
    "checkedAt": "2026-10-10"
+  },
+  "10.1371/journal.pntd.0004255": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "PLoS neglected tropical diseases",
+   "publisher": "Public Library of Science (PLoS)",
+   "bestHost": "publisher",
+   "bestPdf": "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0004255&type=printable",
+   "bestLanding": "https://doi.org/10.1371/journal.pntd.0004255",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0004255&type=printable",
+     "landing": "https://doi.org/10.1371/journal.pntd.0004255"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4692392/"
+    },
+    {
+     "host": "repository",
+     "version": "submittedVersion",
+     "pdf": "",
+     "landing": "https://figshare.com/articles/dataset/_Cissampelos_pareira_Linn_Natural_Source_of_Potent_Antiviral_Activity_against_All_Four_Dengue_Virus_Serotypes/1632097"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.1371/journal.pone.0071672": {
    "status": "ok",
@@ -46959,6 +47983,25 @@
    ],
    "checkedAt": "2026-10-10"
   },
+  "10.1590/1519-6984.294310": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Brazilian Journal of Biology",
+   "publisher": "FapUNIFESP (SciELO)",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.scielo.br/j/bjb/a/V9vhtFkH5K8NvKzSWkxsFtC/?lang=en&format=pdf",
+   "bestLanding": "https://doi.org/10.1590/1519-6984.294310",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.scielo.br/j/bjb/a/V9vhtFkH5K8NvKzSWkxsFtC/?lang=en&format=pdf",
+     "landing": "https://doi.org/10.1590/1519-6984.294310"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.1590/1678-7757-2024-0047": {
    "status": "ok",
    "isOa": true,
@@ -47150,6 +48193,25 @@
     }
    ],
    "checkedAt": "2026-10-10"
+  },
+  "10.1603/ec13435": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "hybrid",
+   "journal": "Journal of Economic Entomology",
+   "publisher": "Oxford University Press (OUP)",
+   "bestHost": "publisher",
+   "bestPdf": "https://academic.oup.com/jee/article-pdf/107/3/897/19248751/jee107-0897.pdf",
+   "bestLanding": "https://doi.org/10.1603/ec13435",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://academic.oup.com/jee/article-pdf/107/3/897/19248751/jee107-0897.pdf",
+     "landing": "https://doi.org/10.1603/ec13435"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.1615/CritRevOncog.2023047542": {
    "status": "ok",
@@ -48378,6 +49440,37 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.2147/IJWH.S561213": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "International Journal of Women s Health",
+   "publisher": "Informa UK Limited",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.dovepress.com/article/download/111856",
+   "bestLanding": "https://www.dovepress.com/effects-of-shatavari-asparagus-racemosus-root-extract-on-sexual-wellne-peer-reviewed-fulltext-article-IJWH",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://doi.org/10.2147/ijwh.s561213"
+    },
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.dovepress.com/article/download/111856",
+     "landing": "https://www.dovepress.com/effects-of-shatavari-asparagus-racemosus-root-extract-on-sexual-wellne-peer-reviewed-fulltext-article-IJWH"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12912092/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.2147/ITT.S448317": {
    "status": "ok",
@@ -49892,6 +50985,31 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.2174/1570163813666160802154403": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "bronze",
+   "journal": "Current Drug Discovery Technologies",
+   "publisher": "Bentham Science Publishers Ltd.",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.eurekaselect.com/article/77509",
+   "bestLanding": "https://doi.org/10.2174/1570163813666160802154403",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.eurekaselect.com/article/77509",
+     "landing": "https://doi.org/10.2174/1570163813666160802154403"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5086671/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.2174/1570163815666180320111937": {
    "status": "ok",
    "isOa": false,
@@ -50616,6 +51734,31 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.2478/jofnem-2022-0052": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Journal of Nematology",
+   "publisher": "Walter de Gruyter GmbH",
+   "bestHost": "publisher",
+   "bestPdf": "https://sciendo.com/pdf/10.2478/jofnem-2022-0052",
+   "bestLanding": "https://doi.org/10.2478/jofnem-2022-0052",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://sciendo.com/pdf/10.2478/jofnem-2022-0052",
+     "landing": "https://doi.org/10.2478/jofnem-2022-0052"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9676667/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.25122/jml-2022-0353": {
    "status": "ok",
@@ -51879,6 +53022,31 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.3389/fchem.2022.911543": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Frontiers in Chemistry",
+   "publisher": "Frontiers Media SA",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.frontiersin.org/articles/10.3389/fchem.2022.911543/pdf",
+   "bestLanding": "https://doi.org/10.3389/fchem.2022.911543",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.frontiersin.org/articles/10.3389/fchem.2022.911543/pdf",
+     "landing": "https://doi.org/10.3389/fchem.2022.911543"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9263540/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.3389/fchem.2023.1065986": {
    "status": "ok",
@@ -55283,6 +56451,31 @@
    ],
    "checkedAt": "2026-10-10"
   },
+  "10.3389/fphar.2026.1967955": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Frontiers in Pharmacology",
+   "publisher": "Frontiers Media SA",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1967955/pdf",
+   "bestLanding": "https://doi.org/10.3389/fphar.2026.1967955",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1967955/pdf",
+     "landing": "https://doi.org/10.3389/fphar.2026.1967955"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13824713/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.3389/fpls.2014.00602": {
    "status": "ok",
    "isOa": true,
@@ -56091,6 +57284,43 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.3389/fpls.2022.954467": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Frontiers in Plant Science",
+   "publisher": "Frontiers Media SA",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.frontiersin.org/articles/10.3389/fpls.2022.954467/pdf",
+   "bestLanding": "https://doi.org/10.3389/fpls.2022.954467",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.frontiersin.org/articles/10.3389/fpls.2022.954467/pdf",
+     "landing": "https://doi.org/10.3389/fpls.2022.954467"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9623264/pdf/",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9623264/"
+    },
+    {
+     "host": "repository",
+     "version": "",
+     "pdf": "",
+     "landing": "https://doi.org/10.60692/5bfgf-tqe17"
+    },
+    {
+     "host": "repository",
+     "version": "",
+     "pdf": "",
+     "landing": "https://doi.org/10.60692/vmhq3-zda28"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.3389/fpls.2022.960717": {
    "status": "ok",
@@ -60557,6 +61787,31 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.3390/ijms23126871": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "International Journal of Molecular Sciences",
+   "publisher": "MDPI AG",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.mdpi.com/1422-0067/23/12/6871/pdf?version=1655806000",
+   "bestLanding": "https://doi.org/10.3390/ijms23126871",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.mdpi.com/1422-0067/23/12/6871/pdf?version=1655806000",
+     "landing": "https://doi.org/10.3390/ijms23126871"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9225120/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.3390/ijms231810889": {
    "status": "ok",
    "isOa": true,
@@ -63845,6 +65100,31 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.3390/molecules25133077": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Molecules",
+   "publisher": "MDPI AG",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.mdpi.com/1420-3049/25/13/3077/pdf?version=1594203929",
+   "bestLanding": "http://dx.doi.org/10.3390/molecules25133077",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.mdpi.com/1420-3049/25/13/3077/pdf?version=1594203929",
+     "landing": "http://dx.doi.org/10.3390/molecules25133077"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7412496/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.3390/molecules25225469": {
    "status": "ok",
    "isOa": true,
@@ -64543,6 +65823,37 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.3390/molecules27030633": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Molecules",
+   "publisher": "MDPI AG",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.mdpi.com/1420-3049/27/3/633/pdf?version=1642584955",
+   "bestLanding": "https://doi.org/10.3390/molecules27030633",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.mdpi.com/1420-3049/27/3/633/pdf?version=1642584955",
+     "landing": "https://doi.org/10.3390/molecules27030633"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838119/"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://doaj.org/article/2f67f4ce65ac49748c105f9e086b2fca"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.3390/molecules27030775": {
    "status": "ok",
    "isOa": true,
@@ -64871,6 +66182,31 @@
     }
    ],
    "checkedAt": "2026-10-10"
+  },
+  "10.3390/molecules27144626": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Molecules",
+   "publisher": "MDPI AG",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.mdpi.com/1420-3049/27/14/4626/pdf?version=1658397149",
+   "bestLanding": "https://doi.org/10.3390/molecules27144626",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.mdpi.com/1420-3049/27/14/4626/pdf?version=1658397149",
+     "landing": "https://doi.org/10.3390/molecules27144626"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9325028/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.3390/molecules27154697": {
    "status": "ok",
@@ -65571,6 +66907,31 @@
     }
    ],
    "checkedAt": "2026-10-10"
+  },
+  "10.3390/molecules28020824": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Molecules",
+   "publisher": "MDPI AG",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.mdpi.com/1420-3049/28/2/824/pdf?version=1673612487",
+   "bestLanding": "https://doi.org/10.3390/molecules28020824",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.mdpi.com/1420-3049/28/2/824/pdf?version=1673612487",
+     "landing": "https://doi.org/10.3390/molecules28020824"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9861044/pdf/molecules-28-00824.pdf",
+     "landing": "https://www.ncbi.nlm.nih.gov/pmc/articles/9861044"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.3390/molecules28031190": {
    "status": "ok",
@@ -66662,6 +68023,31 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.3390/molecules30204072": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Molecules",
+   "publisher": "MDPI AG",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.mdpi.com/1420-3049/30/20/4072/pdf?version=1760368697",
+   "bestLanding": "https://doi.org/10.3390/molecules30204072",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.mdpi.com/1420-3049/30/20/4072/pdf?version=1760368697",
+     "landing": "https://doi.org/10.3390/molecules30204072"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12566505/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.3390/molecules31040648": {
    "status": "ok",
@@ -69048,6 +70434,31 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.3390/ph18121843": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Pharmaceuticals",
+   "publisher": "MDPI AG",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.mdpi.com/1424-8247/18/12/1843/pdf?version=1764690443",
+   "bestLanding": "https://doi.org/10.3390/ph18121843",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.mdpi.com/1424-8247/18/12/1843/pdf?version=1764690443",
+     "landing": "https://doi.org/10.3390/ph18121843"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736028/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.3390/ph19071036": {
    "status": "ok",
@@ -72375,6 +73786,37 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.3390/v15061375": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Viruses",
+   "publisher": "MDPI AG",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.mdpi.com/1999-4915/15/6/1375/pdf?version=1686814600",
+   "bestLanding": "https://doi.org/10.3390/v15061375",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.mdpi.com/1999-4915/15/6/1375/pdf?version=1686814600",
+     "landing": "https://doi.org/10.3390/v15061375"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10303568/pdf/viruses-15-01375.pdf",
+     "landing": "https://www.ncbi.nlm.nih.gov/pmc/articles/10303568"
+    },
+    {
+     "host": "repository",
+     "version": "submittedVersion",
+     "pdf": "",
+     "landing": "https://figshare.com/articles/journal_contribution/The_Aqueous_Leaf_Extract_of_the_Medicinal_Herb_Costus_speciosus_Suppresses_Influenza_A_H1N1_Viral_Activity_under_In_Vitro_and_In_Vivo_Conditions/29917733"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.3390/vetsci12080775": {
    "status": "ok",
    "isOa": true,
@@ -73492,6 +74934,25 @@
    "locations": [],
    "checkedAt": "2026-10-10"
   },
+  "10.3923/pjbs.2011.1034.1035": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "bronze",
+   "journal": "Pakistan Journal of Biological Sciences",
+   "publisher": "Science Alert",
+   "bestHost": "publisher",
+   "bestPdf": "https://scialert.net/qredirect.php?doi=pjbs.2011.1034.1035&linkid=pdf",
+   "bestLanding": "https://doi.org/10.3923/pjbs.2011.1034.1035",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://scialert.net/qredirect.php?doi=pjbs.2011.1034.1035&linkid=pdf",
+     "landing": "https://doi.org/10.3923/pjbs.2011.1034.1035"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.3923/pjbs.2012.408.417": {
    "status": "ok",
    "isOa": false,
@@ -73827,6 +75288,31 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.4103/0250-474X.113532": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "green",
+   "journal": "Indian Journal of Pharmaceutical Sciences",
+   "publisher": "OMICS Publishing Group",
+   "bestHost": "repository",
+   "bestPdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3719154/pdf/",
+   "bestLanding": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3719154/",
+   "locations": [
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3719154/pdf/",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3719154/"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "http://europepmc.org/articles/PMC3719154"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.4103/0250-474X.117433": {
    "status": "ok",
@@ -77254,6 +78740,31 @@
    ],
    "checkedAt": "2026-10-10"
   },
+  "10.4103/0975-7406.206215": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "gold",
+   "journal": "Journal of Pharmacy And Bioallied Sciences",
+   "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+   "bestHost": "publisher",
+   "bestPdf": "",
+   "bestLanding": "https://doi.org/10.4103/0975-7406.206215",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://doi.org/10.4103/0975-7406.206215"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5450468/pdf/",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5450468/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.4103/0975-7406.62700": {
    "status": "ok",
    "isOa": true,
@@ -77725,6 +79236,25 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.4103/0976-500X.85950": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "green",
+   "journal": "Journal of Pharmacology and Pharmacotherapeutics",
+   "publisher": "SAGE Publications",
+   "bestHost": "repository",
+   "bestPdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3198527/pdf/",
+   "bestLanding": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3198527/",
+   "locations": [
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3198527/pdf/",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3198527/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.4103/1735-5362.350236": {
    "status": "ok",
@@ -80847,6 +82377,31 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.6026/97320630010630": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "hybrid",
+   "journal": "Bioinformation",
+   "publisher": "Biomedical Informatics",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.bioinformation.net/010/97320630010630.pdf",
+   "bestLanding": "https://doi.org/10.6026/97320630010630",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.bioinformation.net/010/97320630010630.pdf",
+     "landing": "https://doi.org/10.6026/97320630010630"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4248345/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.6026/97320630012420": {
    "status": "ok",
    "isOa": true,
@@ -80872,6 +82427,31 @@
    ],
    "checkedAt": "2026-09-12"
   },
+  "10.6026/97320630017866": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "hybrid",
+   "journal": "Bioinformation",
+   "publisher": "Biomedical Informatics",
+   "bestHost": "publisher",
+   "bestPdf": "https://www.bioinformation.net/017/97320630017866.pdf",
+   "bestLanding": "https://doi.org/10.6026/97320630017866",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "https://www.bioinformation.net/017/97320630017866.pdf",
+     "landing": "https://doi.org/10.6026/97320630017866"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9070628/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
+  },
   "10.6026/97320630017911": {
    "status": "ok",
    "isOa": true,
@@ -80896,6 +82476,31 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.6026/97320630018265": {
+   "status": "ok",
+   "isOa": true,
+   "oaStatus": "hybrid",
+   "journal": "Bioinformation",
+   "publisher": "Biomedical Informatics",
+   "bestHost": "publisher",
+   "bestPdf": "",
+   "bestLanding": "https://doi.org/10.6026/97320630018265",
+   "locations": [
+    {
+     "host": "publisher",
+     "version": "publishedVersion",
+     "pdf": "",
+     "landing": "https://doi.org/10.6026/97320630018265"
+    },
+    {
+     "host": "repository",
+     "version": "publishedVersion",
+     "pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9722408/pdf/",
+     "landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9722408/"
+    }
+   ],
+   "checkedAt": "2026-12-13"
   },
   "10.6026/97320630019833": {
    "status": "ok",
@@ -82440,6 +84045,18 @@
     }
    ],
    "checkedAt": "2026-09-12"
+  },
+  "10.7868/s0555109913040156": {
+   "status": "ok",
+   "isOa": false,
+   "oaStatus": "closed",
+   "journal": "Прикладная биохимия и микробиология",
+   "publisher": "Akademizdatcenter Nauka",
+   "bestHost": "",
+   "bestPdf": "",
+   "bestLanding": "",
+   "locations": [],
+   "checkedAt": "2026-12-13"
   }
  }
 }
