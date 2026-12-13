@@ -3,6 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import { rehypeBaseLinks } from './src/lib/rehype-base-links.mjs';
 import { rehypeTableScope } from './src/lib/rehype-table-scope.mjs';
 import { rehypeCso } from './src/lib/rehype-cso.mjs';
+import { sitemapChunks, withLastmod } from './src/lib/sitemap.mjs';
 import PAGE_DATES from './src/data/page-dates.json' with { type: 'json' };
 
 const SITE = process.env.ATLAS_SITE || 'https://nighantu.ageayurveda.com';
@@ -35,7 +36,7 @@ export default defineConfig({
    * content and gated in CI by stamp-dates.mjs --check, so the dates are honest rather than
    * build timestamps. A URL with no ledger entry gets no lastmod rather than a guess: an
    * invented date is a worse signal than an absent one, because it trains the crawler to
-   * distrust the field.
+   * distrust the field. The lastmod logic and the section split live in src/lib/sitemap.mjs.
    */
   integrations: [sitemap({
     /**
@@ -48,20 +49,12 @@ export default defineConfig({
      * lastmod is the one field both engines document reading, and it is set per URL below from the
      * committed date ledger.
      */
-    serialize(item) {
-      const base = BASE.replace(/\/$/, '');
-      let p = new URL(item.url).pathname;
-      if (base && p.startsWith(base)) p = p.slice(base.length);
-      const key = p.replace(/^\/|\/$/g, '');
-      // Guide pages live at /shirodhara/<slug>/ but are keyed guide/<slug> in the ledger.
-      const candidates = [key, key.replace(/^shirodhara\//, 'guide/')];
-      if (key === 'shirodhara') candidates.push('guide/shirodhara');
-      for (const c of candidates) {
-        const entry = PAGE_DATES[c];
-        if (entry?.modified) { item.lastmod = `${entry.modified}T00:00:00+00:00`; break; }
-      }
-      return item;
-    },
+    serialize: withLastmod(PAGE_DATES, BASE),
+    /**
+     * One file per section (sitemap-herb-0.xml, sitemap-lexicon-0.xml ... and sitemap-pages-0.xml
+     * for the rest), listed in sitemap-index.xml. See src/lib/sitemap.mjs.
+     */
+    chunks: sitemapChunks(BASE),
   })],
   markdown: {
     shikiConfig: { theme: 'github-light' },

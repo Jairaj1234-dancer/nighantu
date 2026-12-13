@@ -44,11 +44,12 @@ const BASELINE = process.argv.includes('--baseline');
 const MAX_BATCH = 10000;
 
 const sitemaps = fs.existsSync('dist')
-  ? fs.readdirSync('dist').filter((f) => /^sitemap-\d+\.xml$/.test(f)).map((f) => path.join('dist', f))
+  // One child sitemap per section (sitemap-herb-0.xml ... sitemap-pages-0.xml), not the index.
+  ? fs.readdirSync('dist').filter((f) => /^sitemap-[a-z0-9-]+\.xml$/.test(f) && f !== 'sitemap-index.xml').map((f) => path.join('dist', f))
   : [];
 
 if (!sitemaps.length) {
-  console.error('No dist/sitemap-N.xml found. Run the build first.');
+  console.error('No dist/sitemap-<section>-<n>.xml found. Run the build first.');
   process.exit(1);
 }
 

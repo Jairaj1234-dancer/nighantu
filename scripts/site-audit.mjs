@@ -264,7 +264,8 @@ for (const url of [...advertised].sort()) {
 }
 
 // ------------------------------------------------------------------ sitemap
-const smFiles = fs.readdirSync(DIST).filter((f) => /^sitemap.*\.xml$/.test(f));
+// The index plus one child per section (sitemap-herb-0.xml ... sitemap-pages-0.xml); see src/lib/sitemap.mjs.
+const smFiles = fs.readdirSync(DIST).filter((f) => /^sitemap-[a-z0-9-]+\.xml$/.test(f));
 const inSitemap = new Set();
 for (const f of smFiles) {
   for (const m of fs.readFileSync(path.join(DIST, f), 'utf8').matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)) {
@@ -276,6 +277,40 @@ for (const f of smFiles) {
 const missingFromSitemap = pages.map((p) => p.rel).filter((r) => !inSitemap.has(r));
 if (missingFromSitemap.length) {
   warn('not-in-sitemap', `${missingFromSitemap.length} built pages are absent from the sitemap, e.g. ${missingFromSitemap.slice(0, 5).join(', ')}`);
+}
+
+// ------------------------------------------------------------------ llms section files
+/**
+ * llms.txt names each large section once and links to /llms/<section>.txt, which lists every page
+ * of that section (src/lib/llms.ts). Checked both ways: a listed URL must be a built page, and a
+ * built page under the section's paths must be listed, so the per-section files cannot drift from
+ * the routes. Sizes are capped: llms-full.txt (hand-written monographs only) at 500 KB, and each
+ * /llms/<section>-full*.txt page at 1 MB, since many fetchers stop reading well before that.
+ */
+const LLMS_DIR = path.join(DIST, 'llms');
+const LLMS_PATHS = { herbs: ['/herb/'], formulations: ['/formulation/'], texts: ['/text/'], lexicon: ['/lexicon/', '/glossary/', '/concept/'] };
+const pageSet = new Set(pages.map((p) => p.rel));
+let llmsListed = 0;
+if (!fs.existsSync(LLMS_DIR)) fail('llms-missing', 'dist/llms/ is missing');
+else {
+  for (const [id, prefixes] of Object.entries(LLMS_PATHS)) {
+    const f = path.join(LLMS_DIR, `${id}.txt`);
+    if (!fs.existsSync(f)) { fail('llms-missing', `/llms/${id}.txt is absent from dist`); continue; }
+    const listed = new Set([...fs.readFileSync(f, 'utf8').matchAll(/\]\((https:\/\/nighantu\.ageayurveda\.com)?(\/[^)\s]*\/)\)/g)].map((m) => m[2]));
+    llmsListed += listed.size;
+    for (const u of listed) if (!pageSet.has(u)) fail('llms-not-a-page', `/llms/${id}.txt lists ${u}, which is not a built page`);
+    const unlisted = pages.map((p) => p.rel).filter((r) => prefixes.some((x) => r.startsWith(x) && r !== x) && !listed.has(r));
+    for (const u of unlisted.slice(0, 10)) fail('llms-unlisted', `${u} is a built page absent from /llms/${id}.txt`);
+    if (unlisted.length > 10) fail('llms-unlisted', `... and ${unlisted.length - 10} more absent from /llms/${id}.txt`);
+  }
+  for (const f of fs.readdirSync(LLMS_DIR).filter((x) => /-full(-\d+)?\.txt$/.test(x))) {
+    const size = fs.statSync(path.join(LLMS_DIR, f)).size;
+    if (size > 1_000_000) fail('llms-too-large', `/llms/${f} is ${size} bytes, over 1 MB: page it`);
+  }
+}
+{
+  const f = path.join(DIST, 'llms-full.txt');
+  if (fs.existsSync(f) && fs.statSync(f).size > 500_000) fail('llms-too-large', `llms-full.txt is ${fs.statSync(f).size} bytes, over 500 KB`);
 }
 
 // ------------------------------------------------------------------ orphans
@@ -291,6 +326,7 @@ console.log(`distinct titles    ${titles.size}`);
 console.log(`@id minted         ${mintedIds.size}, referenced ${referencedIds.length}, dangling ${unminted.length}`);
 console.log(`downloads          ${advertised.size} advertised, ${parsedOk} present and readable`);
 console.log(`in sitemap         ${pages.length - missingFromSitemap.length} of ${pages.length}`);
+console.log(`llms section files ${llmsListed} page links checked`);
 console.log('');
 
 if (warnings.length) {

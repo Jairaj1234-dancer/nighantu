@@ -104,7 +104,10 @@ const smIndex = path.join(DIST, 'sitemap-index.xml');
 if (!fs.existsSync(smIndex)) fail('no-sitemap', 'dist/sitemap-index.xml missing');
 else {
   const sitemapped = new Set();
-  for (const f of fs.readdirSync(DIST).filter((x) => /^sitemap-\d+\.xml$/.test(x))) {
+  // One child sitemap per section (sitemap-herb-0.xml ... sitemap-pages-0.xml); see src/lib/sitemap.mjs.
+  const children = fs.readdirSync(DIST).filter((x) => /^sitemap-[a-z0-9-]+\.xml$/.test(x) && x !== 'sitemap-index.xml');
+  if (!children.length) fail('no-sitemap', 'no child sitemap (sitemap-<section>-<n>.xml) in dist');
+  for (const f of children) {
     for (const m of fs.readFileSync(path.join(DIST, f), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)) {
       sitemapped.add(m[1].replace(/^https?:\/\/[^/]+/, '').replace(/\/?$/, '/'));
     }
