@@ -5722,9 +5722,9 @@
     "modified": "2026-12-12"
   },
   "lexicon": {
-    "hash": "9431b260d6aba1e2",
+    "hash": "a45d11c5dc56640a",
     "published": "2026-10-09",
-    "modified": "2026-12-11",
+    "modified": "2026-12-13",
     "render": "66cd6d442fe2bc02"
   },
   "lexicon/achara-rasayana": {
@@ -5744,6 +5744,16 @@
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "3250319f50d513d5"
+  },
+  "lexicon/adhimamsa": {
+    "hash": "7bab8d58ba9bd201",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/adhrusha": {
+    "hash": "790e150af86a958b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/agantu-roga": {
     "hash": "876f67dea4dc7a12",
@@ -5787,6 +5797,11 @@
     "modified": "2026-11-30",
     "render": "39146421c8b4dd92"
   },
+  "lexicon/ajirna": {
+    "hash": "a5bec8dc6fd0f08c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/akasha": {
     "hash": "4d092112d7f50f97",
     "published": "2026-10-07",
@@ -5798,6 +5813,26 @@
     "published": "2026-10-07",
     "modified": "2026-11-30",
     "render": "aa85643e1243d3f3"
+  },
+  "lexicon/alaasa": {
+    "hash": "4226097b2c2b3bc6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/alaji": {
+    "hash": "0f7f477e27b0c760",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/alasa": {
+    "hash": "dbab282f3da254ca",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/alasaka": {
+    "hash": "2e965451534a941d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/alochaka-pitta": {
     "hash": "6309ce0ead60543d",
@@ -5817,11 +5852,26 @@
     "modified": "2026-11-30",
     "render": "9e80fe7f756f2905"
   },
+  "lexicon/amatisara": {
+    "hash": "440c03f52c0d83c6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/amla": {
     "hash": "44fc8f64d5f76fbc",
     "published": "2026-10-07",
     "modified": "2026-11-30",
     "render": "07326bfcffbd476e"
+  },
+  "lexicon/amlameha": {
+    "hash": "a4ea59729e428029",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/anjananamika": {
+    "hash": "3241e2ae5dc343b0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/annavaha-srotas": {
     "hash": "38ba45655a4ed8cf",
@@ -5847,6 +5897,21 @@
     "modified": "2026-11-30",
     "render": "e87a5ea94f0a954f"
   },
+  "lexicon/anushayi": {
+    "hash": "1351e8da3afe2fb8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/anyatovata": {
+    "hash": "8559e1ae99122ef6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/apachi": {
+    "hash": "74ac029f3b796fc8",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/apana-vata": {
     "hash": "4a27aee4a7d78a2c",
     "published": "2026-10-08",
@@ -5859,11 +5924,31 @@
     "modified": "2026-11-30",
     "render": "3be4bfdf8e428267"
   },
+  "lexicon/apasmara": {
+    "hash": "1e443c34d6140d55",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/apathya": {
     "hash": "ef417f4c6ebf9384",
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "099890c2c3b497cd"
+  },
+  "lexicon/ardhavabhedaka": {
+    "hash": "23b873913c1fc8cf",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/ardita": {
+    "hash": "1b01df5e83f51499",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/arochaka": {
+    "hash": "c3a7747cc8dbfb63",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/artavavaha-srotas": {
     "hash": "e1e0a74f2488b867",
@@ -5907,6 +5992,11 @@
     "modified": "2026-11-27",
     "render": "0792e9a8c38b6535"
   },
+  "lexicon/atisara": {
+    "hash": "ddde312115b09dff",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/atma": {
     "hash": "802129631ed21a66",
     "published": "2026-10-07",
@@ -5948,6 +6038,11 @@
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "89ed4e95cc2fa060"
+  },
+  "lexicon/bastikundala": {
+    "hash": "2636822b32784db5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/bheda": {
     "hash": "59e01e8694ab2feb",
@@ -5991,11 +6086,31 @@
     "modified": "2026-11-27",
     "render": "ae0ec2a89575de2d"
   },
+  "lexicon/charmakila": {
+    "hash": "6cbf7f83fca4f54b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/chhardi": {
+    "hash": "110f4bc2b40a6bcd",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/chhidrodara": {
+    "hash": "ade2808757917a3b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/chikitsa": {
     "hash": "a8420825c8d6095c",
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "c4e67098f82a4040"
+  },
+  "lexicon/chipya": {
+    "hash": "7a692e6df4e0c5fe",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/daiva-vyapashraya": {
     "hash": "7fb9b8e77385433e",
@@ -6003,11 +6118,41 @@
     "modified": "2026-11-27",
     "render": "86146e2e6b78afbc"
   },
+  "lexicon/dalana": {
+    "hash": "33d62c44252c0594",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/dantaharsha": {
+    "hash": "06c345b42c539f81",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/dantapupputa": {
+    "hash": "993c81ed3b74d89e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/dantasharkara": {
+    "hash": "35493f8cd1c5a9f2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/dantaveshtaka": {
+    "hash": "83bc87d4d051fc2b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/darshana": {
     "hash": "9059d593c606f920",
     "published": "2026-10-07",
     "modified": "2026-11-30",
     "render": "20f2c34a17c558bf"
+  },
+  "lexicon/darunaka": {
+    "hash": "de425d49a1d3e3d0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/dashavidha-pariksha": {
     "hash": "d3664617b1fa1d6c",
@@ -6057,11 +6202,21 @@
     "modified": "2026-11-27",
     "render": "a9d83b76615322b4"
   },
+  "lexicon/dhuma": {
+    "hash": "5f07a93c85d7be70",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/dinacharya": {
     "hash": "8b8209b432914366",
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "646c2e1e479d73db"
+  },
+  "lexicon/dipta": {
+    "hash": "99be3fa4a7a05c12",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/dosha": {
     "hash": "93c4f9521c1f42e3",
@@ -6135,6 +6290,76 @@
     "modified": "2026-11-30",
     "render": "e4a935b25077563e"
   },
+  "lexicon/dushivisha": {
+    "hash": "859e41035492f0c2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/galaganda": {
+    "hash": "dda4aaaf7b1838dc",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/galagraha": {
+    "hash": "b1ab8b6d0622b4c1",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/galashundika": {
+    "hash": "a1cdbfc6fa2e7f4b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/galaugha": {
+    "hash": "e7649da174b6dcc2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/galavidradhi": {
+    "hash": "e6bbeae6acee1538",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/gandamala": {
+    "hash": "87f8d4e8bd478877",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/gandhanama": {
+    "hash": "d5721f5325d7c19a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/garbha": {
+    "hash": "1b5cf32c8cd8aab7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/gardabhika": {
+    "hash": "bdc41ba6c606d478",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/granthi": {
+    "hash": "3932d273e61388f6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/grathita": {
+    "hash": "3b67a39cbe2dce76",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/gridhrasi": {
+    "hash": "b24ccb9b417cdbd6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/gulma": {
+    "hash": "ae18047b8a10bc3a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/guna": {
     "hash": "e245c517f62ebede",
     "published": "2026-10-07",
@@ -6153,17 +6378,42 @@
     "modified": "2026-11-30",
     "render": "24ff4e46514f053c"
   },
+  "lexicon/halimaka": {
+    "hash": "1c59265f06edf7ec",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/hastimeha": {
+    "hash": "ff9f850ea57a7f5c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/hatadhimantha": {
+    "hash": "527da0bc1e8c18bd",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/hetu": {
     "hash": "c8abe810a699d5c1",
     "published": "2026-10-08",
     "modified": "2026-11-30",
     "render": "26371d86e507b72f"
   },
+  "lexicon/hikka": {
+    "hash": "df6c161c94df69be",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/hitayu": {
     "hash": "731f9f696d29d8f6",
     "published": "2026-10-08",
     "modified": "2026-11-30",
     "render": "1301899f0803ade8"
+  },
+  "lexicon/hridroga": {
+    "hash": "a36e3723e6eec605",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/indriya": {
     "hash": "1e0e1fe6707fa039",
@@ -6177,11 +6427,21 @@
     "modified": "2026-11-30",
     "render": "79e96e00d5cbe9c3"
   },
+  "lexicon/irivellika": {
+    "hash": "78f639707c84de61",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/jala": {
     "hash": "07398f06a90c785c",
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "274c43afba53dc54"
+  },
+  "lexicon/jalagardabha": {
+    "hash": "c2243f9cc1047482",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/jatharagni": {
     "hash": "4ea27d67b197f7fc",
@@ -6189,11 +6449,21 @@
     "modified": "2026-11-27",
     "render": "d01af92ed53b17db"
   },
+  "lexicon/jatumani": {
+    "hash": "3c524f8ea1388ee3",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/jihva-pariksha": {
     "hash": "8ee6c4a944a0ff10",
     "published": "2026-10-07",
     "modified": "2026-11-30",
     "render": "a645eea1092b8a92"
+  },
+  "lexicon/jihvastambha": {
+    "hash": "c800239bc4ecc85d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/jnanendriya": {
     "hash": "e1ac6c37276254f1",
@@ -6201,17 +6471,77 @@
     "modified": "2026-11-27",
     "render": "258e44547a7ee3f8"
   },
+  "lexicon/jvara": {
+    "hash": "6c0bdbfd645c8abf",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kachchhapa": {
+    "hash": "5f19788dd86ca143",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kachchhapika": {
+    "hash": "fdadb881dc4ffb1d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kadara": {
+    "hash": "bcd814758c498bdb",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kaksha": {
+    "hash": "b4a0e356309a608c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/kala": {
     "hash": "79c1afd6e0ce791e",
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "d066f75727a6ba49"
   },
+  "lexicon/kalayakhanja": {
+    "hash": "ab8b4d9c485129be",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kamala": {
+    "hash": "af5fae35ba7aefae",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kampa": {
+    "hash": "e42684f4cc0ddedc",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kanthashaluka": {
+    "hash": "c516e4d2793422ee",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kapala": {
+    "hash": "c75158659be5a1e7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kapalika": {
+    "hash": "5a678af386e3f73d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/kapha": {
     "hash": "42f8cf9018db995a",
     "published": "2026-10-08",
     "modified": "2026-11-27",
     "render": "1b332ed015d42753"
+  },
+  "lexicon/karala": {
+    "hash": "39ead6cacaed6ba6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/karana": {
     "hash": "b28d63bb72345963",
@@ -6236,6 +6566,26 @@
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "d4f4631887e27d00"
+  },
+  "lexicon/karnakandu": {
+    "hash": "c19c2ae84bccaa6a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/karnaroga": {
+    "hash": "dbdfb8d7eaf2fdf6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/karnashula": {
+    "hash": "9fa41d1584a46760",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/karnasrava": {
+    "hash": "a103b2abf4d5bab5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/karya": {
     "hash": "934cef5885474eea",
@@ -6273,6 +6623,11 @@
     "modified": "2026-11-27",
     "render": "95a2d62b581f0214"
   },
+  "lexicon/khalli": {
+    "hash": "4c0b7380db66d519",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/khara": {
     "hash": "65107ecef94b9f2b",
     "published": "2026-10-07",
@@ -6303,17 +6658,62 @@
     "modified": "2026-11-27",
     "render": "a783f62cde0d57dd"
   },
+  "lexicon/kotha": {
+    "hash": "fddd2c9b917cc3ee",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/krichchhrasadhya": {
     "hash": "a572996bc699bec5",
     "published": "2026-10-07",
     "modified": "2026-11-30",
     "render": "4ed95ce092861f59"
   },
+  "lexicon/krimidantaka": {
+    "hash": "558c434ba68650bf",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/krimikarnaka": {
+    "hash": "8fc2a4b14992b1b0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/ksharameha": {
+    "hash": "cc1dbf50918fbbc6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kshavathu": {
+    "hash": "e6fef7a58c8a8575",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/kshira-dadhi-nyaya": {
     "hash": "0741415b89c2b961",
     "published": "2026-10-08",
     "modified": "2026-11-27",
     "render": "267feffde7f3db3c"
+  },
+  "lexicon/kshudrashvasa": {
+    "hash": "05a86fd68e3087e1",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kukunaka": {
+    "hash": "ca8a013d5c780a98",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/kushtha": {
+    "hash": "27192278b704b81a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/lagana": {
+    "hash": "fdbf7d7fd3dc4e82",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/laghu": {
     "hash": "50f84f15211292bf",
@@ -6326,6 +6726,11 @@
     "published": "2026-10-08",
     "modified": "2026-11-30",
     "render": "c7cb3f0438ff2e46"
+  },
+  "lexicon/lanchhana": {
+    "hash": "c1007e971e46bf7a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/langhana": {
     "hash": "358c6c42a96eb4ae",
@@ -6345,6 +6750,11 @@
     "modified": "2026-11-30",
     "render": "41ee36979c724a66"
   },
+  "lexicon/lavanameha": {
+    "hash": "fea3d91c87b77744",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/loka-purusha-samya": {
     "hash": "78de29df28029870",
     "published": "2026-10-08",
@@ -6356,6 +6766,16 @@
     "published": "2026-10-07",
     "modified": "2026-11-30",
     "render": "5136c54206f91e5a"
+  },
+  "lexicon/mahashaushira": {
+    "hash": "acd22db5f44a1a69",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/mahashvasa": {
+    "hash": "7840c18ce31817b6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/majja-dhatu": {
     "hash": "1b35f58797035d3c",
@@ -6435,6 +6855,11 @@
     "modified": "2026-11-27",
     "render": "d1f733645248e134"
   },
+  "lexicon/manjishthameha": {
+    "hash": "5daca2621fff2155",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/manovaha-srotas": {
     "hash": "8a5524069ae274f4",
     "published": "2026-10-08",
@@ -6465,6 +6890,21 @@
     "modified": "2026-11-30",
     "render": "47b1a065d0b37024"
   },
+  "lexicon/mukatva": {
+    "hash": "3efeecce79806599",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/mukharoga": {
+    "hash": "ff53710e3cee89b0",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/murchchha": {
+    "hash": "2aee6dbd60350585",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/mutra": {
     "hash": "43ff503ab7570084",
     "published": "2026-10-07",
@@ -6477,17 +6917,57 @@
     "modified": "2026-11-30",
     "render": "8d932227c79077b1"
   },
+  "lexicon/mutrajathara": {
+    "hash": "e0bf83f4b1adbd83",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/mutrakrichchhra": {
+    "hash": "6a43585ab51e90d5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/mutrashukra": {
+    "hash": "a0334570af96647e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/mutratita": {
+    "hash": "255cd2230183690f",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/mutraukasada": {
+    "hash": "344106bfd3be5b2d",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/mutravaha-srotas": {
     "hash": "117b8997d9ef6b26",
     "published": "2026-10-08",
     "modified": "2026-11-27",
     "render": "16d9fa8b22ad4097"
   },
+  "lexicon/mutrotsanga": {
+    "hash": "655509aedcda5404",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/nadi-pariksha": {
     "hash": "44025ec3d1a1e559",
     "published": "2026-10-07",
     "modified": "2026-11-30",
     "render": "273666ed3938eda6"
+  },
+  "lexicon/nakulandhya": {
+    "hash": "c1c6ed53d7575252",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/nasashosha": {
+    "hash": "18cfcafd17917fd3",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/nasya": {
     "hash": "2ba1fe32c0cd21ab",
@@ -6525,11 +7005,31 @@
     "modified": "2026-11-27",
     "render": "a9365bcdb4f117dd"
   },
+  "lexicon/nilameha": {
+    "hash": "14492a7eaa7ad80e",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/nilika": {
+    "hash": "bf45b8e0d2c31572",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/nimesha": {
+    "hash": "8462c94ac6a73746",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/nirama-dosha": {
     "hash": "e647150e7c92d53f",
     "published": "2026-10-08",
     "modified": "2026-11-27",
     "render": "b3c5d3546c3a10a8"
+  },
+  "lexicon/nyachchha": {
+    "hash": "48077bd880ebaa00",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/ojas": {
     "hash": "bcb813db61fdc04d",
@@ -6555,6 +7055,11 @@
     "modified": "2026-11-27",
     "render": "c5a5fb7e33eba454"
   },
+  "lexicon/padminikantaka": {
+    "hash": "aeeb5b00967a5095",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/panchakarma": {
     "hash": "712cabe4be580d12",
     "published": "2026-10-07",
@@ -6579,17 +7084,32 @@
     "modified": "2026-11-27",
     "render": "b901815c21f99d26"
   },
+  "lexicon/pangu": {
+    "hash": "15312ed4ccf96481",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/para-ojas": {
     "hash": "8c9faf8982f31246",
     "published": "2026-10-08",
     "modified": "2026-11-30",
     "render": "ad4b47c920ec2100"
   },
+  "lexicon/paridara": {
+    "hash": "2bb731187cdf6202",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/parinama": {
     "hash": "db097a95445d109d",
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "52c165a31473df01"
+  },
+  "lexicon/paripotaka": {
+    "hash": "b21b026d050fe214",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/paschatkarma": {
     "hash": "94f5dd5613527373",
@@ -6609,11 +7129,26 @@
     "modified": "2026-11-30",
     "render": "f411a790be2aa689"
   },
+  "lexicon/pishtaka": {
+    "hash": "b8b6ea577552d2be",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/pishtameha": {
+    "hash": "ce31332e5beb46db",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/pitta": {
     "hash": "5ba0fa38bfb72758",
     "published": "2026-10-08",
     "modified": "2026-11-27",
     "render": "18b46fe719cc5afa"
+  },
+  "lexicon/pothaki": {
+    "hash": "f1f24117685efaed",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/prabhava": {
     "hash": "2401b4932adb4d18",
@@ -6651,6 +7186,11 @@
     "modified": "2026-11-27",
     "render": "c88c5d3d6fd8f096"
   },
+  "lexicon/prameha": {
+    "hash": "f727a6ae5b858141",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/prana-vata": {
     "hash": "7bcd61f634d7a1c0",
     "published": "2026-10-08",
@@ -6675,11 +7215,21 @@
     "modified": "2026-11-30",
     "render": "908cbcf8c3a6baf5"
   },
+  "lexicon/pravahika": {
+    "hash": "f3f479cbdccd7183",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/prithvi": {
     "hash": "e393e4b58bd9c737",
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "55056e651ef4e5d4"
+  },
+  "lexicon/pundarika": {
+    "hash": "663e1d38b512bfe2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/purisha": {
     "hash": "520f0d10c83e906c",
@@ -6728,6 +7278,11 @@
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "88f409f538bbe528"
+  },
+  "lexicon/raktapitta": {
+    "hash": "3d0d288ba5b8f936",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/raktavaha-srotas": {
     "hash": "6a0da31639230f6b",
@@ -6806,6 +7361,11 @@
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "76d45e0313f8267f"
+  },
+  "lexicon/rohini": {
+    "hash": "91139b9278b104c9",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/ruksha": {
     "hash": "a1e7a097b1201bc4",
@@ -6921,6 +7481,16 @@
     "modified": "2026-11-27",
     "render": "770df0e6ac5c8848"
   },
+  "lexicon/sandrameha": {
+    "hash": "155725c3d97aeb71",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/sandraprasadameha": {
+    "hash": "d3cf40e2c7039249",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/sanga": {
     "hash": "4d06cc695c3c7e0f",
     "published": "2026-10-08",
@@ -6938,6 +7508,11 @@
     "published": "2026-10-08",
     "modified": "2026-12-11",
     "render": "e3c7710995150931"
+  },
+  "lexicon/sarshapika": {
+    "hash": "6e82e78d446ca840",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/satmya": {
     "hash": "2cead291b84ab3b4",
@@ -6974,6 +7549,11 @@
     "published": "2026-10-08",
     "modified": "2026-11-27",
     "render": "6bda76197b53807e"
+  },
+  "lexicon/shalya": {
+    "hash": "b268e1913baf01b9",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/shamana": {
     "hash": "aebeb69a1d03df88",
@@ -7029,11 +7609,51 @@
     "modified": "2026-11-27",
     "render": "8c4fe3e93bec5293"
   },
+  "lexicon/shukti": {
+    "hash": "fb9183d88d3879f3",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/shvasa": {
+    "hash": "e3e1c8d2abaaa7de",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/shvitra": {
+    "hash": "d0b191c4ea609ba3",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/shyavavartma": {
+    "hash": "36aa7f3bc5c1d7c9",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/sidhma": {
+    "hash": "24f4813b23b4884c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/sikatameha": {
+    "hash": "8395b73370135895",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/sira-granthi": {
     "hash": "1e63207bae352dda",
     "published": "2026-10-08",
     "modified": "2026-11-27",
     "render": "788ee26463c413a0"
+  },
+  "lexicon/sirajala": {
+    "hash": "64329c511de5f26b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/sirotpata": {
+    "hash": "2acf912948209d8c",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/snehana": {
     "hash": "e3913dbe8732d77b",
@@ -7053,11 +7673,21 @@
     "modified": "2026-11-30",
     "render": "d365433a0094655e"
   },
+  "lexicon/sparshahani": {
+    "hash": "b675cc1233ba06e5",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/sparshana": {
     "hash": "f1144f50be86eb9e",
     "published": "2026-10-07",
     "modified": "2026-11-30",
     "render": "719a7e2cdcd788eb"
+  },
+  "lexicon/srava": {
+    "hash": "16d780d826e3a818",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/srotamsi": {
     "hash": "0708189e6ac8fbbc",
@@ -7119,6 +7749,21 @@
     "modified": "2026-11-30",
     "render": "ed747fdb9b539ca8"
   },
+  "lexicon/surameha": {
+    "hash": "a95b0415892f50c3",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/sutikaroga": {
+    "hash": "0b0537103c4cbaee",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/svaraghna": {
+    "hash": "f65fbea7aebd9b35",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/sveda": {
     "hash": "a37e23d5f39469ee",
     "published": "2026-10-07",
@@ -7154,6 +7799,16 @@
     "published": "2026-10-07",
     "modified": "2026-11-30",
     "render": "69899e48c0e8308c"
+  },
+  "lexicon/talupaka": {
+    "hash": "41c5536b441ec5fe",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/talushosha": {
+    "hash": "89df5be8972cedce",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/tamas": {
     "hash": "7ab0f1f70ffbd477",
@@ -7209,6 +7864,11 @@
     "modified": "2026-12-11",
     "render": "38c4d5a686715bbd"
   },
+  "lexicon/trishna": {
+    "hash": "f9531d2880ec0ed7",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/trisutra": {
     "hash": "9a0256c2cca38c91",
     "published": "2026-10-08",
@@ -7220,6 +7880,11 @@
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "d9f5b8d46ec04a93"
+  },
+  "lexicon/tvakpaka": {
+    "hash": "8860617d9bf11fc6",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/udakavaha-srotas": {
     "hash": "99fd72487ce845b2",
@@ -7233,11 +7898,21 @@
     "modified": "2026-11-27",
     "render": "24fe6640675249cd"
   },
+  "lexicon/udavarta": {
+    "hash": "0a0adddefe492d04",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/upadhatu": {
     "hash": "b524db79bf54a0d1",
     "published": "2026-10-08",
     "modified": "2026-11-27",
     "render": "c280218606c9b505"
+  },
+  "lexicon/upajihvika": {
+    "hash": "9f2559c227c5490b",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/upashaya": {
     "hash": "42d681788a16f177",
@@ -7287,6 +7962,16 @@
     "modified": "2026-11-30",
     "render": "c611c80c0270814b"
   },
+  "lexicon/vicharchika": {
+    "hash": "923d9b3baae8c9df",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "lexicon/vidradhi": {
+    "hash": "650b5a13df900c5a",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/vikriti": {
     "hash": "047b0fa60ed9a1fa",
     "published": "2026-10-08",
@@ -7329,6 +8014,11 @@
     "modified": "2026-11-30",
     "render": "c186afefb9699072"
   },
+  "lexicon/visha": {
+    "hash": "a5830d8cfd602bf2",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "lexicon/vishada": {
     "hash": "08760b776eb8e14b",
     "published": "2026-10-07",
@@ -7346,6 +8036,11 @@
     "published": "2026-10-07",
     "modified": "2026-11-27",
     "render": "73229b052a1732c0"
+  },
+  "lexicon/visuchika": {
+    "hash": "b799638db7793aa4",
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "lexicon/vyadhi": {
     "hash": "9b30d4767ec0eb0a",

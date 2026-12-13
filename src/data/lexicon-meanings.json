@@ -474,6 +474,562 @@
     "prakriti": {
       "meaning": "Prakriti is a person's inherent constitution, which Charaka says is set from conception (dosha-prakriti) and sorts into kapha, pitta and vata types, mixed types and a balanced type (samadhatu); it is the first of the ten points on which he has the physician examine a patient.",
       "cite": "Charaka Samhita, Vimanasthana 8"
+    },
+    "kapala": {
+      "meaning": "Kapāla, as a disease name, is one of the seven major kuṣṭha (skin disease) types: Caraka describes it as dry, rough and thin, the colour of a blackish-red potsherd, with much pricking pain and an irregular spread. The same word means a flat bone, one of the five kinds of bone Suśruta names.",
+      "cite": "Charaka Samhita, Chikitsasthana 7"
+    },
+    "nimesha": {
+      "meaning": "Nimeṣa is the blinking of the eyelids. As a disorder of the eyelid, Suśruta and Vāgbhaṭa describe vāta entering the vessels of the lids and moving them again and again, without pain; Caraka lists blinking among the signs of a living self.",
+      "cite": "Sushruta Samhita, Uttaratantra 3"
+    },
+    "trishna": {
+      "meaning": "Tṛṣṇā is thirst, and as a disorder morbid thirst: Suśruta describes a person who drinks water constantly and is never satisfied, from pitta and vāta harming the water-carrying channels; Caraka gives a dry mouth as its forerunner and a constant wish for water as its mark.",
+      "cite": "Sushruta Samhita, Uttaratantra 48"
+    },
+    "upajihvika": {
+      "meaning": "Upajihvikā is a swelling of the tongue in Suśruta's list of mouth disorders: shaped like the tip of the tongue, it lifts the tongue, arises from kapha and blood, and comes with salivation, itching and burning. Caraka places it above the tongue, and adhijihvikā below it.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "adhimamsa": {
+      "meaning": "Adhimāṃsa is a disorder of the gums in Suśruta's list of mouth diseases: a large, very painful swelling at the last tooth of the jaw, with salivation, arising from kapha.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "ajirna": {
+      "meaning": "Ajīrṇa is indigestion, food not yet digested. Suśruta names its kinds as āma, vidagdha and viṣṭabdha, from kapha, pitta and vāta, notes that some add rasaśeṣa, and names excess water, irregular meals and suppressed urges among its causes; Caraka counts it among the causes that upset digestion.",
+      "cite": "Sushruta Samhita, Sutrasthana 46"
+    },
+    "alaji": {
+      "meaning": "Alajī is an eye disorder in Suśruta's group of diseases at the junctions (sandhi) of the eye: a swelling at the junction of the dark and white parts. Vāgbhaṭa places it inside the inner corner, with pain, pricking and burning. Caraka uses the same name for one of seven eruptions (piḍakā).",
+      "cite": "Sushruta Samhita, Uttaratantra 2"
+    },
+    "alasa": {
+      "meaning": "Alasa is one of Suśruta's minor disorders (kṣudraroga): the skin between the toes becomes moist, itchy, burning and painful after contact with dirty mud.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "alasaka": {
+      "meaning": "Alasaka is one of the two forms of disordered undigested food (āmapradoṣa) that Caraka names: the food, held by kapha and pressed by vāta, does not leave the body either way. Suśruta describes wind and stool held back, a much distended abdomen, and thirst and belching obstructed.",
+      "cite": "Charaka Samhita, Vimanasthana 2"
+    },
+    "apachi": {
+      "meaning": "Apacī is a chain of swellings in Suśruta's account: nodes the size of an āmalaka stone or like a net of fish eggs, of the skin's own colour, that keep accumulating, and the name is taken from that accumulation.",
+      "cite": "Sushruta Samhita, Nidanasthana 11"
+    },
+    "apasmara": {
+      "meaning": "Apasmāra is described by Caraka as a passing state of entering darkness, with repellent movements, brought on by disturbance of memory, intellect and mind; he explains the name as the loss (apagama) of memory.",
+      "cite": "Charaka Samhita, Nidanasthana 8"
+    },
+    "ardhavabhedaka": {
+      "meaning": "Ardhāvabhedaka is a disorder of the head: Caraka describes vāta, alone or with kapha, seizing one half of the head and causing severe pain at the nape, brow, temple, ear, eye and half the forehead, likened to a weapon or a fire drill.",
+      "cite": "Charaka Samhita, Siddhisthana 9"
+    },
+    "ardita": {
+      "meaning": "Ardita is a vāta disorder of the face: Suśruta describes vāta afflicting the face so that half of it turns crooked, the neck twists, the head shakes, speech is obstructed and the eyes are altered, with pain on that side. Caraka lists it among his eighty vāta disorders.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "arochaka": {
+      "meaning": "Arocaka is loss of taste for food. Caraka attributes it to the doṣas and to grief, fear, greed, anger and unwelcome food, smells and sights; Vāgbhaṭa counts five kinds, one from each doṣa, one from all three and one from distress of mind.",
+      "cite": "Charaka Samhita, Chikitsasthana 26"
+    },
+    "atisara": {
+      "meaning": "Atisāra is the passing of loose, liquid stools. Caraka describes vāta, aggravated when digestion is weakened, drawing urine and sweat into the seat of the stool and making it liquid, and sets out the kinds by doṣa.",
+      "cite": "Charaka Samhita, Chikitsasthana 19"
+    },
+    "dantaharsha": {
+      "meaning": "Dantaharṣa is a disorder of the teeth from vāta in Suśruta's list: the teeth cannot bear cold, heat or touch. Vāgbhaṭa says they cannot bear wind, sour food or cold.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "dalana": {
+      "meaning": "Dālana is a disorder of the teeth from vāta in Suśruta's list: the teeth feel as if splitting in many ways, with sharp pain. Vāgbhaṭa also calls it śītākhya.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "galaganda": {
+      "meaning": "Galagaṇḍa is a swelling on the side of the neck: Caraka describes kapha settling outside the throat and slowly raising a swelling, and separates a single swelling (galagaṇḍa) from many (gaṇḍamālā).",
+      "cite": "Charaka Samhita, Sutrasthana 18"
+    },
+    "galagraha": {
+      "meaning": "Galagraha is a firm swelling inside the throat that, Caraka says, kapha raises quickly when it settles there.",
+      "cite": "Charaka Samhita, Sutrasthana 18"
+    },
+    "galashundika": {
+      "meaning": "Galaśuṇḍikā is a swelling at the uvula: Caraka describes kapha settling there and quickly raising a swelling. Suśruta, who calls it kaṇṭhaśuṇḍī, describes a long swelling from the root of the palate, like an inflated bladder, with thirst, cough and laboured breathing.",
+      "cite": "Charaka Samhita, Sutrasthana 18"
+    },
+    "gandamala": {
+      "meaning": "Gaṇḍamālā, a garland of swellings, is Caraka's name for many swellings on the neck, as against the single swelling of galagaṇḍa. Vāgbhaṭa joins it with apacī as a condition that waxes and wanes like dūrvā grass.",
+      "cite": "Charaka Samhita, Chikitsasthana 12"
+    },
+    "granthi": {
+      "meaning": "Granthi is a round, raised, knotted swelling: Suśruta says the doṣas, spoiling flesh, blood and fat mixed with kapha, produce it. Caraka separates granthis by doṣa, a large one from flesh, and a smooth, mobile one from fat.",
+      "cite": "Sushruta Samhita, Nidanasthana 11"
+    },
+    "gulma": {
+      "meaning": "Gulma is a lump in the abdomen: Suśruta places it between the heart and the bladder, round, mobile or fixed, growing and shrinking, counts five kinds and five sites, and Caraka lists it among the disorders that rest in the blood.",
+      "cite": "Sushruta Samhita, Uttaratantra 42"
+    },
+    "gridhrasi": {
+      "meaning": "Gṛdhrasī is a vāta disorder in which stiffness, pain and pricking seize in turn the buttock, then the waist, back, thigh, knee, calf and foot, with repeated twitching, as Caraka describes it; it is one of his eighty vāta disorders.",
+      "cite": "Charaka Samhita, Chikitsasthana 28"
+    },
+    "hikka": {
+      "meaning": "Hikkā is hiccup: Suśruta describes vāta rising again and again with a sound, as if throwing the liver, spleen and intestines up through the mouth. Caraka says vāta in the breath channels lifts kapha and produces hikkā and śvāsa, five kinds of each.",
+      "cite": "Sushruta Samhita, Uttaratantra 50"
+    },
+    "hridroga": {
+      "meaning": "Hṛdroga is disorder of the heart: Suśruta gives the name to the condition in which the doṣas cause distress in the heart, and Vāgbhaṭa counts five kinds, the fifth from worms.",
+      "cite": "Sushruta Samhita, Uttaratantra 43"
+    },
+    "jihvastambha": {
+      "meaning": "Jihvāstambha, stiffness of the tongue, is a vāta disorder in Vāgbhaṭa's account: vāta lodged in the vessels that carry speech stiffens the tongue, so that eating, drinking and speaking fail.",
+      "cite": "Ashtanga Hridaya, Nidanasthana 15"
+    },
+    "jvara": {
+      "meaning": "Jvara, fever, is the disorder Caraka places first and calls the most severe: it brings heat to body, senses and mind and lowers strength, colour and vigour. He explains the name as that which afflicts (jvarayati) bodies, counts eight causes, and also lists jvara among the words for disease in general.",
+      "cite": "Charaka Samhita, Nidanasthana 1"
+    },
+    "kampa": {
+      "meaning": "Kampa is tremor: Caraka names it among the actions of vāta by which a vāta disorder is recognised, wherever in the body vāta lodges.",
+      "cite": "Charaka Samhita, Sutrasthana 20"
+    },
+    "karnashula": {
+      "meaning": "Karṇaśūla is ear pain: Suśruta describes vāta, as if splitting the jaw, temples, head and neck, producing pain in the ears. Caraka lists it among his eighty vāta disorders.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "khalli": {
+      "meaning": "Khallī is a vāta disorder with a wrenching pain in the feet, calves, thighs and wrists, as Caraka describes it; Vāgbhaṭa adds that the pain is severe.",
+      "cite": "Charaka Samhita, Chikitsasthana 28"
+    },
+    "kotha": {
+      "meaning": "Koṭha is a skin eruption: Caraka lists it among the disorders that rest in the blood, and Vāgbhaṭa, closing his thirty-six minor disorders, names a lasting form of utkoṭha as koṭha.",
+      "cite": "Charaka Samhita, Sutrasthana 24"
+    },
+    "kamala": {
+      "meaning": "Kāmalā is a disorder of pitta that Suśruta describes as arising when a person at the end of an illness suddenly eats sour and unwholesome food, the face turning pale, with drowsiness and loss of strength. Caraka lists it among the forty pitta disorders.",
+      "cite": "Sushruta Samhita, Uttaratantra 44"
+    },
+    "kshavathu": {
+      "meaning": "Kṣavathu is sneezing as a disorder of the nose: Caraka describes vāta in the head, touching the vital points, producing sneezing. Suśruta names repeated, noisy sneezing with kapha as kṣavathu, and also sneezing brought on by sharp substances, pungent smells or looking at the sun.",
+      "cite": "Charaka Samhita, Chikitsasthana 26"
+    },
+    "mukatva": {
+      "meaning": "Mūkatva is muteness: Suśruta describes vāta with kapha covering the vessels that carry sound, leaving a person mute, nasal in speech or stammering. Caraka lists it among his eighty vāta disorders.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "mutrakrichchhra": {
+      "meaning": "Mūtrakṛcchra is painful, difficult urination. Caraka counts eight kinds and names exercise, sharp drugs, dry food, constant wine, fast riding, the flesh of marsh animals and fish, eating before the last meal is digested, and indigestion among its causes.",
+      "cite": "Charaka Samhita, Chikitsasthana 26"
+    },
+    "nasashosha": {
+      "meaning": "Nāsāśoṣa is dryness of the nose: Suśruta, who calls it nāsāpariśoṣa, describes kapha in the nose dried hard by vāta and pitta so that breath moves with difficulty, and Vāgbhaṭa the nasal passage dried by vāta, as if full of awns.",
+      "cite": "Sushruta Samhita, Uttaratantra 22"
+    },
+    "nilika": {
+      "meaning": "Nīlikā is a dark patch: Suśruta describes a black patch on the body or face, and Vāgbhaṭa separates a thin dark patch on the face (vyaṅga) from one elsewhere on the body, which he calls nīlikā.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "pravahika": {
+      "meaning": "Pravāhikā is repeated straining at stool: Suśruta describes vāta pushing accumulated kapha downward, so that a person strains again and again and passes stool mixed with mucus, and gives kinds from vāta, pitta, kapha and blood.",
+      "cite": "Sushruta Samhita, Uttaratantra 40"
+    },
+    "srava": {
+      "meaning": "Srāva, discharge, names a group of disorders at the inner corner of the eye in Suśruta's account: the doṣas reach the junctions by the tear passage and cause discharges without pain, set out as discharges of pus, kapha, blood and pitta.",
+      "cite": "Sushruta Samhita, Uttaratantra 2"
+    },
+    "talupaka": {
+      "meaning": "Tālupāka is severe inflammation (pāka) of the palate, which Suśruta attributes to pitta; Vāgbhaṭa adds that it discharges pus and is very painful.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "udavarta": {
+      "meaning": "Udāvarta is the turning back of vāta: Caraka describes stool, wind and urine held back in turn, with severe pain in the bladder, heart, flanks and abdomen, distension and nausea, wind moving upward, and stool passed dry and late, and says many other disorders follow from it.",
+      "cite": "Charaka Samhita, Chikitsasthana 26"
+    },
+    "vicharchika": {
+      "meaning": "Vicarcikā is one of the minor kuṣṭha (skin) disorders: Caraka describes itchy, dark eruptions with much discharge, and Suśruta lines on the limbs with intense itching, pain and dryness.",
+      "cite": "Charaka Samhita, Chikitsasthana 7"
+    },
+    "vidradhi": {
+      "meaning": "Vidradhi is a deep swelling that suppurates: Suśruta describes the vāta kind as black or reddish, rough and very painful, and the pitta kind as like a ripe fig, with fever and burning, rising and ripening quickly. Caraka lists it among the disorders that rest in the blood.",
+      "cite": "Sushruta Samhita, Nidanasthana 9"
+    },
+    "visuchika": {
+      "meaning": "Visūcikā is the form of disordered undigested food (āmapradoṣa) in which, Caraka says, the food passes out both upward and downward; the other form is alasaka.",
+      "cite": "Charaka Samhita, Vimanasthana 2"
+    },
+    "shvitra": {
+      "meaning": "Śvitra is whitening of the skin, which Caraka also calls dāruṇa, cāruṇa and kilāsa: red when the doṣa rests in the blood, coppery in the flesh and white in the fat, each more serious than the one before.",
+      "cite": "Charaka Samhita, Chikitsasthana 7"
+    },
+    "shvasa": {
+      "meaning": "Śvāsa is laboured breathing: Suśruta describes prāṇa vāta, joined with kapha, leaving its normal course and moving upward, and counts five kinds, kṣudraka, tamaka, chinna, mahān and ūrdhva.",
+      "cite": "Sushruta Samhita, Uttaratantra 51"
+    },
+    "dhuma": {
+      "meaning": "Dhūma, in Caraka's account of daily regimen, is medicated smoke drawn in through a wick: he names a wick of sweet drugs for the oily smoke, and substances such as śvetā, jyotiṣmatī, orpiment, realgar and agaru for the smoke that clears the head.",
+      "cite": "Charaka Samhita, Sutrasthana 5"
+    },
+    "dushivisha": {
+      "meaning": "Dūṣīviṣa is a weak or lingering poison: Caraka describes it as spoiling the blood, with marks such as eruptions, kiṭima and koṭha, and also names spiders (lūtā) of the dūṣīviṣa kind.",
+      "cite": "Charaka Samhita, Chikitsasthana 23"
+    },
+    "garbha": {
+      "meaning": "Garbha is the embryo or fetus: Caraka defines it as the union of semen, menstrual blood and the self (jīva) once it lies in the womb.",
+      "cite": "Charaka Samhita, Sharirasthana 4"
+    },
+    "visha": {
+      "meaning": "Viṣa is poison: Caraka gives it ten qualities, light, dry, quick, clear, pervading, sharp, loosening, subtle, hot and of indistinct taste.",
+      "cite": "Charaka Samhita, Chikitsasthana 23"
+    },
+    "shalya": {
+      "meaning": "Śalya is a foreign body lodged in the body: Suśruta says it is to be suspected where pain or swelling appears on effort, and at a spot that shows pricking, numbness or heaviness and that the patient keeps guarding.",
+      "cite": "Sushruta Samhita, Sutrasthana 26"
+    },
+    "shukti": {
+      "meaning": "Śukti, as an eye disorder, affects the white of the eye: Suśruta describes dark spots like flesh, shaped like a shell, on the white, and Vāgbhaṭa, who calls it śuktikā, the whole white like a dirty mirror, with burning and pain.",
+      "cite": "Sushruta Samhita, Uttaratantra 4"
+    },
+    "grathita": {
+      "meaning": "Grathita is one of Suśruta's śūka disorders, which follow applications used to enlarge the penis: the organ is as if filled with śūka and knotted, from kapha.",
+      "cite": "Sushruta Samhita, Nidanasthana 14"
+    },
+    "karnaroga": {
+      "meaning": "Karṇaroga is disorder of the ear: Caraka gives the vāta kind noise, pain, dry wax, thin discharge and deafness; the pitta kind swelling, redness, splitting, burning and yellow, foul discharge; the kapha kind dull hearing, itching and fixed swelling; and all these signs together when the three combine.",
+      "cite": "Charaka Samhita, Chikitsasthana 26"
+    },
+    "kushtha": {
+      "meaning": "Kuṣṭha is the classical group of skin diseases: Caraka says the three doṣas, aggravated, spoil skin, blood, flesh and body fluid, names seven kinds by the leading doṣa, from kapāla to kākaṇaka, and later lists eighteen.",
+      "cite": "Charaka Samhita, Nidanasthana 5"
+    },
+    "kshudrashvasa": {
+      "meaning": "Kṣudraśvāsa, minor laboured breathing, is the mildest of Caraka's five kinds of śvāsa: it arises from dry food and exertion and does not greatly trouble the body.",
+      "cite": "Charaka Samhita, Chikitsasthana 17"
+    },
+    "mahashvasa": {
+      "meaning": "Mahāśvāsa, great laboured breathing, is the kind of śvāsa that Caraka describes as heard from far away, in a dejected person, and soon fatal.",
+      "cite": "Charaka Samhita, Chikitsasthana 17"
+    },
+    "mukharoga": {
+      "meaning": "Mukharoga is disorder of the mouth: Suśruta counts sixty-five, arising at seven sites, the lips, gums, teeth, tongue, palate, throat and the whole mouth; Caraka counts four.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "sirajala": {
+      "meaning": "Sirājāla is a disorder of the white of the eye that Vāgbhaṭa describes as a large, red, dense and raised network of vessels.",
+      "cite": "Ashtanga Hridaya, Uttarasthana 10"
+    },
+    "sparshahani": {
+      "meaning": "Sparśahāni, loss of sensation, is one of Suśruta's śūka disorders of the penis, in which blood spoiled by śūka takes away sensation.",
+      "cite": "Sushruta Samhita, Nidanasthana 14"
+    },
+    "tvakpaka": {
+      "meaning": "Tvakpāka is inflammation of the skin of the penis among the śūka disorders, which Suśruta and Vāgbhaṭa attribute to pitta and blood, with fever and burning.",
+      "cite": "Sushruta Samhita, Nidanasthana 14"
+    },
+    "talushosha": {
+      "meaning": "Tāluśoṣa, dryness of the palate, is a disorder in which, Suśruta says, the palate is very dry and cracks, with laboured breathing, from vāta with pitta; Vāgbhaṭa adds fever and exertion as causes.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "amatisara": {
+      "meaning": "Āmātisāra is diarrhoea with undigested matter (āma): Caraka describes the vāta kind as slimy, scattered, sinking, dry and liquid stool passed with pain and the smell of āma, with urine and wind held back.",
+      "cite": "Charaka Samhita, Chikitsasthana 19"
+    },
+    "karnakandu": {
+      "meaning": "Karṇakaṇḍū is itching of the ear: Suśruta describes intense itching in the ear canal from accumulated kapha, and Vāgbhaṭa itching and swelling in the ear from kapha.",
+      "cite": "Sushruta Samhita, Uttaratantra 20"
+    },
+    "karnasrava": {
+      "meaning": "Karṇasrāva is discharge from the ear: Suśruta, who calls it karṇasaṃsrāva, describes pus flowing from the ear, held by vāta, after a blow to the head, diving under water or the ripening of an abscess.",
+      "cite": "Sushruta Samhita, Uttaratantra 20"
+    },
+    "bastikundala": {
+      "meaning": "Bastikuṇḍala is a disorder of the bladder: Caraka describes the bladder, after hurried travel, jumping, strain, a blow or pressure, rising from its place and standing enlarged like a fetus, with pain, throbbing and burning, urine coming drop by drop, and he calls it dreadful.",
+      "cite": "Charaka Samhita, Siddhisthana 9"
+    },
+    "murchchha": {
+      "meaning": "Mūrcchā is fainting: Suśruta describes vāta and the other doṣas blocking the channels that carry consciousness, so that darkness comes on suddenly and a person falls like a log, and counts six kinds.",
+      "cite": "Sushruta Samhita, Uttaratantra 46"
+    },
+    "shyavavartma": {
+      "meaning": "Śyāvavartma is an eyelid disorder in which the lid turns dark (śyāva), swollen and painful, with burning, itching and moisture, as Suśruta describes it; Vāgbhaṭa attributes it to the doṣas with blood.",
+      "cite": "Sushruta Samhita, Uttaratantra 3"
+    },
+    "adhrusha": {
+      "meaning": "Adhruṣa is a disorder of the palate: Suśruta describes a stiff, red swelling on the palate, from blood, with pain and fever.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "alaasa": {
+      "meaning": "Alāsa is a deep swelling beneath the tongue in Suśruta's list, formed of kapha and blood: as it grows it stiffens the tongue, and the root of the tongue suppurates.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "amlameha": {
+      "meaning": "Amlameha is one of the pitta kinds of prameha in Suśruta's list: the urine has a sour taste and smell.",
+      "cite": "Sushruta Samhita, Nidanasthana 6"
+    },
+    "anushayi": {
+      "meaning": "Anuśayī is one of Suśruta's minor disorders: a deep eruption, only slightly swollen and of the skin's colour, that suppurates within, from kapha.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "anyatovata": {
+      "meaning": "Anyatovāta is pain in the eye or brow that Suśruta attributes to vāta lodged elsewhere, at the nape, ear, head, jaw or neck.",
+      "cite": "Sushruta Samhita, Uttaratantra 6"
+    },
+    "anjananamika": {
+      "meaning": "Añjananāmikā is a small eruption (piḍakā) on the eyelid that Suśruta describes as coppery, soft and fine, with burning, pricking and mild pain.",
+      "cite": "Sushruta Samhita, Uttaratantra 3"
+    },
+    "charmakila": {
+      "meaning": "Carmakīla is a small raised growth on the skin: Vāgbhaṭa describes carmakīlas as standing higher than maṣa marks, white or black, and Suśruta lists carmakīla among the minor disorders.",
+      "cite": "Ashtanga Hridaya, Uttarasthana 31"
+    },
+    "chhardi": {
+      "meaning": "Chardi is vomiting: Vāgbhaṭa counts five kinds, one from each doṣa, one from all three and one from repugnant things, and says that in every kind disordered udāna vāta drives the doṣas upward; Caraka also speaks of five kinds.",
+      "cite": "Ashtanga Hridaya, Nidanasthana 5"
+    },
+    "chhidrodara": {
+      "meaning": "Chidrodara is the kind of abdominal enlargement (udara) in which, Caraka says, fluid gathers below the navel and the patient passes sticky, foul stool coloured red, blue or yellow; Vāgbhaṭa notes that others call it parisrāvi.",
+      "cite": "Charaka Samhita, Chikitsasthana 13"
+    },
+    "chipya": {
+      "meaning": "Cipya is a disorder of the nail fold: Suśruta, who spells it cippa, describes pitta and vāta settling in the flesh at the nail with pain, burning and suppuration, and Vāgbhaṭa adds fever. Suśruta also uses cipya for one of the seven worms born in the stool.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "dantapupputa": {
+      "meaning": "Dantapuppuṭa is a gum disorder: Suśruta describes a large, painful swelling around two or three teeth, from kapha and blood, and Vāgbhaṭa adds that it suppurates quickly.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "dantaveshtaka": {
+      "meaning": "Dantaveṣṭaka is a gum disorder in which, Suśruta says, pus and blood flow and the teeth become loose, from spoiled blood.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "dantasharkara": {
+      "meaning": "Dantaśarkarā is tartar: Suśruta describes deposit on the teeth that hardens like gravel and spoils them.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "darunaka": {
+      "meaning": "Dāruṇaka is a disorder of the scalp: Suśruta describes the scalp becoming hard, itchy and dry and cracking, from kapha and vāta.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "dipta": {
+      "meaning": "Dīpta is a disorder of the nose in which, as Caraka and Suśruta describe it, the nose feels as if on fire; Caraka attributes it to pitta with vāta.",
+      "cite": "Charaka Samhita, Chikitsasthana 26"
+    },
+    "galaugha": {
+      "meaning": "Galaugha is a large swelling in the throat that, Suśruta says, blocks food and water, with high fever, from kapha with blood; Vāgbhaṭa describes it inside and outside the throat, with heaviness of the head, drowsiness and salivation.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "galavidradhi": {
+      "meaning": "Galavidradhi is an abscess of the throat: Suśruta describes a swelling spread over the whole throat with every kind of pain, from all three doṣas, and Vāgbhaṭa says it discharges a foul, pus-like fluid.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "gandhanama": {
+      "meaning": "Gandhanāmā is a minor disorder of the skin: Suśruta describes a single blister-like eruption in the skin, from pitta, and Vāgbhaṭa a single large eruption.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "gardabhika": {
+      "meaning": "Gardabhikā is a minor skin disorder: Suśruta describes a round, raised, red, painful patch covered with eruptions, from vāta and pitta, and Vāgbhaṭa, who calls it gardabhī, a broad, raised one.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "halimaka": {
+      "meaning": "Halīmaka is a condition that Vāgbhaṭa describes, from vāta and pitta, with giddiness, thirst, mild fever, drowsiness and loss of strength and digestive fire; Caraka lists it among the effects of sleeping by day.",
+      "cite": "Ashtanga Hridaya, Nidanasthana 13"
+    },
+    "hastimeha": {
+      "meaning": "Hastimeha is a vāta kind of prameha: Caraka describes a person who passes urine constantly and copiously, like an elephant in rut, and Suśruta also places it among the vāta kinds.",
+      "cite": "Charaka Samhita, Nidanasthana 4"
+    },
+    "hatadhimantha": {
+      "meaning": "Hatādhimantha is the end state of vāta adhimantha in Suśruta's account: neglected, the eye is destroyed with severe pain.",
+      "cite": "Sushruta Samhita, Uttaratantra 6"
+    },
+    "irivellika": {
+      "meaning": "Irivellikā is a round eruption on the head: Suśruta describes it with severe pain and fever, from all three doṣas and with all their signs, and Vāgbhaṭa places it above the collarbones.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "jatumani": {
+      "meaning": "Jatumaṇi is a birthmark: Suśruta describes a painless, level, raised, smooth patch, slightly red, present from birth, from kapha and blood.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "jalagardabha": {
+      "meaning": "Jālagardabha is a minor skin disorder: Suśruta describes a thin swelling that spreads like visarpa, with burning and fever but no suppuration, from pitta, and Vāgbhaṭa calls it coppery.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "kachchhapa": {
+      "meaning": "Kacchapa is a disorder of the palate: Suśruta describes a raised swelling shaped like a tortoise, painless, slow to form and not red, from kapha, and Vāgbhaṭa adds that it grows over a long time.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "kachchhapika": {
+      "meaning": "Kacchapikā is an eruption raised like a tortoise shell: Suśruta describes five or six hard, knotted eruptions from kapha and vāta, and Caraka lists it among the seven eruptions that arise when madhumeha is neglected.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "kadara": {
+      "meaning": "Kadara is a hard growth on the foot: Suśruta describes a hard knot with a core, sunken or raised in the middle, the size of a jujube, painful and discharging, and Vāgbhaṭa says it follows injury by gravel or thorns.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "kaksha": {
+      "meaning": "Kakṣā is an eruption that Caraka describes as many eruptions in a line like a sacred thread, from pitta and vāta, and lists among the forty pitta disorders; Vāgbhaṭa places it near the armpits.",
+      "cite": "Charaka Samhita, Chikitsasthana 12"
+    },
+    "kalayakhanja": {
+      "meaning": "Kalāyakhañja is a vāta disorder of gait: Vāgbhaṭa describes a person who trembles on starting to walk and moves as if limping, the joints loosened.",
+      "cite": "Ashtanga Hridaya, Nidanasthana 15"
+    },
+    "kapalika": {
+      "meaning": "Kapālikā is a disorder of the teeth in which, Suśruta says, the outer layers of the teeth split off along with tartar, destroying them; Vāgbhaṭa describes fragments (kapāla) breaking off bit by bit.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "karala": {
+      "meaning": "Karāla is a disorder of the teeth that Vāgbhaṭa defines as the eruption of irregular, gaping teeth.",
+      "cite": "Ashtanga Hridaya, Uttarasthana 21"
+    },
+    "kanthashaluka": {
+      "meaning": "Kaṇṭhaśālūka is a growth in the throat: Suśruta describes a hard, fixed knot from kapha, the size of a jujube stone, felt like a thorn or awn in the throat.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "kukunaka": {
+      "meaning": "Kukūṇaka is an eyelid disorder of infants: Suśruta traces it to disordered breast milk with the doṣas and blood, the child rubbing its eye, brow and nose for itching, and Vāgbhaṭa links it to teething.",
+      "cite": "Sushruta Samhita, Uttaratantra 19"
+    },
+    "krimidantaka": {
+      "meaning": "Kṛmidantaka is a disorder of the teeth: Suśruta describes a tooth that is black, holed, loose and discharging, with severe pain that comes without cause, from vāta.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "krimikarnaka": {
+      "meaning": "Kṛmikarṇaka is a disorder of the ear in which, Suśruta says, small creatures grow in the ear or flies lay their young there; Vāgbhaṭa describes severe pain as the creatures feed.",
+      "cite": "Sushruta Samhita, Uttaratantra 20"
+    },
+    "ksharameha": {
+      "meaning": "Kṣārameha is a pitta kind of prameha: Caraka describes urine like alkali (kṣāra) in smell, colour, taste and touch.",
+      "cite": "Charaka Samhita, Nidanasthana 4"
+    },
+    "lagana": {
+      "meaning": "Lagaṇa is an eyelid disorder: Suśruta describes a hard, large, painless knot in the lid, itchy and slimy, the size of a jujube, that does not suppurate.",
+      "cite": "Sushruta Samhita, Uttaratantra 3"
+    },
+    "lavanameha": {
+      "meaning": "Lavaṇameha is one of the kapha kinds of prameha in Suśruta's list: the urine is clear and like salt.",
+      "cite": "Sushruta Samhita, Nidanasthana 6"
+    },
+    "lanchhana": {
+      "meaning": "Lāñchana is a birthmark that Vāgbhaṭa describes as a level patch, black or white, present from birth.",
+      "cite": "Ashtanga Hridaya, Uttarasthana 31"
+    },
+    "mahashaushira": {
+      "meaning": "Mahāśauṣira is a gum disorder from all three doṣas in Suśruta's list: the teeth loosen from the gums, the palate cracks, the flesh of the gums suppurates and the mouth is distressed.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "manjishthameha": {
+      "meaning": "Mañjiṣṭhāmeha is a pitta kind of prameha in which, as Caraka and Suśruta describe it, the urine looks like water of mañjiṣṭhā; Caraka adds that it smells raw.",
+      "cite": "Charaka Samhita, Nidanasthana 4"
+    },
+    "mutrajathara": {
+      "meaning": "Mūtrajaṭhara is a urinary obstruction: Suśruta describes distension below the navel with severe pain, the lower outlets blocked, and Caraka names it with undigested food and urine and stool held back.",
+      "cite": "Sushruta Samhita, Uttaratantra 58"
+    },
+    "mutraukasada": {
+      "meaning": "Mūtraukasāda is a urinary disorder from pitta in Suśruta's account: the urine is slimy, thick and white and passes with difficulty. Caraka describes urine white and thick, with burning.",
+      "cite": "Sushruta Samhita, Uttaratantra 58"
+    },
+    "mutrashukra": {
+      "meaning": "Mūtraśukra is the passing of semen before or after urine, which Suśruta and Vāgbhaṭa describe as looking like water mixed with ash.",
+      "cite": "Sushruta Samhita, Uttaratantra 58"
+    },
+    "mutrotsanga": {
+      "meaning": "Mūtrotsaṅga is a urinary disorder in which, Suśruta says, urine passes slowly and in small amounts, with or without pain, from disordered vāta; Caraka describes the flow as interrupted, with a residue and heaviness of the penis.",
+      "cite": "Sushruta Samhita, Uttaratantra 58"
+    },
+    "mutratita": {
+      "meaning": "Mūtrātīta is a urinary disorder from holding back the urge: Caraka describes a person who has held urine long and then cannot pass it quickly, or only weakly, and Suśruta urine passed in small amounts again and again, with mild pain.",
+      "cite": "Charaka Samhita, Siddhisthana 9"
+    },
+    "nakulandhya": {
+      "meaning": "Nakulāndhya is a disorder of vision in which, Suśruta says, the person sees things in many colours by day, the pupil (dṛṣṭi) disturbed by vāta.",
+      "cite": "Sushruta Samhita, Uttaratantra 7"
+    },
+    "nyachchha": {
+      "meaning": "Nyaccha is a birthmark that Suśruta describes as a painless patch on the body, large or small, sometimes white, present from birth.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "nilameha": {
+      "meaning": "Nīlameha is a pitta kind of prameha: Caraka describes sour urine the colour of a blue jay's wing, and Suśruta clear, frothy blue urine.",
+      "cite": "Charaka Samhita, Nidanasthana 4"
+    },
+    "padminikantaka": {
+      "meaning": "Padminīkaṇṭaka is a minor skin disorder: Suśruta describes a round, itchy, pale patch covered with points like the thorns of a lotus, from kapha and vāta.",
+      "cite": "Sushruta Samhita, Nidanasthana 13"
+    },
+    "paridara": {
+      "meaning": "Paridara is a gum disorder from pitta, blood and kapha in Suśruta's list: the flesh of the gums wastes away and the person spits blood.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "paripotaka": {
+      "meaning": "Paripoṭaka is a swelling of the earlobe that Suśruta describes as painful, black-red and stiff, with the skin peeling, from vāta.",
+      "cite": "Sushruta Samhita, Chikitsasthana 25"
+    },
+    "pangu": {
+      "meaning": "Paṅgu is lameness of both legs: Vāgbhaṭa says that when vāta in the waist draws the tendon of one thigh a person limps, and when it draws both he is paṅgu; Suśruta lists paṅgu among conditions present from birth.",
+      "cite": "Ashtanga Hridaya, Nidanasthana 15"
+    },
+    "pishtaka": {
+      "meaning": "Piṣṭaka is a disorder of the white of the eye: Suśruta describes a raised, round spot, watery and white like flour paste, and Vāgbhaṭa raised spots white like ground flour.",
+      "cite": "Sushruta Samhita, Uttaratantra 4"
+    },
+    "pishtameha": {
+      "meaning": "Piṣṭameha is one of the kapha kinds of prameha in Suśruta's list: the urine is like water mixed with flour, and the hair stands on end as it passes.",
+      "cite": "Sushruta Samhita, Nidanasthana 6"
+    },
+    "pothaki": {
+      "meaning": "Pothakī is an eyelid disorder: Suśruta describes discharging, itchy, heavy, painful eruptions like red mustard seeds, and Vāgbhaṭa white, hard eruptions like mustard seeds, from kapha.",
+      "cite": "Sushruta Samhita, Uttaratantra 3"
+    },
+    "prameha": {
+      "meaning": "Prameha is the classical group of urinary disorders: Suśruta says that in a person given to day sleep, idleness and heavy, sweet, oily food the doṣas join with fat, follow the urinary channels to the mouth of the bladder and produce the pramehas; Caraka traces the process through kapha mixing with fat.",
+      "cite": "Sushruta Samhita, Nidanasthana 6"
+    },
+    "pundarika": {
+      "meaning": "Puṇḍarīka is one of the seven major kuṣṭha types: Caraka describes a white patch with a red border, like a lotus petal, raised and burning, with much blood, pus and fluid.",
+      "cite": "Charaka Samhita, Chikitsasthana 7"
+    },
+    "raktapitta": {
+      "meaning": "Raktapitta is pitta that has mixed with blood: Caraka, who also calls it lohitapitta, says pitta takes this name when it spoils the blood and follows its smell and colour, and he lists raktapitta among the disorders that rest in the blood.",
+      "cite": "Charaka Samhita, Nidanasthana 2"
+    },
+    "rohini": {
+      "meaning": "Rohiṇī is a severe disorder of the throat: Suśruta describes the doṣas, singly or together, and blood spoiling the flesh of the throat and raising sprouts that block it, and calls it life-threatening; Caraka calls it a swift disease.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "sarshapika": {
+      "meaning": "Sarṣapikā is an eruption the size and shape of a white mustard seed: Suśruta names it among the śūka disorders of the penis, from kapha and blood, and also, as sārṣapī, among the ten eruptions of prameha.",
+      "cite": "Sushruta Samhita, Nidanasthana 14"
+    },
+    "sidhma": {
+      "meaning": "Sidhma is one of the seven major kuṣṭha types: Caraka describes it as white and coppery, thin, shedding dust when rubbed, the colour of a bottle-gourd flower and found mostly on the chest.",
+      "cite": "Charaka Samhita, Chikitsasthana 7"
+    },
+    "sikatameha": {
+      "meaning": "Sikatāmeha is a kapha kind of prameha: Caraka describes a person passing fine solid particles in the urine, and Suśruta urine mixed with sand, passed with pain.",
+      "cite": "Charaka Samhita, Nidanasthana 4"
+    },
+    "sirotpata": {
+      "meaning": "Sirotpāta is an eye disorder in which, Suśruta says, the vessels of the eye turn coppery and repeatedly fade and redden, with or without pain; Vāgbhaṭa attributes it to blood.",
+      "cite": "Sushruta Samhita, Uttaratantra 6"
+    },
+    "surameha": {
+      "meaning": "Surāmeha is one of the kapha kinds of prameha in Suśruta's list, in which the urine is like surā, a fermented liquor; Vāgbhaṭa adds that it is clear above and thick below.",
+      "cite": "Sushruta Samhita, Nidanasthana 6"
+    },
+    "svaraghna": {
+      "meaning": "Svaraghna is a disorder of the throat that destroys the voice: Suśruta describes a person who breathes with great distress, the voice broken and the throat dry, when kapha coats the passages of vāta.",
+      "cite": "Sushruta Samhita, Nidanasthana 16"
+    },
+    "sandrameha": {
+      "meaning": "Sāndrameha is a kapha kind of prameha: Caraka describes urine that becomes thick when left standing in a vessel.",
+      "cite": "Charaka Samhita, Nidanasthana 4"
+    },
+    "sandraprasadameha": {
+      "meaning": "Sāndraprasādameha is a kapha kind of prameha in which, Caraka says, the urine is partly thick and partly clear.",
+      "cite": "Charaka Samhita, Nidanasthana 4"
+    },
+    "sutikaroga": {
+      "meaning": "Sūtikāroga is disorder of a woman after childbirth (sūtikā): Suśruta warns that a disorder arising in a sūtikā from wrong conduct, through excessive depletion, is hard to manage or beyond management.",
+      "cite": "Sushruta Samhita, Sharirasthana 10"
     }
   }
 }
