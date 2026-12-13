@@ -20611,7 +20611,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 114, page 28"
+    "loc": "Oṣadhivarga, verses 114"
    },
    {
     "field": "kbEntry",
@@ -20656,18 +20656,6 @@
     ],
     "src": "kb",
     "loc": "Vol II, page 998, entry 958"
-   },
-   {
-    "field": "locator",
-    "value": {
-     "text": "Rāja Nighaṇṭu",
-     "place": "Śatāhvādi varga (4)",
-     "verses": "150-151",
-     "numbering": "DCS",
-     "href": "/text/raja-nighantu/satahvadi/"
-    },
-    "src": "dcs",
-    "loc": "RājNigh, Śatāhvādi varga, counters 150-151"
    },
    {
     "field": "acceptedName",
@@ -20764,7 +20752,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 235, page 51"
+    "loc": "Oṣadhivarga, verses 235"
    },
    {
     "field": "kbEntry",
@@ -20807,7 +20795,7 @@
     "field": "kbVernacular",
     "value": [
      "Paniyala (Bengali)",
-     "Talispatri (Hindi)",
+     "Talispatri (Hindi, Telugu and Tamil)",
      "Tambat (Marathi)"
     ],
     "src": "kb",
@@ -20923,7 +20911,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 360-362, page 79"
+    "loc": "Oṣadhivarga, verses 360-362"
    },
    {
     "field": "kbEntry",
@@ -20953,6 +20941,12 @@
    {
     "field": "kbDescription",
     "value": "Quoting Kanjilal: a tree with grey bark; leaves slanting, ovate, finely toothed and softly downy beneath; yellow flowers crowded in clusters in the leaf axils; a round drupe that turns dark brown or black when ripe.",
+    "src": "kb",
+    "loc": "Vol I, page 214, entry 189"
+   },
+   {
+    "field": "kbParts",
+    "value": "Fruit, leaves, bark and root",
     "src": "kb",
     "loc": "Vol I, page 214, entry 189"
    },
@@ -21072,7 +21066,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 410-411, page 92"
+    "loc": "Oṣadhivarga, verses 410-411"
    },
    {
     "field": "kbEntry",
@@ -21106,18 +21100,6 @@
     ],
     "src": "kb",
     "loc": "Vol II, page 1200, entry 1187"
-   },
-   {
-    "field": "locator",
-    "value": {
-     "text": "Rāja Nighaṇṭu",
-     "place": "Āmrādi varga (11)",
-     "verses": "134",
-     "numbering": "DCS",
-     "href": "/text/raja-nighantu/amradi/"
-    },
-    "src": "dcs",
-    "loc": "RājNigh, Āmrādi varga, counters 134"
    },
    {
     "field": "acceptedName",
@@ -21198,7 +21180,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 494-495, page 114"
+    "loc": "Oṣadhivarga, verses 494-495"
    },
    {
     "field": "kbEntry",
@@ -21307,7 +21289,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 533, page 122"
+    "loc": "Oṣadhivarga, verses 533"
    },
    {
     "field": "kbEntry",
@@ -21342,17 +21324,6 @@
     ],
     "src": "kb",
     "loc": "Vol I, page 585, entry 531"
-   },
-   {
-    "field": "locator",
-    "value": {
-     "text": "Dhanvantari Nighaṇṭu",
-     "place": "Guḍūcyādi varga",
-     "verses": "187",
-     "numbering": "DCS"
-    },
-    "src": "dcs",
-    "loc": "DhanvNigh, Guḍūcyādi varga, counters 187"
    },
    {
     "field": "locator",
@@ -21452,7 +21423,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 573-574, page 131"
+    "loc": "Oṣadhivarga, verses 573-574"
    },
    {
     "field": "kbEntry",
@@ -21488,8 +21459,8 @@
    {
     "field": "kbVernacular",
     "value": [
-     "Bathua (Hindi)",
      "Bathu sag (Bengali)",
+     "Bethua (Hindi)",
      "Chakwat (Bombay)",
      "Pappu kura (Telugu)"
     ],
@@ -21587,7 +21558,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 598, page 138"
+    "loc": "Oṣadhivarga, verses 598"
    },
    {
     "field": "kbEntry",
@@ -21624,8 +21595,8 @@
    {
     "field": "kbVernacular",
     "value": [
-     "Jangli pat, ban-pat (Bengali)",
-     "Chhunchhadi (Gujarat)"
+     "Jangli or ban-pat (Bengali)",
+     "Chhunchhadi (Gujarat and Porbandar)"
     ],
     "src": "kb",
     "loc": "Vol I, page 222, entry 197"
@@ -21737,7 +21708,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 599, page 138"
+    "loc": "Oṣadhivarga, verses 599"
    },
    {
     "field": "kbEntry",
@@ -21772,14 +21743,14 @@
    },
    {
     "field": "kbParts",
-    "value": "The plant, leaves and seeds",
+    "value": "Plant, leaves and seeds",
     "src": "kb",
     "loc": "Vol I, page 135, entry 118"
    },
    {
     "field": "kbVernacular",
     "value": [
-     "Khurfa, kulfa, lonia (Hindi)",
+     "Khurfa, lonia (Hindi)",
      "Baraloniya (Bengali)",
      "Bhuigholi (Marathi)",
      "Loni (Gujarati)",
@@ -21866,7 +21837,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 600, page 138"
+    "loc": "Oṣadhivarga, verses 600"
    },
    {
     "field": "kbEntry",
@@ -21908,9 +21879,9 @@
    {
     "field": "kbVernacular",
     "value": [
-     "Chhota lunia (Bengali)",
+     "Nuniya, chhota lunia (Bengali)",
      "Luni (Gujarati)",
-     "Ran ghol (Marathi)"
+     "Ran Ghol (Marathi)"
     ],
     "src": "kb",
     "loc": "Vol I, page 137, entry 119"
@@ -21992,7 +21963,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 639, page 148"
+    "loc": "Oṣadhivarga, verses 639"
    },
    {
     "field": "kbEntry",
@@ -22128,7 +22099,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 758, page 188"
+    "loc": "Oṣadhivarga, verses 758"
    },
    {
     "field": "kbEntry",
@@ -22166,7 +22137,6 @@
     "field": "kbVernacular",
     "value": [
      "Kanthar (Gujarati)",
-     "Kantherrel (Marathi)",
      "Nella-uppi (Telugu)"
     ],
     "src": "kb",
@@ -22264,7 +22234,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 775-776, page 194"
+    "loc": "Oṣadhivarga, verses 775-776"
    },
    {
     "field": "kbEntry",
@@ -22301,8 +22271,8 @@
     "field": "kbVernacular",
     "value": [
      "Vurtuli (Hindi)",
-     "Khen (Rajasthan)",
-     "Vadatara (Tamil)",
+     "Khen (Rajputana)",
+     "Vadatalla, vadatara (Tamil)",
      "Veturu (Telugu)"
     ],
     "src": "kb",
@@ -22403,7 +22373,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 777-779, page 195"
+    "loc": "Oṣadhivarga, verses 777-779"
    },
    {
     "field": "kbEntry",
@@ -22447,8 +22417,7 @@
     "value": [
      "Jingan (Hindi)",
      "Jival (Bengali)",
-     "Odiya-maram (Tamil)",
-     "Shimti (Marathi)"
+     "Odiya-maram (Tamil)"
     ],
     "src": "kb",
     "loc": "Vol I, page 383, entry 330"
@@ -22582,18 +22551,6 @@
     "loc": "Vol I, page 558, entry 508"
    },
    {
-    "field": "locator",
-    "value": {
-     "text": "Bhāvaprakāśa Nighaṇṭu",
-     "place": "Vaṭādi varga (6)",
-     "verses": "55",
-     "numbering": "e-Nighantu",
-     "href": "/bhavaprakasha/vatadi-varga/"
-    },
-    "src": "bhpr",
-    "loc": "BhPr Nigh Vaṭādi varga, 55"
-   },
-   {
     "field": "acceptedName",
     "value": {
      "name": "Careya arborea",
@@ -22683,7 +22640,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1081-1083, page 290"
+    "loc": "Oṣadhivarga, verses 1081-1083"
    },
    {
     "field": "kbEntry",
@@ -22717,9 +22674,15 @@
     "loc": "Vol I, page 151, entry 132"
    },
    {
+    "field": "kbParts",
+    "value": "Oil of the seeds, and seeds",
+    "src": "kb",
+    "loc": "Vol I, page 151, entry 132"
+   },
+   {
     "field": "kbVernacular",
     "value": [
-     "Sultana champa, undi (Hindi)",
+     "Sultana champa, Surpan (Hindi)",
      "Sultan champa, punnag (Bengali)",
      "Undi, surangi (Marathi)",
      "Ponna (Malayalam)"
@@ -22802,7 +22765,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1098, page 295"
+    "loc": "Oṣadhivarga, verses 1098"
    },
    {
     "field": "kbEntry",
@@ -22838,9 +22801,8 @@
    {
     "field": "kbVernacular",
     "value": [
-     "Kundphul, kunda (Hindi)",
      "Koonda (Bengali)",
-     "Mogra (Marathi)"
+     "Kundphul, Kunda (Hindi)"
     ],
     "src": "kb",
     "loc": "Vol II, page 762, entry 733"
@@ -22955,7 +22917,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1099, page 295"
+    "loc": "Oṣadhivarga, verses 1099"
    },
    {
     "field": "kbEntry",
@@ -22992,8 +22954,8 @@
     "field": "kbVernacular",
     "value": [
      "Muchukunda (Bengali)",
-     "Muchkund (Hindi and Marathi)",
-     "Lolagu (Telugu)"
+     "Lolagu (Telugu)",
+     "Muchkund (Marathi)"
     ],
     "src": "kb",
     "loc": "Vol I, page 206, entry 182"
@@ -23108,7 +23070,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1102, page 296"
+    "loc": "Oṣadhivarga, verses 1102"
    },
    {
     "field": "kbEntry",
@@ -23134,10 +23096,16 @@
     "loc": "Vol I, page 117, entry 104"
    },
    {
+    "field": "kbParts",
+    "value": "Seeds, seed-pulp and root-bark",
+    "src": "kb",
+    "loc": "Vol I, page 117, entry 104"
+   },
+   {
     "field": "kbVernacular",
     "value": [
      "Latkan (Hindi and Bengali)",
-     "Shendri, kesuri (Marathi)"
+     "Kesuri, Shendri (Marathi and Bombay)"
     ],
     "src": "kb",
     "loc": "Vol I, page 117, entry 104"
@@ -23219,7 +23187,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1130-1131, page 306"
+    "loc": "Oṣadhivarga, verses 1130-1131"
    },
    {
     "field": "kbEntry",
@@ -23247,9 +23215,10 @@
    {
     "field": "kbVernacular",
     "value": [
-     "Ram-tulsi (Hindi and Bengali)",
-     "Ramatulas (Marathi)",
-     "Nimmatulasi (Telugu)"
+     "Ram-tulsi (Hindi and Deccan)",
+     "Ram-tulshi (Bengali)",
+     "Nimmatulasi (Telugu)",
+     "Ramatulas (Marathi)"
     ],
     "src": "kb",
     "loc": "Vol II, page 1012, entry 970"
@@ -23431,7 +23400,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1140-1141, page 308"
+    "loc": "Oṣadhivarga, verses 1140-1141"
    },
    {
     "field": "kbEntry",
@@ -23572,7 +23541,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1142, page 308"
+    "loc": "Oṣadhivarga, verses 1142"
    },
    {
     "field": "kbEntry",
@@ -23600,8 +23569,8 @@
    {
     "field": "kbVernacular",
     "value": [
-     "Murwa (Hindi)",
      "Murwo (Sind)",
+     "Murwa (Hindi)",
      "Ban-tulsi (Kumaon)"
     ],
     "src": "kb",
@@ -23683,7 +23652,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1170, page 318"
+    "loc": "Oṣadhivarga, verses 1170"
    },
    {
     "field": "kbEntry",
@@ -23721,7 +23690,7 @@
     "value": [
      "Amarbeli (Hindi)",
      "Akasbel (Bengali)",
-     "Amarvel (Marathi)"
+     "Akaswel, Amarvella (Marathi)"
     ],
     "src": "kb",
     "loc": "Vol II, page 1107, entry 1096"
@@ -23833,7 +23802,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1172, page 320"
+    "loc": "Oṣadhivarga, verses 1172"
    },
    {
     "field": "kbEntry",
@@ -23871,8 +23840,8 @@
     "value": [
      "Syamlata (Bengali)",
      "Kali dudhi (Saharanpur)",
-     "Krishna sarwa (Marathi)",
-     "Nalatiga (Telugu)"
+     "Nalatiga (Telugu)",
+     "Krishna Sarwa (Marathi)"
     ],
     "src": "kb",
     "loc": "Vol II, page 806, entry 767"
@@ -23956,7 +23925,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1182-1183, page 322"
+    "loc": "Oṣadhivarga, verses 1182-1183"
    },
    {
     "field": "kbEntry",
@@ -24109,7 +24078,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1236, page 345"
+    "loc": "Oṣadhivarga, verses 1236"
    },
    {
     "field": "kbEntry",
@@ -24143,30 +24112,6 @@
     ],
     "src": "kb",
     "loc": "Vol II, page 1289, entry 1276"
-   },
-   {
-    "field": "locator",
-    "value": {
-     "text": "Rāja Nighaṇṭu",
-     "place": "Śatāhvādi varga (4)",
-     "verses": "119-120",
-     "numbering": "DCS",
-     "href": "/text/raja-nighantu/satahvadi/"
-    },
-    "src": "dcs",
-    "loc": "RājNigh, Śatāhvādi varga, counters 119-120"
-   },
-   {
-    "field": "locator",
-    "value": {
-     "text": "Madanapāla Nighaṇṭu",
-     "place": "Abhayādi varga (1)",
-     "verses": "181",
-     "numbering": "DCS",
-     "href": "/text/madanapala-nighantu/abhayadi/"
-    },
-    "src": "dcs",
-    "loc": "MPālNigh, Abhayādi varga, counters 181"
    },
    {
     "field": "acceptedName",
@@ -24247,7 +24192,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1265, page 354"
+    "loc": "Oṣadhivarga, verses 1265"
    },
    {
     "field": "kbEntry",
@@ -24365,7 +24310,7 @@
      "numbering": "kai-1928"
     },
     "src": "kai",
-    "loc": "Oṣadhivarga, verses 1279-1280, page 361"
+    "loc": "Oṣadhivarga, verses 1279-1280"
    },
    {
     "field": "kbEntry",
@@ -24401,24 +24346,12 @@
    {
     "field": "kbVernacular",
     "value": [
-     "Barangi, arni (Hindi)",
+     "Arnah and Arni (Hindi)",
      "Bamanhati (Bengali)",
      "Bharangi (Bombay)"
     ],
     "src": "kb",
     "loc": "Vol II, page 1008, entry 966"
-   },
-   {
-    "field": "locator",
-    "value": {
-     "text": "Bhāvaprakāśa Nighaṇṭu",
-     "place": "Harītakyādi varga (2)",
-     "verses": "161",
-     "numbering": "e-Nighantu",
-     "href": "/bhavaprakasha/haritakyadi-varga/"
-    },
-    "src": "bhpr",
-    "loc": "BhPr Nigh Harītakyādi varga, 161"
    },
    {
     "field": "acceptedName",

@@ -159,7 +159,13 @@ export function herbAnswer(rec: GenRecord): string {
   const kai = kaiEntry(rec);
   const kb = kbEntry(rec);
   const sa = d.names?.sa && d.names.sa !== d.title ? ` (Sanskrit ${d.names.sa})` : '';
-  let s = `${d.title}${sa} is the plant ${acc.withAuthor}${acc.family ? `, of the family ${acc.family}` : ''}.`;
+  // A Kaiyadeva page whose Sanskrit name a live page also uses for another plant (links.see) names the
+  // 1928 editor in its first sentence, so the identity is never stated in the site's own voice.
+  const attributed = !!kai && (d.links?.see?.length ?? 0) > 0;
+  const printed = kai ? kai.printedName.replace(/\.$/, '') : '';
+  let s = attributed
+    ? `${d.title}${sa} is identified by the 1928 editor of the Kaiyadeva Nighaṇṭu as ${printed === acc.name ? acc.withAuthor : `${printed}, which World Flora Online accepts as ${acc.withAuthor}`}${acc.family ? `, of the family ${acc.family}` : ''}.`
+    : `${d.title}${sa} is the plant ${acc.withAuthor}${acc.family ? `, of the family ${acc.family}` : ''}.`;
   if (rows.length) {
     s += ` The Ayurvedic Pharmacopoeia of India describes its ${partsPhrase(monographRows(rows))}`;
     s += acc.printedAs ? `, under the name ${acc.printedAs}.` : '.';
@@ -169,7 +175,7 @@ export function herbAnswer(rec: GenRecord): string {
     }
   }
   if (kai) {
-    s += ` This page rests on two references: entry ${kai.entry} of the Kaiyadeva Nighaṇṭu, whose editor of 1928 identifies the plant as ${kai.printedName}, and ${kb ? `Kirtikar and Basu's Indian Medicinal Plants (1918, Vol ${kb.vol}, page ${kb.page})` : 'the references listed below'}.`;
+    s += ` This page rests on two references: entry ${kai.entry} of the Kaiyadeva Nighaṇṭu${attributed ? '' : `, whose editor of 1928 identifies the plant as ${kai.printedName}`}, and ${kb ? `Kirtikar and Basu's Indian Medicinal Plants (1918, Vol ${kb.vol}, page ${kb.page})` : 'the references listed below'}.`;
   }
   const locs = rowsOf(rec, 'locator');
   if (locs.length) {
