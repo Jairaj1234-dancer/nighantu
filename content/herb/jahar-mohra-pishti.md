@@ -47,7 +47,7 @@ srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Pishtis/Jahar-Mohra-Pishti/m
 ## Recent safety updates
 
 - Raw serpentine stone may contain chrysotile asbestos fibers in some geological sources; proper Shodhana is essential
-- Safety profile not well-established in peer-reviewed literature; clinical experience suggests well-tolerated below 500 mg/day but formal safety studies are lacking
+- Safety profile not well-established in peer-reviewed literature; formal safety studies are lacking
 - Contraindicated in patients with individual intolerance, allergic reactions; possible side effects include nausea, abdominal pain, and bowel disorders
 - Not recommended during pregnancy and lactation without physician guidance; excessive magnesium intake can cause diarrhea and in extreme cases hypermagnesemia
 

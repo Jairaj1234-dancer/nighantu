@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-14",
- "count": 288,
+ "count": 287,
  "entries": {
   "Abelmoschus moschatus": {
    "status": "ok",
@@ -1912,13 +1912,6 @@
    "label": "Viola odorata",
    "description": "species of plant",
    "checkedAt": "2026-09-12"
-  },
-  "Viola pilosa": {
-   "status": "ok",
-   "qid": "Q10901688",
-   "label": "Viola pilosa",
-   "description": "species of plant",
-   "checkedAt": "2026-12-14"
   },
   "Vitex agnus-castus": {
    "status": "ok",

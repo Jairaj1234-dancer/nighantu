@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Arishtas-Asavas-Fermented/Abhayar
 
 ## Where is it described in the classical texts?
 
-Bhaishajya Ratnavali, Arsorogadhikara, verses 105-107, the source the Ayurvedic Formulary of India (Part I, entry 1:1) gives. The Charaka Samhita, Cikitsasthana 14, verses 138-143, gives a different recipe under the same name, built on Haritaki and Amalaki with Kapittha, Indravaruni, Vidanga, Pippali, Lodhra, Maricha and Elavaluka.
+Bhaishajya Ratnavali, Arsorogadhikara, verses 105-107½, the source the Ayurvedic Formulary of India (Part I, entry 1:1) gives. The Charaka Samhita, Cikitsasthana 14, verses 138-143, gives a different recipe under the same name, built on Haritaki and Amalaki with Kapittha, Indravaruni, Vidanga, Pippali, Lodhra, Maricha and Elavaluka.
 
 ## How does it work?
 
@@ -64,7 +64,7 @@ The Ayurvedic Formulary of India recipe, every ingredient with its part and quan
 
 **Dosage Forms:** Arishta (fermented liquid), Capsules (modern), Syrup (modern)
 
-**Standard Dosage:** 12 to 24 ml twice daily after meals with equal quantity of water, as given in the Ayurvedic Formulary of India, Part I, entry 1:1. The formulary attributes this formula to Bhaisajyaratnavali, Arsorogadhikara; 105-107.
+**Standard Dosage:** 12 to 24 ml twice daily after meals with equal quantity of water, as given in the Ayurvedic Formulary of India, Part I, entry 1:1. The formulary attributes this formula to Bhaisajyaratnavali, Arsorogadhikara; 105-107½.
 
 **Optimal Timing:** After meals (Bhojana-uttara), twice daily, preferably after lunch and dinner
 

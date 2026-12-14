@@ -65,7 +65,7 @@ Bhaishajya Ratnavali (Agnimandya / Pandu Rogadhikara). Also referenced in Ayurve
 
 **Dosage Forms:** Arishta (fermented decoction), Syrup (modern)
 
-**Standard Dosage:** 15-30 mL twice daily after meals with equal water. The Ayurvedic Formulary of India attributes this formula to Sarngadharasamhita, Madhyamakhanda, Adhyaya 10; 69-71.
+**Standard Dosage:** 15-30 mL twice daily after meals with equal water. The Ayurvedic Formulary of India attributes this formula to Sarngadharasamhita, Madhyamakhanda, Adhyaya 10; 69-71½.
 
 **Optimal Timing:** After meals, twice daily. Traditionally used as a general tonic and in debility.
 

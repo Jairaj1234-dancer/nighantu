@@ -8138,19 +8138,19 @@
    "ncbiTaxid": "167337"
   },
   {
-   "query": "Viola pilosa",
+   "query": "Viola odorata",
    "pages": [
     {
      "kind": "herb",
      "slug": "vanapsa",
      "title": "Vanapsa",
-     "asPublished": "Viola pilosa Wall."
+     "asPublished": "Viola odorata L."
     }
    ],
    "status": "ok",
-   "gbifKey": 5665503,
-   "scientificName": "Viola pilosa Blume",
-   "canonicalName": "Viola pilosa",
+   "gbifKey": 5331181,
+   "scientificName": "Viola odorata L.",
+   "canonicalName": "Viola odorata",
    "rank": "SPECIES",
    "taxonomicStatus": "ACCEPTED",
    "matchType": "EXACT",
@@ -8161,9 +8161,9 @@
    "genus": "Viola",
    "acceptedName": "",
    "acceptedKey": null,
-   "checkedAt": "2026-12-14",
-   "wikidata": "Q10901688",
-   "ncbiTaxid": "2726309"
+   "checkedAt": "2026-09-12",
+   "wikidata": "Q108684",
+   "ncbiTaxid": "97441"
   },
   {
    "query": "Vitex agnus-castus",

@@ -1,19 +1,19 @@
 {
  "updatedAt": "2026-12-04T05:31:29.970Z",
  "summary": {
-  "papers": 3603,
-  "withDoi": 3419,
+  "papers": 3602,
+  "withDoi": 3418,
   "subjectsCovered": 488,
-  "citedByMultiple": 652,
+  "citedByMultiple": 651,
   "byTier": {
    "A": 158,
    "B": 105,
-   "C": 1180,
+   "C": 1179,
    "D": 2160
   },
   "byDecade": {
    "2020s": 2184,
-   "2010s": 1109,
+   "2010s": 1108,
    "2000s": 220,
    "1990s": 43,
    "1980s": 25,
@@ -26,7 +26,7 @@
   "topJournals": [
    {
     "name": "Journal of ethnopharmacology",
-    "count": 222
+    "count": 221
    },
    {
     "name": "Molecules (Basel, Switzerland)",
@@ -8386,12 +8386,6 @@
      "slug": "punarnava",
      "title": "Punarnava",
      "binomial": "boerhaavia diffusa"
-    },
-    {
-     "kind": "herb",
-     "slug": "varshabhu",
-     "title": "Varshabhu",
-     "binomial": "trianthema portulacastrum"
     }
    ]
   },
@@ -32325,27 +32319,6 @@
      "slug": "vidanga",
      "title": "Vidanga",
      "binomial": "embelia ribes"
-    }
-   ]
-  },
-  {
-   "pmid": "26844923",
-   "doi": "10.1016/j.jep.2016.01.042",
-   "title": "Ethnomedicinal uses, phytochemistry and pharmacological properties of the genus Boerhavia",
-   "journal": "Journal of ethnopharmacology",
-   "year": 2016,
-   "authors": [
-    "Patil KS",
-    "Bhalsing SR"
-   ],
-   "tier": "C",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26844923/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "varshabhu",
-     "title": "Varshabhu",
-     "binomial": "trianthema portulacastrum"
     }
    ]
   },

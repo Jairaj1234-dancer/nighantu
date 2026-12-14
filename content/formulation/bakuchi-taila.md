@@ -6,7 +6,7 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Bakuchi Taila is a classical Ayurvedic taila, a medicated oil. The Ayurvedic Formulary of India, Part I, entry 8:61, gives it as Somaraji taila (somaraji is a name of bakuchi): bakuchi seed and seven other drugs cooked in mustard oil (sarshapa taila), from the Bhaishajya Ratnavali, Kushthadhikara 208-208½, used externally for abhyanga."
+answer: "Bakuchi Taila is a classical Ayurvedic taila, a medicated oil. The Ayurvedic Formulary of India has no entry under the name Bakuchi taila. Its entry 8:61, Somaraji taila, glosses its first drug, somaraji, as bakuci and gives it as bakuchi seed and seven other drugs cooked in mustard oil (sarshapa taila), from the Bhaishajya Ratnavali, Kushthadhikara 208-208½, used externally for abhyanga."
 botanical: ""
 family: ""
 sanskrit: ""
@@ -32,11 +32,11 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Bakuchi-Tai
 - [Isopsoralen](/glossary/compounds-g-l/#isopsoralen) (Angelicin)
 - Bakuchiol - bioactive meroterpene
 - Corylin, Psoralidin, Bavachin, Bavachinin - [flavonoids](/reference/flavonoids/)
-- Mustard oil (sarshapa taila) base, as in the Ayurvedic Formulary of India, Part I, entry 8:61
+- Mustard oil (sarshapa taila) base in the formulary's Somaraji taila (Ayurvedic Formulary of India, Part I, entry 8:61)
 
 ## Where is it described in the classical texts?
 
-Charaka Samhita (Chikitsa Sthana - Kushtha Chikitsa); Sushruta Samhita; Bhaishajya Ratnavali. [Bakuchi](/herb/bakuchi/) is classified under Kushtaghna (anti-dermatosis) drugs. Psoralea corylifolia is mentioned as an official drug in Ayurvedic Pharmacopoeia of India under the name '[Bakuchi](/herb/bakuchi/)'.
+No oil under the name Bakuchi taila is in the Ayurvedic Formulary of India. Its Somaraji taila (Part I, entry 8:61), whose first drug the formulary glosses as bakuci, cites the Bhaishajya Ratnavali, Kushthadhikara 208-208½. The Ayurvedic Pharmacopoeia of India, Part I, Vol I, has a monograph on [Bakuchi](/herb/bakuchi/) (Bakuci, the fruit of Psoralea corylifolia).
 
 ## How does it work?
 

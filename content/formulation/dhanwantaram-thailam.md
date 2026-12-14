@@ -11,7 +11,7 @@ botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 8:22, which cites the Vaidyayogaratnavali, Tailaprakarana, page 244. Manufactured under GMP standards by licensed Ayurvedic pharmacies across India."
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 8:22, which cites the Vaidyayogaratnavali, Tailaprakarana, page 244; the verse it prints is also the Ashtanga Hridaya, Sharirasthana 2.47-51. Manufactured under GMP standards by licensed Ayurvedic pharmacies across India."
 aliases: ["Dhanwantaram Thailam", "DhanwantaramThailam"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Dhanwantara
 
 ## Where is it described in the classical texts?
 
-Vaidyayogaratnavali, Tailaprakarana, page 244 (per the Ayurvedic Formulary of India, Part I, entry 8:22, Dhanvantara taila, also called Bala taila). The Ashtanga Hridaya, Sharirasthana 2.47-52, gives an oil it calls favoured by Dhanvantari (dhanvantarer abhimatam); the formulary does not cite that passage.
+Vaidyayogaratnavali, Tailaprakarana, page 244 (per the Ayurvedic Formulary of India, Part I, entry 8:22, Dhanvantara taila, also called Bala taila). The verse the formulary prints under that attribution is the Ashtanga Hridaya verse, Sharirasthana 2.47-51 (first half), with minor variant readings; in the Ashtanga Hridaya the next lines (2.51-52) call the oil favoured by Dhanvantari (dhanvantarer abhimatam).
 
 ## How does it work?
 

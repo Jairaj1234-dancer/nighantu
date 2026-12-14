@@ -2106,7 +2106,7 @@
       "resolvesTo": [
         {
           "monograph": "/herb/hingu/",
-          "binomial": "Ferula asafoetida",
+          "binomial": "Ferula foetida",
           "rows": 3
         }
       ],
@@ -2830,7 +2830,7 @@
       "resolvesTo": [
         {
           "monograph": "/herb/hingu/",
-          "binomial": "Ferula asafoetida",
+          "binomial": "Ferula foetida",
           "rows": 2
         }
       ],
@@ -5075,7 +5075,7 @@
       "resolvesTo": [
         {
           "monograph": "/herb/hingu/",
-          "binomial": "Ferula asafoetida",
+          "binomial": "Ferula foetida",
           "rows": 1
         }
       ],
@@ -16949,7 +16949,7 @@
       "substanceClass": "plant",
       "monograph": "/herb/hingu/",
       "matchedOn": "Hingu",
-      "binomial": "Ferula asafoetida",
+      "binomial": "Ferula foetida",
       "family": "Apiaceae",
       "basis": "monograph-name",
       "exactName": true
@@ -22885,7 +22885,7 @@
       "substanceClass": "plant",
       "monograph": "/herb/hingu/",
       "matchedOn": "Hingu",
-      "binomial": "Ferula asafoetida",
+      "binomial": "Ferula foetida",
       "family": "Apiaceae",
       "basis": "monograph-name",
       "exactName": true
@@ -23323,7 +23323,7 @@
       "substanceClass": "plant",
       "monograph": "/herb/hingu/",
       "matchedOn": "Hingu-suddha",
-      "binomial": "Ferula asafoetida",
+      "binomial": "Ferula foetida",
       "family": "Apiaceae",
       "basis": "monograph-name-approximate",
       "exactName": false
@@ -23439,7 +23439,7 @@
       "substanceClass": "plant",
       "monograph": "/herb/hingu/",
       "matchedOn": "Hingu-suddha",
-      "binomial": "Ferula asafoetida",
+      "binomial": "Ferula foetida",
       "family": "Apiaceae",
       "basis": "monograph-name-approximate",
       "exactName": false
@@ -30879,7 +30879,7 @@
       "substanceClass": "plant",
       "monograph": "/herb/hingu/",
       "matchedOn": "Hingu-bhrsta",
-      "binomial": "Ferula asafoetida",
+      "binomial": "Ferula foetida",
       "family": "Apiaceae",
       "basis": "monograph-name-approximate",
       "exactName": false
@@ -33583,7 +33583,7 @@
       "substanceClass": "plant",
       "monograph": "/herb/hingu/",
       "matchedOn": "Hingu",
-      "binomial": "Ferula asafoetida",
+      "binomial": "Ferula foetida",
       "family": "Apiaceae",
       "basis": "monograph-name",
       "exactName": true

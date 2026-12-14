@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-14",
- "count": 292,
+ "count": 291,
  "entries": {
   "Abelmoschus moschatus": {
    "status": "ok",
@@ -4764,23 +4764,6 @@
    "acceptedName": "",
    "acceptedKey": null,
    "checkedAt": "2026-09-12"
-  },
-  "Viola pilosa": {
-   "status": "ok",
-   "gbifKey": 5665503,
-   "scientificName": "Viola pilosa Blume",
-   "canonicalName": "Viola pilosa",
-   "rank": "SPECIES",
-   "taxonomicStatus": "ACCEPTED",
-   "matchType": "EXACT",
-   "confidence": 97,
-   "kingdom": "Plantae",
-   "family": "Violaceae",
-   "order": "Malpighiales",
-   "genus": "Viola",
-   "acceptedName": "",
-   "acceptedKey": null,
-   "checkedAt": "2026-12-14"
   },
   "Vitex agnus-castus": {
    "status": "ok",

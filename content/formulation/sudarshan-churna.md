@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Churnas-Powders/Sudarshan-Churna/
 
 ## Where is it described in the classical texts?
 
-Bhaishajya Ratnavali, Jvaradhikara 308-312 (per the Ayurvedic Formulary of India, Part I, entry 7:35). The verse takes 43 drugs in equal parts and kairata (kiratatikta) at half the weight of all of them together; the formulary's ingredient list prints kairata as 1 part.
+Bhaishajya Ratnavali, Jvaradhikara 308-312½ (per the Ayurvedic Formulary of India, Part I, entry 7:35). The verse takes 43 drugs in equal parts and kairata (kiratatikta) at half the weight of all of them together; the formulary's ingredient list prints kairata as 1 part.
 
 ## How does it work?
 
@@ -64,7 +64,7 @@ The Ayurvedic Formulary of India recipe, every ingredient with its part and quan
 
 **Dosage Forms:** Churna (fine powder), Capsule, Tablet
 
-**Standard Dosage:** 2 to 4 g with warm water for fever, as given in the Ayurvedic Formulary of India, Part I, entry 7:35. The formulary's anupana: warm water. The formulary attributes this formula to Bhaisajyaratnavali, Jvaradhikara; 308-312.
+**Standard Dosage:** 2 to 4 g with warm water for fever, as given in the Ayurvedic Formulary of India, Part I, entry 7:35. The formulary's anupana: warm water. The formulary attributes this formula to Bhaisajyaratnavali, Jvaradhikara; 308-312½.
 
 **Optimal Timing:** Before meals
 

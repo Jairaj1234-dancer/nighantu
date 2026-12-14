@@ -13,8 +13,8 @@ sanskrit: ""
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 20:4, which cites the Rasaratnasamuccaya, Adhyaya 20 (Visarpadicikitsa), 106-108."
 aliases: ["Arogyavardhini Vati", "ArogyavardhiniVati"]
-tags: ["ayurveda", "formulation", "vati", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+tags: ["ayurveda", "formulation", "vati", "clinical-evidence", "safety-concern"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part I"]
 productHints: []
 words: 695
 srcRel: "Ayurveda/Herbs/Classical-Formulations/Vatis-Tablets/Arogyavardhini-Vati/meta-analysis.md"

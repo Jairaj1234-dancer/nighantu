@@ -65,7 +65,7 @@ The Ayurvedic Formulary of India recipe, every ingredient with its part and quan
 
 **Dosage Forms:** Avaleha (confection), Syrup
 
-**Standard Dosage:** 6-12g twice daily, as given in the Ayurvedic Formulary of India, Part I, entry 3:26. The formulary's anupana: milk,water. The formulary attributes this formula to Bhaisajyaratnavali, Rajayaksmadhikara; 82-821.
+**Standard Dosage:** 6-12g twice daily, as given in the Ayurvedic Formulary of India, Part I, entry 3:26. The formulary's anupana: milk,water. The formulary attributes this formula to Bhaisajyaratnavali, Rajayaksmadhikara; 82-82½.
 
 **Optimal Timing:** After meals for respiratory conditions
 

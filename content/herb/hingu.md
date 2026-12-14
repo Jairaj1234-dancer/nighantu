@@ -12,7 +12,7 @@ family: "Apiaceae"
 sanskrit: "Hingu, Vahlika, Ramatha, Agudhagandha"
 ayurvedicCategory: ""
 whoStatus: "The Ayurvedic Pharmacopoeia of India, Part I, Vol I, monograph 32 (Hingu, oleo-gum-resin) gives the source plants as Ferula foetida Regel, Ferula narthex and other Ferula species. Referenced in foundational Ayurvedic texts (Charaka Samhita, Sushruta Samhita). Recognized in Unani medicine pharmacopoeia. Limited WHO-specific monograph coverage. Further rigorous controlled clinical trials have been identified as needed before any therapeutic claims can be made."
-aliases: ["Ferula foetida Regel", "Ferula narthex"]
+aliases: ["Ferula foetida Regel", "Ferula narthex", "Ferula asafoetida"]
 tags: ["ayurveda", "herb", "single-herb", "digestive-health", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India, Part I, Vol I, monograph 32"]
 productHints: []

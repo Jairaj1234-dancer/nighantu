@@ -838,7 +838,7 @@ Ayurvedic Formulary of India, Part I, entry 20:4, from Rasaratnasamuccaya, Visar
 
 ### ABHAYARISTA
 
-Ayurvedic Formulary of India, Part I, entry 1:1, from Bhaisajyaratnavali, Arsorogadhikara ; 105-107. 16 rows.
+Ayurvedic Formulary of India, Part I, entry 1:1, from Bhaisajyaratnavali, Arsorogadhikara; 105-107½. 16 rows.
 
 <details>
 <summary>The formulary recipe</summary>
@@ -1281,7 +1281,7 @@ The disclosure survey did not cover this preparation.
 
 ### VASAVALEHA
 
-Ayurvedic Formulary of India, Part I, entry 3:26, from Bhaisajyaratnavali, Rajayaksmadhikara; 82-821. 5 rows.
+Ayurvedic Formulary of India, Part I, entry 3:26, from Bhaisajyaratnavali, Rajayaksmadhikara; 82-82½. 5 rows.
 
 <details>
 <summary>The formulary recipe</summary>
@@ -1512,7 +1512,7 @@ The disclosure survey did not cover this preparation.
 
 ### SUDARSANA CURNA
 
-Ayurvedic Formulary of India, Part I, entry 7:35, from Bhaisajyaratnavali, Jvaradhikara; 308-312. 44 rows.
+Ayurvedic Formulary of India, Part I, entry 7:35, from Bhaisajyaratnavali, Jvaradhikara; 308-312½. 44 rows.
 
 <details>
 <summary>The formulary recipe</summary>
@@ -1574,7 +1574,7 @@ The disclosure survey did not cover this preparation.
 
 ### SUDARSANA CURNA
 
-Ayurvedic Formulary of India, Part I, entry 7:35, from Bhaisajyaratnavali, Jvaradhikara; 308-312. 44 rows.
+Ayurvedic Formulary of India, Part I, entry 7:35, from Bhaisajyaratnavali, Jvaradhikara; 308-312½. 44 rows.
 
 <details>
 <summary>The formulary recipe</summary>

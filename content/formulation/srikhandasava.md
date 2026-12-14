@@ -65,7 +65,7 @@ The Ayurvedic Formulary of India recipe, every ingredient with its part and quan
 
 **Dosage Forms:** Arishta/Asava (fermented liquid), Syrup (modern adaptation)
 
-**Standard Dosage:** 12 to 24 ml with equal water, as given in the Ayurvedic Formulary of India, Part I, entry 1:35. The formulary attributes this formula to Bhaisajyaratnavali, Madatyayadhikara; 24-26 (Devanagari line: भैषज्यरत्नावली, मदात्ययाधिकारः 24-26).
+**Standard Dosage:** 12 to 24 ml with equal water, as given in the Ayurvedic Formulary of India, Part I, entry 1:35. The formulary attributes this formula to Bhaisajyaratnavali, Madatyayadhikara; 24-26½.
 
 **Optimal Timing:** After meals, twice daily
 
