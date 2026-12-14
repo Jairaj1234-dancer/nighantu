@@ -1678,6 +1678,122 @@
     "lohitarma": {
       "meaning": "Lohitārma, in Suśruta's account, is a mass of flesh that piles up on the white of the eye, coloured like a lotus.",
       "cite": "Sushruta Samhita, Uttaratantra 4"
+    },
+    "dandaka": {
+      "meaning": "Daṇḍaka, in Caraka's account, is vāta that dries the hands and feet with their vessels, tendons and sinews and stiffens the hands, feet, head, back and hips, so that the body is stiff like a rod (daṇḍa). Vāgbhaṭa traces it to vāta joined with kapha, its course blocked by āma.",
+      "cite": "Charaka Samhita, Chikitsasthana 28"
+    },
+    "khanja": {
+      "meaning": "Khañja, in Vāgbhaṭa's account, is lameness of one leg: vāta lodged in the waist pulls on the tendon of the leg; when both legs are affected the person is paṅgu. Suśruta's text, which prints the name svañja, gives the same account.",
+      "cite": "Ashtanga Hridaya, Nidanasthana 15"
+    },
+    "hanugraha": {
+      "meaning": "Hanugraha, in Caraka's account, is vāta lodged at the root of the jaw that stiffens the jaws and keeps the mouth closed; the same vāta, loosening the jaws from their binding, can instead leave the mouth open.",
+      "cite": "Charaka Samhita, Chikitsasthana 28"
+    },
+    "vidvighata": {
+      "meaning": "Viḍvighāta, in Caraka's account, arises when, in a dry and weak person, stool turned back by vāta enters the channel of urine: the urine is passed with difficulty, mixed with stool and smelling of it. Vāgbhaṭa gives the same account.",
+      "cite": "Charaka Samhita, Siddhisthana 9"
+    },
+    "vatabasti": {
+      "meaning": "Vātabasti, in Suśruta's account, follows when a person holds back the urge to pass urine: vāta in the bladder closes its mouth, urine is retained, and bladder and abdomen are pained. Caraka names retention of urine, pain and itching as its signs.",
+      "cite": "Sushruta Samhita, Uttaratantra 58"
+    },
+    "haridrameha": {
+      "meaning": "Hāridrameha is one of the six kinds of prameha that Caraka traces to pitta: the urine looks like turmeric water and is pungent (kaṭuka). Suśruta, who names it haridrāmeha, adds burning.",
+      "cite": "Charaka Samhita, Nidanasthana 4"
+    },
+    "mutrasamkshaya": {
+      "meaning": "Mūtrasaṃkṣaya, in Suśruta's account, is a wasting of urine that pitta and vāta lodged in the bladder produce in a dry, wearied person, with burning and pain. Caraka, who calls it saṃkṣaya, says it comes from vāta when the urine dries up; Vāgbhaṭa calls it mūtrakṣaya.",
+      "cite": "Sushruta Samhita, Uttaratantra 58"
+    },
+    "pratyadhmana": {
+      "meaning": "Pratyādhmāna, in Suśruta's account, is the swelling of ādhmāna, with gurgling and sharp pain, arising instead from the stomach and leaving the flanks and heart free; the vāta in it is disturbed by kapha.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "madhumeha": {
+      "meaning": "Madhumeha is a kind of prameha that Caraka traces to vāta: the urine is astringent and sweet, pale and rough (rūkṣa). In another chapter he says it sets in when vāta, its course blocked by kapha, pitta, fat and flesh grown in excess, carries ojas to the bladder, and that it shows the signs of each doṣa by turns.",
+      "cite": "Charaka Samhita, Nidanasthana 4"
+    },
+    "pratyashthila": {
+      "meaning": "Pratyaṣṭhīlā, in Suśruta's account, is the same hard knot as vātāṣṭhīlā but painful, lying across the belly and blocking wind, stool and urine.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "vranayama": {
+      "meaning": "Vraṇāyāma, in Vāgbhaṭa's account, follows a wound at a vital point (marma): stirred by vāta, the doṣas reach it and stretch the whole body from the feet to the head.",
+      "cite": "Ashtanga Hridaya, Nidanasthana 15"
+    },
+    "lalameha": {
+      "meaning": "Lālāmeha, in Vāgbhaṭa's account, is urine that is slimy and carries threads like saliva (lālā). Caraka, who calls it ālālameha, describes slimy urine as if strung with threads and traces it to kapha.",
+      "cite": "Ashtanga Hridaya, Nidanasthana 10"
+    },
+    "majjameha": {
+      "meaning": "Majjāmeha is a kind of prameha in which, Caraka says, marrow (majjā) is passed with the urine again and again; he traces it to vāta and gives the name as majjameha. Vāgbhaṭa speaks of marrow, or urine mixed with marrow.",
+      "cite": "Charaka Samhita, Nidanasthana 4"
+    },
+    "minmina": {
+      "meaning": "Minmina, in Suśruta's account, is one of the conditions that arise when vāta joined with kapha covers the vessels that carry sound; he names it with muteness (mūka) and stammering (gadgada). His text spells it minmiṇa.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "mutragranthi": {
+      "meaning": "Mūtragranthi, in Suśruta's account, is a small, round, firm knot (granthi) that arises suddenly inside the mouth of the bladder, painful and blocking the passage of urine, with the signs of aśmarī. Vāgbhaṭa says its pain is like that of aśmarī.",
+      "cite": "Sushruta Samhita, Uttaratantra 58"
+    },
+    "vatashthila": {
+      "meaning": "Vātāṣṭhīlā, in Suśruta's account, is a dense, raised knot like a pebble (aṣṭhīlā) that blocks the outward passages. In his chapter on disorders of urine it is formed by vāta lodged between the passage of stool and the bladder: it does not move, wind, stool and urine are held back, with distension and severe pain in the bladder.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "pakshaghata": {
+      "meaning": "Pakṣāghāta, in Suśruta's account, follows when greatly provoked vāta enters the vessels running down, across and up the body, loosens the joints and their bindings on one side and strikes that side: the whole half of the body cannot act and loses feeling. Vāgbhaṭa gives the same account and records two other names, ekāṅgaroga and pakṣavadha.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "apatanaka": {
+      "meaning": "Apatānaka, in Suśruta's account, is the kind of ākṣepaka, vāta throwing the body about through the vessels, that throws the person down at intervals. Vāgbhaṭa, and some whom Caraka reports, give the name to a state in which the person is well again when vāta frees the heart and relapses when it covers the heart again.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "ashmari": {
+      "meaning": "Aśmarī is a stone that forms in the bladder. Suśruta counts four kinds, all seated in kapha: from kapha, vāta, pitta and semen. Caraka says vāta gradually dries urine joined with semen, pitta or kapha in the bladder into a stone, as gorocanā forms in a cow's bile; blocking the path of urine, it brings pain in the bladder.",
+      "cite": "Sushruta Samhita, Nidanasthana 3"
+    },
+    "badhirya": {
+      "meaning": "Bādhirya is deafness. In Suśruta's account of the vāta disorders it arises when vāta, alone or joined with kapha, covers the channel that carries sound and stays there.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "padadaha": {
+      "meaning": "Pādadāha, in Suśruta's account, is burning in the feet caused by vāta together with pitta and blood, felt above all after walking. Vāgbhaṭa gives the same account.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "manyastambha": {
+      "meaning": "Manyāstambha, stiffness of the sides of the neck (manyā), is in Suśruta's account vāta covered by kapha, brought on by day sleep and by the way one sits or stands. Caraka uses the name for antarāyāma: vāta at the neck entering the inner channels bends the neck inward and stiffens it hard, with clenched teeth and saliva.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "apatantraka": {
+      "meaning": "Apatantraka, in Caraka's account, is vāta that rises from its seat and presses on the heart, head and temples: it bends the limbs like a bow and jerks them, the person breathes with difficulty, the eyes are fixed or closed, and he coos like a pigeon and loses consciousness. Suśruta traces it to vāta joined with kapha.",
+      "cite": "Charaka Samhita, Siddhisthana 9"
+    },
+    "avabahuka": {
+      "meaning": "Avabāhuka, in Suśruta's account, arises when vāta in the shoulder dries the binding of the shoulder joint and draws together the vessels there. Vāgbhaṭa adds that it takes away movement of the arm.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "dandapatanaka": {
+      "meaning": "Daṇḍāpatānaka, in Suśruta's account, follows when vāta, strongly joined with kapha, stays in the vessels it has entered and stiffens the body like a rod (daṇḍa).",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "padaharsha": {
+      "meaning": "Pādaharṣa, in Suśruta's account, is tingling of the feet, which feel as if numb; it comes from kapha and vāta together. Vāgbhaṭa gives the same account.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "mutraghata": {
+      "meaning": "Mūtrāghāta is the heading of Suśruta's chapter on twelve disorders of urine, among them vātakuṇḍalikā, vātabasti, mūtrātīta, mūtragranthi, uṣṇavāta and the two kinds of mūtraukasāda. Caraka's list of eight mūtrāghāta runs by cause: vāta, pitta, kapha, all three together, stone, gravel, semen and blood.",
+      "cite": "Sushruta Samhita, Uttaratantra 58"
+    },
+    "ushnavata": {
+      "meaning": "Uṣṇavāta, in Caraka's account, is hot, reddish yellow urine passed with difficulty, with pain and burning in the bladder and genital region. Suśruta traces it to pitta, raised by exercise, travel and sun, that reaches the bladder enclosed by vāta: the urine is yellow like turmeric, mixed with blood, or blood alone.",
+      "cite": "Charaka Samhita, Siddhisthana 9"
+    },
+    "vatakantaka": {
+      "meaning": "Vātakaṇṭaka, in Suśruta's account, is pain caused by vāta when the foot has been set down unevenly; it sits in the ankle (khuḍuka). Vāgbhaṭa adds that it may also follow exertion and places it at the gulpha, the ankle.",
+      "cite": "Sushruta Samhita, Nidanasthana 1"
     }
   }
 }
