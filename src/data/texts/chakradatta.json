@@ -1,0 +1,50 @@
+{
+ "slug": "chakradatta",
+ "title": "Chakradatta",
+ "iast": "Cakradatta",
+ "devanagari": "चक्रदत्त",
+ "altTitle": "Cikitsāsaṃgraha",
+ "genre": "compendium",
+ "author": "Cakrapāṇidatta, who names himself Cakrapāṇi in the second verse (Cd 1.2)",
+ "role": "is a collection of formulas arranged chapter by chapter under disorders and procedures; its second verse calls it a compilation (saṃgraha) by Cakrapāṇi of sound formulas known from many works of Ayurveda",
+ "layers": "Verses after the last numbered verse of the final chapter name the author as the son of Nārāyaṇa, who had charge of the kitchen (rasavatī) of the ruler of Gauḍa. The SARIT e-text leaves out the Hindi commentary of its printed edition and gives the chapters numbers only; the names here come from the 1888 Calcutta print.",
+ "dates": [
+  {
+   "display": "c.3rd quarter of the 11th c. CE",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 93",
+   "url": "https://archive.org/details/Meulenbeld-HIML"
+  }
+ ],
+ "citeExample": "1.4",
+ "commentaries": [],
+ "editions": [
+  {
+   "editor": "Hariprasāda Śarmā",
+   "title": "Cakradattaḥ, with the Padārthabodhinī Hindi commentary of Ravidatta Śāstrī",
+   "publisher": "Nirṇayasāgara Press, Mumbai",
+   "year": "1893",
+   "note": "the base of the SARIT text and of the verse counts"
+  },
+  {
+   "editor": "Jīvānanda Vidyāsāgara",
+   "title": "Cakradatta",
+   "publisher": "Calcutta",
+   "year": "1888",
+   "note": "the source of the chapter names"
+  }
+ ],
+ "openCopies": [
+  {
+   "where": "SARIT",
+   "url": "http://sarit.indology.info/",
+   "label": "TEI e-text of the 1893 edition, by SARIT and Dagmar Wujastyk (2018)",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "where": "Internet Archive",
+   "url": "https://archive.org/details/chakradattaofchakrapanditajivanandavidyasagar1888_599_s",
+   "label": "scan of the 1888 Calcutta print",
+   "licence": "public domain"
+  }
+ ]
+}

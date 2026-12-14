@@ -131,9 +131,9 @@
     "render": "715809c72fe04576"
   },
   "chronology": {
-    "hash": "e937af1130b07507",
+    "hash": "d5732959de889567",
     "published": "2026-12-12",
-    "modified": "2026-12-13"
+    "modified": "2026-12-14"
   },
   "cite": {
     "hash": "e27e9cea2bcecd91",
@@ -30194,6 +30194,371 @@
   },
   "text/bhela-samhita/vimanasthana/6": {
     "hash": "ccb4ee3e8b85bb58",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta": {
+    "hash": "0f23c046eb63c9fa",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/1": {
+    "hash": "bbce501a5cfe5200",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/10": {
+    "hash": "65a3fd091359df8a",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/11": {
+    "hash": "cd60c71a93ff8546",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/12": {
+    "hash": "b488300a66b3b8ac",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/13": {
+    "hash": "565971d6b69f2742",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/14": {
+    "hash": "156696986404c3b9",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/15": {
+    "hash": "ee6ea60f4a6b633a",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/16": {
+    "hash": "0e6c47d118fa40f1",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/17": {
+    "hash": "018b3253da7c43f2",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/18": {
+    "hash": "763ff51a02b8f75a",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/2": {
+    "hash": "9e18206a29aee99c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/20": {
+    "hash": "ddfcb7082cacf4a9",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/21": {
+    "hash": "86458bbec539164c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/22": {
+    "hash": "afbd2d485e2c735b",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/23": {
+    "hash": "523125be6bad9457",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/24": {
+    "hash": "ee41e9f3e82121cf",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/25": {
+    "hash": "5c069416cc5c36aa",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/26": {
+    "hash": "9889ce35b2cc250c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/27": {
+    "hash": "df14214cdb6e7910",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/28": {
+    "hash": "6e6eae1246f09227",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/29": {
+    "hash": "58efc285fb8a6e71",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/3": {
+    "hash": "4ed43d1d8f8d886f",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/30": {
+    "hash": "9e7d8adfbb86683f",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/31": {
+    "hash": "b3481a995fe700f5",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/32": {
+    "hash": "889fa6c5a084db15",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/33": {
+    "hash": "8d4874e4853359da",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/34": {
+    "hash": "bf7aa597db6890e3",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/35": {
+    "hash": "c8853756c47e09d1",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/36": {
+    "hash": "bf857c68fe51068b",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/37": {
+    "hash": "b2ef1445fedc7762",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/38": {
+    "hash": "e5f229a6fb6dffc6",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/39": {
+    "hash": "8397417b519dfb54",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/4": {
+    "hash": "0016171f873d70be",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/40": {
+    "hash": "21d68dd535ef3176",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/41": {
+    "hash": "455a2d3cd0be5953",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/42": {
+    "hash": "1462703af702cc54",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/43": {
+    "hash": "b293e96edc8e5d8f",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/44": {
+    "hash": "5c340f48d2b43df2",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/45": {
+    "hash": "2ac793e4cbb4aba6",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/46": {
+    "hash": "c2c0145dc43eaaf1",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/47": {
+    "hash": "60ef7f65b1e4eb18",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/48": {
+    "hash": "70d9904494ff8951",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/49": {
+    "hash": "62a9733ef2be283f",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/5": {
+    "hash": "c9b7ab3cc9ec00b0",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/50": {
+    "hash": "d74eef8fe8b6446e",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/51": {
+    "hash": "571f31d89a38d01e",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/52": {
+    "hash": "9e164a39440d31fe",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/53": {
+    "hash": "2cd1e1c1c24f0237",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/54": {
+    "hash": "15bc80200ea13e47",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/55": {
+    "hash": "e2c037b6e9554773",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/56": {
+    "hash": "a17d6af20e145494",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/57": {
+    "hash": "f775dbdc7d570afc",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/58": {
+    "hash": "726d5f220eed709a",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/59": {
+    "hash": "a608a5426cb40b18",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/6": {
+    "hash": "b084ee39a24d9b67",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/60": {
+    "hash": "472d3e2ab5874f05",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/61": {
+    "hash": "53d06aeb3f0a0e06",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/62": {
+    "hash": "7ae994cd74834b43",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/63": {
+    "hash": "47feb7a087016900",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/65": {
+    "hash": "977a24a18cb4a319",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/66": {
+    "hash": "10da7eb9cd094510",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/67": {
+    "hash": "3ae9146667ea53fb",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/68": {
+    "hash": "09a174e689b186f3",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/69": {
+    "hash": "7a847f1ab4d74eda",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/7": {
+    "hash": "6490e06d15f7980a",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/70": {
+    "hash": "e2e0655618ed36dd",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/71": {
+    "hash": "74d7dd9b6523dbd8",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/72": {
+    "hash": "d5ca2ae603682057",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/73": {
+    "hash": "d176d43e380ea129",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/74": {
+    "hash": "a529dd7e081e58f7",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/8": {
+    "hash": "85eb07ca673d97ac",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "text/chakradatta/adhikara/9": {
+    "hash": "eb8da2e0ff0f5517",
     "published": "2026-12-14",
     "modified": "2026-12-14"
   },
