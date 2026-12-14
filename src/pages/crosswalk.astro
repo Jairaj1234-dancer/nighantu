@@ -22,7 +22,7 @@ const s = data.summary;
 const vocab = (data.vocabulary as any[]);
 
 const title = 'What the formulary\'s ingredient names mean';
-const description = `The ${s.distinctNames} Sanskrit ingredient names used across the 101 Ayurvedic `
+const description = `The ${s.distinctNames} Sanskrit ingredient names used across the ${s.entries} Ayurvedic `
   + `Formulary of India entries transcribed here, resolved to a botanical identity where one could `
   + `be established. ${s.namesAmbiguous} names the formulary uses for more than one drug are marked `
   + `ambiguous; ${s.namesUnresolved} are published as unresolved rather than guessed.`;

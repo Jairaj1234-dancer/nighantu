@@ -3,7 +3,7 @@
   "description": "For classical preparations where the Ayurvedic Formulary of India states a dose, what each manufacturer states on its own product page, and how the two relate. Every row carries the manufacturer's own words and the URL they were read from.",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "measuredOn": "2026-10-09",
-  "method": "Label text was collected deterministically from each manufacturer's own product page. The comparison itself was judged by a model, one pass per preparation, and every comparable verdict was then re-checked by a second adversarial pass that defaults to refusing. A claim is published only where that second pass named it confirmed. Two of 62 were withheld.",
+  "method": "Label text was collected deterministically from each manufacturer's own product page. The comparison itself was judged by a model, one pass per preparation, and every comparable verdict was then re-checked by a second adversarial pass that defaults to refusing. A claim is published only where that second pass named it confirmed. 3 of 132 were withheld.",
   "limits": "This states the relation between two published figures and nothing else. It is not a safety assessment and not a finding that any dose is wrong. A manufacturer may differ from the formulary for legitimate reasons including preparation strength and indication. Where the formulary figure is the weight of drug used to prepare a decoction rather than the amount swallowed, no comparison is drawn.",
   "summary": {
     "preparationsJudged": 42,

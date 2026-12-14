@@ -1,6 +1,6 @@
 {
   "name": "Ayurvedic Formulary of India ingredient crosswalk",
-  "description": "Every ingredient row of the 101 formulary entries transcribed on this site, resolved to a botanical identity where this project holds a monograph for it. Resolution is per row, because the synonym glosses the formulary prints are true of the row they appear on and not of the name everywhere. Every link states its basis, a name used for more than one drug is flagged ambiguous rather than collapsed, and a name nothing here establishes is published as unresolved rather than guessed.",
+  "description": "Every ingredient row of the 110 formulary entries transcribed on this site, resolved to a botanical identity where this project holds a monograph for it. Resolution is per row, because the synonym glosses the formulary prints are true of the row they appear on and not of the name everywhere. Every link states its basis, a name used for more than one drug is flagged ambiguous rather than collapsed, and a name nothing here establishes is published as unresolved rather than guessed.",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "basisVocabulary": {
     "printed-gloss, then monograph name": "the formulary prints a synonym on this row, and that synonym matches a monograph published here",

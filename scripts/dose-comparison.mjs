@@ -294,7 +294,8 @@ const payload = {
   method: 'Label text was collected deterministically from each manufacturer\'s own product page. '
     + 'The comparison itself was judged by a model, one pass per preparation, and every comparable '
     + 'verdict was then re-checked by a second adversarial pass that defaults to refusing. A claim '
-    + 'is published only where that second pass named it confirmed. Two of 62 were withheld.',
+    + 'is published only where that second pass named it confirmed. '
+    + `${withheld} of ${comparable} were withheld.`,
   limits: 'This states the relation between two published figures and nothing else. It is not a '
     + 'safety assessment and not a finding that any dose is wrong. A manufacturer may differ from '
     + 'the formulary for legitimate reasons including preparation strength and indication. Where '

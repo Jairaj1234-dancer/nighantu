@@ -366,7 +366,7 @@ for (const r of rows) {
 
 fs.writeFileSync(OUT, `${JSON.stringify({
   name: 'Ayurvedic Formulary of India ingredient crosswalk',
-  description: 'Every ingredient row of the 101 formulary entries transcribed on this site, '
+  description: `Every ingredient row of the ${new Set(rows.map((r) => r.formulation)).size} formulary entries transcribed on this site, `
     + 'resolved to a botanical identity where this project holds a monograph for it. Resolution is '
     + 'per row, because the synonym glosses the formulary prints are true of the row they appear '
     + 'on and not of the name everywhere. Every link states its basis, a name used for more than '

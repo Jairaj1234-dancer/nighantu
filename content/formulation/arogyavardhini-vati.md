@@ -73,7 +73,7 @@ Rasaratnasamuccaya, Adhyaya 20 (Visarpadicikitsa), 106-108 (per the Ayurvedic Fo
 
 **Marker Compounds:** Picroside I, Picroside II (Kutkin), HgS (cinnabar form in Kajjali), Gallic acid (from [Triphala](/herb/triphala/)), Z-Guggulsterone, E-Guggulsterone
 
-**Vehicle (Anupana):** Ardraka svarasa, honey, nimba svarasa or water, per the Ayurvedic Formulary of India
+**Vehicle (Anupana):** ardraka svarasa, honey, nimba svarasa, water, milk, as printed in the Ayurvedic Formulary of India, Part I, entry 20:4
 
 ### Synergistic Combinations
 
