@@ -11,7 +11,7 @@ botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: ""
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part II, entry 16:53, which cites the Rasatantrasara va Siddhaprayogasangraha, Kharaliya Rasayana 330."
 aliases: ["Laghu Sutshekhar Ras", "LaghuSutshekharRas"]
 tags: ["ayurveda", "rasa-shastra", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -25,49 +25,34 @@ srcRel: "Ayurveda/Others/Rasa-Shastra-Alchemical-Preparations/Laghu-Sutshekhar-R
 |----------|------|
 | English | [Laghu Sutshekhar Ras](/herb/laghu-sutshekhar-ras/) |
 
-## How does it work?
-
-- Acid-neutralizing action: [Shankha Bhasma](/herb/shankha-bhasma/) (calcium carbonate from conch shell), where present, is described as acid-neutralizing
-- Gastroprotective action: [Saffron](/herb/saffron/) (Kesar) and [camphor](/herb/camphor/) (Karpura) have demonstrated anti-inflammatory and mucosal protective properties; [piperine](/reference/piperine/) from [Trikatu](/herb/trikatu/) enhances bioavailability of other components
-- Pitta-pacifying mechanism: The cooling properties of pearl, coral, and conch shell bhasmas collectively reduce excessive Pitta (heat/acid) in the GI tract per Ayurvedic pharmacology
-
 ## Which traditional uses are supported by research?
 
 *These summaries come from the source notes, which do not name the studies behind them.*
 
-- Hyperacidity and acid reflux (Amlapitta): traditionally used as an antacid and digestive aid. A pilot clinical study reported improvement in functional dyspepsia symptoms.
-- Digestive disorders: traditionally used for digestive disorders. Its calcium carbonate content from [Shankha Bhasma](/herb/shankha-bhasma/) is described as having an acid-neutralizing action.
+- Hyperacidity and acid reflux (Amlapitta): traditionally used as an antacid and digestive aid.
+- Digestive disorders: traditionally used for digestive disorders.
 
 ## What do recent studies show?
-
-
 
 *No study for this section could be traced to a published paper. An absence here means we could not identify the source, not that no work exists.*
 
 ## Recent safety updates
 
-- Contains mercury (as Kajjali/HgS) and processed Datura seeds - both are potent toxins requiring strict purification and dose control
-- The 'Laghu' (lighter) formulation contains reduced metallic content compared to full Sutshekhar Ras, potentially offering a better safety margin
-- Mercury content requires caution especially with long-term use; GMP-certified, lab-tested products are essential to verify heavy metal levels within Ayurvedic Pharmacopoeia limits
-- Contraindicated in pregnancy, lactation, and children; patients with renal or hepatic disorders should avoid due to heavy metal processing burden on these organs
+- Contraindicated in pregnancy, lactation, and children; patients with renal or hepatic disorders should avoid it
 
 ## What is it made of?
 
 ### Mineral/Elemental Profile
 
-- **Primary component:** Mineral-derived preparation
+- **Formulary recipe:** Svarna gairika (purified red ochre) 240 g and sunthi (dry ginger) powder 120 g, triturated with nagavalli (betel leaf) juice for 3 days (Ayurvedic Formulary of India, Part II, entry 16:53)
 - **Note:** Composition varies by specific preparation method
 
 ## Dosage forms and preparation
 
 **Dosage Forms:** Vati
 
-**Standard Dosage:** 125–250 mg twice daily
-
-**Optimal Timing:** Before meals with honey or Amalaki Swarasa
+**Standard Dosage:** 250 to 500 mg, as given in the Ayurvedic Formulary of India, Part II, entry 16:53
 
 **Storage:** Airtight container
 
-**Marker Compounds:** Mercury sulfide, Sulfur compounds, Bhringaraj compounds, Amalaki [tannins](/reference/tannins/)
-
-**Vehicle (Anupana):** Honey, pomegranate juice, or Amalaki Swarasa
+**Vehicle (Anupana):** Milk with sugar (sitayukta dugdha), per the Ayurvedic Formulary of India, Part II, entry 16:53
