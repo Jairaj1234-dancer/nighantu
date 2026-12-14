@@ -6,15 +6,15 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Single-Herbs"
 group: "Digestive-Health"
-answer: "Hingu (Ferula asafoetida) is a plant drug, from the Apiaceae family. Listed in the Ayurvedic Pharmacopoeia of India (API) and referenced in foundational Ayurvedic texts (Charaka Samhita, Sushruta Samhita)."
-botanical: "Ferula asafoetida"
+answer: "Hingu is the oleo-gum-resin of Ferula foetida Regel, from the Apiaceae family, as the Ayurvedic Pharmacopoeia of India, Part I, Vol I, monograph 32 names it; the monograph also admits Ferula narthex and other Ferula species. Referenced in foundational Ayurvedic texts (Charaka Samhita, Sushruta Samhita)."
+botanical: "Ferula foetida Regel"
 family: "Apiaceae"
 sanskrit: "Hingu, Vahlika, Ramatha, Agudhagandha"
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India (API) and referenced in foundational Ayurvedic texts (Charaka Samhita, Sushruta Samhita). Recognized in Unani medicine pharmacopoeia. Limited WHO-specific monograph coverage. Further rigorous controlled clinical trials have been identified as needed before any therapeutic claims can be made."
-aliases: ["Ferula asafoetida"]
+whoStatus: "The Ayurvedic Pharmacopoeia of India, Part I, Vol I, monograph 32 (Hingu, oleo-gum-resin) gives the source plants as Ferula foetida Regel, Ferula narthex and other Ferula species. Referenced in foundational Ayurvedic texts (Charaka Samhita, Sushruta Samhita). Recognized in Unani medicine pharmacopoeia. Limited WHO-specific monograph coverage. Further rigorous controlled clinical trials have been identified as needed before any therapeutic claims can be made."
+aliases: ["Ferula foetida Regel", "Ferula narthex"]
 tags: ["ayurveda", "herb", "single-herb", "digestive-health", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India, Part I, Vol I, monograph 32"]
 productHints: []
 words: 775
 srcRel: "Ayurveda/Herbs/Single-Herbs/Digestive-Health/Hingu/meta-analysis.md"
@@ -24,7 +24,7 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/Digestive-Health/Hingu/meta-analysis.md"
 | Language | Name |
 |----------|------|
 | English | Asafoetida |
-| Latin/Botanical | *Ferula asafoetida* |
+| Latin/Botanical | *Ferula foetida* Regel (Ayurvedic Pharmacopoeia of India, Part I, Vol I, monograph 32, which also admits *Ferula narthex* and other *Ferula* species) |
 
 ## Key Phytochemical Constituents
 
