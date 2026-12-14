@@ -11,10 +11,10 @@ botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: ""
+whoStatus: "The Charaka Samhita, Sutrasthana 1.93, names cow urine among the eight urines, and verse 1.101 gives its properties."
 aliases: []
-tags: ["ayurveda", "animal-product", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+tags: ["ayurveda", "animal-product", "clinical-evidence", "safety-concern"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Charaka Samhita, Sutrasthana 1"]
 productHints: []
 words: 511
 srcRel: "Ayurveda/Others/Animal-Derived-Products/Gomutra/meta-analysis.md"

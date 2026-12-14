@@ -6,15 +6,15 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Single-Herbs"
 group: "Trees-Large-Plants"
-answer: "Bakula (Mimusops elengi L.) is a plant drug, also called Bakulah and Maulasiri, from the Sapotaceae family. It is traditionally used for dental and gum health, and studies have reported antimicrobial activity. Listed in the Ayurvedic Pharmacopoeia of India and Unani Pharmacopoeia."
+answer: "Bakula (Mimusops elengi L.) is a plant drug, also called Bakulah and Maulasiri, from the Sapotaceae family. It is traditionally used for dental and gum health, and studies have reported antimicrobial activity. The Charaka Samhita names it among the bitter (tikta) drugs at Vimanasthana 8.143."
 botanical: "Mimusops elengi L."
 family: "Sapotaceae"
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India and Unani Pharmacopoeia. Used traditionally across South and Southeast Asian medicine systems. No WHO monograph available."
+whoStatus: "Listed in the Unani Pharmacopoeia. The Charaka Samhita names bakula among the bitter (tikta) drugs at Vimanasthana 8.143 and among the ingredients of Candanadya taila at Chikitsasthana 3.258. Used traditionally across South and Southeast Asian medicine systems. No WHO monograph available."
 aliases: ["Mimusops elengi L."]
-tags: ["ayurveda", "herb", "single-herb", "trees-large-plants", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+tags: ["ayurveda", "herb", "single-herb", "trees-large-plants", "clinical-evidence", "safety-concern"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Charaka Samhita, Vimanasthana 8 and Chikitsasthana 3"]
 productHints: []
 words: 529
 srcRel: "Ayurveda/Herbs/Single-Herbs/Trees-Large-Plants/Bakula/meta-analysis.md"

@@ -11,10 +11,10 @@ botanical: ""
 family: ""
 sanskrit: "Shilajatu, Ashmaja, Shailaniryasa"
 ayurvedicCategory: ""
-whoStatus: "No dedicated WHO monograph. Referenced in Ayurvedic Pharmacopoeia of India as Shilajatu. USP (United States Pharmacopeia) standards referenced for quality testing. Classified as Rasayana (rejuvenative) in classical Ayurvedic texts including Charaka Samhita and Sushruta Samhita."
+whoStatus: "No dedicated WHO monograph. The Charaka Samhita describes Shilajatu in its Rasayana chapter (Chikitsasthana 1.3.48-65: its four kinds by the metal of origin, the dose periods, and the rule to avoid horse gram, kulattha, while taking it); the Sushruta Samhita describes it at Chikitsasthana 13.4-10. The Ayurvedic Formulary of India, Part I, Appendix II, entry 47 gives its purification (sodhana) from the Rasatarangini, Taranga 22, 69-77. USP (United States Pharmacopeia) standards referenced for quality testing."
 aliases: []
-tags: ["ayurveda", "mineral", "rasayana", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+tags: ["ayurveda", "mineral", "rasayana", "clinical-evidence", "safety-concern"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part I"]
 productHints: []
 words: 706
 srcRel: "Ayurveda/Others/Mineral-Metal-Preparations/Mineral-Exudates/Shilajit/meta-analysis.md"
