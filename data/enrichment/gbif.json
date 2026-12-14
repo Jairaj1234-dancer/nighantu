@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-13",
- "count": 290,
+ "updatedAt": "2026-12-14",
+ "count": 292,
  "entries": {
   "Abelmoschus moschatus": {
    "status": "ok",
@@ -2063,6 +2063,23 @@
    "acceptedName": "Ferula narthex Boiss.",
    "acceptedKey": 3034687,
    "checkedAt": "2026-09-12"
+  },
+  "Ferula foetida": {
+   "status": "ok",
+   "gbifKey": 7704723,
+   "scientificName": "Ferula foetida (Bunge) Regel",
+   "canonicalName": "Ferula foetida",
+   "rank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "matchType": "EXACT",
+   "confidence": 97,
+   "kingdom": "Plantae",
+   "family": "Apiaceae",
+   "order": "Apiales",
+   "genus": "Ferula",
+   "acceptedName": "",
+   "acceptedKey": null,
+   "checkedAt": "2026-12-14"
   },
   "Ficus benghalensis": {
    "status": "ok",
@@ -4747,6 +4764,23 @@
    "acceptedName": "",
    "acceptedKey": null,
    "checkedAt": "2026-09-12"
+  },
+  "Viola pilosa": {
+   "status": "ok",
+   "gbifKey": 5665503,
+   "scientificName": "Viola pilosa Blume",
+   "canonicalName": "Viola pilosa",
+   "rank": "SPECIES",
+   "taxonomicStatus": "ACCEPTED",
+   "matchType": "EXACT",
+   "confidence": 97,
+   "kingdom": "Plantae",
+   "family": "Violaceae",
+   "order": "Malpighiales",
+   "genus": "Viola",
+   "acceptedName": "",
+   "acceptedKey": null,
+   "checkedAt": "2026-12-14"
   },
   "Vitex agnus-castus": {
    "status": "ok",

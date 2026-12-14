@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-13",
- "count": 286,
+ "updatedAt": "2026-12-14",
+ "count": 288,
  "entries": {
   "Abelmoschus moschatus": {
    "status": "ok",
@@ -606,6 +606,11 @@
    "status": "ok",
    "taxid": "52471",
    "checkedAt": "2026-09-12"
+  },
+  "Ferula foetida": {
+   "status": "ok",
+   "taxid": "371345",
+   "checkedAt": "2026-12-14"
   },
   "Ficus benghalensis": {
    "status": "ok",
@@ -1391,6 +1396,11 @@
    "status": "ok",
    "taxid": "97441",
    "checkedAt": "2026-09-12"
+  },
+  "Viola pilosa": {
+   "status": "ok",
+   "taxid": "2726309",
+   "checkedAt": "2026-12-14"
   },
   "Vitex agnus-castus": {
    "status": "ok",

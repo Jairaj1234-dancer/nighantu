@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-10-28",
+ "updatedAt": "2026-12-14",
  "sources": [
   "GBIF Backbone Taxonomy, https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
   "Wikidata, https://www.wikidata.org/",
@@ -11,7 +11,7 @@
   "exact": 277,
   "fuzzy": 1,
   "higherRank": 6,
-  "synonyms": 37,
+  "synonyms": 36,
   "notFound": 0,
   "withWikidata": 269,
   "withNcbiTaxid": 276
@@ -3518,32 +3518,32 @@
    "ncbiTaxid": "90528"
   },
   {
-   "query": "Ferula asafoetida",
+   "query": "Ferula foetida",
    "pages": [
     {
      "kind": "herb",
      "slug": "hingu",
      "title": "Hingu",
-     "asPublished": "Ferula asafoetida"
+     "asPublished": "Ferula foetida Regel"
     }
    ],
    "status": "ok",
-   "gbifKey": 3639522,
-   "scientificName": "Ferula asafoetida (Falc.) H.Karst.",
-   "canonicalName": "Ferula asafoetida",
+   "gbifKey": 7704723,
+   "scientificName": "Ferula foetida (Bunge) Regel",
+   "canonicalName": "Ferula foetida",
    "rank": "SPECIES",
-   "taxonomicStatus": "SYNONYM",
+   "taxonomicStatus": "ACCEPTED",
    "matchType": "EXACT",
-   "confidence": 98,
+   "confidence": 97,
    "kingdom": "Plantae",
    "family": "Apiaceae",
    "order": "Apiales",
    "genus": "Ferula",
-   "acceptedName": "Ferula narthex Boiss.",
-   "acceptedKey": 3034687,
-   "checkedAt": "2026-09-12",
-   "wikidata": "Q110309197",
-   "ncbiTaxid": "52471"
+   "acceptedName": "",
+   "acceptedKey": null,
+   "checkedAt": "2026-12-14",
+   "wikidata": "Q15577798",
+   "ncbiTaxid": "371345"
   },
   {
    "query": "Ficus benghalensis",
@@ -7914,7 +7914,7 @@
      "kind": "herb",
      "slug": "varshabhu",
      "title": "Varshabhu",
-     "asPublished": "Trianthema portulacastrum L. (primary identity); also associated with Boerhavia erecta L."
+     "asPublished": "Trianthema portulacastrum L."
     }
    ],
    "status": "ok",
@@ -8138,19 +8138,19 @@
    "ncbiTaxid": "167337"
   },
   {
-   "query": "Viola odorata",
+   "query": "Viola pilosa",
    "pages": [
     {
      "kind": "herb",
      "slug": "vanapsa",
      "title": "Vanapsa",
-     "asPublished": "Viola odorata L."
+     "asPublished": "Viola pilosa Wall."
     }
    ],
    "status": "ok",
-   "gbifKey": 5331181,
-   "scientificName": "Viola odorata L.",
-   "canonicalName": "Viola odorata",
+   "gbifKey": 5665503,
+   "scientificName": "Viola pilosa Blume",
+   "canonicalName": "Viola pilosa",
    "rank": "SPECIES",
    "taxonomicStatus": "ACCEPTED",
    "matchType": "EXACT",
@@ -8161,9 +8161,9 @@
    "genus": "Viola",
    "acceptedName": "",
    "acceptedKey": null,
-   "checkedAt": "2026-09-12",
-   "wikidata": "Q108684",
-   "ncbiTaxid": "97441"
+   "checkedAt": "2026-12-14",
+   "wikidata": "Q10901688",
+   "ncbiTaxid": "2726309"
   },
   {
    "query": "Vitex agnus-castus",

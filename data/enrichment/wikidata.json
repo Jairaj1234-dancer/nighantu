@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-13",
- "count": 286,
+ "updatedAt": "2026-12-14",
+ "count": 288,
  "entries": {
   "Abelmoschus moschatus": {
    "status": "ok",
@@ -836,6 +836,13 @@
    "label": "Ferula asafoetida",
    "description": "species of plant",
    "checkedAt": "2026-09-12"
+  },
+  "Ferula foetida": {
+   "status": "ok",
+   "qid": "Q15577798",
+   "label": "Ferula foetida",
+   "description": "species of plant",
+   "checkedAt": "2026-12-14"
   },
   "Ficus benghalensis": {
    "status": "ok",
@@ -1905,6 +1912,13 @@
    "label": "Viola odorata",
    "description": "species of plant",
    "checkedAt": "2026-09-12"
+  },
+  "Viola pilosa": {
+   "status": "ok",
+   "qid": "Q10901688",
+   "label": "Viola pilosa",
+   "description": "species of plant",
+   "checkedAt": "2026-12-14"
   },
   "Vitex agnus-castus": {
    "status": "ok",
