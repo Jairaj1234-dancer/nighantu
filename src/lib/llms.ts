@@ -20,6 +20,7 @@ import { genHerbs, herbAnswer, valueOf } from './gen-herb';
 import lexicon from '../data/lexicon.json';
 import meanings from '../data/lexicon-meanings.json';
 import concepts from '../data/concepts.json';
+import bhavaprakasha from '../data/bhavaprakasha.json';
 import { codesFor } from './codes-crosswalk';
 
 export type LlmsEntry = { title: string; path: string; note?: string; full?: string[] };
@@ -75,6 +76,10 @@ export const LLMS_SECTIONS: LlmsSection[] = [
         for (const v of r.data.vargas.filter((x: any) => x.page !== false)) {
           out.push({ title: `${r.data.title}, ${v.name}`, path: `/text/${r.data.slug}/${v.slug}/`, note: v.verses ? `${v.verses} verses` : '' });
         }
+      }
+      // The Bhavaprakasha Nighantu chapters are routed under /bhavaprakasha/, not /text/.
+      for (const v of (bhavaprakasha as any).vargas) {
+        out.push({ title: `Bhavaprakasha Nighantu, ${v.name}`, path: `/bhavaprakasha/${v.slug}/`, note: `${v.entries.length} entries` });
       }
       for (const [slug, chapters] of Object.entries(CHAPTERS)) {
         for (const c of chapters) {

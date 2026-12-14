@@ -8,11 +8,11 @@
     "recordPolicy": "A record publishes only if every quoted citation in it has been checked against its source and carries a verdict."
   },
   "summary": {
-    "records": 464,
-    "citations": 1549,
+    "records": 518,
+    "citations": 1648,
     "quotesPublished": 1135,
     "quotesWithheld": 38,
-    "citationsThatAreAddressOnly": 376,
+    "citationsThatAreAddressOnly": 475,
     "renderings": 1631,
     "renderingLongSpansWithheld": 57,
     "renderingsPageOnly": 895,
@@ -92,8 +92,8 @@
       "diagnostics / clinical examination": 1,
       "physiology-pathology (host resistance)": 1,
       "prognosis / disease classification (sādhyāsādhyatā)": 1,
-      "roga (named disorder)": 161,
-      "term with official codes": 26
+      "roga (named disorder)": 191,
+      "term with official codes": 50
     },
     "byFamily": {
       "daily-life": 38,
@@ -106,15 +106,15 @@
       "mind": 6,
       "roga-skin": 36,
       "roga-eye": 18,
-      "roga-general": 32,
-      "roga-ent": 36,
+      "roga-general": 50,
+      "roga-ent": 47,
       "roga-vata": 11,
       "roga-urinary": 26,
       "coded-other": 5,
-      "debate-method": 11,
+      "debate-method": 33,
       "measures": 7,
-      "roga-injury": 2,
-      "preparations": 2
+      "roga-injury": 3,
+      "preparations": 4
     }
   },
   "families": [
@@ -57070,6 +57070,2252 @@
         "page": "835",
         "col": "1"
       }
+    },
+    {
+      "slug": "tundikeri",
+      "iast": "tuṇḍikerī",
+      "devanagari": "तुण्डिकेरी",
+      "alternates": [
+        "tundikeri"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-ent",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "21",
+          "verse": "47 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "16",
+          "verse": "40 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "450",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "talukantaka",
+      "iast": "tālukaṇṭaka",
+      "devanagari": "तालुकण्टक",
+      "alternates": [
+        "tālukaṇṭakaḥ",
+        "talukantaka"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-ent",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "2",
+          "verse": "63-65 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "445",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "utpata",
+      "iast": "utpāta",
+      "devanagari": "उत्पात",
+      "alternates": [
+        "utpātaḥ",
+        "utpata"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-ent",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Chikitsasthana",
+          "chapter": "25",
+          "verse": "6-7 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "17",
+          "verse": "21 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "180",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "valaya",
+      "iast": "valaya",
+      "devanagari": "वलय",
+      "alternates": [
+        "valayaḥ"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-ent",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "16",
+          "verse": "53 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "21",
+          "verse": "49 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "927",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "vardhana",
+      "iast": "vardhana",
+      "devanagari": "वर्धन",
+      "alternates": [
+        "vardhanaḥ"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-ent",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "16",
+          "verse": "24-25 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "21",
+          "verse": "15 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "926",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "shataghni",
+      "iast": "śataghnī",
+      "devanagari": "शतघ्नी",
+      "alternates": [
+        "sataghni"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-ent",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "16",
+          "verse": "57 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "21",
+          "verse": "51 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1049",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "shaushira",
+      "iast": "śauṣira",
+      "devanagari": "शौषिर",
+      "alternates": [
+        "śauṣiraḥ",
+        "sausira"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-ent",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "16",
+          "verse": "18 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "21",
+          "verse": "25-26 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1255",
+        "col": "3",
+        "headword": "sauṣira"
+      }
+    },
+    {
+      "slug": "shankhaka",
+      "iast": "śaṅkhaka",
+      "devanagari": "शङ्खक",
+      "alternates": [
+        "śaṅkhakaḥ",
+        "sankhaka"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Siddhisthana",
+          "chapter": "9",
+          "verse": "71-72 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "18",
+          "verse": "26 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1048",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "shyavadantaka",
+      "iast": "śyāvadantaka",
+      "devanagari": "श्यावदन्तक",
+      "alternates": [
+        "śyāvadantakaḥ",
+        "syavadantaka"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-ent",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "16",
+          "verse": "34 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "21",
+          "verse": "17 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1095",
+        "col": "1",
+        "headword": "śyāva-dat"
+      }
+    },
+    {
+      "slug": "shitada",
+      "iast": "śītāda",
+      "devanagari": "शीताद",
+      "alternates": [
+        "śītādaḥ",
+        "sitada"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-ent",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "16",
+          "verse": "14-15 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "21",
+          "verse": "20-21 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1078",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "urustambha",
+      "iast": "ūrustambha",
+      "devanagari": "ऊरुस्तम्भ",
+      "alternates": [
+        "ūrustambhaḥ",
+        "urustambha"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Chikitsasthana",
+          "chapter": "27",
+          "verse": "14-18 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Nidanasthana",
+          "chapter": "15",
+          "verse": "49-51 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "19",
+          "verse": "4 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "221",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "makkalla",
+      "iast": "makkalla",
+      "devanagari": "मक्कल्ल",
+      "alternates": [
+        "makkallaḥ"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sharirasthana",
+          "chapter": "10",
+          "verse": "22 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "9",
+          "verse": "27 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Sharirasthana",
+          "chapter": "1",
+          "verse": "92 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "771",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "vandhya",
+      "iast": "vandhyā",
+      "devanagari": "वन्ध्या",
+      "alternates": [
+        "vandhya"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "38",
+          "verse": "10 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "38",
+          "verse": "6-7 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "919",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "vatavriddhi",
+      "iast": "vātavṛddhi",
+      "devanagari": "वातवृद्धि",
+      "alternates": [
+        "vātavṛddhiḥ",
+        "vatavrddhi"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "15",
+          "verse": "15 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Sutrasthana",
+          "chapter": "11",
+          "verse": "5-6 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "12",
+          "verse": "6 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "935",
+        "col": "1"
+      },
+      "senseNote": "Suśruta also uses the word for the vāta kind of scrotal swelling (vṛddhi), the sense Monier-Williams gives; the codes below are for the increase of vāta."
+    },
+    {
+      "slug": "adhyarbuda",
+      "iast": "adhyarbuda",
+      "devanagari": "अध्यर्बुद",
+      "alternates": [
+        "adhyarbudaḥ"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "11",
+          "verse": "20 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "23",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "avamantha",
+      "iast": "avamantha",
+      "devanagari": "अवमन्थ",
+      "alternates": [
+        "avamanthaḥ"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "14",
+          "verse": "8-9 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "33",
+          "verse": "12-13 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "101",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "ashthilika",
+      "iast": "aṣṭhīlikā",
+      "devanagari": "अष्ठीलिका",
+      "alternates": [
+        "asthilika"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "14",
+          "verse": "5 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "33",
+          "verse": "16 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "117",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "gilayu",
+      "iast": "gilāyu",
+      "devanagari": "गिलायु",
+      "alternates": [
+        "gilāyuḥ",
+        "gilayu"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-ent",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "16",
+          "verse": "58 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "21",
+          "verse": "50 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "356",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "mudhagarbha",
+      "iast": "mūḍhagarbha",
+      "devanagari": "मूढगर्भ",
+      "alternates": [
+        "mūḍhagarbhaḥ",
+        "mudhagarbha"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "8",
+          "verse": "3 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "8",
+          "verse": "4-5 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Chikitsasthana",
+          "chapter": "15",
+          "verse": "4 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "825",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "mridita",
+      "iast": "mṛdita",
+      "devanagari": "मृदित",
+      "alternates": [
+        "mṛditaḥ",
+        "mrdita"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "14",
+          "verse": "7 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "33",
+          "verse": "16 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "830",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "nigamana",
+      "iast": "nigamana",
+      "devanagari": "निगमन",
+      "alternates": [
+        "nigamanam"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "31 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "545",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "nigrahasthana",
+      "iast": "nigrahasthāna",
+      "devanagari": "निग्रहस्थान",
+      "alternates": [
+        "nigrahasthānam",
+        "nigrahasthana"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "65 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "546",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "nirdesha",
+      "iast": "nirdeśa",
+      "devanagari": "निर्देश",
+      "alternates": [
+        "nirdeśaḥ",
+        "nirdesa"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "65",
+          "verse": "13 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Siddhisthana",
+          "chapter": "12",
+          "verse": "42 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "555",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "nirnaya",
+      "iast": "nirṇaya",
+      "devanagari": "निर्णय",
+      "alternates": [
+        "nirṇayaḥ",
+        "nirnaya"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "65",
+          "verse": "25-26 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Siddhisthana",
+          "chapter": "12",
+          "verse": "42 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "555",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "paramada",
+      "iast": "paramada",
+      "devanagari": "परमद",
+      "alternates": [
+        "paramadaḥ"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "47",
+          "verse": "19-20 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "47",
+          "verse": "17 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "587",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "parihara",
+      "iast": "parihāra",
+      "devanagari": "परिहार",
+      "alternates": [
+        "parihāraḥ",
+        "parihara"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "60 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "605",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "phanta",
+      "iast": "phāṇṭa",
+      "devanagari": "फाण्ट",
+      "alternates": [
+        "phāṇṭam",
+        "phanta"
+      ],
+      "category": "term with official codes",
+      "family": "preparations",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "4",
+          "verse": "7 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "718",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "pratijna",
+      "iast": "pratijñā",
+      "devanagari": "प्रतिज्ञा",
+      "alternates": [
+        "pratijna"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "30 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "31 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "665",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "pratijnahani",
+      "iast": "pratijñāhāni",
+      "devanagari": "प्रतिज्ञाहानि",
+      "alternates": [
+        "pratijñāhāniḥ",
+        "pratijnahani"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "61 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "65 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "665",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "pratishthapana",
+      "iast": "pratiṣṭhāpanā",
+      "devanagari": "प्रतिष्ठापना",
+      "alternates": [
+        "pratisthapana"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "32 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "671",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "pratyanuyoga",
+      "iast": "pratyanuyoga",
+      "devanagari": "प्रत्यनुयोग",
+      "alternates": [
+        "pratyanuyogaḥ"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "52-53 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "664",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "prayojana",
+      "iast": "prayojana",
+      "devanagari": "प्रयोजन",
+      "alternates": [
+        "prayojanam"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "44 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "688",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "pushkarika",
+      "iast": "puṣkarikā",
+      "devanagari": "पुष्करिका",
+      "alternates": [
+        "puskarika"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "14",
+          "verse": "9-10 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "33",
+          "verse": "14-15 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "639",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "panavibhrama",
+      "iast": "pānavibhrama",
+      "devanagari": "पानविभ्रम",
+      "alternates": [
+        "pānavibhramaḥ",
+        "panavibhrama"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "47",
+          "verse": "21-22 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "47",
+          "verse": "17 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "613",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "raktatisara",
+      "iast": "raktātisāra",
+      "devanagari": "रक्तातिसार",
+      "alternates": [
+        "raktātisāraḥ",
+        "raktatisara"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Chikitsasthana",
+          "chapter": "19",
+          "verse": "69-70 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "40",
+          "verse": "116-117 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "862",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "samuchchaya",
+      "iast": "samuccaya",
+      "devanagari": "समुच्चय",
+      "alternates": [
+        "samuccayaḥ"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "65",
+          "verse": "38 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Siddhisthana",
+          "chapter": "12",
+          "verse": "44 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1165",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "samnyasa",
+      "iast": "saṃnyāsa",
+      "devanagari": "संन्यास",
+      "alternates": [
+        "saṃnyāsaḥ",
+        "samnyasa"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "24",
+          "verse": "42-44 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "19",
+          "verse": "4 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1148",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "samshaya",
+      "iast": "saṃśaya",
+      "devanagari": "संशय",
+      "alternates": [
+        "saṃśayaḥ",
+        "samsaya"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "43 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "65",
+          "verse": "32 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1117",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "siddhanta",
+      "iast": "siddhānta",
+      "devanagari": "सिद्धान्त",
+      "alternates": [
+        "siddhāntaḥ",
+        "siddhanta"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "37 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1216",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "svarasa",
+      "iast": "svarasa",
+      "devanagari": "स्वरस",
+      "alternates": [
+        "svarasaḥ"
+      ],
+      "category": "term with official codes",
+      "family": "preparations",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "4",
+          "verse": "7 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1276",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "uddesha",
+      "iast": "uddeśa",
+      "devanagari": "उद्देश",
+      "alternates": [
+        "uddeśaḥ",
+        "uddesa"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "65",
+          "verse": "12 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Siddhisthana",
+          "chapter": "12",
+          "verse": "42 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "188",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "upanaya",
+      "iast": "upanaya",
+      "devanagari": "उपनय",
+      "alternates": [
+        "upanayaḥ"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "31 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "201",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "upalambha",
+      "iast": "upālambha",
+      "devanagari": "उपालम्भ",
+      "alternates": [
+        "upālambhaḥ",
+        "upalambha"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "59 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "214",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "uttama",
+      "iast": "uttamā",
+      "devanagari": "उत्तमा",
+      "alternates": [
+        "uttama"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "14",
+          "verse": "11 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "33",
+          "verse": "14 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "177",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "uttara",
+      "iast": "uttara",
+      "devanagari": "उत्तर",
+      "alternates": [
+        "uttaram"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "36 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "178",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "viddha",
+      "iast": "viddha",
+      "devanagari": "विद्ध",
+      "alternates": [
+        "viddhaḥ"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-injury",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Chikitsasthana",
+          "chapter": "2",
+          "verse": "19-20 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "26",
+          "verse": "4 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Chikitsasthana",
+          "chapter": "2",
+          "verse": "9 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "966",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "vidradhika",
+      "iast": "vidradhikā",
+      "devanagari": "विद्रधिका",
+      "alternates": [
+        "vidradhika"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "6",
+          "verse": "19 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "6",
+          "verse": "14 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "967",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "vikalpana",
+      "iast": "vikalpana",
+      "devanagari": "विकल्पन",
+      "alternates": [
+        "vikalpanam"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "65",
+          "verse": "39 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Siddhisthana",
+          "chapter": "12",
+          "verse": "44 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "955",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "viparyaya",
+      "iast": "viparyaya",
+      "devanagari": "विपर्यय",
+      "alternates": [
+        "viparyayaḥ"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "65",
+          "verse": "21 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Siddhisthana",
+          "chapter": "12",
+          "verse": "43 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "974",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "vitanda",
+      "iast": "vitaṇḍā",
+      "devanagari": "वितण्डा",
+      "alternates": [
+        "vitanda"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Vimanasthana",
+          "chapter": "8",
+          "verse": "28 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "962",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "vyakhyana",
+      "iast": "vyākhyāna",
+      "devanagari": "व्याख्यान",
+      "alternates": [
+        "vyākhyānam",
+        "vyakhyana"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "65",
+          "verse": "33 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Siddhisthana",
+          "chapter": "12",
+          "verse": "43 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1036",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "vakyashesha",
+      "iast": "vākyaśeṣa",
+      "devanagari": "वाक्यशेष",
+      "alternates": [
+        "vākyaśeṣaḥ",
+        "vakyasesa"
+      ],
+      "category": "term with official codes",
+      "family": "debate-method",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Uttaratantra",
+          "chapter": "65",
+          "verse": "19 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Siddhisthana",
+          "chapter": "12",
+          "verse": "42 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "936",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "vrinda",
+      "iast": "vṛnda",
+      "devanagari": "वृन्द",
+      "alternates": [
+        "vṛndaḥ",
+        "vrnda"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-ent",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "16",
+          "verse": "56 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "21",
+          "verse": "46 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1011",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "shataponaka",
+      "iast": "śataponaka",
+      "devanagari": "शतपोनक",
+      "alternates": [
+        "śataponakaḥ",
+        "sataponaka"
+      ],
+      "category": "roga (named disorder)",
+      "family": "roga-general",
+      "status": "verified",
+      "verifiedOn": "2026-12-14",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "14",
+          "verse": "12 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Ashtanga Hridaya",
+          "sthana": "Uttarasthana",
+          "chapter": "33",
+          "verse": "22 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/astangahrdayasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Nidanasthana",
+          "chapter": "4",
+          "verse": "3 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1049",
+        "col": "3"
+      },
+      "senseNote": "Suśruta also gives the name to the vāta kind of bhagandara, the sense Monier-Williams gives; the codes below are for the śūka disorder."
     }
   ]
 }
