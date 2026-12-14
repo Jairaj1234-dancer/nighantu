@@ -6,15 +6,15 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Single-Herbs"
 group: "General-Herbs"
-answer: "Vanapsa (Viola odorata L.) is a plant drug, also called Nilapuspa and Banaphsa, from the Violaceae family."
-botanical: "Viola odorata L."
+answer: "Vanapsa (Viola pilosa Wall., the plant the Ayurvedic Formulary of India, Part II names for Banafsa) is a plant drug, also called Nilapuspa and Banaphsa, from the Violaceae family."
+botanical: "Viola pilosa Wall."
 family: "Violaceae"
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Not in WHO monographs; recognized in Unani Pharmacopoeia (as Banafsha); listed in traditional Persian, European, and Indian medicine systems"
-aliases: ["Viola odorata L."]
+whoStatus: "Not in WHO monographs. The Ayurvedic Formulary of India, Part II (list of drugs of plant origin used in the formulations, item 170) names Banafsa (gula, the flower) as Viola pilosa Wall. The Glossary of Indian Medicinal Plants (CSIR, 1956) gives the names Banafsha and Nilapushpa under Viola odorata L., the species the studies below examine. Recognized in Unani Pharmacopoeia (as Banafsha)."
+aliases: ["Viola pilosa Wall."]
 tags: ["ayurveda", "herb", "single-herb", "general-herbs", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part II", "Glossary of Indian Medicinal Plants (CSIR, 1956)"]
 productHints: []
 words: 651
 srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Vanapsa/meta-analysis.md"
@@ -24,7 +24,7 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Vanapsa/meta-analysis.md"
 | Language | Name |
 |----------|------|
 | English | Vanapsa |
-| Latin/Botanical | *Viola odorata L.* |
+| Latin/Botanical | *Viola pilosa* Wall. (Ayurvedic Formulary of India, Part II, list of drugs of plant origin, item 170); the CSIR Glossary (1956) gives Banafsha under *Viola odorata* L. |
 
 ## Key Phytochemical Constituents
 
