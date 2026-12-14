@@ -225,7 +225,7 @@ function recipeTwin(rec: any): string {
     }),
     '',
     ...(steps.length ? ['## Preparation, in our own words', '', ...steps.map((s, i) => `${i + 1}. ${s}`), ''] : []),
-    ...(fact(rec, 'indication') ? ['## What the text gives it for', '', fact(rec, 'indication'), '', 'This reports the classical text. It is not a statement that the recipe works for any condition, and no dose is given here.', ''] : []),
+    ...(fact(rec, 'indication') ? ['## What the text gives it for', '', fact(rec, 'indication'), '', 'This reports the classical text. It is not a statement that the recipe works for any condition. Nighantu gives no dose advice; quantities are those the text states for preparing the recipe.', ''] : []),
     ...((d.sourceNotes ?? []).length ? ['## Reading notes', '', ...d.sourceNotes.map((n: string) => `- ${n}`), ''] : []),
     '---',
     '',

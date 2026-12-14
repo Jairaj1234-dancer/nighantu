@@ -70,7 +70,7 @@
             "group": "Metal and the liquids it is quenched in",
             "name": "lāvaṇa",
             "quantity": "not stated",
-            "note": "saline liquid; the words kṣāre ca lāvaṇe may also be read as one salt alkali"
+            "note": "saline liquid; the wording may also be read as one salt alkali"
           },
           {
             "n": 6,
@@ -4497,7 +4497,7 @@
     },
     "links": {},
     "sourceNotes": [
-      "The verse sets the cooking in a kaṃsa of the decoction (kaṣāye kaṃse) and gives a hundred of abhayā and of jaggery (abhayānāṃ ca śataṃ guḍasya); the hundred is read as applying to both, the abhayā by count. The unit for the jaggery is not stated.",
+      "The verse sets the cooking in one kaṃsa of the decoction and gives a hundred (śata) of abhayā and of jaggery; the hundred is read as applying to both, the abhayā by count. The unit for the jaggery is not stated.",
       "The verse goes on to say how much is taken at a time; that amount is not given here."
     ],
     "codes": [],
@@ -4802,7 +4802,7 @@
       },
       {
         "field": "indication",
-        "value": "The text gives it for śopha, and says the ariṣṭas named for arśas and pāṇḍu are also of use in śopha.",
+        "value": "The text says it overcomes the same disorders as Punarnavādyariṣṭa, the ariṣṭa just before it (Cikitsāsthāna 12.37 to 38), and says the ariṣṭas named for arśas and pāṇḍu are also of use in śopha.",
         "src": "sarit-caraka",
         "loc": "Carakasaṃhitā, Cikitsāsthāna 12, verses 39-40 (SARIT ids Ca.6.12.39 to Ca.6.12.40)"
       }
@@ -7646,7 +7646,7 @@
       },
       {
         "field": "indication",
-        "value": "The text names it for the group of disorders discussed in the chapter, and says even one who is well may take it for a month to keep them from arising.",
+        "value": "The text says it overcomes a host of disorders, and says even one who is well may take it for a month to keep the disorders named in the chapter from arising.",
         "src": "sarit-caraka",
         "loc": "Carakasaṃhitā, Cikitsāsthāna 15, verses 160-162 (SARIT ids Ca.6.15.160 to Ca.6.15.162)"
       }

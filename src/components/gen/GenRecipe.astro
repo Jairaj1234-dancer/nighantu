@@ -6,7 +6,7 @@
  * The page reports the recipe as the text gives it: where it stands (sthana, chapter, verse range),
  * the ingredient rows and preparation steps in our own words with quantities as the text states
  * them, and what the text gives it for, attributed to the text. No verse text is quoted and no dose
- * is given. A block with nothing in it is not printed.
+ * advice is given. A block with nothing in it is not printed.
  */
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../Crumbs.astro';
@@ -145,7 +145,7 @@ const groups = [
     <>
       <h2 id="as-given">What the text gives it for</h2>
       <p>{indication}</p>
-      <p class="meta">This reports the classical text. It is not a statement that the recipe works for any condition, and no dose is given here.</p>
+      <p class="meta">This reports the classical text. It is not a statement that the recipe works for any condition. Nighantu gives no dose advice; quantities are those the text states for preparing the recipe.</p>
     </>
   )}
 
