@@ -6,7 +6,7 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Single-Herbs"
 group: "Kidney-Urinary"
-answer: "Kasheruka is the rhizome of Scirpus kysoor, family Cyperaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet and astringent (Madhura, Kashaya rasa), heavy (Guru guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka)."
+answer: "Kasheruka (water chestnut in English) is the rhizome of Scirpus kysoor, family Cyperaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet and astringent (Madhura, Kashaya rasa), heavy (Guru guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka)."
 botanical: "Scirpus kysoor"
 family: "Cyperaceae"
 sanskrit: ""
@@ -23,7 +23,7 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/Kidney-Urinary/Kasheruka/meta-analysis.md"
 
 | Language | Name |
 |----------|------|
-| English | Kasheruka |
+| English | Water chestnut (Ayurvedic Pharmacopoeia of India, Part I, Vol. I, Kaseru) |
 
 ## Ayurvedic pharmacology (Dravyaguna)
 

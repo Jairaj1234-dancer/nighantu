@@ -20,6 +20,7 @@
  *     - the rasa, guna, virya and vipaka are re-read from the monograph's PROPERTIES AND ACTION block
  *       by the parser below and must equal the recorded values, and each must appear in the text;
  *     - a WHO citation must match src/data/who-monographs.json;
+ *     - an English name (`english`) must be printed in the same monograph's text;
  *     - a disagreement record must match identity.json `textsDiffer`;
  *     - an AFI-based record's quoted phrases must be in the AFI text, and so must the quotes of any
  *       other record that adds an AFI sentence;
@@ -167,6 +168,17 @@ function gate(slug, rec) {
   if (rec.basis !== 'afi') {
     for (const q of rec.afi?.quotes ?? []) if (!afi.includes(q)) out.push(`AFI text lacks "${q}"`);
     if (rec.afi && /Formulary of India/.test(a) === false) out.push('record carries AFI quotes but the text does not cite the AFI');
+  }
+
+  // A record may give the English name the monograph prints in its SYNONYMS block. The name must be
+  // in that monograph's text (read from its opening sentence on) and the answer must give it as
+  // "<name> in English".
+  if (rec.english) {
+    const norm = (s) => String(s).toLowerCase().replace(/[-\s]+/g, ' ').trim();
+    const sentence = identity[slug]?.api?.sentence ?? rec.api?.sentence;
+    const at = api.indexOf(String(sentence ?? '').replace(/\s+/g, ' ').slice(0, 60));
+    if (at < 0 || !norm(api.slice(at, at + 2500)).includes(norm(rec.english))) out.push(`English name "${rec.english}" not in the monograph text`);
+    if (!a.includes(`${rec.english} in English`)) out.push('text does not give the English name');
   }
 
   if (/\bWHO\b/.test(a)) {

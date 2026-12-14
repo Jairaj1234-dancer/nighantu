@@ -1013,7 +1013,7 @@
    ]
   },
   "badara": {
-   "answer": "Badara (Kola in Sanskrit) is the fruit pulp of Ziziphus mauritiana, family Rhamnaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as sweet, sour and astringent (Madhura, Amla, Kashaya rasa), heavy and unctuous (Guru, Snigdha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Badarah.",
+   "answer": "Badara (Kola in Sanskrit, jujube in English) is the fruit pulp of Ziziphus mauritiana, family Rhamnaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as sweet, sour and astringent (Madhura, Amla, Kashaya rasa), heavy and unctuous (Guru, Snigdha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Badarah.",
    "basis": "api-identity",
    "api": {
     "volume": "III",
@@ -1043,7 +1043,8 @@
      "volume": "III",
      "part": "fruit pulp"
     }
-   ]
+   ],
+   "english": "jujube"
   },
   "bakuchi": {
    "answer": "Bakuchi is the fruit of Psoralea corylifolia, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and pungent (Tikta, Katu rasa), dry (Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Avalguja.",
@@ -1279,7 +1280,7 @@
    ]
   },
   "bimbi": {
-   "answer": "Bimbi is Coccinia grandis (older name Coccinia indica), family Cucurbitaceae; the Ayurvedic Pharmacopoeia of India has monographs on its whole plant (Part I, Vol. III) and leaf (Vol. VI). The Pharmacopoeia records the whole plant as bitter and sweet (Tikta, Madhura rasa), heavy and dry (Guru, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Bimbaphalam.",
+   "answer": "Bimbi (ivy gourd in English) is Coccinia grandis (older name Coccinia indica), family Cucurbitaceae; the Ayurvedic Pharmacopoeia of India has monographs on its whole plant (Part I, Vol. III) and leaf (Vol. VI). The Pharmacopoeia records the whole plant as bitter and sweet (Tikta, Madhura rasa), heavy and dry (Guru, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Bimbaphalam.",
    "basis": "api-identity",
    "api": {
     "volume": "III",
@@ -1312,7 +1313,8 @@
      "volume": "VI",
      "part": "leaf"
     }
-   ]
+   ],
+   "english": "ivy gourd"
   },
   "bitter-gourd": {
    "answer": "Bitter Gourd (Karavallaka in Sanskrit) is the fresh fruit of Momordica charantia, family Cucurbitaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as bitter and pungent (Tikta, Katu rasa), light (Laghu guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). WHO publishes a monograph on it (Fructus Momordicae, WHO monographs on selected medicinal plants, Vol. 4). It is also called Karavellam.",
@@ -3609,7 +3611,7 @@
    ]
   },
   "kadali": {
-   "answer": "Kadali is Musa paradisiaca, family Musaceae; the Ayurvedic Pharmacopoeia of India has monographs on its rhizome (Part I, Vol. III) and flower (Vol. IV). The Pharmacopoeia records the rhizome as sweet and astringent (Madhura, Kashaya rasa), cold, heavy and dry (Shita, Guru, Ruksha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Ambusara.",
+   "answer": "Kadali (banana in English) is Musa paradisiaca, family Musaceae; the Ayurvedic Pharmacopoeia of India has monographs on its rhizome (Part I, Vol. III) and flower (Vol. IV). The Pharmacopoeia records the rhizome as sweet and astringent (Madhura, Kashaya rasa), cold, heavy and dry (Shita, Guru, Ruksha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Ambusara.",
    "basis": "api-identity",
    "api": {
     "volume": "III",
@@ -3643,7 +3645,8 @@
      "volume": "IV",
      "part": "flower"
     }
-   ]
+   ],
+   "english": "banana"
   },
   "kadali-pushpa": {
    "answer": "Kadali Pushpa is the flower of Musa paradisiaca, family Musaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as astringent, sweet and bitter (Kashaya, Madhura, Tikta rasa), soft (Mridu guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka).",
@@ -4153,7 +4156,7 @@
    ]
   },
   "kasheruka": {
-   "answer": "Kasheruka is the rhizome of Scirpus kysoor, family Cyperaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet and astringent (Madhura, Kashaya rasa), heavy (Guru guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka).",
+   "answer": "Kasheruka (water chestnut in English) is the rhizome of Scirpus kysoor, family Cyperaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as sweet and astringent (Madhura, Kashaya rasa), heavy (Guru guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka).",
    "basis": "api-identity",
    "api": {
     "volume": "I",
@@ -4179,7 +4182,8 @@
      "volume": "I",
      "part": "rhizome"
     }
-   ]
+   ],
+   "english": "water chestnut"
   },
   "kataka": {
    "answer": "Kataka is the seed of Strychnos potatorum, family Loganiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as sweet, bitter and astringent (Madhura, Tikta, Kashaya rasa), heavy and cold (Guru, Shita guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Nirmali.",
@@ -4660,7 +4664,7 @@
    ]
   },
   "lasuna": {
-   "answer": "Lasuna is the bulb of Allium sativum, family Amaryllidaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as pungent and sweet (Katu, Madhura rasa), heavy, unctuous, sharp, mobile and slimy (Guru, Snigdha, Tikshna, Sara, Picchila guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). WHO publishes a monograph on it (Bulbus Allii Sativi, WHO monographs on selected medicinal plants, Vol. 1).",
+   "answer": "Lasuna (garlic in English) is the bulb of Allium sativum, family Amaryllidaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as pungent and sweet (Katu, Madhura rasa), heavy, unctuous, sharp, mobile and slimy (Guru, Snigdha, Tikshna, Sara, Picchila guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). WHO publishes a monograph on it (Bulbus Allii Sativi, WHO monographs on selected medicinal plants, Vol. 1).",
    "basis": "api-identity",
    "api": {
     "volume": "III",
@@ -4700,7 +4704,8 @@
      "volume": "III",
      "part": "bulb"
     }
-   ]
+   ],
+   "english": "garlic"
   },
   "lata-kasturi": {
    "answer": "Lata Kasturi (Kasturilatika in Sanskrit) is the seed of Abelmoschus moschatus (older name Hibiscus abelmoschus), family Malvaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as pungent, bitter and sweet (Katu, Tikta, Madhura rasa), light (Laghu guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Latakasturika and Muskadana.",
