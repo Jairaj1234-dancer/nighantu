@@ -6,13 +6,13 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Single-Herbs"
 group: "General-Herbs"
-answer: "Varshabhu (Trianthema portulacastrum L. (primary identity); also associated with Boerhavia erecta L.) is a plant drug, from the Aizoaceae (Trianthema) / Nyctaginaceae (Boerhavia) family."
-botanical: "Trianthema portulacastrum L. (primary identity); also associated with Boerhavia erecta L."
-family: "Aizoaceae (Trianthema) / Nyctaginaceae (Boerhavia)"
+answer: "Varshabhu (Trianthema portulacastrum L.) is a plant drug from the Aizoaceae family. The Ayurvedic Pharmacopoeia of India, Part I, Vol IV, monograph 64 gives Varsabhu (root) as Trianthema portulacastrum."
+botanical: "Trianthema portulacastrum L."
+family: "Aizoaceae"
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Not in WHO monographs under the name Varshabhu; Boerhavia diffusa (Punarnava) has better documentation in Ayurvedic Pharmacopoeia of India; taxonomic identity of Varshabhu remains debated among Ayurvedic scholars"
-aliases: ["Trianthema portulacastrum L. (primary identity); also associated with Boerhavia erecta L."]
+whoStatus: "Not in WHO monographs under the name Varshabhu. The Ayurvedic Pharmacopoeia of India, Part I, Vol IV, monograph 64 gives Varsabhu (root) as Trianthema portulacastrum Linn.; Vol VI has a separate monograph, Laghupatra varsabhu, for Trianthema decandra."
+aliases: ["Trianthema portulacastrum L."]
 tags: ["ayurveda", "herb", "single-herb", "general-herbs", "rasayana", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
 productHints: []
@@ -24,11 +24,10 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Varshabhu/meta-analysis.md"
 | Language | Name |
 |----------|------|
 | English | Varshabhu |
-| Latin/Botanical | *Trianthema portulacastrum L. (primary identity); also associated with Boerhavia erecta L.* |
+| Latin/Botanical | *Trianthema portulacastrum* L. |
 
 ## Key Phytochemical Constituents
 
-- Punarnavine and related [alkaloids](/glossary/compounds-1-a/#alkaloids) (Boerhavia species)
 - [Ecdysterone](/glossary/compounds-d-g/#ecdysterone) (insect molting hormone analog)
 - Trianthenol
 - [Flavonoids](/reference/flavonoids/), phenolics, and [saponins](/reference/saponins/)
@@ -37,7 +36,6 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Varshabhu/meta-analysis.md"
 
 ## How does it work?
 
-- [Diuretic](/reference/diuretic/) activity through punarnavine-mediated modulation of renal tubular sodium-[potassium](/glossary/compounds-o-q/#potassium) ATPase
 - [Hepatoprotective](/reference/hepatoprotective/) effect via [antioxidant](/reference/antioxidant/) enzyme restoration and membrane stabilization against chemical toxins
 - Anti-inflammatory mechanism through inhibition of COX-2, LOX, and NF-kB signaling pathways
 - [Immunomodulatory](/reference/immunomodulatory/) action through macrophage activation and complement system modulation
@@ -53,17 +51,12 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Varshabhu/meta-analysis.md"
 
 ## What do recent studies show?
 
-- Patil KS, Bhalsing SR 2016. [Ethnomedicinal uses, phytochemistry and pharmacological properties of the genus Boerhavia](https://pubmed.ncbi.nlm.nih.gov/26844923/). *Journal of ethnopharmacology*. PMID [26844923](https://pubmed.ncbi.nlm.nih.gov/26844923/) · [doi:10.1016/j.jep.2016.01.042](https://doi.org/10.1016/j.jep.2016.01.042)  
-  Reviewed 46 compounds isolated from Boerhavia erecta; documented anti-inflammatory, [anticancer](/reference/anticancer/), hepatoprotective, [antidiabetic](/reference/antidiabetic/), and antibacterial activities across the genus.
-- Patel N, Mishra R, Rajput D and others 2025. [A comprehensive review of the phytochemistry, pharmacology, pharmacokinetics, and green nanotechnological significance of Boerhavia diffusa Linn](https://pubmed.ncbi.nlm.nih.gov/40334820/). *Fitoterapia*. PMID [40334820](https://pubmed.ncbi.nlm.nih.gov/40334820/) · [doi:10.1016/j.fitote.2025.106599](https://doi.org/10.1016/j.fitote.2025.106599)  
-  Comprehensive review documenting punarnavine and other alkaloids, flavonoids, phenolics, and saponins as key constituents with diverse pharmacological activities.
-
-*Only studies that could be traced to a published paper are listed here. An absence here means we could not identify the source, not that no work exists.*
+*No study for this section could be traced to a published paper. An absence here means we could not identify the source, not that no work exists.*
 
 ## Recent safety updates
 
 - Identity confusion exists between Trianthema portulacastrum and Boerhavia species in the market; correct botanical identification is essential before use
-- Trianthema portulacastrum in excess may cause hepatotoxicity; Boerhavia species are generally safer with established rasayana use; pregnant women should avoid both species
+- Trianthema portulacastrum in excess may cause hepatotoxicity; pregnant women should avoid it
 
 ## Dosage forms and preparation
 
