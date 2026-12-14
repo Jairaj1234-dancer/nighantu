@@ -31,15 +31,20 @@ const { modified } = pageDates('text', `${t.slug}/${c.sthana}/${c.n}`);
 const sthana = t.sthanas.find((s: any) => s.name === c.sthanaName);
 /** A work kept only in part may give its own chapter count per section (sectionTotals). */
 const ofTotal = src.sectionTotals?.[c.sthana] ?? sthana?.chapters.length;
-const loc = `${P} ${c.abbr} ${c.n}`;
+/** A flat work is cited by chapter and verse alone (Cd 1.5), with no section abbreviation. */
+const locOf = (x: any) => (flat ? `${P} ${x.n}` : `${P} ${x.abbr} ${x.n}`);
+const loc = locOf(c);
+/** The word after the chapter name: Adhyāya unless the chapter file's names already carry their own (Jvarādhikāra). */
+const SFX = src.titleSuffix ?? ' Adhyāya';
 const name = c.iast.replace(/ Adhyāya$/, '');
+const title = `${name}${SFX}`;
 const topics = c.topics ?? [];
 const padas: number[] = c.padaVerses ? c.padaVerses.map((_: number, i: number) => i + 1) : [];
 const range = (x: any) => (x.from === x.to ? `${U.one} ${x.from}` : `${U.many} ${x.from} to ${x.to}`);
 const named = c.named ?? [];
 const cited = c.citedBy ?? [];
 const scan = src.loc ? null : t.editions?.find((e: any) => e.year === '1941');
-const description = `${name} Adhyāya, ${flat ? '' : `${c.sthanaName} `}chapter ${c.n} of the ${t.title} (${loc}): ${c.gap?.count ?? c.verses} ${U.many}, ${topics.length} topics with ${U.one} ranges${cited.length ? `, ${cited.length} pages that cite it` : ''}, and where to read it.`;
+const description = `${title}, ${flat ? '' : `${c.sthanaName} `}chapter ${c.n} of the ${t.title} (${loc}): ${c.gap?.count ?? c.verses} ${U.many}, ${topics.length} topics with ${U.one} ranges${cited.length ? `, ${cited.length} pages that cite it` : ''}, and where to read it.`;
 
 const jsonld = [
   {
@@ -68,21 +73,21 @@ const jsonld = [
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     url: abs(canonical),
-    name: `${name} Adhyāya`,
+    name: title,
     dateModified: modified,
     inLanguage: 'en',
   },
 ];
 ---
-<Base title={`${name} Adhyāya (${t.title}, ${c.sthanaName} ${c.n}): ${U.many} and topics · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+<Base title={`${title} (${t.title}, ${c.sthanaName} ${c.n}): ${U.many} and topics · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
   <Crumbs trail={[{ label: 'Classical texts', href: '/chronology/' }, { label: t.title, href: `/text/${t.slug}/` }, { label: `${c.sthanaName} ${c.n}` }]} />
   <div class="chapter-hub" data-gen="chapter">
-  <h1 lang="sa-Latn">{name} Adhyāya</h1>
-  <p class="binomial"><span class="deva" lang="sa">{c.devanagari}</span> · {t.title}, {c.sthanaName}, chapter {c.n}{ofTotal && ` of ${ofTotal}`}</p>
+  <h1 lang="sa-Latn">{title}</h1>
+  {flat ? <p class="binomial"><span class="deva" lang="sa">{c.devanagari}</span>{` · ${t.title}, ${c.sthanaName.toLowerCase()} ${c.n} of ${ofTotal}`}</p> : <p class="binomial"><span class="deva" lang="sa">{c.devanagari}</span> · {t.title}, {c.sthanaName}, chapter {c.n}{ofTotal && ` of ${ofTotal}`}</p>}
 
   <p class="answer">
     The <span lang="sa-Latn">{name}</span> is chapter {c.n} of {flat ? <>the {t.title}</> : <>the <span lang="sa-Latn">{c.sthanaName}</span> of the {t.title}</>},
-    cited as {loc}. In the SARIT e-text of {src.editionShort ?? 'the 1941 edition'} {c.gap ? <>its {U.many} are numbered up to {c.verses}, but numbers {c.gap.from} to {c.gap.to} are absent, so the chapter has {c.gap.count}</> : `it runs to ${c.verses} ${U.many}`}{padas.length > 0 && <>, in {padas.length} quarters (pāda) numbered separately</>}.
+    cited as {loc}. In the SARIT e-text of {src.editionShort ?? 'the 1941 edition'} {c.gap?.skip ? `its ${U.many} are numbered up to ${c.verses}, but the printed numbering skips ${c.gap.from}, so the chapter has ${c.gap.count} ${U.many}` : c.gap ? <>its {U.many} are numbered up to {c.verses}, but numbers {c.gap.from} to {c.gap.to} are absent, so the chapter has {c.gap.count}</> : `it runs to ${c.verses} ${U.many}`}{padas.length > 0 && <>, in {padas.length} quarters (pāda) numbered separately</>}.
     {c.summary}
   </p>
 
@@ -90,10 +95,10 @@ const jsonld = [
     <caption>Key facts</caption>
     <tbody>
       <tr><th scope="row">Text</th><td><a href={rel(`/text/${t.slug}/`)}>{t.title}</a> (<span lang="sa-Latn">{t.iast}</span>)</td></tr>
-      <tr><th scope="row">{sectionWord}</th><td><span lang="sa-Latn">{c.sthanaName}</span>, chapter {c.n}{ofTotal && ` of ${ofTotal}`}</td></tr>
+      {flat ? <tr><th scope="row">{c.sthanaName}</th><td>{`${c.n} of ${ofTotal}`}</td></tr> : <tr><th scope="row">{sectionWord}</th><td><span lang="sa-Latn">{c.sthanaName}</span>, chapter {c.n}{ofTotal && ` of ${ofTotal}`}</td></tr>}
       <tr><th scope="row">Chapter name</th><td><span lang="sa-Latn">{c.iast}</span> <span class="deva" lang="sa">{c.devanagari}</span><span class="date-src">Name from the {c.nameBasis}.</span></td></tr>
       {c.padaNames && <tr><th scope="row">Quarters</th><td>{c.padaNames.map((p: string, i: number) => <>{i > 0 && ', '}{i + 1}. <span lang="sa-Latn">{p}</span></>)}</td></tr>}
-      <tr><th scope="row">{cap(U.many)}</th><td>{c.verses}{c.gap && ` (${c.gap.count} numbered; ${c.gap.from} to ${c.gap.to} absent)`}{c.padaVerses && <> ({c.padaVerses.map((v: number, i: number) => `pāda ${i + 1}: ${v}`).join(', ')})</>}<span class="date-src">{src.countNote ?? 'Last verse number in the SARIT TEI e-text, which follows the 1941 Nirnaya Sagar edition. Other printings number some verses differently.'}</span></td></tr>
+      <tr><th scope="row">{cap(U.many)}</th><td>{c.verses}{c.gap && (c.gap.skip ? ` (${c.gap.count} verses; the printed numbering skips ${c.gap.from})` : ` (${c.gap.count} numbered; ${c.gap.from} to ${c.gap.to} absent)`)}{c.padaVerses && <> ({c.padaVerses.map((v: number, i: number) => `pāda ${i + 1}: ${v}`).join(', ')})</>}<span class="date-src">{src.countNote ?? 'Last verse number in the SARIT TEI e-text, which follows the 1941 Nirnaya Sagar edition. Other printings number some verses differently.'}</span></td></tr>
       <tr><th scope="row">Citation form</th><td>{loc}.1 to {loc}.{c.padaVerses ? `${c.padaVerses.length}.${c.padaVerses.at(-1)}` : c.verses}{c.padaVerses && ' (chapter.pāda.verse)'}</td></tr>
       {c.cso && <tr><th scope="row">Charaka Samhita Online</th><td><a href={c.cso.url} rel="noopener">{c.cso.title}</a>, DOI <a href={`https://doi.org/${c.cso.doi}`} rel="noopener">{c.cso.doi}</a></td></tr>}
     </tbody>
@@ -149,7 +154,7 @@ const jsonld = [
   <ul>
     {c.cso && <li><a href={c.cso.url} rel="noopener">Charaka Samhita Online: {c.cso.title}</a>, Sanskrit with an English translation and commentary, DOI <a href={`https://doi.org/${c.cso.doi}`} rel="noopener">{c.cso.doi}</a> <span class="muted">(CC BY-NC-SA; linked, not copied)</span></li>}
     <li><a href={src.sarit.url} rel="noopener">SARIT</a>: TEI e-text of the {src.edition} <span class="muted">({src.sarit.licence}; the source of the {U.one} count)</span></li>
-    {scan && <li><a href={scan.url} rel="noopener">Scan of the 1941 edition</a> with Cakrapāṇidatta's commentary <span class="muted">({scan.licence})</span></li>}
+    {scan && <li><a href={scan.url} rel="noopener">Scan of the 1941 edition</a> with Cakrapāṇidatta's commentary <span class="muted">({scan.licence})</span></li>}{(src.scans ?? []).map((x: any) => <li><a href={x.url} rel="noopener">{x.label}</a> <span class="muted">({x.note})</span></li>)}
   </ul>
 
   <p class="meta">{NL}{cap(U.one)} numbers follow the SARIT e-text. Cite the printed edition with them, because {U.one} numbers differ between
@@ -158,16 +163,16 @@ const jsonld = [
   </p>
 
   <p>
-    {prev && <a href={rel(`/text/${t.slug}/${prev.sthana}/${prev.n}/`)}>Previous: {P} {prev.abbr} {prev.n}, <span lang="sa-Latn">{prev.iast.replace(/ Adhyāya$/, '')}</span></a>}
+    {prev && (flat ? <a href={rel(`/text/${t.slug}/${prev.sthana}/${prev.n}/`)}>{`Previous: ${locOf(prev)}, `}<span lang="sa-Latn">{prev.iast}</span></a> : <a href={rel(`/text/${t.slug}/${prev.sthana}/${prev.n}/`)}>Previous: {P} {prev.abbr} {prev.n}, <span lang="sa-Latn">{prev.iast.replace(/ Adhyāya$/, '')}</span></a>)}
     {prev && next && ' · '}
-    {next && <a href={rel(`/text/${t.slug}/${next.sthana}/${next.n}/`)}>Next: {P} {next.abbr} {next.n}, <span lang="sa-Latn">{next.iast.replace(/ Adhyāya$/, '')}</span></a>}
+    {next && (flat ? <a href={rel(`/text/${t.slug}/${next.sthana}/${next.n}/`)}>{`Next: ${locOf(next)}, `}<span lang="sa-Latn">{next.iast}</span></a> : <a href={rel(`/text/${t.slug}/${next.sthana}/${next.n}/`)}>Next: {P} {next.abbr} {next.n}, <span lang="sa-Latn">{next.iast.replace(/ Adhyāya$/, '')}</span></a>)}
   </p>
   <p><a href={rel(`/text/${t.slug}/#sthanas`)}>All chapters of the {t.title}</a>.</p>
 
   <aside class="cite" id="cite">
     <strong>How to cite</strong>
     Cite the {U.one} as {loc}.<i>{U.one}</i>{c.padaVerses && ' (with the pāda before the verse)'} and name the edition. For this page:
-    Age Ayurveda. &ldquo;{name} Adhyāya ({loc}).&rdquo; <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
+    Age Ayurveda. &ldquo;{title} ({loc}).&rdquo; <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
   </aside>
   </div>
   <p class="disclaimer">

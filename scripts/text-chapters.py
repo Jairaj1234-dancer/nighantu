@@ -7,6 +7,7 @@ Build the chapter records of the samhitas other than the Charaka, the data behin
   python3 scripts/text-chapters.py sushruta-samhita     -> src/data/texts/sushruta-samhita-chapters.json
   python3 scripts/text-chapters.py ashtanga-sangraha    -> src/data/texts/ashtanga-sangraha-chapters.json
   python3 scripts/text-chapters.py bhela-samhita        -> src/data/texts/bhela-samhita-chapters.json
+  python3 scripts/text-chapters.py chakradatta          -> src/data/texts/chakradatta-chapters.json
 
 With --fill-held the existing chapter file is kept as it is, and only chapters it holds that now pass every
 check (topic lines written since) are replaced by freshly built records, so published pages do not move.
@@ -197,6 +198,42 @@ BS_NAMES = {
     (8, 8): ('Daśavyāpadām Āsthāpanānuvāsanasiddhi', 'formula'),
 }
 
+# Chakradatta: the SARIT e-text numbers its 78 adhikāras but prints no names, so each name is read
+# from the 1888 Calcutta print (Jīvānanda Vidyāsāgara), at the matching section (topics-cd/names.tsv,
+# with the OCR line it rests on). A chapter whose name that print does not give stays unnamed.
+CD_PRINT = 'the 1888 Calcutta print of the Chakradatta edited by Jīvānanda Vidyāsāgara'
+CD_BASIS = {
+    'h': f'heading that opens the same section in {CD_PRINT} (the SARIT e-text numbers the chapter but gives no name)',
+    'r': f'running head of the same section in {CD_PRINT} (the SARIT e-text numbers the chapter but gives no name)',
+    'c': f'closing line of the same section in {CD_PRINT} (the SARIT e-text numbers the chapter but gives no name)',
+}
+
+TEXTS['chakradatta'] = {
+    'label': 'Chakradatta', 'code': 'Cd', 'sarit': 'cakradatta.xml', 'loc': 'Cd',
+    'title': 'Chakradatta', 'iast': 'Cakradatta',
+    'structure': 'flat', 'reader': 'printed', 'titleSuffix': '',
+    'rows': 'names-cd', 'topicsDir': 'topics-cd', 'minUnits': 10,
+    'sthanas': [('adhikara', 'Adhikāra', '')],
+    'unnamedLabel': 'name not given in the held 1888 print',
+    # Herb links: the plant's own page where the index would pick a part or product page first, and
+    # no link where the page's identity is not given or the word is a food, base or vegetable here.
+    'herbOverride': {'balā': 'bala', 'eraṇḍa': 'eranda'},
+    'noLink': {'sūryāvarta', 'tila', 'kulattha', 'ikṣu'},
+    'namesNote': 'The e-text numbers the chapters but prints no names, so each name is read from the 1888 Calcutta print edited by Jīvānanda Vidyāsāgara, where the same section opens or closes; each chapter page says where.',
+    'scans': [
+        {'url': 'https://archive.org/details/chakradattaofchakrapanditajivanandavidyasagar1888_599_s',
+         'label': 'Scan of the 1888 Calcutta print', 'note': 'ed. Jīvānanda Vidyāsāgara; public domain; the source of the chapter names'},
+        {'url': 'https://archive.org/details/b30095074',
+         'label': 'Scan of the 1893 Nirṇayasāgara edition', 'note': 'the edition behind the SARIT e-text, as its header records'},
+    ],
+    'edition': 'Hariprasāda Śarmā (ed.), Cakradatta with the Padārthabodhinī Hindi commentary of Ravidatta Śāstrī, Nirṇayasāgara Press, Mumbai, 1893',
+    'editionShort': 'the Nirṇayasāgara edition (1893)',
+    'countNote': 'Last printed verse number in the SARIT TEI e-text (SARIT and Dagmar Wujastyk, 2018, CC BY-SA 4.0), which follows the 1893 Nirṇayasāgara edition without its commentary. Other printings number some verses differently.',
+    'saritMeta': {'url': 'http://sarit.indology.info/', 'licence': 'CC BY-SA 4.0'},
+    'names': re.compile(r"(?!x)x"),
+    'sthanaRe': [],
+}
+
 BS_BASIS = {
     'formula': 'opening formula of the chapter, which the SARIT e-text places at the end of the chapter before it',
     'formula-ati': ('opening formula of the chapter, which the SARIT e-text places at the end of the chapter before it '
@@ -248,6 +285,16 @@ AS_UNREVIEWED = {
 
 def chapter_rows(cfg, sarit=None):
     """Chapter rows as {sthana_no, chapter_no, chapter_name_iast, verse_count, name_basis, note}."""
+    if cfg.get('rows') == 'names-cd':
+        out = []
+        tab = {int(r['n']): r for r in csv.DictReader(open(os.path.join(MEAS, cfg['topicsDir'], 'names.tsv'), encoding='utf-8'), delimiter='\t')}
+        for k in sorted(sarit, key=lambda k: tuple(int(x) for x in k.split('/'))):
+            si, n = (int(x) for x in k.split('/'))
+            r = tab.get(n, {})
+            nm = r.get('name_iast', '') if r.get('basis') in CD_BASIS else ''
+            out.append({'sthana_no': str(si), 'chapter_no': str(n), 'chapter_name_iast': nm,
+                        'verse_count': str(sarit[k]['verses']), 'name_basis': r.get('basis', '') if nm else '', 'note': ''})
+        return out
     if cfg.get('rows') == 'names':
         out = []
         for k in sorted(sarit, key=lambda k: tuple(int(x) for x in k.split('/'))):
@@ -279,7 +326,7 @@ CONS = {'kh': 'ख', 'gh': 'घ', 'ch': 'छ', 'jh': 'झ', 'ṭh': 'ठ', 'ḍh
         'n': 'न', 'p': 'प', 'b': 'ब', 'm': 'म', 'y': 'य', 'r': 'र', 'l': 'ल', 'v': 'व', 'ś': 'श', 'ṣ': 'ष', 's': 'स', 'h': 'ह'}
 VOW = {'ai': ('ऐ', 'ै'), 'au': ('औ', 'ौ'), 'ā': ('आ', 'ा'), 'ī': ('ई', 'ी'), 'ū': ('ऊ', 'ू'), 'ṝ': ('ॠ', 'ॄ'),
        'ṛ': ('ऋ', 'ृ'), 'ḷ': ('ऌ', 'ॢ'), 'a': ('अ', ''), 'i': ('इ', 'ि'), 'u': ('उ', 'ु'), 'e': ('ए', 'े'), 'o': ('ओ', 'ो')}
-MARK = {'ṃ': 'ं', 'ṁ': 'ं', 'ḥ': 'ः'}
+MARK = {'ṃ': 'ं', 'ṁ': 'ं', 'ḥ': 'ः', "'": 'ऽ'}
 
 
 def deva(s):
@@ -351,12 +398,73 @@ def text_of(e):
     return re.sub(r'\s+', ' ', ''.join(parts)).strip()
 
 
+DV_C = {'क': 'k', 'ख': 'kh', 'ग': 'g', 'घ': 'gh', 'ङ': 'ṅ', 'च': 'c', 'छ': 'ch', 'ज': 'j', 'झ': 'jh', 'ञ': 'ñ',
+        'ट': 'ṭ', 'ठ': 'ṭh', 'ड': 'ḍ', 'ढ': 'ḍh', 'ण': 'ṇ', 'त': 't', 'थ': 'th', 'द': 'd', 'ध': 'dh', 'न': 'n',
+        'प': 'p', 'फ': 'ph', 'ब': 'b', 'भ': 'bh', 'म': 'm', 'य': 'y', 'र': 'r', 'ल': 'l', 'व': 'v', 'श': 'ś',
+        'ष': 'ṣ', 'स': 's', 'ह': 'h', 'ळ': 'ḷ'}
+DV_V = {'अ': 'a', 'आ': 'ā', 'इ': 'i', 'ई': 'ī', 'उ': 'u', 'ऊ': 'ū', 'ऋ': 'ṛ', 'ॠ': 'ṝ', 'ऌ': 'ḷ', 'ए': 'e', 'ऐ': 'ai', 'ओ': 'o', 'औ': 'au'}
+DV_M = {'ा': 'ā', 'ि': 'i', 'ी': 'ī', 'ु': 'u', 'ू': 'ū', 'ृ': 'ṛ', 'ॄ': 'ṝ', 'ॢ': 'ḷ', 'े': 'e', 'ै': 'ai', 'ो': 'o', 'ौ': 'au'}
+
+
+def iast(s):
+    """Devanagari to IAST, enough for the headword check (anusvāra as ṃ, visarga as ḥ)."""
+    out, i = [], 0
+    while i < len(s):
+        ch = s[i]
+        if ch in DV_C:
+            out.append(DV_C[ch])
+            nx = s[i + 1] if i + 1 < len(s) else ''
+            if nx == '्':
+                i += 2; continue
+            if nx in DV_M:
+                out.append(DV_M[nx]); i += 2; continue
+            out.append('a'); i += 1; continue
+        if ch in DV_V:
+            out.append(DV_V[ch])
+        elif ch in 'ंँ':
+            out.append('ṃ')
+        elif ch == 'ः':
+            out.append('ḥ')
+        elif ch == 'ऽ':
+            pass
+        else:
+            out.append(ch)
+        i += 1
+    return ''.join(out)
+
+
+def printed_chapters(cfg, path):
+    """Chakradatta: one <div n> per adhikāra, verses numbered only in the printed ॥ N ॥ marks. The count is
+    the last printed number; a number the print skips (no verse carries it) is recorded as a skip."""
+    root = ET.parse(path).getroot()
+    body = root.find(f'.//{NS}body')
+    dig = str.maketrans('०१२३४५६७८९', '0123456789')
+    out = {}
+    for d in body.iter(f'{NS}div'):
+        lines = []
+        for e in d:
+            if tag(e) in ('lg', 'p', 'ab'):
+                x = ET.tostring(e, encoding='unicode')
+                x = re.sub(r'<supplied[^>]*>[^<]*</supplied>', '', x)
+                lines.append(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', x)).strip())
+        txt = ' '.join(lines)
+        nums = [int(m.translate(dig)) for m in re.findall(r'॥\s*([०-९]+)\s*॥', txt)]
+        if nums and len(nums) == max(nums):
+            # As many verses as the last number: a misprinted number (Cd 74 prints 6 for 3), not a gap.
+            nums = list(range(1, max(nums) + 1))
+        out[f"1/{int(d.get('n'))}"] = {'verses': max(nums) if nums else 0, 'nums': set(nums), 'count': len(nums),
+                                       'text': plain(iast(txt))}
+    return out
+
+
 def sarit_chapters(cfg):
     """Verse count and plain text per 'sthana_no/chapter_no'. Verses are found by their xml:id
     (Ah.1.1.001a, Su.1.1.8.2), wherever they sit, because a few chapters' verses lie outside their
     chapter div. The count is the highest verse number of the chapter; in Ah 1.3 a closing half-verse
     carries the id 002 after verse 58, which is why it is the highest and not the last."""
     path = os.environ.get('SARIT_FILE', os.path.join(MAIN, 'sources-private', '318', cfg['sarit']))
+    if cfg.get('reader') == 'printed':
+        return printed_chapters(cfg, path)
     root = ET.parse(path).getroot()
     body = root.find(f'.//{NS}body')
     rx = re.compile(cfg.get('idRe') or rf"{cfg['code']}\.(\d+)\.(\d+)\.0*(\d+)")
@@ -489,7 +597,8 @@ def main():
     for r in gaps:
         sslug = cfg['sthanas'][int(r['sthana_no']) - 1][0]
         counts[sslug] = max(counts.get(sslug, 0), int(r['chapter_no']))
-    cites = citing_pages(cfg, counts)
+    # A flat work has no section abbreviation to find in prose citations; none is collected.
+    cites = citing_pages(cfg, counts) if cfg['sthanaRe'] else {}
     herbs = herb_index()
     code = cfg['code'].lower()
     records, held = [], []
@@ -505,7 +614,7 @@ def main():
             name = re.sub(r'adhyāya$', '', re.sub(r'ādhyāya$', 'a', name))
         if name and cfg.get('rows') == 'texts-candidates':
             name = name[0].upper() + name[1:]
-        basis = (BS_BASIS if cfg.get('rows') == 'names' else BASIS)[r['name_basis']] if name else None
+        basis = ({'names': BS_BASIS, 'names-cd': CD_BASIS}.get(cfg.get('rows'), BASIS))[r['name_basis']] if name else None
         if name in SPELLING:
             name = SPELLING[name]
             basis += ', with a misspelling in the e-text corrected'
@@ -549,7 +658,11 @@ def main():
             if not nm or nm in seen or not sa or stem not in sa['text']:
                 continue
             seen.add(nm)
-            h = None if nm in HOMONYMS else herbs.get(fold(nm))
+            h = None if nm in HOMONYMS or nm in cfg.get('noLink', ()) else herbs.get(fold(nm))
+            if nm in cfg.get('herbOverride', {}):
+                hs = cfg['herbOverride'][nm]
+                t = re.search(r'^title:\s*"?(.*?)"?\s*$', open(os.path.join(ROOT, 'content', 'herb', f'{hs}.md'), encoding='utf-8').read(2000), re.M)
+                h = (hs, t.group(1))
             named.append({'name': nm, **({'herb': h[0], 'herbTitle': h[1]} if h else {})})
         cited = sorted(cites.get(key, {}).values(), key=lambda x: x['href'])
         rec = {
@@ -558,8 +671,8 @@ def main():
             'sthanaName': sname,
             'abbr': abbr,
             'n': n,
-            'iast': f'{name} Adhyāya' if name else None,
-            'devanagari': deva(f'{name} Adhyāya') if name else None,
+            'iast': f"{name}{cfg.get('titleSuffix', ' Adhyāya')}" if name else None,
+            'devanagari': deva(f"{name}{cfg.get('titleSuffix', ' Adhyāya')}") if name else None,
             'nameBasis': basis,
             'padaNames': None,
             'verses': sa['verses'] if sa else None,
@@ -579,7 +692,10 @@ def main():
             # Numbers the e-text skips: one run is stated on the page; more than one keeps the chapter back.
             miss = sorted(set(range(1, sa['verses'] + 1)) - sa['nums'])
             runs = [m for i, m in enumerate(miss) if i == 0 or miss[i - 1] != m - 1]
-            if len(runs) == 1 and miss:
+            if len(runs) == 1 and miss and cfg.get('reader') == 'printed' and len(miss) == 1:
+                # The print skips one number; no verse carries it (Cd 3 runs 47, 49).
+                rec['gap'] = {'from': miss[0], 'to': miss[0], 'count': sa['count'], 'skip': True}
+            elif len(runs) == 1 and miss:
                 rec['gap'] = {'from': miss[0], 'to': miss[-1], 'count': len(sa['nums'] - {0})}
             elif len(runs) > 1:
                 why.append(f'{len(runs)} runs of passage numbers missing in the e-text')
@@ -600,7 +716,8 @@ def main():
         **({'structure': cfg['structure']} if cfg.get('structure') else {}),
         **({'sectionTotals': cfg['sectionTotals']} if cfg.get('sectionTotals') else {}),
         **({'unnamedLabel': cfg['unnamedLabel']} if cfg.get('unnamedLabel') else {}),
-        'sarit': {'url': 'http://sarit.indology.info/', 'licence': 'CC BY-SA 3.0'},
+        **({k: cfg[k] for k in ('titleSuffix', 'namesNote', 'scans') if k in cfg}),
+        'sarit': cfg.get('saritMeta', {'url': 'http://sarit.indology.info/', 'licence': 'CC BY-SA 3.0'}),
         'meta': {
             'slug': slug, 'title': cfg['title'], 'iast': cfg['iast'], 'devanagari': deva(cfg['iast']),
             'sthanas': [{'slug': s, 'name': nm, 'abbr': ab,

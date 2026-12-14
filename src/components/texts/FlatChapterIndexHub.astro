@@ -1,0 +1,94 @@
+---
+/**
+ * Hub of a work with no section level (structure "flat" in its chapter file, such as the Chakradatta):
+ * key facts, one run of chapters linked to their pages, editions and open copies. Kept apart from
+ * ChapterIndexHub so that the hubs of the sectioned works render exactly as before.
+ */
+import DateFact from './DateFact.astro';
+import { abs, rel } from '../../lib/site';
+import { CHAPTER_SOURCES, chapterOf } from '../../lib/chapters';
+
+interface Props { t: any; canonical: string }
+const { t, canonical } = Astro.props;
+const src = CHAPTER_SOURCES[t.slug];
+const m = src.meta;
+const sec = m.sthanas[0];
+const total = sec.chapters.length;
+const pages = sec.chapters.filter((c: any) => chapterOf(t.slug, sec.slug, c.n)).length;
+const verses = src.unitTotal ?? src.chapters.reduce((n: number, c: any) => n + (c.gap?.skip ? c.gap.count : (c.verses ?? 0)), 0);
+const unit = src.units?.one ?? 'verse';
+const units = src.units?.many ?? 'verses';
+const word = sec.name.toLowerCase();
+const cite = t.citeExample ?? '1.1';
+const lede = `${t.role}. In the SARIT e-text of ${src.editionShort} it has ${total} chapters (${word}), in one run with no sections. ${t.layers}`;
+const listNote = `The SARIT e-text of ${src.editionShort} divides the ${m.title} into ${total} chapters, ${verses.toLocaleString('en-IN')} ${units} in all. ${pages} chapters have their own page, with the ${unit} count, the chapter's topics with ${unit} ranges written for this site from the Sanskrit, and where to read it. ${src.namesNote ?? 'Chapter names are read from the e-text; each chapter page says where.'} A chapter without a page is listed by name or number: it has fewer than 10 ${units}, or no name in the print the names come from.`;
+---
+
+<p class="answer">The {t.title} (<span lang="sa-Latn">{t.iast}</span>) {lede}</p>
+
+<table class="facts">
+  <caption>Key facts</caption>
+  <tbody>
+    <tr><th scope="row">Sanskrit title</th><td><span lang="sa-Latn">{t.iast}</span> <span class="deva" lang="sa">{t.devanagari}</span>{t.altTitle && <span class="date-src">Also called <span lang="sa-Latn">{t.altTitle}</span> ({t.dates[0].cite}).</span>}</td></tr>
+    <tr><th scope="row">Authorship</th><td>{t.author}</td></tr>
+    {t.dates.map((d: any) => (
+      <tr>
+        <th scope="row">Date</th>
+        <td><DateFact display={d.display} sources={[{ cite: d.cite, url: d.url }]} /></td>
+      </tr>
+    ))}
+    <tr><th scope="row">Structure</th><td>{`${total} chapters (${word}), in the order of the SARIT e-text`}</td></tr>
+    <tr><th scope="row">Citation form</th><td>{src.loc} <i>chapter</i>.<i>{unit}</i>{`, for example ${src.loc} ${cite}`}</td></tr>
+  </tbody>
+</table>
+
+<h2 id="chapters">Chapters</h2>
+<p>{listNote}</p>
+<div class="sthanas" id="sthanas">
+  <details class="sthana" open>
+    <summary>
+      <span class="sthana-name" lang="sa-Latn">{`${sec.name}s 1 to ${total}`}</span>
+      <span class="sthana-meta">{`${pages} with a page`}</span>
+    </summary>
+    <ol class="chapters">
+      {sec.chapters.map((c: any) => {
+        const page = chapterOf(t.slug, sec.slug, c.n);
+        const label = c.iast ? <span lang="sa-Latn">{c.iast}</span> : <span class="muted">{src.unnamedLabel ?? 'name not yet read'}</span>;
+        return (
+          <li value={c.n}>
+            <span class="loc">{`${src.loc} ${c.n}`}</span>
+            {page ? <a href={rel(`/text/${t.slug}/${sec.slug}/${c.n}/`)}>{label}</a> : label}
+          </li>
+        );
+      })}
+    </ol>
+  </details>
+</div>
+
+{t.commentaries.length > 0 && <><h2 id="commentaries">Commentaries</h2>
+<ul>
+  {t.commentaries.map((c: any) => (
+    <li><span lang="sa-Latn">{c.name}</span>, <span lang="sa-Latn">{c.author}</span>, {c.display}<span class="date-src">{c.cite}</span></li>
+  ))}
+</ul></>}
+
+<h2 id="editions">Editions and open copies</h2>
+<h3>Printed editions</h3>
+<ul>
+  {t.editions.map((e: any) => (
+    <li>{e.editor}, <i>{e.title}</i>, {e.publisher}, {e.year} <span class="muted">({e.note})</span></li>
+  ))}
+</ul>
+<h3>Digital texts and scans</h3>
+<ul>
+  {t.openCopies.map((o: any) => (
+    <li><a href={o.url} rel="noopener">{o.where}</a>: {o.label} <span class="muted">({o.licence})</span></li>
+  ))}
+</ul>
+<p class="meta">{`The verse counts and the e-text are from SARIT, by SARIT and Dagmar Wujastyk (2018), licensed CC BY-SA 4.0. This page quotes no verse text; the topic lines on the chapter pages are our own.`}</p>
+
+<aside class="cite" id="cite">
+  <strong>How to cite</strong>
+  {`Cite by chapter and ${unit}, for example ${src.loc} ${cite}, and name the edition, because ${unit} numbers differ between printings. For this page: Age Ayurveda. `}&ldquo;{t.title}.&rdquo;
+  <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
+</aside>

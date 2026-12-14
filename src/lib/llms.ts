@@ -84,11 +84,13 @@ export const LLMS_SECTIONS: LlmsSection[] = [
       for (const [slug, chapters] of Object.entries(CHAPTERS)) {
         for (const c of chapters) {
           const title = `${titleOf(slug)}, ${c.sthanaName} ${c.n}: ${c.iast}`;
+          // A chapter whose printed numbering skips a number has one verse fewer than its last number.
+          const n = c.gap?.skip ? c.gap.count : c.verses;
           out.push({
             title,
             path: `/text/${slug}/${c.sthana}/${c.n}/`,
-            note: c.verses ? `${c.verses} verses` : '',
-            full: [c.summary, c.verses ? `Verses: ${c.verses}.` : ''].filter(Boolean),
+            note: n ? `${n} verses` : '',
+            full: [c.summary, n ? `Verses: ${n}.` : ''].filter(Boolean),
           });
         }
       }

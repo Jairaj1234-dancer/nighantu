@@ -9,6 +9,7 @@ import Crumbs from '../Crumbs.astro';
 import NighantuHub from './NighantuHub.astro';
 import SamhitaHub from './SamhitaHub.astro';
 import ChapterIndexHub from './ChapterIndexHub.astro';
+import FlatChapterIndexHub from './FlatChapterIndexHub.astro';
 import { TEXTS_BUILT } from '../../lib/texts';
 import { CHAPTERS, CHAPTER_SOURCES } from '../../lib/chapters';
 import { pageDates } from '../../lib/dates';
@@ -26,7 +27,7 @@ const pagedCh = rec.kind === 'chapters' ? CHAPTERS[t.slug].length : 0;
 const description = rec.kind === 'nighantu'
   ? `${t.title} (${t.iast}) of ${t.author}: cited date range, its ${t.structure.vargas} vargas, editions and open copies, and the entries the text confirms, linked to herb pages.`
   : rec.kind === 'chapters'
-    ? `${t.title} (${t.iast}): its sections and chapters with ${pagedCh === allCh ? 'a page for each chapter' : `a page for ${pagedCh} of its ${allCh} chapters`}, the cited date range, commentaries and the editions behind the e-text.`
+    ? `${t.title} (${t.iast}): its ${CHAPTER_SOURCES[t.slug].structure === 'flat' ? '' : 'sections and '}chapters with ${pagedCh === allCh ? 'a page for each chapter' : `a page for ${pagedCh} of its ${allCh} chapters`}, the cited date range, commentaries and the editions behind the e-text.`
     : `${t.title} (${t.iast}): dated layers with page citations, its sthanas and chapters, commentaries, editions and open copies.`;
 
 const jsonld = [
@@ -38,7 +39,7 @@ const jsonld = [
     alternateName: [t.title, t.devanagari, t.altTitle].filter(Boolean),
     inLanguage: 'sa',
     url: abs(canonical),
-    genre: rec.kind === 'chapters' ? 'samhita' : rec.kind,
+    genre: rec.kind === 'chapters' ? (t.genre ?? 'samhita') : rec.kind,
   },
   {
     '@context': 'https://schema.org',
@@ -64,7 +65,7 @@ const jsonld = [
   <h1>{t.title}</h1>
   <p class="binomial" lang="sa-Latn">{t.iast}</p>
   <div class="text-hub">
-    {rec.kind === 'nighantu' ? <NighantuHub t={t} canonical={canonical} /> : rec.kind === 'chapters' ? <ChapterIndexHub t={t} canonical={canonical} /> : <SamhitaHub t={t} canonical={canonical} built={TEXTS_BUILT} />}
+    {rec.kind === 'nighantu' ? <NighantuHub t={t} canonical={canonical} /> : rec.kind === 'chapters' ? (CHAPTER_SOURCES[t.slug].structure === 'flat' ? <FlatChapterIndexHub t={t} canonical={canonical} /> : <ChapterIndexHub t={t} canonical={canonical} />) : <SamhitaHub t={t} canonical={canonical} built={TEXTS_BUILT} />}
   </div>
   <p class="disclaimer">
     Educational reference only. This page describes a classical text and its editions. Nothing here is advice,
