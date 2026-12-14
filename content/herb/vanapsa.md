@@ -11,7 +11,7 @@ botanical: "Viola pilosa Wall."
 family: "Violaceae"
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Not in WHO monographs. The Ayurvedic Formulary of India, Part II (list of drugs of plant origin used in the formulations, item 170) names Banafsa (gula, the flower) as Viola pilosa Wall. The Glossary of Indian Medicinal Plants (CSIR, 1956) gives the names Banafsha and Nilapushpa under Viola odorata L., the species the studies below examine. Recognized in Unani Pharmacopoeia (as Banafsha)."
+whoStatus: "Not in WHO monographs. The Ayurvedic Formulary of India, Part II (list of drugs of plant origin used in the formulations, item 170) names Banafsa (gula, the flower) as Viola pilosa Wall.; World Flora Online (classification 2026-06) lists this species as Viola pilosa Blume. The Glossary of Indian Medicinal Plants (CSIR, 1956) gives the names Banafsha and Nilapushpa under Viola odorata L., the species the studies below examine. Recognized in Unani Pharmacopoeia (as Banafsha)."
 aliases: ["Viola pilosa Wall."]
 tags: ["ayurveda", "herb", "single-herb", "general-herbs", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part II", "Glossary of Indian Medicinal Plants (CSIR, 1956)"]
