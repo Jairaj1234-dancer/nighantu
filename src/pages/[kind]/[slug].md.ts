@@ -165,6 +165,7 @@ function genTwin(rec: any): string {
       return [...head, hasPart ? `| ${r.n} | ${name} | ${r.part ? `${r.part} (${r.partLabel})` : 'none printed'} | ${cell(r.quantity)} |` : `| ${r.n} | ${name} | ${cell(r.quantity)} |`];
     }),
     '',
+    ...(fact(rec, 'method') ? ['## Method, in our words', '', 'A short retelling of the special method of preparation the entry prints, in our own words. The row numbers are those of the composition table above.', '', fact(rec, 'method'), ''] : []),
     ...(printed.length ? ['## Dose and use, as the formulary prints them', '', ...printed.map(([k, v]) => `- **${k}:** ${v}`), ''] : []),
     '---',
     '',

@@ -32,6 +32,8 @@ const dose = show(fact(rec, 'dose'));
 const anupana = show(fact(rec, 'anupana'));
 const direction = show(fact(rec, 'direction'));
 const praksepa = show(fact(rec, 'praksepa'));
+/** The formulary's special method of preparation, retold in our own words (not quoted). */
+const method = show(fact(rec, 'method'));
 const loc = afiLocator(rec);
 const src = d.sources[factRow(rec, 'afiEntry')?.src ?? 'afi-1'];
 /** Records read from the page images name the scan canvases in builtFrom ("page images: b32232184_0062"). */
@@ -141,7 +143,13 @@ const groups = [
   </div>
   {hasPart && <p class="meta">Part abbreviations follow the formulary's own key; hover or tap one for its meaning. A row with no part is an ingredient the formulary prints without one, such as a salt, a mineral or a liquid.</p>}
 
-  {(dose || anupana || direction || praksepa) && (
+  {method && (
+    <>
+      <h2 id="method">Method, in our words</h2>
+      <p>A short retelling of the special method of preparation the entry prints, in our own words. The row numbers are those of the composition table above.</p>
+      <p>{method}</p>
+    </>
+  )}{(dose || anupana || direction || praksepa) && (
     <>
       <h2 id="as-printed">Dose and use, as the formulary prints them</h2>
       <p>These lines report the text of the entry. They are the formulary's figures, not advice.</p>
