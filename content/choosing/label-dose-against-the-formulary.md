@@ -982,7 +982,7 @@ Ayurvedic Formulary of India, Part I, entry 1:36, from Bhaisajyaratnavali, Rasay
 
 ### PARTHADYARISTA (Synonym : Arjunarista)
 
-Ayurvedic Formulary of India, Part I, entry 1:21, from Bhaisajyaratnavali, Hrdrogadhikara; 73-74%. 6 rows.
+Ayurvedic Formulary of India, Part I, entry 1:21, from Bhaisajyaratnavali, Hrdrogadhikara; 73-74½. 6 rows.
 
 <details>
 <summary>The formulary recipe</summary>
@@ -1159,7 +1159,7 @@ Ayurvedic Formulary of India, Part I, entry 1:24, from Bhaisajyaratnavali, Vatav
 
 ### BRAHMA RASAYANA
 
-Ayurvedic Formulary of India, Part I, entry 3:20, from Astangahrdaya, Uttarasthana, Adhyaya 39; 15-19%. 46 rows.
+Ayurvedic Formulary of India, Part I, entry 3:20, from Astangahrdaya, Uttarasthana, Adhyaya 39; 15-19½. 46 rows.
 
 <details>
 <summary>The formulary recipe</summary>
