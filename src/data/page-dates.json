@@ -2809,7 +2809,7 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "d0c15096f951ddab",
+    "hash": "f2b975dd0de8f516",
     "published": "2026-09-09",
     "modified": "2026-12-16"
   },
@@ -3162,9 +3162,9 @@
     "render": "1dd8b3e9a17f2377"
   },
   "herb/badara": {
-    "hash": "84b21271fec5591a",
+    "hash": "f2070f85d172b14d",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "3f18fd9e191b1954"
   },
   "herb/bakuchi": {
@@ -3303,9 +3303,9 @@
     "render": "d98f5bc048c34037"
   },
   "herb/bimbi": {
-    "hash": "3563af948bbd7d59",
+    "hash": "e49f18bd887ab049",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "c1c76eca803a8369"
   },
   "herb/bitter-gourd": {
@@ -4161,9 +4161,9 @@
     "render": "be7d8ba03c8ba5ed"
   },
   "herb/kadali": {
-    "hash": "811d066ed97def55",
+    "hash": "515ac56c3fad3bab",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "63e849837e0d2370"
   },
   "herb/kadali-pushpa": {
@@ -4432,9 +4432,9 @@
     "modified": "2026-12-13"
   },
   "herb/kasheruka": {
-    "hash": "acc4f971a7da8308",
+    "hash": "95af988834c576fb",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "ffbe3b32aa0ee9a5"
   },
   "herb/kasis-bhasma": {
@@ -4691,9 +4691,9 @@
     "modified": "2026-12-16"
   },
   "herb/lasuna": {
-    "hash": "c8feda0918eb822c",
+    "hash": "0102297dd4eb0f2e",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "4b21d076b46fccd5"
   },
   "herb/lasuna-ksheerapaka": {
