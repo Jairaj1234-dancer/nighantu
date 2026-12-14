@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Vatis-Tablets"
-answer: "Arogyavardhini Vati is a classical Ayurvedic vati, a herbal tablet or pill. Listed in Ayurvedic Formulary of India (AFI) Part I; monographed in Ayurvedic Pharmacopoeia of India (API); recognized by AYUSH Ministry standards."
+answer: "Arogyavardhini Vati is a classical Ayurvedic vati, a herbal tablet or pill. The Ayurvedic Formulary of India, Part I, entry 20:4 (Arogyavardhini gutika), gives its recipe from the Rasaratnasamuccaya, Adhyaya 20, 106-108."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI) Part I; monographed in Ayurvedic Pharmacopoeia of India (API); recognized by AYUSH Ministry standards"
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 20:4, which cites the Rasaratnasamuccaya, Adhyaya 20 (Visarpadicikitsa), 106-108."
 aliases: ["Arogyavardhini Vati", "ArogyavardhiniVati"]
 tags: ["ayurveda", "formulation", "vati", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Vatis-Tablets/Arogyavardhini-Vati
 
 ## Where is it described in the classical texts?
 
-Rasa Ratna Samuchchaya (Chapter 20); also described in Rasendra Sara Sangraha and Ayurvedic Formulary of India
+Rasaratnasamuccaya, Adhyaya 20 (Visarpadicikitsa), 106-108 (per the Ayurvedic Formulary of India, Part I, entry 20:4).
 
 ## How does it work?
 

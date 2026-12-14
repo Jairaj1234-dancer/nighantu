@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Churnas-Powders/Trikatu-Churna/me
 
 ## Where is it described in the classical texts?
 
-Charaka Samhita (Sutra Sthana, Chapter 4); Sushruta Samhita; Ashtanga Hridayam; one of the most frequently referenced formulations across all classical Ayurvedic texts; equal proportion (1:1:1) of three ingredients
+Bhaishajya Ratnavali, Paribhasaprakarana 16 (per the Ayurvedic Formulary of India, Part I, entry 7:14), which names pippali, marica and sunthi together as trikatu, tryushana or vyosha; the formulary takes the three in equal parts.
 
 ## How does it work?
 

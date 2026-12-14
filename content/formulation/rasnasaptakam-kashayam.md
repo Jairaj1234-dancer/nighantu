@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Kashayams-Decoctions"
-answer: "Rasnasaptakam Kashayam is a classical Ayurvedic kashaya, a water decoction. Listed in the Ayurvedic Formulary of India (AFI). Earliest reference in Ashtanga Hridaya commentaries. Hints of formula in Vangasena Samhita (circa 11th century CE)."
+answer: "Rasnasaptakam Kashayam is a classical Ayurvedic kashaya, a water decoction. The Ayurvedic Formulary of India, Part II, entry 4:20 (Rasnasaptaka kvatha curna), gives its recipe from the Bhaishajya Ratnavali, Amavatadhikara 9: seven drugs, with sunthi powder added to the decoction."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Formulary of India (AFI). Referenced in Sahasrayogam and Kerala Ayurvedic pharmacopoeias. Available as standardized tablets and liquid decoctions from licensed manufacturers."
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part II, entry 4:20, which cites the Bhaishajya Ratnavali, Amavatadhikara 9. Available as standardized tablets and liquid decoctions from licensed manufacturers."
 aliases: ["Rasnasaptakam Kashayam", "RasnasaptakamKashayam"]
 tags: ["ayurveda", "formulation", "kashayam", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Kashayams-Decoctions/Rasnasaptaka
 
 ## Where is it described in the classical texts?
 
-Earliest reference in Ashtanga Hridaya commentaries. Hints of formula in Vangasena Samhita (circa 11th century CE). Documented extensively in Kerala Ayurvedic tradition for Vata disorders of the musculoskeletal system.
+Bhaishajya Ratnavali, Amavatadhikara 9 (per the Ayurvedic Formulary of India, Part II, entry 4:20): rasna, guduchi, aragvadha, devadaru, gokshura, eranda and punarnava, with sunthi powder added (prakshepa). Documented extensively in Kerala Ayurvedic tradition for Vata disorders of the musculoskeletal system.
 
 ## How does it work?
 

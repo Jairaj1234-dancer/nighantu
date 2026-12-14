@@ -6,7 +6,7 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Bakuchi Taila is a classical Ayurvedic taila, a medicated oil. Psoralea corylifolia is listed in the Ayurvedic Pharmacopoeia of India (API) as the official source of the drug 'Bakuchi'."
+answer: "Bakuchi Taila is a classical Ayurvedic taila, a medicated oil. The Ayurvedic Formulary of India, Part I, entry 8:61, gives it as Somaraji taila (somaraji is a name of bakuchi): bakuchi seed and seven other drugs cooked in mustard oil (sarshapa taila), from the Bhaishajya Ratnavali, Kushthadhikara 208-208½, used externally for abhyanga."
 botanical: ""
 family: ""
 sanskrit: ""
@@ -32,7 +32,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Bakuchi-Tai
 - [Isopsoralen](/glossary/compounds-g-l/#isopsoralen) (Angelicin)
 - Bakuchiol - bioactive meroterpene
 - Corylin, Psoralidin, Bavachin, Bavachinin - [flavonoids](/reference/flavonoids/)
-- [Sesame oil](/glossary/concepts-m-y/#tila-taila) ([Tila](/herb/tila/) taila) base
+- Mustard oil (sarshapa taila) base, as in the Ayurvedic Formulary of India, Part I, entry 8:61
 
 ## Where is it described in the classical texts?
 

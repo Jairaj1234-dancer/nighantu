@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Churnas-Powders/Sudarshan-Churna/
 
 ## Where is it described in the classical texts?
 
-Bhavaprakasha Nighantu (16th century); composed of 42 medicinal plants in the standard version; Maha (expanded) version contains approximately 50 ingredients; also referenced in Sharangdhara Samhita
+Bhaishajya Ratnavali, Jvaradhikara 308-312 (per the Ayurvedic Formulary of India, Part I, entry 7:35). The verse takes 43 drugs in equal parts and kairata (kiratatikta) at half the weight of all of them together; the formulary's ingredient list prints kairata as 1 part.
 
 ## How does it work?
 

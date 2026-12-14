@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Shadbindu Taila is a classical Ayurvedic taila, a medicated oil. Listed in Ayurvedic Formulary of India (AFI). Ashtanga Hridayam (Sutrasthana); also referenced in Sharangadhara Samhita. The name 'Shadbindu' means 'six drops'."
+answer: "Shadbindu Taila is a classical Ayurvedic taila, a medicated oil. The Ayurvedic Formulary of India, Part I, entry 8:58, gives its recipe from the Bhaishajya Ratnavali, Sirorogadhikara 49-49½: krishna tila oil cooked with goat milk, bhringaraja juice and ten further drugs. The name 'Shadbindu' means 'six drops'."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI). Referenced in Ashtanga Hridayam and Sharangadhara Samhita. Standardization study (PMC 2013) established physicochemical and chromatographic quality parameters. Manufactured under GMP standards."
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 8:58, which cites the Bhaishajya Ratnavali, Sirorogadhikara 49-49½. Standardization study (PMC 2013) established physicochemical and chromatographic quality parameters. Manufactured under GMP standards."
 aliases: ["Shadbindu Taila", "ShadbinduTaila"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Shadbindu-T
 
 ## Where is it described in the classical texts?
 
-Ashtanga Hridayam (Sutrasthana); also referenced in Sharangadhara Samhita. The name 'Shadbindu' means 'six drops', indicating the classical dose of 6 drops per nostril. Used for Nasya therapy in ENT conditions.
+Bhaishajya Ratnavali, Sirorogadhikara 49-49½ (per the Ayurvedic Formulary of India, Part I, entry 8:58). The name 'Shadbindu' means 'six drops', indicating the classical dose of 6 drops per nostril. Used for Nasya therapy in ENT conditions.
 
 ## How does it work?
 

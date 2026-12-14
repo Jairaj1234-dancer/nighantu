@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Ghritams-Medicated-Ghee"
-answer: "Jatyadi Ghrita is a classical Ayurvedic ghrita, a medicated ghee. Listed in Ayurvedic Formulary of India (AFI) with specification of 11 herbs plus Siktha and Tuttha; standardized monograph available in official Ayurvedic pharmacopoeia."
+answer: "Jatyadi Ghrita is a classical Ayurvedic ghrita, a medicated ghee. The Ayurvedic Formulary of India, Part I, entry 6:11 (Jatyadi ghrta, also called Vrana sodhanadi ghrta), gives its recipe from the Ashtanga Hridaya, Uttarasthana 25.67-68, with siktha (beeswax) and tuttha among the ingredients."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI) with specification of 11 herbs plus Siktha and Tuttha; standardized monograph available in official Ayurvedic pharmacopoeia"
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 6:11, which cites the Ashtanga Hridaya, Uttarasthana 25.67-68."
 aliases: ["Jatyadi Ghrita", "JatyadiGhrita"]
 tags: ["ayurveda", "formulation", "ghritam", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Ghritams-Medicated-Ghee/Jatyadi-G
 
 ## Where is it described in the classical texts?
 
-Chakradatta (12th century CE); Sushruta Samhita (wound management context); Madhava Nidana (14th century CE); Bhavaprakasha (16th century CE) - Vrana Ropana Chikitsa
+Ashtanga Hridaya, Uttarasthana 25.67-68 (per the Ayurvedic Formulary of India, Part I, entry 6:11, Jatyadi ghrta, also called Vrana sodhanadi ghrta).
 
 ## How does it work?
 

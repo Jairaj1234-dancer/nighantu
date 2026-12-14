@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Dhanwantaram Thailam is a classical Ayurvedic taila, a medicated oil. Listed in Ayurvedic Formulary of India (AFI) Part I. Ashtanga Hridayam (Sharirasthana); also referenced in Sahasrayogam (Taila Prakarana). Contains 28+ herbs processed in sesame oil with milk."
+answer: "Dhanwantaram Thailam is a classical Ayurvedic taila, a medicated oil. The Ayurvedic Formulary of India, Part I, entry 8:22 (Dhanvantara taila, also called Bala taila), gives its recipe from the Vaidyayogaratnavali, Tailaprakarana, page 244: bala root decoction and milk with a long list of other drugs, cooked in oil."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI) Part I. Referenced in Sahasrayogam and Ashtanga Hridayam. Manufactured under GMP standards by licensed Ayurvedic pharmacies across India."
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 8:22, which cites the Vaidyayogaratnavali, Tailaprakarana, page 244. Manufactured under GMP standards by licensed Ayurvedic pharmacies across India."
 aliases: ["Dhanwantaram Thailam", "DhanwantaramThailam"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Dhanwantara
 
 ## Where is it described in the classical texts?
 
-Ashtanga Hridayam (Sharirasthana); also referenced in Sahasrayogam (Taila Prakarana). Contains 28+ herbs processed in [sesame oil](/glossary/concepts-m-y/#tila-taila) with milk.
+Vaidyayogaratnavali, Tailaprakarana, page 244 (per the Ayurvedic Formulary of India, Part I, entry 8:22, Dhanvantara taila, also called Bala taila). The Ashtanga Hridaya, Sharirasthana 2.47-52, gives an oil it calls favoured by Dhanvantari (dhanvantarer abhimatam); the formulary does not cite that passage.
 
 ## How does it work?
 

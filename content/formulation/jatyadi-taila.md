@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Jatyadi Taila is a classical Ayurvedic taila, a medicated oil. Listed in Ayurvedic Formulary of India (AFI). Sushruta Samhita (Chikitsa Sthana) and Ashtanga Hridayam."
+answer: "Jatyadi Taila is a classical Ayurvedic taila, a medicated oil. The Ayurvedic Formulary of India, Part I, entry 8:17, gives its recipe from the Sarngadhara Samhita, Madhyamakhanda 9.168-170."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI). Referenced in Sushruta Samhita, Ashtanga Hridayam, and Bhaishajya Ratnavali. HPTLC standardization markers (beta-sitosterol, lupeol, karanjin) have been established for quality control. Manufactured under GMP standards."
+whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 8:17, which cites the Sarngadhara Samhita, Madhyamakhanda 9.168-170. HPTLC standardization markers (beta-sitosterol, lupeol, karanjin) have been established for quality control. Manufactured under GMP standards."
 aliases: ["Jatyadi Taila", "JatyadiTaila"]
 tags: ["ayurveda", "formulation", "taila", "rasayana", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Jatyadi-Tai
 
 ## Where is it described in the classical texts?
 
-Sushruta Samhita (Chikitsa Sthana) and Ashtanga Hridayam. One of the premier Vrana Ropana (wound healing) formulations in Ayurveda. Contains 16 medicinally important plants. Also referenced in Bhaishajya Ratnavali.
+Sarngadhara Samhita, Madhyamakhanda 9.168-170 (per the Ayurvedic Formulary of India, Part I, entry 8:17). The related Jatyadi ghrita is from the Ashtanga Hridaya, Uttarasthana 25.67-68 (Ayurvedic Formulary of India, Part I, entry 6:11).
 
 ## How does it work?
 
