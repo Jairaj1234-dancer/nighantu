@@ -223,13 +223,14 @@ for (const { kind, file } of DATA_BACKED) {
 }
 
 /**
- * PAGES BUILT FROM DATA RECORDS (src/data/gen/*.json): formulary-entry pages at /formulation/<slug>/ and
- * plant pages at /herb/<slug>/.
+ * PAGES BUILT FROM DATA RECORDS (src/data/gen/*.json): formulary-entry and classical-recipe pages at
+ * /formulation/<slug>/ and plant pages at /herb/<slug>/.
  * Same rule as the chapter pages below: each key is hashed on its own record and dated from the
  * record's checkedOn, never from git, and only records marked publish have a page.
  */
 const GEN_RECORDS = [
   { kind: 'formulation', file: path.join('src', 'data', 'gen', 'formulations-afi.json') },
+  { kind: 'formulation', file: path.join('src', 'data', 'gen', 'formulations-classical.json') },
   { kind: 'herb', file: path.join('src', 'data', 'gen', 'herbs-gen.json') },
 ];
 for (const { kind, file } of GEN_RECORDS) {

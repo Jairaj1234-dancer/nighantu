@@ -33,6 +33,7 @@ import { abs, SITE_NAME, PUBLISHER } from '../../lib/site';
 import { pageDates } from '../../lib/dates';
 import { identityRows } from '../../lib/identity-rows';
 import { genFormulations, fact, genAnswer } from '../../lib/gen-formulation';
+import { genRecipes, recipeAnswer } from '../../lib/gen-recipe';
 import { genHerbs, valueOf, herbAnswer } from '../../lib/gen-herb';
 
 export async function getStaticPaths() {
@@ -44,6 +45,9 @@ export async function getStaticPaths() {
   }
   for (const rec of await genFormulations()) {
     out.push({ params: { kind: 'formulation', slug: rec.data.slug }, props: { entry: null, rec } });
+  }
+  for (const rec of await genRecipes()) {
+    out.push({ params: { kind: 'formulation', slug: rec.data.slug }, props: { entry: null, rec, recipe: true } });
   }
   for (const rec of await genHerbs()) {
     out.push({ params: { kind: 'herb', slug: rec.data.slug }, props: { entry: null, rec, herb: true } });
@@ -113,8 +117,41 @@ function genDoc(rec: any): Record<string, unknown> {
   };
 }
 
+/** Record of a classical-recipe page: the same facts the page prints, each with its locator. */
+function recipeDoc(rec: any): Record<string, unknown> {
+  const d = rec.data;
+  const selfUrl = `/formulation/${d.slug}/`;
+  const { published, modified } = pageDates('formulation', d.slug);
+  const r = fact(rec, 'classicalRecipe');
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTerm',
+    '@id': `${abs(selfUrl)}#entity`,
+    name: d.title.replace(/ \(.*\)$/, ''),
+    url: abs(selfUrl),
+    description: recipeAnswer(rec),
+    inDefinedTermSet: { '@type': 'DefinedTermSet', name: SITE_NAME, url: abs('/') },
+    identifier: [{ '@type': 'PropertyValue', propertyID: 'SARIT', value: r.saritFrom === r.saritTo ? r.saritFrom : `${r.saritFrom} to ${r.saritTo}` }],
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      url: abs(selfUrl),
+      ...(published ? { datePublished: published } : {}),
+      ...(modified ? { dateModified: modified } : {}),
+      license: 'https://creativecommons.org/licenses/by/4.0/',
+      publisher: { '@type': 'Organization', name: PUBLISHER, url: abs('/') },
+    },
+    'nighantu:facts': d.facts,
+    'nighantu:sources': d.sources,
+    isAccessibleForFree: true,
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+  };
+}
+
 export const GET: APIRoute = ({ props }) => {
-  const { entry, rec: genRec, herb } = props as { entry: any; rec?: any; herb?: boolean };
+  const { entry, rec: genRec, herb, recipe } = props as { entry: any; rec?: any; herb?: boolean; recipe?: boolean };
+  if (!entry && genRec && recipe) {
+    return new Response(`${JSON.stringify(recipeDoc(genRec), null, 2)}\n`, { headers: { 'content-type': 'application/ld+json; charset=utf-8' } });
+  }
   if (!entry && genRec && herb) {
     return new Response(`${JSON.stringify(herbDoc(genRec), null, 2)}\n`, { headers: { 'content-type': 'application/ld+json; charset=utf-8' } });
   }

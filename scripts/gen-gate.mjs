@@ -155,10 +155,15 @@ let formulationDupChecks = 0;
   const file = path.join(GEN_DIR, 'formulations-afi.json');
   const recs = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
   const seenEntry = new Map();
+  const afiNames = new Map(); // skeleton -> formulary-entry page URL, for the classical recipes below
   for (const r of recs) {
     if (r?.status !== 'publish') continue;
     formulationDupChecks += 1;
     const where = `${file} ${r.id}`;
+    for (const n of [r.title, r.slug, ...(r.names?.alt ?? [])]) {
+      const k = skeleton(n);
+      if (k.length >= 3 && !afiNames.has(k)) afiNames.set(k, `/formulation/${r.slug}/`);
+    }
     for (const n of [r.title, r.slug, ...(r.names?.alt ?? [])]) {
       const hit = names.get(skeleton(n));
       if (hit) { fail(where, `"${n}" is the name of ${hit}: extend that page instead`); break; }
@@ -170,6 +175,24 @@ let formulationDupChecks = 0;
       if (seenEntry.has(key)) fail(where, `formulary Part ${key} is also record ${seenEntry.get(key)}`);
       seenEntry.set(key, r.id);
     }
+  }
+  // Classical recipes (formulations-classical.json) are checked the same way by name, against the
+  // hand-written pages and the formulary-entry records, so a recipe never repeats a live page under
+  // another spelling. A title's text-and-chapter qualifier ("(Caraka, Cikitsa 5)") is not part of
+  // the name compared.
+  const cfile = path.join(GEN_DIR, 'formulations-classical.json');
+  const crecs = fs.existsSync(cfile) ? JSON.parse(fs.readFileSync(cfile, 'utf8')) : [];
+  for (const r of crecs) {
+    if (r?.status !== 'publish') continue;
+    formulationDupChecks += 1;
+    const where = `${cfile} ${r.id}`;
+    const bare = [String(r.title).replace(/\s*\(.*\)$/, ''), String(r.slug).replace(/-caraka-cikitsa-\d+$/, ''), r.names?.sa, ...(r.names?.alt ?? [])].filter(Boolean);
+    for (const n of bare) {
+      const hit = names.get(skeleton(n)) ?? afiNames.get(skeleton(n));
+      if (hit) { fail(where, `"${n}" is the name of ${hit}: extend that page instead`); break; }
+    }
+    const rc = (r.facts ?? []).find((x) => x.field === 'classicalRecipe')?.value;
+    if (!rc?.chapter || !rc?.from || !rc?.to) fail(where, 'a classical recipe names no chapter and verse range');
   }
 }
 

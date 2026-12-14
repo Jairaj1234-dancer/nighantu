@@ -17,6 +17,7 @@ import { TEXTS } from './texts';
 import { CHAPTERS, CHAPTER_SOURCES } from './chapters';
 import { genFormulations, genAnswer, fact } from './gen-formulation';
 import { genHerbs, herbAnswer, valueOf } from './gen-herb';
+import { genRecipes, recipeAnswer, recipePlace } from './gen-recipe';
 import lexicon from '../data/lexicon.json';
 import meanings from '../data/lexicon-meanings.json';
 import concepts from '../data/concepts.json';
@@ -48,7 +49,7 @@ export const LLMS_SECTIONS: LlmsSection[] = [
   {
     id: 'formulations',
     label: 'Formulations',
-    blurb: 'Classical preparations: hand-written monographs, and entry pages read from the Ayurvedic Formulary of India.',
+    blurb: 'Classical preparations: hand-written monographs, entry pages read from the Ayurvedic Formulary of India, and named recipes read from the Charaka Samhita (Cikitsasthana), with ingredients and preparation in our own words.',
     entries: async () => [
       ...(await getCollection('formulation'))
         .map((e) => ({ title: e.data.title, path: `/formulation/${e.data.slug}/`, note: e.data.ayurvedicCategory || '' })),
@@ -57,6 +58,12 @@ export const LLMS_SECTIONS: LlmsSection[] = [
         path: `/formulation/${r.data.slug}/`,
         note: [fact(r, 'dosageForm'), r.data.facts.find((f: any) => f.field === 'afiEntry')?.loc].filter(Boolean).join(', '),
         full: [genAnswer(r)],
+      })),
+      ...(await genRecipes()).map((r) => ({
+        title: r.data.title,
+        path: `/formulation/${r.data.slug}/`,
+        note: [fact(r, 'dosageForm'), `Charaka Samhita, ${recipePlace(r)}`].join(', '),
+        full: [recipeAnswer(r)],
       })),
     ].sort(byTitle),
   },

@@ -9,6 +9,7 @@ import { formularySentence } from '../../lib/lead';
 import { related } from '../../lib/related';
 import { identityRows } from '../../lib/identity-rows';
 import { genFormulations, fact, afiLocator, genAnswer, FORM_LABEL } from '../../lib/gen-formulation';
+import { genRecipes, recipeForm, recipePlace, recipeAnswer, recipeChapterHref } from '../../lib/gen-recipe';
 import { genHerbs, kaiEntry, kbEntry, kaiPhrase, kbPhrase, numberingLabel, piEntry, piPhrase, refOnly, rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, cautionText, afiPhrase, synNotShown, NO_DOSE_SHOWN, doseMore } from '../../lib/gen-herb';
 
 /**
@@ -36,6 +37,10 @@ export async function getStaticPaths() {
   // Formulary-entry pages built from data records have the same twin as the hand-written ones.
   for (const rec of await genFormulations()) {
     out.push({ params: { kind: 'formulation', slug: rec.data.slug }, props: { entry: null, rec } });
+  }
+  // Classical-recipe pages built from data records have a twin built from the same record.
+  for (const rec of await genRecipes()) {
+    out.push({ params: { kind: 'formulation', slug: rec.data.slug }, props: { entry: null, rec, recipe: true } });
   }
   // Plant pages built from data records have a twin built from the same record.
   for (const rec of await genHerbs()) {
@@ -184,8 +189,61 @@ function genTwin(rec: any): string {
   ].join('\n');
 }
 
+/** Markdown twin of a classical-recipe page, from the same record and in the same order as the page. */
+function recipeTwin(rec: any): string {
+  const d = rec.data;
+  const canonical = abs(`/formulation/${d.slug}/`);
+  const r = fact(rec, 'classicalRecipe');
+  const form = recipeForm(rec);
+  const rows: any[] = fact(rec, 'ingredients') ?? [];
+  const steps: string[] = fact(rec, 'preparation') ?? [];
+  const cell = (v: string) => String(v).replace(/\|/g, '\\|');
+  const src = d.sources[d.facts.find((f: any) => f.field === 'classicalRecipe')?.src];
+  return [
+    `# ${d.title}`,
+    '',
+    `Canonical version of this page: ${canonical}`,
+    '',
+    `> ${recipeAnswer(rec)}`,
+    '',
+    '## Key facts',
+    '',
+    `- **Text:** Charaka Samhita (${r.text})`,
+    `- **Place in the text:** ${r.sthana} ${r.chapter}, ${r.chapterName}${r.pada ? `, quarter ${r.pada} (${r.padaName})` : ''} (${abs(recipeChapterHref(rec))})`,
+    `- **Verses:** ${r.from === r.to ? r.from : `${r.from} to ${r.to}`} (SARIT numbering: ${r.saritFrom === r.saritTo ? r.saritFrom : `${r.saritFrom} to ${r.saritTo}`})`,
+    `- **Form:** ${form.name}${form.gloss ? `, ${form.gloss}` : ''}`,
+    `- **Ingredient rows:** ${rows.length}`,
+    '',
+    '## Ingredients',
+    '',
+    '| # | Ingredient | Quantity |',
+    '| --- | --- | --- |',
+    ...rows.flatMap((x, i) => {
+      const head = x.group !== rows[i - 1]?.group ? [`| | **${cell(x.group)}** | |`] : [];
+      const name = `${x.herb ? `[${cell(x.name)}](${abs(`/herb/${x.herb}/`)})` : cell(x.name)}${x.note ? ` (${cell(x.note)})` : ''}`;
+      return [...head, `| ${x.n} | ${name} | ${cell(x.quantity)} |`];
+    }),
+    '',
+    ...(steps.length ? ['## Preparation, in our own words', '', ...steps.map((s, i) => `${i + 1}. ${s}`), ''] : []),
+    ...(fact(rec, 'indication') ? ['## What the text gives it for', '', fact(rec, 'indication'), '', 'This reports the classical text. It is not a statement that the recipe works for any condition, and no dose is given here.', ''] : []),
+    ...((d.sourceNotes ?? []).length ? ['## Reading notes', '', ...d.sourceNotes.map((n: string) => `- ${n}`), ''] : []),
+    '---',
+    '',
+    `Canonical version of this page: ${canonical}`,
+    '',
+    '## Sources',
+    '',
+    `- ${src.label}, ${src.url}`,
+    '',
+    'Published by Age Ayurveda in the Nighantu. Educational reference only, not medical advice.',
+  ].join('\n');
+}
+
 export const GET: APIRoute = async ({ props }) => {
-  const { entry, rec: genRec, herb } = props as { entry: any; rec?: any; herb?: boolean };
+  const { entry, rec: genRec, herb, recipe } = props as { entry: any; rec?: any; herb?: boolean; recipe?: boolean };
+  if (!entry && genRec && recipe) {
+    return new Response(recipeTwin(genRec), { headers: { 'Content-Type': 'text/markdown; charset=utf-8' } });
+  }
   if (!entry && genRec && herb) {
     return new Response(herbTwin(genRec), { headers: { 'Content-Type': 'text/markdown; charset=utf-8' } });
   }

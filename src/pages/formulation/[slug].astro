@@ -2,16 +2,20 @@
 import { getCollection, render } from 'astro:content';
 import Monograph from '../../layouts/Monograph.astro';
 import GenFormulation from '../../components/gen/GenFormulation.astro';
+import GenRecipe from '../../components/gen/GenRecipe.astro';
 import { genFormulations, fact } from '../../lib/gen-formulation';
+import { genRecipes } from '../../lib/gen-recipe';
 
 /**
  * Hand-written monographs (content/formulation/*.md) and formulary-entry pages built from data
- * records (src/data/gen/formulations-afi.json) share this URL space. genFormulations() fails the
+ * records (src/data/gen/formulations-afi.json) and classical-recipe pages
+ * (src/data/gen/formulations-classical.json) share this URL space. genFormulations() fails the
  * build if a record takes the slug of a markdown page, so a curated page is never shadowed.
  */
 export async function getStaticPaths() {
   const entries = await getCollection('formulation');
   const gen = await genFormulations();
+  const recipes = await genRecipes();
   const herbTitles = Object.fromEntries((await getCollection('herb')).map((h) => [h.data.slug, h.data.title]));
   return [
     ...entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry, rec: null } })),
@@ -24,10 +28,20 @@ export async function getStaticPaths() {
         siblings: gen.filter((s) => s.id !== rec.id && fact(s, 'dosageForm') === fact(rec, 'dosageForm')),
       },
     })),
+    ...recipes.map((rec) => ({
+      params: { slug: rec.data.slug },
+      props: {
+        entry: null,
+        rec,
+        recipe: true,
+        herbTitles,
+        chapterMates: recipes.filter((s) => s.id !== rec.id && fact(s, 'classicalRecipe').chapter === fact(rec, 'classicalRecipe').chapter),
+      },
+    })),
   ];
 }
 
-const { entry, rec, siblings, herbTitles } = Astro.props as any;
+const { entry, rec, siblings, herbTitles, recipe, chapterMates } = Astro.props as any;
 const rendered = entry ? await render(entry) : null;
 const Content = rendered?.Content;
 const headings = rendered?.headings ?? [];
@@ -36,6 +50,8 @@ const headings = rendered?.headings ?? [];
   <Monograph entry={entry} headings={headings} sectionLabel="Formulations" sectionHref="/formulation/">
     {Content && <Content />}
   </Monograph>
+) : recipe ? (
+  <GenRecipe rec={rec} chapterMates={chapterMates} herbTitles={herbTitles} />
 ) : (
   <GenFormulation rec={rec} siblings={siblings} herbTitles={herbTitles} />
 )}

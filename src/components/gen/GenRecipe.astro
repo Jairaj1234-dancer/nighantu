@@ -1,0 +1,182 @@
+---
+/**
+ * Page for one named recipe of a classical text, built from its record
+ * (src/data/gen/formulations-classical.json, read through src/lib/gen-recipe.ts).
+ *
+ * The page reports the recipe as the text gives it: where it stands (sthana, chapter, verse range),
+ * the ingredient rows and preparation steps in our own words with quantities as the text states
+ * them, and what the text gives it for, attributed to the text. No verse text is quoted and no dose
+ * is given. A block with nothing in it is not printed.
+ */
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../Crumbs.astro';
+import LinksOut from '../LinksOut.astro';
+import { pageDates } from '../../lib/dates';
+import { SITE_NAME, abs, rel } from '../../lib/site';
+import { fact, factRow, type GenRecord } from '../../lib/gen-formulation';
+import { recipeForm, recipePlace, recipeChapterHref, recipeAnswer } from '../../lib/gen-recipe';
+import CsoLink from '../CsoLink.astro';
+
+interface Props { rec: GenRecord; chapterMates: GenRecord[]; herbTitles: Record<string, string> }
+const { rec, chapterMates, herbTitles } = Astro.props;
+const d = rec.data;
+const canonical = `/formulation/${d.slug}/`;
+const { published: datePublished, modified } = pageDates('formulation', d.slug);
+const r = fact(rec, 'classicalRecipe');
+const form = recipeForm(rec);
+const rows: any[] = fact(rec, 'ingredients') ?? [];
+const steps: string[] = fact(rec, 'preparation') ?? [];
+const indication: string = fact(rec, 'indication') ?? '';
+const loc = factRow(rec, 'classicalRecipe').loc;
+const src = d.sources[factRow(rec, 'classicalRecipe').src];
+const place = recipePlace(rec);
+const chapterHref = recipeChapterHref(rec);
+const answer = recipeAnswer(rec);
+const name = d.title.replace(/ \(.*\)$/, '');
+const notes: string[] = d.sourceNotes ?? [];
+const linked = rows.filter((x) => x.herb);
+const cols = 3;
+
+const description = `${name}: recipe in the Charaka Samhita, ${place}. Ingredients with quantities as the text states them, and the preparation, in our own words.`;
+
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTerm',
+    '@id': `${abs(canonical)}#entity`,
+    name,
+    ...(d.names?.sa ? { alternateName: [d.names.sa] } : {}),
+    description: answer,
+    url: abs(canonical),
+    termCode: `Caraka Ci ${r.chapter}${r.pada ? `.${r.pada}` : ''}.${r.from}`,
+    inDefinedTermSet: { '@type': 'DefinedTermSet', name: SITE_NAME, url: abs('/') },
+    identifier: [{ '@type': 'PropertyValue', propertyID: 'SARIT', value: r.saritFrom === r.saritTo ? r.saritFrom : `${r.saritFrom} to ${r.saritTo}` }],
+    citation: { '@type': 'Book', name: src.label, url: src.url },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Nighantu', item: abs('/') },
+      { '@type': 'ListItem', position: 2, name: 'Formulations', item: abs('/formulation/') },
+      { '@type': 'ListItem', position: 3, name: d.title, item: abs(canonical) },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    url: abs(canonical),
+    name: d.title,
+    ...(datePublished ? { datePublished } : {}),
+    ...(modified ? { dateModified: modified } : {}),
+    inLanguage: 'en',
+  },
+];
+
+const groups = [
+  {
+    id: 'herbs',
+    heading: 'Ingredients with a page on this site',
+    lead: 'Linked only where the drug named in the recipe is the plant or substance of that page in its plain sense; names with more than one possible identity are left unlinked.',
+    items: [...new Map(linked.map((x) => [x.herb, x])).values()].map((x) => ({
+      href: `/herb/${x.herb}/`, label: herbTitles[x.herb] ?? x.herb.split('-').map((w: string) => w[0].toUpperCase() + w.slice(1)).join(' '), note: `row ${x.n}, ${x.name}`,
+    })),
+  },
+  {
+    id: 'same-chapter',
+    heading: `Other recipes from Cikitsāsthāna ${r.chapter}`,
+    items: chapterMates.map((s) => ({ href: `/formulation/${s.data.slug}/`, label: s.data.title, note: recipePlace(s, true) })),
+  },
+];
+---
+<Base title={`${d.title}: classical recipe, Charaka Samhita ${place} · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} twins={`/formulation/${d.slug}`}>
+  <Crumbs trail={[{ label: 'Formulations', href: '/formulation/' }, { label: d.title }]} />
+  <div class="gen-recipe" data-gen="recipe">
+  <h1>{d.title}</h1>
+  <p class="binomial">{d.names?.sa} · Charaka Samhita, {place}</p>
+
+  <p class="answer">{answer}</p>
+
+  <table class="facts">
+    <caption>Key facts</caption>
+    <tbody>
+      <tr><th scope="row">Text</th><td><a href={rel(`/text/${r.textSlug}/`)}>Charaka Samhita</a> ({r.text})</td></tr>
+      <tr><th scope="row">Place in the text</th><td><a href={rel(chapterHref)}>{r.sthana} {r.chapter}, {r.chapterName}</a>{r.pada && <>, quarter {r.pada} ({r.padaName})</>}</td></tr>
+      <tr><th scope="row">Verses</th><td>{r.from === r.to ? r.from : `${r.from} to ${r.to}`}<span class="date-src">SARIT numbering: {r.saritFrom === r.saritTo ? r.saritFrom : `${r.saritFrom} to ${r.saritTo}`}</span></td></tr>
+      <tr><th scope="row">Form</th><td>{form.name}{form.gloss && `, ${form.gloss}`}</td></tr>
+      <tr><th scope="row">Ingredient rows</th><td>{rows.length}</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="composition">Ingredients</h2>
+  <p>
+    The ingredients in the order the text gives them, grouped by the part they play in the recipe. Names are the
+    text's own; quantities are as the text states them, and "not stated" means the verse names the drug without a measure.
+  </p>
+  <div class="table-scroll" style="overflow-x:auto;margin:0 0 1rem">
+    <table>
+      <thead><tr><th scope="col">#</th><th scope="col">Ingredient</th><th scope="col">Quantity</th></tr></thead>
+      <tbody>
+        {rows.map((x, i) => (
+          <>
+          {x.group !== rows[i - 1]?.group && <tr><th scope="rowgroup" colspan={cols}>{x.group}</th></tr>}
+          <tr>
+            <td>{x.n}</td>
+            <td>{x.herb ? <a href={rel(`/herb/${x.herb}/`)}>{x.name}</a> : x.name}{x.note && <span class="muted"> ({x.note})</span>}</td>
+            <td>{x.quantity}</td>
+          </tr>
+          </>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">Measures are the classical ones the text uses (karṣa, pala, kuḍava, prastha, āḍhaka, droṇa, tulā and others). They are reported, not converted; see <a href={rel('/choosing/ayurvedic-weights-and-measures/')}>Ayurvedic weights and measures</a>.</p>
+
+  {steps.length > 0 && (
+    <>
+      <h2 id="preparation">Preparation, in our own words</h2>
+      <ol>
+        {steps.map((s) => <li>{s}</li>)}
+      </ol>
+    </>
+  )}
+
+  {indication && (
+    <>
+      <h2 id="as-given">What the text gives it for</h2>
+      <p>{indication}</p>
+      <p class="meta">This reports the classical text. It is not a statement that the recipe works for any condition, and no dose is given here.</p>
+    </>
+  )}
+
+  <LinksOut groups={groups} />
+
+  <h2 id="source">Where this comes from</h2>
+  <p>
+    Read from the TEI e-text of the Carakasaṃhitā published by SARIT (<a href={src.url} rel="noopener">{src.url.replace(/^https?:\/\//, '').replace(/\/$/, '')}</a>),
+    which follows the edition of Yādavaśarman Trivikramātmaja Ācārya (Nirnaya Sagar Press, Bombay, 3rd edition, 1941).
+    The start and end of the recipe were checked against the verse numbering and the closing line that names it. The
+    ingredient rows and steps are a reading of the Sanskrit in our own words; no verse text is reproduced. Verse numbers
+    follow the e-text and may differ by a verse or two in other printings.
+  </p>
+  {notes.length > 0 && (
+    <ul class="facts-list">
+      {notes.map((n) => <li>Reading note: {n}</li>)}
+    </ul>
+  )}
+  <p>
+    Read the chapter on this site: <a href={rel(chapterHref)}>Charaka Samhita, {r.sthana} {r.chapter}</a>.
+    An English translation of the chapter, by link only: <CsoLink sthana="chikitsa" chapter={r.chapter} />.
+  </p>
+
+  <aside class="cite" id="cite">
+    <strong>How to cite</strong>
+    Cite the text: {loc}. For this page:
+    Age Ayurveda. &ldquo;{d.title}.&rdquo; <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
+  </aside>
+  </div>
+  <p class="disclaimer">
+    Educational reference only. This page reports a recipe as a classical text gives it. It is not a preparation to make
+    or take, products sold under a similar name can differ from it, and nothing here is advice on using any preparation.
+  </p>
+</Base>

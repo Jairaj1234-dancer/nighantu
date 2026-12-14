@@ -10,6 +10,7 @@ import { getCollection } from 'astro:content';
 import { initial } from './collections';
 import { genFormulations, fact as formFact, FORM_LABEL } from './gen-formulation';
 import { genHerbs, valueOf as herbValue } from './gen-herb';
+import { genRecipes, recipePlace } from './gen-recipe';
 
 export type BrowseSection = 'herb' | 'formulation';
 export const BROWSE_SECTIONS: Record<BrowseSection, { label: string; href: string; noun: string }> = {
@@ -53,6 +54,11 @@ export async function browseEntries(section: BrowseSection): Promise<BrowseEntry
       const form = formFact(r, 'dosageForm');
       const e = formFact(r, 'afiEntry');
       out.push({ title: r.data.title, href: `/formulation/${r.data.slug}/`, note: `AFI Part ${e.part}, entry ${e.entry}`, form });
+    }
+    // Classical recipes are listed under their form only where the formulary's grouping has it.
+    for (const r of await genRecipes()) {
+      const form = formFact(r, 'dosageForm');
+      out.push({ title: r.data.title, href: `/formulation/${r.data.slug}/`, note: `Charaka, ${recipePlace(r, true)}`, form: FORM_LABEL[form] ? form : undefined });
     }
   }
   return out.sort((a, b) => a.title.localeCompare(b.title, 'en'));

@@ -146,5 +146,6 @@ export const collections = {
   choosing: mk('choosing', choosingSchema),
   herbGen: gen('herbs-gen'),
   formulationGen: gen('formulations-afi'),
+  recipeGen: gen('formulations-classical'),
   chapterGen: gen('samhita-chapters'),
 };
