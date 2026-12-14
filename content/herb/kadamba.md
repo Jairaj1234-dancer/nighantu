@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Single-Herbs"
 group: "Trees-Large-Plants"
-answer: "Kadamba (Neolamarckia cadamba (Roxb.) Bosser) is a plant drug, also called Kadambah, Haripriyah and Nipah, from the Rubiaceae family. Listed in the Ayurvedic Pharmacopoeia of India for treatment of wounds, conjunctivitis, mouth ulcers, diarrhea and urinary tract diseases."
+answer: "Kadamba (Neolamarckia cadamba (Roxb.) Bosser) is a plant drug, also called Kadambah, Haripriyah and Nipah, from the Rubiaceae family. The Ayurvedic Pharmacopoeia of India, Part I, Vol II, monograph 30 (stem bark, printed as Anthocephalus cadamba Miq.) lists as its therapeutic uses daha, yonidosa, vrana, raktapitta and visavrana."
 botanical: "Neolamarckia cadamba (Roxb.) Bosser"
 family: "Rubiaceae"
 sanskrit: "Kadamba"
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Pharmacopoeia of India for treatment of wounds, conjunctivitis, mouth ulcers, diarrhea and urinary tract diseases. No specific WHO monograph as of 2025."
+whoStatus: "The Ayurvedic Pharmacopoeia of India, Part I, Vol II, monograph 30 (stem bark) lists as its therapeutic uses daha (burning sensation), yonidosa, vrana (wounds), raktapitta and visavrana (bite wounds), and as its karma vatahara, pittahara, vranaropana and vedanasthapana. The Charaka Samhita, Sutrasthana 4.18, names kadamba among the ten vedanasthapana drugs; the Sushruta Samhita, Sutrasthana 38.14 and 38.48, places it in the Rodhradi and Nyagrodhadi groups. No specific WHO monograph as of 2025."
 aliases: ["Neolamarckia cadamba (Roxb.) Bosser"]
 tags: ["ayurveda", "herb", "single-herb", "trees-large-plants", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
