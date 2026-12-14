@@ -5,7 +5,7 @@ slug: "label-dose-against-the-formulary"
 kind: "choosing"
 order: 4
 description: "The Ayurvedic Formulary of India states a dose for the classical preparations it defines. 22 manufacturers state their own on their product pages. Compared on 129 product pages across 27 preparations, read on 10 October 2026."
-answer: "The Ayurvedic Formulary of India states a dose for 51 of the 101 entries transcribed here. On the 129 pages where a manufacturer's figure can be compared to it, 29 match exactly and 51 overlap. Patanjali Ayurved holds 11 of its 17 comparable pages at the formulary figure; Sitaram Ayurveda sits above it on 8 of 11. This compares published figures and judges no dose."
+answer: "The Ayurvedic Formulary of India states a dose for 56 of the 110 entries transcribed here. On the 129 pages where a manufacturer's figure can be compared to it, 29 match exactly and 53 overlap. Patanjali Ayurved holds 11 of its 17 comparable pages at the formulary figure; Sitaram Ayurveda sits above it on 8 of 11. This compares published figures and judges no dose."
 ownMeasurement: true
 grounding:
   - "The formulary doses are from the transcriptions published on this site, each cited to Ayurvedic Formulary of India part and entry number, as printed."
@@ -15,13 +15,13 @@ grounding:
   - "The relation between the two figures is arithmetic, so it is computed from the two ranges rather than judged, after converting both to a common unit. Nothing is compared across dimensions: a mass against a volume has no relation to state."
 faq:
   - q: "How do Ayurvedic company doses compare with the Ayurvedic Formulary of India?"
-    a: "On the 129 product pages where a manufacturer's dose can be compared with the formulary's, 29 state exactly the formulary figure and 51 overlap it; the rest sit entirely above or below it. Patanjali Ayurved holds 11 of its 17 comparable pages at the formulary figure. A difference is a fact about two published figures, not a finding that either dose is wrong."
+    a: "On the 129 product pages where a manufacturer's dose can be compared with the formulary's, 29 state exactly the formulary figure and 53 overlap it; the rest sit above, below, inside or around it. Patanjali Ayurved holds 11 of its 17 comparable pages at the formulary figure. A difference is a fact about two published figures, not a finding that either dose is wrong."
   - q: "Does the Ayurvedic Formulary of India specify a dose?"
-    a: "Yes, for most of its entries. It states a dose for 51 of the 101 entries transcribed on this site, usually as a range: 12 to 24 ml for an arishta, 1 to 2 g for Hingvastaka Churna, 250 to 500 mg for Arogyavardhini Vati. Part II prefaces its doses with the note that they are intended for general guidance, so the figure is a published standard rather than a limit."
+    a: "Yes, for most of its entries. It states a dose for 56 of the 110 entries transcribed on this site, usually as a range: 12 to 24 ml for an arishta, 1 to 2 g for Hingvastaka Churna, 250 to 500 mg for Arogyavardhini Vati. Part II prefaces its doses with the note that they are intended for general guidance, so the figure is a published standard rather than a limit."
   - q: "Do Ayurvedic manufacturers follow the formulary dose?"
-    a: "Some state it exactly and some state a house dose instead. Of 60 product pages where the formulary figure and the label figure can be compared, 18 are identical to the formulary, 24 overlap it, 13 are entirely above it and 5 entirely below. The pattern is per company rather than per preparation: Patanjali Ayurved states the formulary figure on 11 of its 17 comparable pages, while Sitaram Ayurveda states 25 to 30 ml for every one of its six arishtas regardless of the formulary figure for each."
+    a: "Some state it exactly and some state a house dose instead. Of 129 product pages where the formulary figure and the label figure can be compared, 29 are identical to the formulary, 53 overlap it, 15 are entirely above it and 11 entirely below; the other 21 contain it, sit within it or meet it at a single value. The pattern is per company rather than per preparation: Patanjali Ayurved states the formulary figure on 11 of its 17 comparable pages, while Sitaram Ayurveda states 25 to 30 ml for every one of its six arishtas regardless of the formulary figure for each."
   - q: "Why can a label dose often not be compared to the formulary at all?"
-    a: "Because the two do not always measure the same thing, and because many labels do not state an amount you can place. Of 118 pages where both the formulary and the label stated an amount, only 62 could be compared. The largest single reason, on 24 pages, is a label that counts tablets and never says what one tablet weighs, so there is no figure to set against a formulary dose in grams or milligrams. On a further 17 the formulary figure is the weight of raw drug used to prepare a decoction while the label states the volume swallowed, which is a different quantity entirely."
+    a: "Because the two do not always measure the same thing, and because many labels do not state an amount you can place. Of 260 pages where both the formulary and the label stated an amount, only 132 could be compared. The largest single reason, on 83 pages, is a label that counts tablets and never says what one tablet weighs, so there is no figure to set against a formulary dose in grams or milligrams. On a further 21 the formulary figure is the weight of raw drug used to prepare a decoction while the label states the volume swallowed, which is a different quantity entirely."
   - q: "Is a dose above the formulary figure unsafe?"
     a: "This page does not say that and cannot. The formulary dose is a published standard, not a safety ceiling, and a manufacturer may differ from it for legitimate reasons including a different preparation strength, a different indication, or modern clinical convention. What is recorded here is the relation between two published figures. Any question about what you should take is for a registered practitioner who knows your case."
   - q: "Which company states the formulary dose most often?"
@@ -43,8 +43,8 @@ competitor.
 The Ayurvedic Formulary of India states a dose for the preparations it defines, and so does every
 manufacturer selling them. Nobody has put the two side by side. On the <strong>129 product pages
 where they can be compared</strong>, across 27 preparations and 22 companies, <strong>29 state the
-formulary figure exactly</strong>, 51 overlap it, 15 sit entirely above and 14 entirely below. A
-further 10 label ranges contain the formulary range, 5 sit inside it, and 5 meet it at a single
+formulary figure exactly</strong>, 53 overlap it, 15 sit entirely above and 11 entirely below. A
+further 9 label ranges contain the formulary range, 5 sit inside it, and 7 meet it at a single
 value without overlapping at all.
 </p>
 
@@ -88,8 +88,8 @@ itself away: the same figure appears against preparations whose formulary doses 
 
 | Company | Pages | Identical | Overlapping | Contains | Within | Above | Below | Touching |
 |---|---|---|---|---|---|---|---|---|
-| Patanjali Ayurved | 17 | 11 | 2 | 0 | 0 | 1 | 3 | 0 |
-| Tansukh Herbals | 14 | 2 | 6 | 2 | 0 | 0 | 3 | 1 |
+| Patanjali Ayurved | 17 | 11 | 2 | 0 | 0 | 1 | 2 | 1 |
+| Tansukh Herbals | 14 | 2 | 8 | 2 | 0 | 0 | 1 | 1 |
 | Shree Dhanwantri Herbals | 12 | 1 | 8 | 1 | 0 | 0 | 0 | 2 |
 | Swadeshi Ayurved | 12 | 0 | 9 | 0 | 0 | 0 | 3 | 0 |
 | Shree Dhootapapeshwar | 11 | 1 | 7 | 0 | 0 | 3 | 0 | 0 |
@@ -97,7 +97,7 @@ itself away: the same figure appears against preparations whose formulary doses 
 | Multani Pharmaceuticals | 8 | 3 | 4 | 0 | 1 | 0 | 0 | 0 |
 | SNA Oushadhasala | 7 | 0 | 2 | 3 | 0 | 1 | 1 | 0 |
 | Kerala Ayurveda | 6 | 1 | 5 | 0 | 0 | 0 | 0 | 0 |
-| Maharishi Ayurveda | 6 | 4 | 0 | 1 | 0 | 0 | 1 | 0 |
+| Maharishi Ayurveda | 6 | 4 | 0 | 0 | 0 | 0 | 1 | 1 |
 | Shri Ganga Pharmacy | 3 | 1 | 0 | 1 | 0 | 1 | 0 | 0 |
 | Curoveda Herbals | 3 | 1 | 1 | 0 | 1 | 0 | 0 | 0 |
 | Wilson Drugs and Pharmaceuticals | 3 | 1 | 1 | 0 | 0 | 0 | 0 | 1 |
@@ -1884,7 +1884,7 @@ fraction of what these companies sell. It reads product pages and not labels, an
 may state something the website does not.
 
 **And the coverage is limited by our own instrument, not only by what companies publish.** Products
-are found by matching the 101 formulary names against a product page's URL, so a company selling
+are found by matching the 101 formulary names transcribed at the time against a product page's URL, so a company selling
 Abhayarishta at `/product/12345` is invisible to it. That is measured rather than assumed: of 53
 surveyed hosts whose URLs named no formulary preparation at all, 34 could be sampled further, and on
 **7 of those 34 a page title named a preparation the URL did not**. Lama Pharmaceuticals sells
@@ -1920,6 +1920,6 @@ section's claim that 2 of 62 claims were withheld is now 3 of 132.
 If you work for any company named here and a figure is wrong, out of date, or read from the wrong
 page of your site, write to us and we will correct it, including where the correction favours you
 over us. Every row carries the URL it was read from and your own wording as we found it, so it can
-be checked one page at a time. The whole comparison, including the two withheld claims, is published
+be checked one page at a time. The whole comparison, including the three withheld claims, is published
 at [/dose-comparison.json](/dose-comparison.json) and
 [/dose-comparison.csv](/dose-comparison.csv). Details are on our [corrections page](../../corrections/).

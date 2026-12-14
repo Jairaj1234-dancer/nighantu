@@ -65,7 +65,7 @@ Sharngadhara Samhita, Madhyamakhanda 10, verses 69-71½ (per the Ayurvedic Formu
 
 **Dosage Forms:** Arishta (fermented decoction), Syrup (modern)
 
-**Standard Dosage:** 12 to 24 ml twice daily after meals with equal water, as given in the Ayurvedic Formulary of India, Part I, entry 1:20. The formulary attributes this formula to Sarngadharasamhita, Madhyamakhanda, Adhyaya 10; 69-71½.
+**Standard Dosage:** 12 to 24 ml, as given in the Ayurvedic Formulary of India, Part I, entry 1:20. The formulary attributes this formula to Sarngadharasamhita, Madhyamakhanda, Adhyaya 10; 69-71½.
 
 **Optimal Timing:** After meals, twice daily. Traditionally used as a general tonic and in debility.
 

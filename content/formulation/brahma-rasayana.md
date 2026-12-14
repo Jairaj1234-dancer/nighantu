@@ -66,7 +66,7 @@ The Ayurvedic Formulary of India recipe, every ingredient with its part and quan
 
 **Dosage Forms:** Avaleha/Rasayana (semi-solid confection), Capsules (modern), Granules (modern)
 
-**Standard Dosage:** 12 g twice daily on empty stomach with milk, as given in the Ayurvedic Formulary of India, Part I, entry 3:20. The formulary's anupana: water, milk. The formulary attributes this formula to Astangahrdaya, Uttarasthana, Adhyaya 39; 15-19½.
+**Standard Dosage:** 12 g, as given in the Ayurvedic Formulary of India, Part I, entry 3:20. The formulary's anupana: water, milk. The formulary attributes this formula to Astangahrdaya, Uttarasthana, Adhyaya 39; 15-19½.
 
 **Optimal Timing:** Early morning on empty stomach and/or before bedtime, for long-term Rasayana therapy (minimum 3-6 months)
 

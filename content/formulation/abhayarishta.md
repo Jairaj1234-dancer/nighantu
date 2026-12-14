@@ -64,7 +64,7 @@ The Ayurvedic Formulary of India recipe, every ingredient with its part and quan
 
 **Dosage Forms:** Arishta (fermented liquid), Capsules (modern), Syrup (modern)
 
-**Standard Dosage:** 12 to 24 ml twice daily after meals with equal quantity of water, as given in the Ayurvedic Formulary of India, Part I, entry 1:1. The formulary attributes this formula to Bhaisajyaratnavali, Arsorogadhikara; 105-107½.
+**Standard Dosage:** 12 to 24 ml, as given in the Ayurvedic Formulary of India, Part I, entry 1:1. The formulary attributes this formula to Bhaisajyaratnavali, Arsorogadhikara; 105-107½.
 
 **Optimal Timing:** After meals (Bhojana-uttara), twice daily, preferably after lunch and dinner
 

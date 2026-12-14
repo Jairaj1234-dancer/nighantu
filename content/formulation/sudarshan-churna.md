@@ -64,7 +64,7 @@ The Ayurvedic Formulary of India recipe, every ingredient with its part and quan
 
 **Dosage Forms:** Churna (fine powder), Capsule, Tablet
 
-**Standard Dosage:** 2 to 4 g with warm water for fever, as given in the Ayurvedic Formulary of India, Part I, entry 7:35. The formulary's anupana: warm water. The formulary attributes this formula to Bhaisajyaratnavali, Jvaradhikara; 308-312½.
+**Standard Dosage:** 2 to 4 g, as given in the Ayurvedic Formulary of India, Part I, entry 7:35. The formulary's anupana: warm water. The formulary attributes this formula to Bhaisajyaratnavali, Jvaradhikara; 308-312½.
 
 **Optimal Timing:** Before meals
 

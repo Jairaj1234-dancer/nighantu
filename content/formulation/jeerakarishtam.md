@@ -42,7 +42,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Arishtas-Asavas-Fermented/Jeeraka
 
 **Dosage Forms:** Arishta (fermented decoction), Syrup (modern)
 
-**Standard Dosage:** 12 to 24 ml twice daily after meals with equal water, as given in the Ayurvedic Formulary of India, Part I, entry 1:16. The formulary attributes this formula to Bhaisajyaratnavali, Strirogadhikara; 492-494½.
+**Standard Dosage:** 12 to 24 ml, as given in the Ayurvedic Formulary of India, Part I, entry 1:16. The formulary attributes this formula to Bhaisajyaratnavali, Strirogadhikara; 492-494½.
 
 **Optimal Timing:** After meals, twice daily, especially post-partum (Sutika kala)
 

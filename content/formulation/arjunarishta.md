@@ -58,7 +58,7 @@ Charaka Samhita (1st-2nd century CE) and Sushruta Samhita (3rd-4th century CE), 
 
 **Dosage Forms:** Arishta (fermented decoction), Capsules (modern), Syrup (modern)
 
-**Standard Dosage:** 12 to 24 ml twice daily after meals with equal water, as given in the Ayurvedic Formulary of India, Part I, entry 1:21. The formulary attributes this formula to Bhaisajyaratnavali, Hrdrogadhikara; 73-74½.
+**Standard Dosage:** 12 to 24 ml, as given in the Ayurvedic Formulary of India, Part I, entry 1:21. The formulary attributes this formula to Bhaisajyaratnavali, Hrdrogadhikara; 73-74½.
 
 **Optimal Timing:** After meals, twice daily, preferably morning and evening for cardiac indications
 
