@@ -57305,7 +57305,7 @@
           "text": "Ashtanga Hridaya",
           "sthana": "Uttarasthana",
           "chapter": "21",
-          "verse": "51 (SARIT e-text numbering)",
+          "verse": "50-51 (SARIT e-text numbering)",
           "establishes": "A further passage that uses the term, cited in the meaning above.",
           "quote": null,
           "translator": null,
@@ -57540,7 +57540,7 @@
           "sthana": "Sutrasthana",
           "chapter": "19",
           "verse": "4 (SARIT e-text numbering)",
-          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "establishes": "A further passage that uses the term.",
           "quote": null,
           "translator": null,
           "licenceBasis": null,
@@ -57625,7 +57625,7 @@
           "text": "Sushruta Samhita",
           "sthana": "Uttaratantra",
           "chapter": "38",
-          "verse": "10 (SARIT e-text numbering)",
+          "verse": "10-11 (SARIT e-text numbering)",
           "establishes": "The passage the meaning above is drawn from.",
           "quote": null,
           "translator": null,
@@ -57637,7 +57637,7 @@
           "text": "Sushruta Samhita",
           "sthana": "Uttaratantra",
           "chapter": "38",
-          "verse": "6-7 (SARIT e-text numbering)",
+          "verse": "5-7 (SARIT e-text numbering)",
           "establishes": "A further passage that uses the term, cited in the meaning above.",
           "quote": null,
           "translator": null,
@@ -57737,7 +57737,8 @@
       "mw": {
         "page": "23",
         "col": "1"
-      }
+      },
+      "senseNote": "Monier-Williams glosses the word as a congenital tumour or goitre; the meaning above follows Suśruta's sense."
     },
     {
       "slug": "avamantha",
@@ -58395,6 +58396,18 @@
           "chapter": "8",
           "verse": "44 (SARIT e-text numbering)",
           "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Siddhisthana",
+          "chapter": "12",
+          "verse": "42 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
           "quote": null,
           "translator": null,
           "licenceBasis": null,
