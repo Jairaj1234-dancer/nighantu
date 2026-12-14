@@ -64,7 +64,7 @@ The Ayurvedic Formulary of India recipe, every ingredient with its part and quan
 
 **Dosage Forms:** Thailam (medicated oil for external use), Internal use oil (specific variants), Capsules (modern)
 
-**Standard Dosage:** External: sufficient quantity for Abhyanga. Internal: 5-10 mL with warm milk. The Ayurvedic Formulary of India attributes this formula to Vaidyayogaratnavali, Tailaprakarana; page 244.
+**Standard Dosage:** 10 to 60 drops, and externally for abhyanga and dhara, as given in the Ayurvedic Formulary of India, Part I, entry 8:22. The formulary attributes this formula to Vaidyayogaratnavali, Tailaprakarana; page 244.
 
 **Optimal Timing:** External: morning before bath or as part of Panchakarma therapy. Internal: before meals or at bedtime.
 

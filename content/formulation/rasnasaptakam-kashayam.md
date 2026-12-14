@@ -13,8 +13,8 @@ sanskrit: ""
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Formulary of India, Part II, entry 4:20, which cites the Bhaishajya Ratnavali, Amavatadhikara 9. Available as standardized tablets and liquid decoctions from licensed manufacturers."
 aliases: ["Rasnasaptakam Kashayam", "RasnasaptakamKashayam"]
-tags: ["ayurveda", "formulation", "kashayam", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+tags: ["ayurveda", "formulation", "kashayam", "clinical-evidence", "safety-concern"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part II"]
 productHints: []
 words: 379
 srcRel: "Ayurveda/Herbs/Classical-Formulations/Kashayams-Decoctions/Rasnasaptakam-Kashayam/meta-analysis.md"

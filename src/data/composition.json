@@ -6091,8 +6091,7 @@
           "illegible": false,
           "structural": false
         }
-      ],
-      "anupana": "Important therapeutic use :"
+      ]
     },
     "chyawanprash": {
       "afiPart": "I",
@@ -9240,7 +9239,9 @@
           "illegible": false,
           "structural": false
         }
-      ]
+      ],
+      "dose": "10 to 60 drops",
+      "doseSource": "Ayurvedic Formulary of India, Part I, entry 8:22"
     },
     "drakshadi-kashayam": {
       "afiPart": "I",
@@ -9560,7 +9561,9 @@
           "illegible": false,
           "structural": false
         }
-      ]
+      ],
+      "dose": "12 to 24 ml",
+      "doseSource": "Ayurvedic Formulary of India, Part I, entry 1:20"
     },
     "eladi-vati": {
       "afiPart": "I",
@@ -10213,7 +10216,7 @@
       "afiPart": "II",
       "entryNumber": "4:6",
       "entryHeading": "GUDUCYADI GANA KVATHA CURNA",
-      "classicalSource": "Sarngadharasamhita, Madhyamakhanda, Adhyaya 2; 8½.",
+      "classicalSource": "Sarngadharasamhita, Madhyamakhanda, Adhyaya 2; 8½",
       "sourceUrl": "https://archive.org/details/b32232172",
       "rows": [
         {
@@ -12059,7 +12062,9 @@
           "illegible": false,
           "structural": false
         }
-      ]
+      ],
+      "dose": "12 to 24 ml",
+      "doseSource": "Ayurvedic Formulary of India, Part I, entry 1:16"
     },
     "kaishore-guggul": {
       "afiPart": "I",
@@ -22101,7 +22106,7 @@
           "structural": false
         }
       ],
-      "dose": "3 g",
+      "dose": "1 to 3 g",
       "doseSource": "Ayurvedic Formulary of India, Part I, entry 7:14",
       "anupana": "honey, warm water"
     },
@@ -22151,7 +22156,7 @@
       "afiPart": "I",
       "entryNumber": "5:5",
       "entryHeading": "TRIPHALA GUGGULU",
-      "classicalSource": "Sarngadharasamhita, Madhyamakhanda, Adhyaya 7; 82-82½.",
+      "classicalSource": "Sarngadharasamhita, Madhyamakhanda, Adhyaya 7; 82-82½",
       "sourceUrl": "https://archive.org/details/b32232184",
       "rows": [
         {
@@ -22936,7 +22941,9 @@
           "illegible": false,
           "structural": false
         }
-      ]
+      ],
+      "dose": "12 to 24 ml",
+      "doseSource": "Ayurvedic Formulary of India, Part I, entry 1:34"
     },
     "vidaryadi-ghrita": {
       "afiPart": "I",

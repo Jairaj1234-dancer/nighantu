@@ -13,14 +13,14 @@
     "withheldOnTheAdversarialCheck": 3,
     "notComparable": 128,
     "relations": {
-      "entirely below": 14,
+      "entirely below": 11,
       "entirely above": 15,
       "identical": 29,
       "within": 5,
-      "touching above": 4,
-      "overlapping": 51,
-      "contains": 10,
-      "touching below": 1
+      "touching above": 5,
+      "overlapping": 53,
+      "contains": 9,
+      "touching below": 2
     }
   },
   "preparations": [
@@ -1646,9 +1646,9 @@
       "afiPart": "I",
       "afiEntry": "7:14",
       "afiHeading": "TRIKATU CURNA",
-      "afiDose": "3 g",
+      "afiDose": "1 to 3 g",
       "afiDoseMeans": "dose taken",
-      "classNote": "Trikatu Curna (AFI Part I, 7:14) is a churna, so the printed 3 g is the weight of powder swallowed per dose, and any label stating a gram amount is directly comparable.",
+      "classNote": "Trikatu Curna (AFI Part I, 7:14) is a churna, so the printed 1 to 3 g is the weight of powder swallowed per dose, and any label stating a gram amount is directly comparable.",
       "comparedLabels": [
         {
           "brand": "maharishi",
@@ -1658,8 +1658,8 @@
           "high": 6,
           "unit": "g",
           "quote": "Take 3 to 6 gram twice a day with honey/lukewarm water",
-          "relation": "contains",
-          "relationClaimed": "overlapping",
+          "relation": "touching above",
+          "relationClaimed": "touching above",
           "relationComputed": true
         },
         {
@@ -1670,8 +1670,8 @@
           "high": 1,
           "unit": "g",
           "quote": "1/2-1 g with honey or lukewarm water twice daily",
-          "relation": "entirely below",
-          "relationClaimed": "entirely lower",
+          "relation": "touching below",
+          "relationClaimed": "touching below",
           "relationComputed": true
         },
         {
@@ -1682,8 +1682,8 @@
           "high": 2,
           "unit": "g",
           "quote": "For less critical patients: ½ gram twice a day For critical patients: 2 grams twice a day",
-          "relation": "entirely below",
-          "relationClaimed": "entirely lower",
+          "relation": "overlapping",
+          "relationClaimed": "overlapping",
           "relationComputed": true
         },
         {
@@ -1694,8 +1694,8 @@
           "high": 2,
           "unit": "g",
           "quote": "कम गंभीर रोगियों के लिए: ½ ग्राम दिन में दो बार गंभीर रोगियों के लिए: 2 ग्राम दिन में दो बार",
-          "relation": "entirely below",
-          "relationClaimed": "entirely lower",
+          "relation": "overlapping",
+          "relationClaimed": "overlapping",
           "relationComputed": true
         }
       ]

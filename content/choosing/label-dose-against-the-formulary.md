@@ -447,16 +447,16 @@ The formulary states **6 to 12 g** (Ayurvedic Formulary of India part I, entry 3
 
 ### TRIKATU CURNA
 
-The formulary states **3 g** (Ayurvedic Formulary of India part I, entry 7:14). The composition is at [/formulation/trikatu-churna/](../../formulation/trikatu-churna/).
+The formulary states **1 to 3 g** (Ayurvedic Formulary of India part I, entry 7:14). The composition is at [/formulation/trikatu-churna/](../../formulation/trikatu-churna/).
 
 <div class="tablewrap">
 
 | Company | States | Against the formulary | In their own words |
 |---|---|---|---|
-| Patanjali Ayurved | 0.5 to 1 g | entirely below | 1/2-1 g with honey or lukewarm water twice daily |
-| tansukhherbals | 0.5 to 2 g | entirely below | For less critical patients: ½ gram twice a day For critical patients: 2 grams twice a day |
-| tansukhherbals | 0.5 to 2 g | entirely below | कम गंभीर रोगियों के लिए: ½ ग्राम दिन में दो बार गंभीर रोगियों के लिए: 2 ग्राम दिन में दो बार |
-| Maharishi Ayurveda | 3 to 6 g | contains | Take 3 to 6 gram twice a day with honey/lukewarm water |
+| Patanjali Ayurved | 0.5 to 1 g | touching below | 1/2-1 g with honey or lukewarm water twice daily |
+| tansukhherbals | 0.5 to 2 g | overlapping | For less critical patients: ½ gram twice a day For critical patients: 2 grams twice a day |
+| tansukhherbals | 0.5 to 2 g | overlapping | कम गंभीर रोगियों के लिए: ½ ग्राम दिन में दो बार गंभीर रोगियों के लिए: 2 ग्राम दिन में दो बार |
+| Maharishi Ayurveda | 3 to 6 g | touching above | Take 3 to 6 gram twice a day with honey/lukewarm water |
 
 </div>
 

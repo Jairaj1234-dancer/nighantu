@@ -58,7 +58,7 @@ Sharangadharasamhita Madhyamakhanda. Also referenced in Bhavaprakasha Nighantu (
 
 **Dosage Forms:** Arishta/Asava (fermented liquid), Syrup (modern adaptation)
 
-**Standard Dosage:** 15-30ml with equal water for anthelmintic action
+**Standard Dosage:** 12 to 24 ml with equal water, as given in the Ayurvedic Formulary of India, Part I, entry 1:34. The formulary attributes this formula to Sarngadharasamhita, Madhyamakhanda, Adhyaya 10; 47-50.
 
 **Optimal Timing:** After meals, twice daily
 

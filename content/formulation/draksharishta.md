@@ -6,7 +6,7 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Arishtas-Asavas-Fermented"
-answer: "Draksharishta is a classical Ayurvedic fermented arishta or asava. Listed in the Ayurvedic Formulary of India (AFI) Part I. Bhaishajya Ratnavali (Agnimandya / Pandu Rogadhikara). Also referenced in Ayurvedic Formulary of India."
+answer: "Draksharishta is a classical Ayurvedic fermented arishta or asava. The Ayurvedic Formulary of India, Part I, entry 1:20 (Draksarista), gives its recipe from the Sharngadhara Samhita, Madhyamakhanda 10.69-71½."
 botanical: ""
 family: ""
 sanskrit: ""
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Arishtas-Asavas-Fermented/Draksha
 
 ## Where is it described in the classical texts?
 
-Bhaishajya Ratnavali (Agnimandya / Pandu Rogadhikara). Also referenced in Ayurvedic Formulary of India. Draksharishta is one of the classical arishta preparations described for general debility, anemia, and respiratory conditions in traditional texts.
+Sharngadhara Samhita, Madhyamakhanda 10, verses 69-71½ (per the Ayurvedic Formulary of India, Part I, entry 1:20, Draksarista).
 
 ## How does it work?
 
@@ -57,7 +57,7 @@ Bhaishajya Ratnavali (Agnimandya / Pandu Rogadhikara). Also referenced in Ayurve
 
 ## Recent safety updates
 
-- No serious side effects reported in medical literature at recommended doses (15-30 mL twice daily after meals). Excessive use may cause mild gastric irritation or mouth ulcers.
+- No serious side effects reported in medical literature at recommended doses. Excessive use may cause mild gastric irritation or mouth ulcers.
 - Contraindicated in diabetes mellitus due to jaggery content that may spike blood sugar levels. Pregnant women and lactating mothers should consult a doctor before use.
 - Contains self-generated alcohol; patients with liver disease, alcohol sensitivity, or those on hepatotoxic medications should exercise caution. Overuse may cause loose stools.
 
@@ -65,7 +65,7 @@ Bhaishajya Ratnavali (Agnimandya / Pandu Rogadhikara). Also referenced in Ayurve
 
 **Dosage Forms:** Arishta (fermented decoction), Syrup (modern)
 
-**Standard Dosage:** 15-30 mL twice daily after meals with equal water. The Ayurvedic Formulary of India attributes this formula to Sarngadharasamhita, Madhyamakhanda, Adhyaya 10; 69-71½.
+**Standard Dosage:** 12 to 24 ml twice daily after meals with equal water, as given in the Ayurvedic Formulary of India, Part I, entry 1:20. The formulary attributes this formula to Sarngadharasamhita, Madhyamakhanda, Adhyaya 10; 69-71½.
 
 **Optimal Timing:** After meals, twice daily. Traditionally used as a general tonic and in debility.
 

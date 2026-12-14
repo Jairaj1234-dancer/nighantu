@@ -11,10 +11,10 @@ botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Psoralea corylifolia is listed in the Ayurvedic Pharmacopoeia of India (API) as the official source of the drug 'Bakuchi'. Also recognized in Chinese Pharmacopoeia, British Pharmacopoeia, and American Pharmacopoeia. Documented in Indian Pharmaceutical Codex and multiple traditional medicine systems (Ayurveda, Unani, Siddha)."
+whoStatus: "The Ayurvedic Formulary of India has no entry named Bakuchi taila; its Part I, entry 8:61, Somaraji taila, cites the Bhaishajya Ratnavali, Kushthadhikara 208-208½. The Ayurvedic Pharmacopoeia of India, Part I, Vol I, has a monograph on Bakuci (the fruit of Psoralea corylifolia), which names Somaraji taila among its important formulations."
 aliases: ["Bakuchi Taila", "BakuchiTaila"]
-tags: ["ayurveda", "formulation", "taila", "rasayana", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+tags: ["ayurveda", "formulation", "taila", "rasayana", "clinical-evidence", "safety-concern"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part I", "Ayurvedic Pharmacopoeia of India, Part I, Vol I"]
 productHints: []
 words: 663
 srcRel: "Ayurveda/Herbs/Classical-Formulations/Tailas-Medicated-Oils/Bakuchi-Taila/meta-analysis.md"

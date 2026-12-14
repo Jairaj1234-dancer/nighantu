@@ -26,7 +26,7 @@ productHints: []
 
 ## Where is it described in the classical texts?
 
-The Ayurvedic Formulary of India, Part I, entry 1:15, attributes the formula to Bhaisajyaratnavali, Sukramehadhikara, verses 34 to 37, and prints those verses above the recipe.
+The Ayurvedic Formulary of India, Part I, entry 1:15, attributes the formula to Bhaisajyaratnavali, Sukramehadhikara, verses 34-37½, and prints those verses above the recipe.
 
 ## What is it made of?
 

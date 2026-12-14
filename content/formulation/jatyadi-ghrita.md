@@ -13,8 +13,8 @@ sanskrit: ""
 ayurvedicCategory: ""
 whoStatus: "Listed in the Ayurvedic Formulary of India, Part I, entry 6:11, which cites the Ashtanga Hridaya, Uttarasthana 25.67-68."
 aliases: ["Jatyadi Ghrita", "JatyadiGhrita"]
-tags: ["ayurveda", "formulation", "ghritam", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+tags: ["ayurveda", "formulation", "ghritam", "clinical-evidence", "safety-concern"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part I"]
 productHints: []
 words: 606
 srcRel: "Ayurveda/Herbs/Classical-Formulations/Ghritams-Medicated-Ghee/Jatyadi-Ghrita/meta-analysis.md"

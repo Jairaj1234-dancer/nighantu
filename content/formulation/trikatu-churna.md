@@ -58,7 +58,7 @@ Bhaishajya Ratnavali, Paribhasaprakarana 16 (per the Ayurvedic Formulary of Indi
 
 **Dosage Forms:** Churna (fine powder), Capsule, Tablet
 
-**Standard Dosage:** 3 g before meals, as given in the Ayurvedic Formulary of India, Part I, entry 7:14. The formulary's anupana: honey, warm water. The formulary attributes this formula to Bhaisajyaratnavali, Paribhasaprakarana; 16.
+**Standard Dosage:** 1 to 3 g before meals, as given in the Ayurvedic Formulary of India, Part I, entry 7:14. The formulary's anupana: honey, warm water. The formulary attributes this formula to Bhaisajyaratnavali, Paribhasaprakarana; 16.
 
 **Optimal Timing:** Before meals as bioenhancer
 

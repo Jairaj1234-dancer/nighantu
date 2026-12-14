@@ -2723,13 +2723,13 @@
   {
    "formulation": "trikatu-churna",
    "afiDoseMeans": "dose taken",
-   "classNote": "Trikatu Curna (AFI Part I, 7:14) is a churna, so the printed 3 g is the weight of powder swallowed per dose, and any label stating a gram amount is directly comparable.",
+   "classNote": "Trikatu Curna (AFI Part I, 7:14) is a churna, so the printed 1 to 3 g is the weight of powder swallowed per dose, and any label stating a gram amount is directly comparable.",
    "labels": [
     {
      "brand": "maharishi",
      "url": "https://maharishiayurvedaindia.com/products/trikatu-churna-25gms",
      "comparable": true,
-     "relation": "overlapping",
+     "relation": "touching above",
      "adultLow": 3,
      "adultHigh": 6,
      "unit": "g",
@@ -2741,7 +2741,7 @@
      "brand": "patanjali",
      "url": "https://www.patanjaliayurved.net/product/ayurvedic-medicine/churna/divya-trikatu-churna/197",
      "comparable": true,
-     "relation": "entirely lower",
+     "relation": "touching below",
      "adultLow": 0.5,
      "adultHigh": 1,
      "unit": "g",
@@ -2753,25 +2753,25 @@
      "brand": "tansukhherbals",
      "url": "https://tansukhherbals.com/products/trikatu-churna",
      "comparable": true,
-     "relation": "entirely lower",
+     "relation": "overlapping",
      "adultLow": 0.5,
      "adultHigh": 2,
      "unit": "g",
      "population": "unstated",
      "quote": "For less critical patients: ½ gram twice a day For critical patients: 2 grams twice a day",
-     "notComparableReason": "Note: the page states two doses by severity rather than one general dose; the full stated span (½ g to 2 g per dose) is recorded here. Both bounds sit below the formulary's 3 g."
+     "notComparableReason": "Note: the page states two doses by severity rather than one general dose; the full stated span (½ g to 2 g per dose) is recorded here."
     },
     {
      "brand": "tansukhherbals",
      "url": "https://tansukhherbals.com/hi/products/trikatu-churna",
      "comparable": true,
-     "relation": "entirely lower",
+     "relation": "overlapping",
      "adultLow": 0.5,
      "adultHigh": 2,
      "unit": "g",
      "population": "unstated",
      "quote": "कम गंभीर रोगियों के लिए: ½ ग्राम दिन में दो बार गंभीर रोगियों के लिए: 2 ग्राम दिन में दो बार",
-     "notComparableReason": "Note: Hindi version of the same product page; states the same two severity-based doses (½ g and 2 g per dose), both below the formulary's 3 g."
+     "notComparableReason": "Note: Hindi version of the same product page; states the same two severity-based doses (½ g and 2 g per dose)."
     }
    ]
   },
