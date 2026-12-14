@@ -236,7 +236,7 @@
       "The numbers of fruits are the text's own figures for one day; they are reported, not advised."
     ],
     "codes": [],
-    "status": "publish",
+    "status": "hold",
     "builtFrom": "SARIT TEI carakasamhita.xml, Ca.6.1.3.41 to Ca.6.1.3.42, read by hand",
     "checkedOn": "2026-12-14"
   },
@@ -2811,7 +2811,7 @@
         "field": "preparation",
         "value": [
           "The drugs are crushed and boiled in ten droṇa of water down to an eighth.",
-          "A droṇa-scale decoction like this is cooked with an equal amount of dhātrī juice, an āḍhaka of ghee and the Mahātiktaka paste drugs."
+          "An āḍhaka of ghee is cooked with this decoction, an equal amount of dhātrī juice and the paste drugs of Mahātiktaka Ghṛta, one pala each."
         ],
         "src": "sarit-caraka",
         "loc": "Carakasaṃhitā, Cikitsāsthāna 7, verses 152-156 (SARIT ids Ca.6.7.152 to Ca.6.7.156)"
@@ -4423,7 +4423,7 @@
             "n": 1,
             "group": "Cooked to a leha",
             "name": "dvipañcamūla",
-            "quantity": "not stated",
+            "quantity": "1 kaṃsa",
             "note": "decoction of the ten roots"
           },
           {
@@ -4438,8 +4438,8 @@
             "n": 3,
             "group": "Cooked to a leha",
             "name": "guḍa",
-            "quantity": "not stated",
-            "note": "jaggery"
+            "quantity": "100",
+            "note": "jaggery; the unit is not stated"
           },
           {
             "n": 4,
@@ -4477,15 +4477,14 @@
         "field": "preparation",
         "value": [
           "Abhayā fruits and jaggery are cooked in the decoction of the ten roots until it is a thick leha.",
-          "The powders of vyoṣa and the three fragrant drugs are stirred in; when it has stood overnight and cooled, honey and a little yavaśūka are added.",
-          "The text has one abhayā fruit eaten with a śukti measure of the leha."
+          "The powders of vyoṣa and the three fragrant drugs are stirred in; when it has stood overnight and cooled, honey and a little yavaśūka are added."
         ],
         "src": "sarit-caraka",
         "loc": "Carakasaṃhitā, Cikitsāsthāna 12, verses 50-52 (SARIT ids Ca.6.12.50 to Ca.6.12.52)"
       },
       {
         "field": "indication",
-        "value": "The text gives it for an increased śvayathu, and for śvāsa, jvara, arocaka, meha, gulma, plīhā, udara from the three doṣas, pāṇḍu, kārśya, āmavāta, raktapitta, amlapitta, vaivarṇya and disorders of urine, vāta and śukra.",
+        "value": "The text gives it for an increased śvayathu, and for śvāsa, jvara, arocaka, meha, gulma, plīhā, udara from the three doṣas, pāṇḍu, kārśya, āmavāta, disorders of the blood (asṛk), amlapitta, vaivarṇya and disorders of urine, vāta and śukra.",
         "src": "sarit-caraka",
         "loc": "Carakasaṃhitā, Cikitsāsthāna 12, verses 50-52 (SARIT ids Ca.6.12.50 to Ca.6.12.52)"
       }
@@ -4498,7 +4497,8 @@
     },
     "links": {},
     "sourceNotes": [
-      "The verse gives the measures kaṃsa and śata (a hundred); the hundred is read as the number of abhayā fruits. Which ingredient the kaṃsa measures is not settled here, so the jaggery and the decoction are shown without a quantity."
+      "The verse sets the cooking in a kaṃsa of the decoction (kaṣāye kaṃse) and gives a hundred of abhayā and of jaggery (abhayānāṃ ca śataṃ guḍasya); the hundred is read as applying to both, the abhayā by count. The unit for the jaggery is not stated.",
+      "The verse goes on to say how much is taken at a time; that amount is not given here."
     ],
     "codes": [],
     "status": "publish",
@@ -5388,7 +5388,7 @@
           {
             "n": 1,
             "group": "Paste",
-            "name": "hrībera",
+            "name": "hrīvera",
             "quantity": "not stated",
             "herb": "hrivera"
           },
@@ -5922,7 +5922,7 @@
       },
       {
         "field": "indication",
-        "value": "The text gives it for arśas with atisāra, bleeding from the three doṣas, pravāhaṇa, gudabhraṃśa, slimy discharges, frequent stools, swelling and pain of the anus, mūtragraha, mūḍhavāta, weak agni and aruci, and says it adds to strength, colour and agni.",
+        "value": "The text gives it for arśas, atisāra, bleeding from the three doṣas, pravāhaṇa, gudabhraṃśa, slimy discharges, frequent stools, swelling and pain of the anus, mūtragraha, mūḍhavāta, weak agni and aruci, and says it adds to strength, colour and agni.",
         "src": "sarit-caraka",
         "loc": "Carakasaṃhitā, Cikitsāsthāna 14, verses 234-242 (SARIT ids Ca.6.14.234 to Ca.6.14.242)"
       }
@@ -7406,7 +7406,7 @@
       },
       {
         "field": "indication",
-        "value": "The text says it kindles digestion and overcomes raktapitta, and gives it for ānāha, kapha disorders, hṛdroga, pāṇḍu and heaviness of the limbs (aṅgasāda).",
+        "value": "The text says it kindles digestion and overcomes raktapitta, and gives it for ānāha, kapha disorders, hṛdroga, pāṇḍu and weariness of the limbs (aṅgasāda).",
         "src": "sarit-caraka",
         "loc": "Carakasaṃhitā, Cikitsāsthāna 15, verses 156-159 (SARIT ids Ca.6.15.156 to Ca.6.15.159)"
       }
@@ -8741,7 +8741,7 @@
       },
       {
         "field": "indication",
-        "value": "The text gives it in its chapter on hikkā and śvāsa.",
+        "value": "The text calls it hita (suitable) and gives it in its chapter on hikkā and śvāsa; the two verses name no condition for it.",
         "src": "sarit-caraka",
         "loc": "Carakasaṃhitā, Cikitsāsthāna 17, verses 145-146 (SARIT ids Ca.6.17.145 to Ca.6.17.146)"
       }
@@ -9950,9 +9950,9 @@
           {
             "n": 4,
             "group": "Ingredients",
-            "name": "biḍa",
+            "name": "viḍa",
             "quantity": "not stated",
-            "note": "a salt"
+            "note": "a salt (biḍa)"
           },
           {
             "n": 5,
@@ -12398,7 +12398,7 @@
       },
       {
         "field": "indication",
-        "value": "The text gives it, used in four ways, for vātarakta with its complications, pain of the limbs and of the whole body, and for vātarakta with pitta, burning pain and jvara, and says it gives strength and colour.",
+        "value": "The text gives it, used in four ways, for vātarakta with its complications, with pain in the limbs, or spread through the whole body, and for vātarakta with pitta, burning pain and jvara, and says it gives strength and colour.",
         "src": "sarit-caraka",
         "loc": "Carakasaṃhitā, Cikitsāsthāna 29, verses 91-95 (SARIT ids Ca.6.29.91 to Ca.6.29.95)"
       }
