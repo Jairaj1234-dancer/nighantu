@@ -6504,7 +6504,7 @@
   "lexicon": {
     "hash": "a45d11c5dc56640a",
     "published": "2026-10-09",
-    "modified": "2026-12-14",
+    "modified": "2026-12-16",
     "render": "66cd6d442fe2bc02"
   },
   "lexicon/abhishyanda": {
@@ -7699,9 +7699,9 @@
     "modified": "2026-12-13"
   },
   "lexicon/khanja": {
-    "hash": "cca0dc289f8fcd9b",
+    "hash": "787e4e72d0890fc7",
     "published": "2026-12-14",
-    "modified": "2026-12-14"
+    "modified": "2026-12-16"
   },
   "lexicon/khara": {
     "hash": "65107ecef94b9f2b",
@@ -8035,9 +8035,9 @@
     "render": "bcc15e173f891488"
   },
   "lexicon/minmina": {
-    "hash": "d8c9c3e9f2efbbf4",
+    "hash": "ea8b54da62f87e75",
     "published": "2026-12-14",
-    "modified": "2026-12-14"
+    "modified": "2026-12-16"
   },
   "lexicon/moksha": {
     "hash": "9393da45f13b5284",
