@@ -1,0 +1,43 @@
+{
+ "slug": "siddhayoga",
+ "title": "Siddhayoga",
+ "iast": "Siddhayoga",
+ "devanagari": "सिद्धयोग",
+ "altTitle": "Vṛndamādhava",
+ "genre": "compendium",
+ "author": "Vṛnda, who names himself in the second verse (Sy 1.2) and in the closing verse of the work (Sy 82.29)",
+ "role": "is a collection of formulas arranged chapter by chapter under disorders and procedures; its second verse says Vṛnda wrote down formulas whose results were seen in practice, from many authorities, in the order of the Gadaviniścaya (gadaviniścayajakrameṇa)",
+ "layers": "The SARIT e-text leaves out the Kusumāvalī commentary of Śrīkaṇṭhadatta and the footnotes of its printed edition and heads the chapters with numbers only; the names here come from the table of contents of the 1894 print.",
+ "dates": [
+  {
+   "display": "c.900 CE; at least a century before Cakrapāṇi and after Mādhava",
+   "cite": "Meulenbeld, A History of Indian Medical Literature, vol. IIA (2000), p. 71, 81-82",
+   "url": "https://archive.org/details/Meulenbeld-HIML"
+  }
+ ],
+ "citeExample": "1.25",
+ "commentaries": [],
+ "editions": [
+  {
+   "editor": "Haṇamantaśāstrin Kṛṣṇaśāstrin Pādhye",
+   "title": "Vṛndamādhavāparanāmā Siddhayogaḥ, with the Kusumāvalī commentary of Śrīkaṇṭhadatta",
+   "publisher": "Ānandāśrama, Pune (Ānandāśramasaṃskṛtagranthāvali 27)",
+   "year": "1894",
+   "note": "the base of the SARIT text, of the verse counts and of the chapter names"
+  }
+ ],
+ "openCopies": [
+  {
+   "where": "SARIT",
+   "url": "http://sarit.indology.info/",
+   "label": "TEI e-text of the 1894 edition, by SARIT and Dagmar Wujastyk (2018)",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "where": "Internet Archive",
+   "url": "https://archive.org/details/VrndaMadhava1894",
+   "label": "scan of the 1894 Ānandāśrama print",
+   "licence": "public domain"
+  }
+ ]
+}

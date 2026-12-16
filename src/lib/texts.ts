@@ -13,6 +13,7 @@ import sushruta from '../data/texts/sushruta-samhita.json';
 import sangraha from '../data/texts/ashtanga-sangraha.json';
 import bhela from '../data/texts/bhela-samhita.json';
 import chakradatta from '../data/texts/chakradatta.json';
+import siddhayoga from '../data/texts/siddhayoga.json';
 import chronology from '../data/texts/chronology.json';
 import nighantus from '../data/texts/nighantus.json';
 import agni from '../data/texts/lexicon-agni.json';
@@ -31,6 +32,7 @@ export const TEXTS: Record<string, { kind: 'nighantu' | 'samhita' | 'chapters'; 
   'ashtanga-sangraha': { kind: 'chapters', data: sangraha },
   'bhela-samhita': { kind: 'chapters', data: bhela },
   'chakradatta': { kind: 'chapters', data: chakradatta },
+  'siddhayoga': { kind: 'chapters', data: siddhayoga },
 };
 
 export const CHRONOLOGY = chronology as any;

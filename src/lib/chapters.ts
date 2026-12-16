@@ -9,6 +9,7 @@ import suChapters from '../data/texts/sushruta-samhita-chapters.json';
 import asChapters from '../data/texts/ashtanga-sangraha-chapters.json';
 import bsChapters from '../data/texts/bhela-samhita-chapters.json';
 import cdChapters from '../data/texts/chakradatta-chapters.json';
+import syChapters from '../data/texts/siddhayoga-chapters.json';
 
 const FILES: Record<string, any> = {
   'charaka-samhita': charakaChapters,
@@ -17,6 +18,7 @@ const FILES: Record<string, any> = {
   'ashtanga-sangraha': asChapters,
   'bhela-samhita': bsChapters,
   'chakradatta': cdChapters,
+  'siddhayoga': syChapters,
 };
 
 /**

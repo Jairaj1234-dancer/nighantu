@@ -131,9 +131,9 @@
     "render": "715809c72fe04576"
   },
   "chronology": {
-    "hash": "d5732959de889567",
+    "hash": "fc1777fb1c9b013c",
     "published": "2026-12-12",
-    "modified": "2026-12-14"
+    "modified": "2026-12-16"
   },
   "cite": {
     "hash": "e27e9cea2bcecd91",
@@ -32017,6 +32017,386 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "10855ecf29be671c"
+  },
+  "text/siddhayoga": {
+    "hash": "408f7d89f3791bcc",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/1": {
+    "hash": "781be8683eab6bac",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/10": {
+    "hash": "3561f9008ad04351",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/11": {
+    "hash": "46b0ba9f1d488519",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/12": {
+    "hash": "63b7a3815613a307",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/14": {
+    "hash": "8460031fcc19a94c",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/15": {
+    "hash": "eac0c00804c1eb9e",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/16": {
+    "hash": "5be6828163084a25",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/18": {
+    "hash": "066c89890628314a",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/2": {
+    "hash": "5f600683e5715d01",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/20": {
+    "hash": "7093cbb4f8d7ee22",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/21": {
+    "hash": "5c01c394f16ffd02",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/22": {
+    "hash": "61dd9627858a6fe5",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/23": {
+    "hash": "629853783b055120",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/24": {
+    "hash": "fc543ea89298dc05",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/25": {
+    "hash": "3428fab4aac94af0",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/26": {
+    "hash": "8111c09994a2e7a0",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/27": {
+    "hash": "e6b336d90f55970d",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/28": {
+    "hash": "d15dd392c2dc6f5a",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/3": {
+    "hash": "cf3f0d5af3be8d6d",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/30": {
+    "hash": "08e25416cf509914",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/31": {
+    "hash": "3cc557f997547e46",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/32": {
+    "hash": "c1f55f55370a629e",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/33": {
+    "hash": "40de481ca60e9474",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/34": {
+    "hash": "4274d3b75fe25354",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/35": {
+    "hash": "aed2d03e9baddf41",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/36": {
+    "hash": "fec55e3cd6e36450",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/37": {
+    "hash": "f51074af04ae9355",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/39": {
+    "hash": "9f4d578d370838b4",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/4": {
+    "hash": "0656fddf3e352783",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/40": {
+    "hash": "da2e7ab361a6b110",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/41": {
+    "hash": "c9d91bff86fdd75b",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/42": {
+    "hash": "40dac40b4718507d",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/43": {
+    "hash": "6284585b2f56bd20",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/44": {
+    "hash": "7b71e9c480694542",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/45": {
+    "hash": "87a0ba88f740ea2e",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/46": {
+    "hash": "85d071ebc8f57ae0",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/47": {
+    "hash": "7d7c699131168d3c",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/48": {
+    "hash": "3fd796c3c260b8fd",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/49": {
+    "hash": "61cb08387d0dffb7",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/5": {
+    "hash": "3bed6c7cda23ca80",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/50": {
+    "hash": "c19de6999de0ee12",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/51": {
+    "hash": "243429abfb365d7c",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/52": {
+    "hash": "03be60e21fc83140",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/53": {
+    "hash": "498641464d8cf3d0",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/54": {
+    "hash": "18140e29ea5d241c",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/55": {
+    "hash": "9ef0aa6652ab0eff",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/56": {
+    "hash": "96b55ba7d85def4d",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/57": {
+    "hash": "7360127009912dcc",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/58": {
+    "hash": "5ed6068454843b8d",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/59": {
+    "hash": "53914f953d6a0320",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/6": {
+    "hash": "c0cd1fe29f66cb0b",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/60": {
+    "hash": "613cb2f508ea0b09",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/61": {
+    "hash": "4e6ce8c298704949",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/62": {
+    "hash": "ac72bd22fbaf96df",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/63": {
+    "hash": "3bbd899cc0f0d84b",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/64": {
+    "hash": "658aaf5f9d2e8561",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/65": {
+    "hash": "fac9d0784c181b02",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/66": {
+    "hash": "f7aa9ed98015bfb9",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/67": {
+    "hash": "80e7421784a42b39",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/68": {
+    "hash": "56acece15aa0cbfd",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/69": {
+    "hash": "62990e5358b69ebf",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/7": {
+    "hash": "a1245561e0b6eb27",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/70": {
+    "hash": "62f4e1a98a0dd2ef",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/71": {
+    "hash": "5789820bf2e74d56",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/72": {
+    "hash": "1f3d1e930930b072",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/73": {
+    "hash": "4c92bb6f345653db",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/74": {
+    "hash": "e6a27a68491c24f2",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/75": {
+    "hash": "c8cea7ee62de4c8c",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/78": {
+    "hash": "fd47c63aa8f9f4e1",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/79": {
+    "hash": "2745ce9e8b4fdd8c",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/8": {
+    "hash": "dc535ea611e74d8b",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/80": {
+    "hash": "5511fcd411b54693",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/81": {
+    "hash": "45f0cbd4b7a986c6",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/82": {
+    "hash": "f15c320ff6450215",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
+  "text/siddhayoga/adhikara/9": {
+    "hash": "a0e046b78dab4b67",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
   },
   "text/sushruta-samhita": {
     "hash": "841aff075527e13c",
