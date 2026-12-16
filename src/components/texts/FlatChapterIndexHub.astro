@@ -20,8 +20,11 @@ const unit = src.units?.one ?? 'verse';
 const units = src.units?.many ?? 'verses';
 const word = sec.name.toLowerCase();
 const cite = t.citeExample ?? '1.1';
-const lede = `${t.role}. In the SARIT e-text of ${src.editionShort} it has ${total} chapters (${word}), in one run with no sections. ${t.layers}`;
-const listNote = `The SARIT e-text of ${src.editionShort} divides the ${m.title} into ${total} chapters, ${verses.toLocaleString('en-IN')} ${units} in all. ${pages} chapters have their own page, with the ${unit} count, the chapter's topics with ${unit} ranges written for this site from the Sanskrit, and where to read it. ${src.namesNote ?? 'Chapter names are read from the e-text; each chapter page says where.'} A chapter without a page is listed by name or number: it has fewer than 10 ${units}, or no name in the print the names come from.`;
+// A work whose printed chapters differ from the e-text's divisions (the Siddhayoga) states its counts
+// in its chapter file; the others use the e-text's.
+const countLine = src.countLine ?? `In the SARIT e-text of ${src.editionShort} it has ${total} chapters (${word}), in one run with no sections.`;
+const lede = `${t.role}. ${countLine} ${t.layers}`;
+const listNote = `${src.listLine ?? `The SARIT e-text of ${src.editionShort} divides the ${m.title} into ${total} chapters, ${verses.toLocaleString('en-IN')} ${units} in all.`} ${pages} chapters have their own page, with the ${unit} count, the chapter's topics with ${unit} ranges written for this site from the Sanskrit, and where to read it. ${src.namesNote ?? 'Chapter names are read from the e-text; each chapter page says where.'} ${src.holdNote ?? `A chapter without a page is listed by name or number: it has fewer than 10 ${units}, or no name in the print the names come from.`}`;
 ---
 
 <p class="answer">The {t.title} (<span lang="sa-Latn">{t.iast}</span>) {lede}</p>
@@ -37,7 +40,7 @@ const listNote = `The SARIT e-text of ${src.editionShort} divides the ${m.title}
         <td><DateFact display={d.display} sources={[{ cite: d.cite, url: d.url }]} /></td>
       </tr>
     ))}
-    <tr><th scope="row">Structure</th><td>{`${total} chapters (${word}), in the order of the SARIT e-text`}</td></tr>
+    <tr><th scope="row">Structure</th><td>{src.structureNote ?? `${total} chapters (${word}), in the order of the SARIT e-text`}</td></tr>
     <tr><th scope="row">Citation form</th><td>{src.loc} <i>chapter</i>.<i>{unit}</i>{`, for example ${src.loc} ${cite}`}</td></tr>
   </tbody>
 </table>

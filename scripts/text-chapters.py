@@ -234,6 +234,48 @@ TEXTS['chakradatta'] = {
     'sthanaRe': [],
 }
 
+# Siddhayoga (Vṛndamādhava): the SARIT e-text heads its 81 adhikāra divs "Adhikāra N" with no names, so
+# each name is the entry in the table of contents of the 1894 Ānandāśrama print the e-text follows
+# (topics-sy/names.tsv, with the printed page), read in the online scan. The e-text numbers its
+# fortieth div 44 and runs the print's chapters 75 (Basti) and 76 (Nirūha) as one div, so chapters are
+# keyed by their place in the print and that div is split where its verse numbering goes back to 1.
+SY_PRINT = 'the 1894 Ānandāśrama print of the Siddhayoga (Ānandāśramasaṃskṛtagranthāvali 27) that the SARIT e-text follows'
+SY_BASIS = {
+    't': f'entry in the table of contents of {SY_PRINT} (the SARIT e-text numbers the chapter but gives no name)',
+}
+ROW_BASIS = {'names-cd': CD_BASIS, 'names-sy': SY_BASIS}
+
+TEXTS['siddhayoga'] = {
+    'label': 'Siddhayoga', 'code': 'Sy', 'sarit': 'siddhayoga.xml', 'loc': 'Sy',
+    'title': 'Siddhayoga', 'iast': 'Siddhayoga',
+    'structure': 'flat', 'reader': 'printed', 'titleSuffix': '',
+    'keyByPosition': True, 'splitAtRestart': (75,),
+    'rows': 'names-sy', 'topicsDir': 'topics-sy', 'minUnits': 10,
+    'sthanas': [('adhikara', 'Adhikāra', '')],
+    'unnamedLabel': 'name not given in the 1894 print',
+    'holdNotes': {76: 'verse numbering starts again at 1 several times within the chapter, so it has no single verse count'},
+    # Herb links: as for the Chakradatta, no link where the word is a food, base or vegetable here or
+    # its identity is not given; the plant's own page where the index would pick a product first.
+    'herbOverride': {'balā': 'bala', 'eraṇḍa': 'eranda', 'gambhārī': 'gambhari', 'sinduvāra': 'nirgundi',
+                     'yaṣṭīmadhu': 'yashtimadhu'},
+    'noLink': {'sūryāvarta', 'tila', 'kulattha', 'ikṣu', 'āḍhakī'},
+    'namesNote': 'The e-text numbers the chapters but prints no names, so each name is read from the table of contents of the 1894 Ānandāśrama print the e-text follows; each chapter page says so.',
+    'countLine': 'In the 1894 Ānandāśrama print that the SARIT e-text follows it has 82 chapters (adhikāra), in one run with no sections.',
+    'listLine': 'The 1894 Ānandāśrama print divides the Siddhayoga into 82 chapters; the SARIT e-text of that print runs chapters 75 and 76 as one section and numbers chapter 40 as 44, and the chapters here follow the print.',
+    'holdNote': 'A chapter without a page is listed by name: it has fewer than 10 verses, or (chapter 76) its verse numbering starts again several times.',
+    'structureNote': '82 chapters (adhikāra), in the order of the 1894 print',
+    'scans': [
+        {'url': 'https://archive.org/details/VrndaMadhava1894',
+         'label': 'Scan of the 1894 Ānandāśrama print', 'note': 'ed. Haṇamantaśāstrin Kṛṣṇaśāstrin Pādhye, with Śrīkaṇṭhadatta\'s Kusumāvalī; public domain; the edition behind the SARIT e-text and the source of the chapter names'},
+    ],
+    'edition': 'Haṇamantaśāstrin Kṛṣṇaśāstrin Pādhye (ed.), Vṛndamādhava or Siddhayoga with the Kusumāvalī commentary of Śrīkaṇṭhadatta, Ānandāśrama, Pune, 1894 (Ānandāśramasaṃskṛtagranthāvali 27)',
+    'editionShort': 'the Ānandāśrama edition (1894)',
+    'countNote': 'Last printed verse number in the SARIT TEI e-text (SARIT and Dagmar Wujastyk, 2018, CC BY-SA 4.0), which follows the 1894 Ānandāśrama edition without its commentary. Other printings number some verses differently.',
+    'saritMeta': {'url': 'http://sarit.indology.info/', 'licence': 'CC BY-SA 4.0'},
+    'names': re.compile(r"(?!x)x"),
+    'sthanaRe': [],
+}
+
 BS_BASIS = {
     'formula': 'opening formula of the chapter, which the SARIT e-text places at the end of the chapter before it',
     'formula-ati': ('opening formula of the chapter, which the SARIT e-text places at the end of the chapter before it '
@@ -285,13 +327,13 @@ AS_UNREVIEWED = {
 
 def chapter_rows(cfg, sarit=None):
     """Chapter rows as {sthana_no, chapter_no, chapter_name_iast, verse_count, name_basis, note}."""
-    if cfg.get('rows') == 'names-cd':
+    if cfg.get('rows') in ROW_BASIS:
         out = []
         tab = {int(r['n']): r for r in csv.DictReader(open(os.path.join(MEAS, cfg['topicsDir'], 'names.tsv'), encoding='utf-8'), delimiter='\t')}
         for k in sorted(sarit, key=lambda k: tuple(int(x) for x in k.split('/'))):
             si, n = (int(x) for x in k.split('/'))
             r = tab.get(n, {})
-            nm = r.get('name_iast', '') if r.get('basis') in CD_BASIS else ''
+            nm = r.get('name_iast', '') if r.get('basis') in ROW_BASIS[cfg['rows']] else ''
             out.append({'sthana_no': str(si), 'chapter_no': str(n), 'chapter_name_iast': nm,
                         'verse_count': str(sarit[k]['verses']), 'name_basis': r.get('basis', '') if nm else '', 'note': ''})
         return out
@@ -440,20 +482,38 @@ def printed_chapters(cfg, path):
     body = root.find(f'.//{NS}body')
     dig = str.maketrans('०१२३४५६७८९', '0123456789')
     out = {}
+    split = cfg.get('splitAtRestart', ())
+    pos = 0
     for d in body.iter(f'{NS}div'):
-        lines = []
+        pos += 1
+        # Each part is (lines, numbers). A div listed in splitAtRestart holds two printed chapters: the
+        # second starts where the verse numbering first goes back to 1 (Sy: the print's 75 and 76).
+        parts = [([], [])]
         for e in d:
             if tag(e) in ('lg', 'p', 'ab'):
                 x = ET.tostring(e, encoding='unicode')
                 x = re.sub(r'<supplied[^>]*>[^<]*</supplied>', '', x)
-                lines.append(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', x)).strip())
-        txt = ' '.join(lines)
-        nums = [int(m.translate(dig)) for m in re.findall(r'॥\s*([०-९]+)\s*॥', txt)]
-        if nums and len(nums) == max(nums):
-            # As many verses as the last number: a misprinted number (Cd 74 prints 6 for 3), not a gap.
-            nums = list(range(1, max(nums) + 1))
-        out[f"1/{int(d.get('n'))}"] = {'verses': max(nums) if nums else 0, 'nums': set(nums), 'count': len(nums),
-                                       'text': plain(iast(txt))}
+                line = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', x)).strip()
+                ns = [int(m.translate(dig)) for m in re.findall(r'॥\s*([०-९]+)\s*॥', line)]
+                if pos in split and len(parts) == 1 and ns and parts[0][1] and ns[0] < parts[0][1][-1]:
+                    parts.append(([], []))
+                parts[-1][0].append(line)
+                parts[-1][1].extend(ns)
+        for i, (lines, nums) in enumerate(parts):
+            txt = ' '.join(lines)
+            restarts = i > 0 and any(b < a for a, b in zip(nums, nums[1:]))
+            if restarts:
+                # Numbering that starts again more than once has no single last number: the count is the
+                # numbered verses, and the chapter is held (holdNotes).
+                nums = list(range(1, len(nums) + 1))
+            elif nums and len(nums) == max(nums):
+                # As many verses as the last number: a misprinted number (Cd 74 prints 6 for 3), not a gap.
+                nums = list(range(1, max(nums) + 1))
+            # Chapters are keyed by the div's n, or for a work whose e-text misnumbers a div (Sy 40 is n 44)
+            # by its place in the print, counting each split part.
+            n = int(d.get('n')) if not cfg.get('keyByPosition') else len(out) + 1
+            out[f"1/{n}"] = {'verses': max(nums) if nums else 0, 'nums': set(nums), 'count': len(nums),
+                             'text': plain(iast(txt))}
     return out
 
 
@@ -614,7 +674,7 @@ def main():
             name = re.sub(r'adhyāya$', '', re.sub(r'ādhyāya$', 'a', name))
         if name and cfg.get('rows') == 'texts-candidates':
             name = name[0].upper() + name[1:]
-        basis = ({'names': BS_BASIS, 'names-cd': CD_BASIS}.get(cfg.get('rows'), BASIS))[r['name_basis']] if name else None
+        basis = ({'names': BS_BASIS, **ROW_BASIS}.get(cfg.get('rows'), BASIS))[r['name_basis']] if name else None
         if name in SPELLING:
             name = SPELLING[name]
             basis += ', with a misspelling in the e-text corrected'
@@ -638,6 +698,8 @@ def main():
             last = t['to']
         if len(tlist) < (2 if sa and sa['verses'] < 6 else 3):
             why.append('fewer than three topic lines')
+        if n in cfg.get('holdNotes', {}):
+            why.append(cfg['holdNotes'][n])
         if cfg.get('minUnits') and sa and sa['verses'] < cfg['minUnits']:
             why.append(f"fewer than {cfg['minUnits']} {cfg.get('units', {}).get('many', 'verses')}")
         if upto and (si, n) > upto:
@@ -716,7 +778,7 @@ def main():
         **({'structure': cfg['structure']} if cfg.get('structure') else {}),
         **({'sectionTotals': cfg['sectionTotals']} if cfg.get('sectionTotals') else {}),
         **({'unnamedLabel': cfg['unnamedLabel']} if cfg.get('unnamedLabel') else {}),
-        **({k: cfg[k] for k in ('titleSuffix', 'namesNote', 'scans') if k in cfg}),
+        **({k: cfg[k] for k in ('titleSuffix', 'namesNote', 'scans', 'countLine', 'listLine', 'holdNote', 'structureNote') if k in cfg}),
         'sarit': cfg.get('saritMeta', {'url': 'http://sarit.indology.info/', 'licence': 'CC BY-SA 3.0'}),
         'meta': {
             'slug': slug, 'title': cfg['title'], 'iast': cfg['iast'], 'devanagari': deva(cfg['iast']),
