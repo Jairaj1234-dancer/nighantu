@@ -94,7 +94,7 @@ const jsonld = [
   <table class="facts">
     <caption>Key facts</caption>
     <tbody>
-      <tr><th scope="row">Text</th><td><a href={rel(`/text/${t.slug}/`)}>{t.title}</a> (<span lang="sa-Latn">{t.iast}</span>)</td></tr>
+      <tr><th scope="row">Text</th><td><a href={rel(`/text/${t.slug}/`)}>{t.title}</a>{t.iast !== t.title && <> (<span lang="sa-Latn">{t.iast}</span>)</>}</td></tr>
       {flat ? <tr><th scope="row">{c.sthanaName}</th><td>{`${c.n} of ${ofTotal}`}</td></tr> : <tr><th scope="row">{sectionWord}</th><td><span lang="sa-Latn">{c.sthanaName}</span>, chapter {c.n}{ofTotal && ` of ${ofTotal}`}</td></tr>}
       <tr><th scope="row">Chapter name</th><td><span lang="sa-Latn">{c.iast}</span> <span class="deva" lang="sa">{c.devanagari}</span><span class="date-src">Name from the {c.nameBasis}.</span></td></tr>
       {c.padaNames && <tr><th scope="row">Quarters</th><td>{c.padaNames.map((p: string, i: number) => <>{i > 0 && ', '}{i + 1}. <span lang="sa-Latn">{p}</span></>)}</td></tr>}

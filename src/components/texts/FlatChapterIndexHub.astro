@@ -27,7 +27,7 @@ const lede = `${t.role}. ${countLine} ${t.layers}`;
 const listNote = `${src.listLine ?? `The SARIT e-text of ${src.editionShort} divides the ${m.title} into ${total} chapters, ${verses.toLocaleString('en-IN')} ${units} in all.`} ${pages} chapters have their own page, with the ${unit} count, the chapter's topics with ${unit} ranges written for this site from the Sanskrit, and where to read it. ${src.namesNote ?? 'Chapter names are read from the e-text; each chapter page says where.'} ${src.holdNote ?? `A chapter without a page is listed by name or number: it has fewer than 10 ${units}, or no name in the print the names come from.`}`;
 ---
 
-<p class="answer">The {t.title} (<span lang="sa-Latn">{t.iast}</span>) {lede}</p>
+<p class="answer">The {t.title}{t.iast !== t.title && <> (<span lang="sa-Latn">{t.iast}</span>)</>} {lede}</p>
 
 <table class="facts">
   <caption>Key facts</caption>

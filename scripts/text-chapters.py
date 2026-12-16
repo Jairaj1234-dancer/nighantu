@@ -268,7 +268,7 @@ TEXTS['siddhayoga'] = {
         {'url': 'https://archive.org/details/VrndaMadhava1894',
          'label': 'Scan of the 1894 Ānandāśrama print', 'note': 'ed. Haṇamantaśāstrin Kṛṣṇaśāstrin Pādhye, with Śrīkaṇṭhadatta\'s Kusumāvalī; public domain; the edition behind the SARIT e-text and the source of the chapter names'},
     ],
-    'edition': 'Haṇamantaśāstrin Kṛṣṇaśāstrin Pādhye (ed.), Vṛndamādhava or Siddhayoga with the Kusumāvalī commentary of Śrīkaṇṭhadatta, Ānandāśrama, Pune, 1894 (Ānandāśramasaṃskṛtagranthāvali 27)',
+    'edition': 'Ānandāśrama print of 1894, Vṛndamādhava or Siddhayoga with the Kusumāvalī commentary of Śrīkaṇṭhadatta, ed. Haṇamantaśāstrin Kṛṣṇaśāstrin Pādhye, Pune (Ānandāśramasaṃskṛtagranthāvali 27)',
     'editionShort': 'the Ānandāśrama edition (1894)',
     'countNote': 'Last printed verse number in the SARIT TEI e-text (SARIT and Dagmar Wujastyk, 2018, CC BY-SA 4.0), which follows the 1894 Ānandāśrama edition without its commentary. Other printings number some verses differently.',
     'saritMeta': {'url': 'http://sarit.indology.info/', 'licence': 'CC BY-SA 4.0'},

@@ -24,10 +24,12 @@ const { modified } = pageDates('text', t.slug);
 /** Chapter pages against chapters, so a hub that has pages for only some of its chapters says so. */
 const allCh = rec.kind === 'chapters' ? CHAPTER_SOURCES[t.slug].chapters.length : 0;
 const pagedCh = rec.kind === 'chapters' ? CHAPTERS[t.slug].length : 0;
+/** A work whose English and Sanskrit titles match (the Siddhayoga) is named once. */
+const named = t.iast === t.title ? t.title : `${t.title} (${t.iast})`;
 const description = rec.kind === 'nighantu'
   ? `${t.title} (${t.iast}) of ${t.author}: cited date range, its ${t.structure.vargas} vargas, editions and open copies, and the entries the text confirms, linked to herb pages.`
   : rec.kind === 'chapters'
-    ? `${t.title} (${t.iast}): its ${CHAPTER_SOURCES[t.slug].structure === 'flat' ? '' : 'sections and '}chapters with ${pagedCh === allCh ? 'a page for each chapter' : `a page for ${pagedCh} of its ${allCh} chapters`}, the cited date range, commentaries and the editions behind the e-text.`
+    ? `${named}: its ${CHAPTER_SOURCES[t.slug].structure === 'flat' ? '' : 'sections and '}chapters with ${pagedCh === allCh ? 'a page for each chapter' : `a page for ${pagedCh} of its ${allCh} chapters`}, the cited date range${t.commentaries.length ? ', commentaries' : ''} and the editions behind the e-text.`
     : `${t.title} (${t.iast}): dated layers with page citations, its sthanas and chapters, commentaries, editions and open copies.`;
 
 const jsonld = [
@@ -60,10 +62,10 @@ const jsonld = [
   },
 ];
 ---
-<Base title={`${t.title} (${t.iast}): date, structure and editions · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
+<Base title={`${named}: date, structure and editions · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
   <Crumbs trail={[{ label: 'Classical texts', href: '/chronology/' }, { label: t.title }]} />
   <h1>{t.title}</h1>
-  <p class="binomial" lang="sa-Latn">{t.iast}</p>
+  {t.iast !== t.title && <p class="binomial" lang="sa-Latn">{t.iast}</p>}
   <div class="text-hub">
     {rec.kind === 'nighantu' ? <NighantuHub t={t} canonical={canonical} /> : rec.kind === 'chapters' ? (CHAPTER_SOURCES[t.slug].structure === 'flat' ? <FlatChapterIndexHub t={t} canonical={canonical} /> : <ChapterIndexHub t={t} canonical={canonical} />) : <SamhitaHub t={t} canonical={canonical} built={TEXTS_BUILT} />}
   </div>
