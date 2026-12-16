@@ -585,7 +585,7 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "f02132f56e69c277",
+    "hash": "cd5e3c9857e4972f",
     "published": "2026-09-09",
     "modified": "2026-12-16"
   },
@@ -868,6 +868,11 @@
     "modified": "2026-11-30",
     "render": "c8425011d502b94c"
   },
+  "formulation/bhallatakadya-ghrita": {
+    "hash": "45fe7b7505db03fb",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/bharngi-guda": {
     "hash": "02349c0609a05861",
     "published": "2026-12-13",
@@ -899,6 +904,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/bhunimbadya-churna": {
+    "hash": "e01ea2a245924bb3",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/bilvadi-gutika": {
     "hash": "071ddd42cd7d0b4e",
     "published": "2026-12-13",
@@ -927,6 +937,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-26",
     "render": "45e4c321e1fe068b"
+  },
+  "formulation/brhacchatavari-ghrita": {
+    "hash": "956806e9e750b232",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/brhadagnikumara-rasa": {
     "hash": "cfbb87b922c338de",
@@ -994,6 +1009,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/candanadya-ghrita": {
+    "hash": "269b298ed4b80a41",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/candramrta-rasa": {
     "hash": "d006594dd256283a",
     "published": "2026-12-13",
@@ -1014,6 +1034,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-26",
     "render": "541bee2c9bda52b9"
+  },
+  "formulation/cavyadi-ghrita": {
+    "hash": "74b3a16c3c4bbe13",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/chagaladya-ghrita": {
     "hash": "c0ce443d16b58d49",
@@ -1049,6 +1074,16 @@
     "modified": "2026-11-12",
     "render": "9e70dd8312cc213d"
   },
+  "formulation/citraka-ghrita": {
+    "hash": "7577f8ba879aeae3",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/citrakadi-leha": {
+    "hash": "ce9f1550c957a638",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/coconut-oil-narikela-taila": {
     "hash": "49bfb243fdb2fd60",
     "published": "2026-09-09",
@@ -1077,6 +1112,11 @@
     "modified": "2026-12-07",
     "render": "10f33cbdb3acd151"
   },
+  "formulation/dantyarishta": {
+    "hash": "c9e377f05b22bf31",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/darunagaradi-kvatha-churna": {
     "hash": "09b3b3350f398ad0",
     "published": "2026-12-13",
@@ -1096,6 +1136,16 @@
     "hash": "567906813d7cf1d2",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/dasamuladi-ghrita-caraka-cikitsa-18": {
+    "hash": "805f9d44a95a55ab",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/dasamuladya-ghrita-caraka-cikitsa-15": {
+    "hash": "712947ab8237746a",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/dasamulapancakoladi-kvatha-churna": {
     "hash": "781c43963e127c67",
@@ -1164,6 +1214,16 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/dhatryarishta": {
+    "hash": "1b5defe1067dbd5c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/dhatryavaleha": {
+    "hash": "47fe86b2f12afe30",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/dhatupaushtik-churna": {
     "hash": "3ac37cc87a264f36",
     "published": "2026-09-09",
@@ -1174,6 +1234,11 @@
     "hash": "0a7ec7b01e2a053c",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/draksadya-ghrita": {
+    "hash": "b63d35c8cc33285b",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/drakshadi-kashayam": {
     "hash": "19b443e7cbd086c7",
@@ -1186,6 +1251,21 @@
     "published": "2026-09-09",
     "modified": "2026-12-16",
     "render": "e558086b424a13ad"
+  },
+  "formulation/drstiprada-varti": {
+    "hash": "66b28d893b6e333a",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/duralabhasava": {
+    "hash": "4c12ae8dc5541303",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/dvipancamuladi-ghrita": {
+    "hash": "71a9d5ea9042e0d9",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/ekangavira-rasa": {
     "hash": "a844cd5e3da41b2b",
@@ -1226,6 +1306,11 @@
     "published": "2026-12-14",
     "modified": "2026-12-14"
   },
+  "formulation/gandhahasti-agada": {
+    "hash": "fe5dea132f11436c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/gandhaka-vati": {
     "hash": "19b51aac36ce3d62",
     "published": "2026-12-13",
@@ -1241,6 +1326,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-26",
     "render": "f5d0d79d6bcbc949"
+  },
+  "formulation/gandiradyarishta": {
+    "hash": "c814cea19839820c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/gangadhara-churna": {
     "hash": "82159874362d967d",
@@ -1284,6 +1374,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/guducyadi-ghrita": {
+    "hash": "20b0595689ba3d5f",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/guggulu": {
     "hash": "5a5a5b90b0f59372",
     "published": "2026-09-09",
@@ -1319,11 +1414,31 @@
     "modified": "2026-12-16",
     "render": "08d510335f8904e1"
   },
+  "formulation/hapusadya-churna": {
+    "hash": "4e5117ce0e89368e",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/hapusadya-ghrita": {
+    "hash": "bae3f685a8c7ea11",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/haridra-khanda": {
     "hash": "3002082a29d7ec6e",
     "published": "2026-09-09",
     "modified": "2026-12-12",
     "render": "f8a1f8c8e89f976a"
+  },
+  "formulation/haridradi-ghrita": {
+    "hash": "f7988a9a84701cf1",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/haritaki-leha": {
+    "hash": "73b9a9770d99cc8d",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/hemagarbha-pottali-rasa": {
     "hash": "583fc3c6b913452b",
@@ -1340,6 +1455,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "a13510c410130abb"
+  },
+  "formulation/hingusauvarcaladya-ghrita": {
+    "hash": "c5da6d9cdc4a8f40",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/hingutriguna-taila": {
     "hash": "ec71fd560c08c06a",
@@ -1371,6 +1491,11 @@
   },
   "formulation/hiranya-garbha-pottali-rasa": {
     "hash": "06103f6e416195a8",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/hriveradi-ghrita": {
+    "hash": "6ab3670ed3f61ada",
     "published": "2026-12-14",
     "modified": "2026-12-14"
   },
@@ -1450,6 +1575,11 @@
     "modified": "2026-11-26",
     "render": "93f032883d4deb05"
   },
+  "formulation/kalaka-churna": {
+    "hash": "804ae41787a3fb45",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/kalyana-ksara": {
     "hash": "92565192bcc63bac",
     "published": "2026-12-13",
@@ -1472,10 +1602,25 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/kamsa-haritaki": {
+    "hash": "74b9f962628782f1",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/kanaka-taila": {
     "hash": "4862d32619129077",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/kanakabindvarishta": {
+    "hash": "359e88ddbc928f10",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/kanakaksiri-taila": {
+    "hash": "d6c16e59d3ecd4a6",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/kanakasava": {
     "hash": "a2e9d8dabdc60968",
@@ -1574,6 +1719,11 @@
     "published": "2026-12-14",
     "modified": "2026-12-14"
   },
+  "formulation/katukadya-ghrita": {
+    "hash": "dcd99b053e6cdcad",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/kayasthadya-varti": {
     "hash": "43308f1de2a6f85b",
     "published": "2026-12-13",
@@ -1590,6 +1740,16 @@
     "modified": "2026-11-26",
     "render": "dfee4ceeac11d776"
   },
+  "formulation/khuddukapadmaka-taila": {
+    "hash": "9f23f0e39d53d22a",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/kiratadya-churna": {
+    "hash": "4d7a2d9b331eb4ce",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/kottamchukkadi-thailam": {
     "hash": "01926d06a638f501",
     "published": "2026-09-09",
@@ -1601,6 +1761,16 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "ada06001a273f3eb"
+  },
+  "formulation/ksara-ghrita": {
+    "hash": "912a8a97f54caf65",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/ksara-gudika": {
+    "hash": "6d2e6e8cf31780aa",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/kshirabala-thailam": {
     "hash": "fa8707444cf5738d",
@@ -1647,6 +1817,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/kutajadi-rasakriya": {
+    "hash": "04720baf31623bde",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/kutajarishta": {
     "hash": "3f527216a3ce89e9",
     "published": "2026-09-09",
@@ -1674,10 +1849,20 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/lasunadya-ghrita": {
+    "hash": "e826ca0d473fbdf4",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/lauha-parpati": {
     "hash": "820bd9d2ded08ccc",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/lauhadi-rasayana": {
+    "hash": "228bb79cd5195934",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/lavangadi-vati": {
     "hash": "d3cca4fffe85dee2",
@@ -1700,11 +1885,26 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/madhuparnyadi-taila": {
+    "hash": "f913bc6b7b621357",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/madhusnuhi-rasayana": {
     "hash": "ba45117c6c6c5aef",
     "published": "2026-09-09",
     "modified": "2026-11-26",
     "render": "a42ac912eb373572"
+  },
+  "formulation/madhvarishta": {
+    "hash": "d59066318b1e1a87",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/madhvasava": {
+    "hash": "f0b8451b3f2fa2ec",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/maha-jvarankusa-rasa": {
     "hash": "9ec6857dd0d7e4df",
@@ -1742,6 +1942,26 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/mahakhadira-ghrita": {
+    "hash": "b3fca7700cc6a488",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/mahamayura-ghrita": {
+    "hash": "f549ebc3eec0a445",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/mahanila-taila": {
+    "hash": "4791aecfc45ee828",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/mahapaisacika-ghrita": {
+    "hash": "3384d871e312687c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/mahasudarshan-churna": {
     "hash": "5799ee5d3125dd27",
     "published": "2026-09-09",
@@ -1764,6 +1984,11 @@
     "modified": "2026-12-16",
     "render": "eb771828bedb775e"
   },
+  "formulation/manahsiladi-ghrita": {
+    "hash": "3270b45f1dca299f",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/mandura-vataka": {
     "hash": "4b1677ae8de2e273",
     "published": "2026-12-13",
@@ -1783,6 +2008,11 @@
     "hash": "dc549a84728fe508",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/mayura-ghrita": {
+    "hash": "cfc29b82d6ed78bf",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/mehamudgara-rasa": {
     "hash": "060ba7e2394d6239",
@@ -1819,17 +2049,42 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/mulaka-taila": {
+    "hash": "d0091bd112975709",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/mulakadya-taila": {
+    "hash": "61c9cb6b41c8facf",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/mulasava": {
+    "hash": "486ff762930227aa",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/murivenna": {
     "hash": "3f93349b58b7fb8a",
     "published": "2026-09-09",
     "modified": "2026-12-13",
     "render": "bd4a48e1a23d5748"
   },
+  "formulation/mustadi-churna": {
+    "hash": "b5ff88be227096d8",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/mustakarishta": {
     "hash": "6ce27063e109d144",
     "published": "2026-09-09",
     "modified": "2026-11-26",
     "render": "3bd02297db041bd3"
+  },
+  "formulation/nagaradya-churna": {
+    "hash": "30d131fb2bf42407",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/naraca-churna": {
     "hash": "549babe52898dcb2",
@@ -1892,6 +2147,16 @@
     "hash": "e078a46fd1e94825",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/nilinyadya-churna": {
+    "hash": "651fa2399f836751",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/nilinyadya-ghrita": {
+    "hash": "6ab70b4d8e3819da",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/nimbadi-churna": {
     "hash": "3ddcf89249446a25",
@@ -1981,6 +2246,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/parusaka-ghrita": {
+    "hash": "352f85d50a9181f3",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/pathyadi-lepa": {
     "hash": "4d0e4e46d64d406d",
     "published": "2026-12-13",
@@ -2019,6 +2289,11 @@
     "modified": "2026-12-13",
     "render": "ac8d2adee1512645"
   },
+  "formulation/pindasava": {
+    "hash": "598510999eedd41f",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/pippali-khanda": {
     "hash": "275fca5c5c69a81c",
     "published": "2026-09-09",
@@ -2040,6 +2315,11 @@
     "published": "2026-09-09",
     "modified": "2026-12-08",
     "render": "b4bd9ffa8af16550"
+  },
+  "formulation/pitaka-churna": {
+    "hash": "476fdc3bf9bb3083",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/pitta-shirodhara-taila": {
     "hash": "db18ee0663a65e08",
@@ -2101,6 +2381,11 @@
     "hash": "cb0a0a388d2f0071",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/punarnava-mandura": {
+    "hash": "fd713f287af03847",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/punarnavadi-guggulu": {
     "hash": "7347fd5171812ef7",
@@ -2170,6 +2455,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/rasna-ghrita": {
+    "hash": "8d8efaf6a13c7826",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/rasnadi-kvatha-churna": {
     "hash": "352cd9bb2f867876",
     "published": "2026-12-13",
@@ -2191,6 +2481,11 @@
     "modified": "2026-12-16",
     "render": "f7a887236d58d7f4"
   },
+  "formulation/rohinyadya-ghrita": {
+    "hash": "ccd17f998965ff81",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/rohitakarishta": {
     "hash": "e5d18a604bc6be95",
     "published": "2026-09-09",
@@ -2207,6 +2502,11 @@
     "published": "2026-09-09",
     "modified": "2026-12-13",
     "render": "f1b03433a7821d57"
+  },
+  "formulation/saindhavadi-churna": {
+    "hash": "88002575558c740f",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/samangadi-churna": {
     "hash": "b31c1a593c94bd16",
@@ -2287,6 +2587,11 @@
     "modified": "2026-12-16",
     "render": "600b9409f03562a6"
   },
+  "formulation/silajatu-vataka": {
+    "hash": "b5072817e106104d",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/simhanada-guggulu": {
     "hash": "e3a52bcfecf76430",
     "published": "2026-09-09",
@@ -2301,6 +2606,11 @@
   },
   "formulation/smrti-sagara-rasa": {
     "hash": "42bb33edbed34649",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/snuhiksira-ghrita": {
+    "hash": "9e320e29449ed4a2",
     "published": "2026-12-14",
     "modified": "2026-12-14"
   },
@@ -2336,6 +2646,11 @@
     "modified": "2026-12-16",
     "render": "c66c9782b2d0938f"
   },
+  "formulation/sukhavati-varti": {
+    "hash": "fd179009e5f99620",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/sukramatrka-vati": {
     "hash": "aac04481ab2c094c",
     "published": "2026-12-13",
@@ -2347,16 +2662,31 @@
     "modified": "2026-11-30",
     "render": "cd4509471f2995ec"
   },
+  "formulation/sukumaraka-taila": {
+    "hash": "bb56d3bb8245366d",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/sukumaram-ghritam": {
     "hash": "b5ff71369de42105",
     "published": "2026-09-09",
     "modified": "2026-11-26",
     "render": "689f5dcbf5f98411"
   },
+  "formulation/sunisannakacangeri-ghrita": {
+    "hash": "64f14b802471f39d",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/suskamulaka-taila": {
     "hash": "12deaea41bd60336",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/svadamstradi-ghrita": {
+    "hash": "029bf6cba1c9c748",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/svalpanayika-churna": {
     "hash": "f4313d7209524e26",
@@ -2367,6 +2697,16 @@
     "hash": "82ad9d15d03bc899",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/svetakaraviradya-taila": {
+    "hash": "70eb72af8cd354c7",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/svetakaravirapallavadya-taila": {
+    "hash": "0a485bd321084b00",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/talisadi-churna": {
     "hash": "b7b227954e6c991e",
@@ -2389,10 +2729,25 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "formulation/tejovatyadi-ghrita": {
+    "hash": "f6b27f9a941382c5",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/tiktaka-ghrita": {
     "hash": "b269fa1c98e6ef85",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/tikteksvakvadi-taila": {
+    "hash": "d77b02d464874148",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/trayamanadya-ghrita": {
+    "hash": "a026af73662f41c3",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/trayantyadi-kvatha-churna": {
     "hash": "c76e31d845b78bca",
@@ -2433,6 +2788,11 @@
     "modified": "2026-12-02",
     "render": "6a60fe349745d828"
   },
+  "formulation/triphaladyarishta": {
+    "hash": "b990457b2f7839fe",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/trivikrama-rasa": {
     "hash": "3551c9b84cb2358f",
     "published": "2026-12-14",
@@ -2442,6 +2802,16 @@
     "hash": "615155f486f47a50",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/tryusanadi-ghrita-caraka-cikitsa-5": {
+    "hash": "b17c44dcacdaf0de",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
+  "formulation/tryusanadya-ghrita-caraka-cikitsa-15": {
+    "hash": "7190fd167818dbcc",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/tungadrumadi-taila": {
     "hash": "d144c070c178dac5",
@@ -2548,6 +2918,11 @@
     "modified": "2026-12-16",
     "render": "6bc596a7f399ca5e"
   },
+  "formulation/vidangavaleha": {
+    "hash": "ea238303dc9f509c",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
+  },
   "formulation/vidaryadi-ghrita": {
     "hash": "5a1f6bc109db12e4",
     "published": "2026-09-09",
@@ -2573,6 +2948,11 @@
     "hash": "b3ac7355a35bc6fc",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/vrmhani-gutika": {
+    "hash": "56865d28623b73bc",
+    "published": "2026-12-14",
+    "modified": "2026-12-14"
   },
   "formulation/vyoshadi-guggulu": {
     "hash": "79bbb67a86f5749b",
