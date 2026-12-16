@@ -6,7 +6,7 @@ section: "_Hub"
 category: "Body-Systems"
 subcategory: "Kidney--Urinary.md"
 group: ""
-answer: "Kidney & Urinary is a reference entry in the Nighantu. Therapeutic reference: 60 related entries."
+answer: "Kidney & Urinary is a reference entry in the Nighantu. Therapeutic reference: 59 related entries."
 botanical: ""
 family: ""
 sanskrit: ""
@@ -41,7 +41,6 @@ srcRel: "_Hub/Body-Systems/Kidney--Urinary.md"
 - [Ikshu](/herb/ikshu/) (Antioxidant, Anticancer, Anti-inflammatory)
 - [Indravaruni](/herb/indravaruni/), *Citrullus colocynthis (L.) Schrad.* (Antioxidant, Anticancer, Antidiabetic)
 - [Ishwari](/herb/ishwari/), *Aristolochia indica L.* (Anti-inflammatory)
-- [Jalavetasa](/herb/jalavetasa/), *Vallisneria spiralis L. (aquatic medicinal plant grouped under Jalaj Aushadhi)* (Antioxidant, Diuretic, Analgesic)
 - [Kadali](/herb/kadali/), *Musa paradisiaca L.* (Anticancer, Diuretic, Antidiabetic)
 - [Kaishore Guggul](/formulation/kaishore-guggul/) (Antioxidant, Rasayana, Anti-inflammatory)
 - [Kalyana Ksharam](/glossary/concepts-a-m/#kalyana-ksharam)

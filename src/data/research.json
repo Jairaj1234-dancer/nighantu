@@ -1,20 +1,20 @@
 {
  "updatedAt": "2026-12-04T05:31:29.970Z",
  "summary": {
-  "papers": 3602,
-  "withDoi": 3418,
-  "subjectsCovered": 488,
+  "papers": 3590,
+  "withDoi": 3406,
+  "subjectsCovered": 487,
   "citedByMultiple": 651,
   "byTier": {
    "A": 158,
    "B": 105,
    "C": 1179,
-   "D": 2160
+   "D": 2148
   },
   "byDecade": {
-   "2020s": 2184,
+   "2020s": 2174,
    "2010s": 1108,
-   "2000s": 220,
+   "2000s": 218,
    "1990s": 43,
    "1980s": 25,
    "1970s": 13,
@@ -61,15 +61,15 @@
     "count": 56
    },
    {
-    "name": "Heliyon",
-    "count": 51
-   },
-   {
     "name": "Chemistry & biodiversity",
     "count": 50
    },
    {
     "name": "International journal of molecular sciences",
+    "count": 50
+   },
+   {
+    "name": "Heliyon",
     "count": 50
    },
    {
@@ -46880,27 +46880,6 @@
    ]
   },
   {
-   "pmid": "40230925",
-   "doi": "10.6026/9732063002002062",
-   "title": "Cytotoxicity and molecular docking analysis of phytochemicals from Vallisneria spiralis with protein target 3CZH in breast cancer management",
-   "journal": "Bioinformation",
-   "year": 2024,
-   "authors": [
-    "Waykar R",
-    "Kumarapillai S"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/40230925/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
-    }
-   ]
-  },
-  {
    "pmid": "37394798",
    "doi": "10.1080/07391102.2023.2229437",
    "title": "Dalbergia sissoo phytochemicals as EGFR inhibitors: an in vitro and in silico approach",
@@ -51465,37 +51444,6 @@
    ]
   },
   {
-   "pmid": "39144995",
-   "doi": "10.1016/j.heliyon.2024.e34994",
-   "title": "Relationship between potentially toxic elements and macrophyte communities in the Sava river",
-   "journal": "Heliyon",
-   "year": 2024,
-   "authors": [
-    "Jarić S",
-    "Karadžić B",
-    "Paunović M",
-    "Milačič R",
-    "Ščančar J",
-    "Kostić O",
-    "Zuliani T",
-    "Vidmar J",
-    "Miletić Z",
-    "Anđus S",
-    "Mitrović M",
-    "Pavlović P"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/39144995/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
-    }
-   ]
-  },
-  {
    "pmid": "38634372",
    "doi": "10.4103/JVBD.JVBD_181_23",
    "title": "Repellent activity of Vitex negundo and Curcuma longa herbal extract against Simulium species in India",
@@ -52199,40 +52147,6 @@
      "slug": "panasa",
      "title": "Panasa",
      "binomial": "artocarpus heterophyllus"
-    }
-   ]
-  },
-  {
-   "pmid": "38301791",
-   "doi": "10.1016/j.scitotenv.2024.170502",
-   "title": "The combined effects of lanthanum-modified bentonite and Vallisneria spiralis on phosphorus, dissolved organic matter, and heavy metal(loid)s",
-   "journal": "The Science of the total environment",
-   "year": 2024,
-   "authors": [
-    "Chen X",
-    "Liu L",
-    "Wang Y",
-    "Zhou L",
-    "Xiao J",
-    "Yan W",
-    "Li M",
-    "Li Q",
-    "He X",
-    "Zhang L",
-    "You X",
-    "Zhu D",
-    "Yan J",
-    "Wang B",
-    "Hang X"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/38301791/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
     }
    ]
   },
@@ -53185,35 +53099,6 @@
      "slug": "kachura",
      "title": "Kachura",
      "binomial": "curcuma zedoaria"
-    }
-   ]
-  },
-  {
-   "pmid": "36323350",
-   "doi": "10.1016/j.envres.2022.114689",
-   "title": "A combined study on Vallisneria spiralis and lanthanum modified bentonite to immobilize arsenic in sediments",
-   "journal": "Environmental research",
-   "year": 2023,
-   "authors": [
-    "Yan W",
-    "He X",
-    "Wu T",
-    "Chen M",
-    "Lin J",
-    "Chen X",
-    "Li Q",
-    "Li M",
-    "Yan Y",
-    "Yao Q"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/36323350/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
     }
    ]
   },
@@ -55770,36 +55655,6 @@
    ]
   },
   {
-   "pmid": "37384996",
-   "doi": "10.1016/j.jenvman.2023.118496",
-   "title": "Effects of attapulgite on the growth status of submerged macrophytes Vallisneria spiralis and sediment microenvironment",
-   "journal": "Journal of environmental management",
-   "year": 2023,
-   "authors": [
-    "Wang R",
-    "Zhu J",
-    "Li B",
-    "Liu Y",
-    "Fang Q",
-    "Bai G",
-    "Tang Y",
-    "He F",
-    "Zhou Q",
-    "Wu Z",
-    "Zhang Y"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/37384996/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
-    }
-   ]
-  },
-  {
    "pmid": "36860049",
    "doi": "10.1016/j.jhazmat.2023.130965",
    "title": "Effects of biochar on the physiology and heavy metal enrichment of Vetiveria zizanioides in contaminated soil in mining areas",
@@ -56946,30 +56801,6 @@
      "slug": "varshabhu",
      "title": "Varshabhu",
      "binomial": "trianthema portulacastrum"
-    }
-   ]
-  },
-  {
-   "pmid": "37392165",
-   "doi": "10.1021/acssensors.3c00790",
-   "title": "Imaging of CO(2) and Dissolved Inorganic Carbon via Electrochemical Acidification-Optode Tandem",
-   "journal": "ACS sensors",
-   "year": 2023,
-   "authors": [
-    "Wiorek A",
-    "Steininger F",
-    "Crespo GA",
-    "Cuartero M",
-    "Koren K"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/37392165/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
     }
    ]
   },
@@ -63044,35 +62875,6 @@
    ]
   },
   {
-   "pmid": "35305761",
-   "doi": "10.1016/j.jes.2021.08.038",
-   "title": "Effects of vermiculite on the growth process of submerged macrophyte Vallisneria spiralis and sediment microecological environment",
-   "journal": "Journal of environmental sciences (China)",
-   "year": 2022,
-   "authors": [
-    "Bai G",
-    "Luo F",
-    "Zou Y",
-    "Liu Y",
-    "Wang R",
-    "Yang H",
-    "Liu Z",
-    "Chang J",
-    "Wu Z",
-    "Zhang Y"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/35305761/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
-    }
-   ]
-  },
-  {
    "pmid": "35325682",
    "doi": "10.1016/j.jaim.2022.100552",
    "title": "Efficacy of Brahmi vati in generalised anxiety disorder - Randomized double blind comparative clinical trial",
@@ -64194,34 +63996,6 @@
      "slug": "murva",
      "title": "Murva",
      "binomial": "marsdenia tenacissima"
-    }
-   ]
-  },
-  {
-   "pmid": "34606867",
-   "doi": "10.1016/j.scitotenv.2021.150735",
-   "title": "Mechanistic insights into trace metal mobilization at the micro-scale in the rhizosphere of Vallisneria spiralis",
-   "journal": "The Science of the total environment",
-   "year": 2022,
-   "authors": [
-    "Li C",
-    "Ding S",
-    "Chen M",
-    "Sun Q",
-    "Zhang Y",
-    "Ma X",
-    "Zhong Z",
-    "Tsang DCW",
-    "Wang Y"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/34606867/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
     }
    ]
   },
@@ -65668,30 +65442,6 @@
      "slug": "mahabala",
      "title": "Mahabala",
      "binomial": "sida rhombifolia"
-    }
-   ]
-  },
-  {
-   "pmid": "34990666",
-   "doi": "10.1016/j.scitotenv.2021.152769",
-   "title": "Simultaneous electrochemical removal of Microcystis aeruginosa and sulfamethoxazole and its ecologic impacts on Vallisneria spiralis",
-   "journal": "The Science of the total environment",
-   "year": 2022,
-   "authors": [
-    "Tang X",
-    "Steinman AD",
-    "Xue Q",
-    "Xu Y",
-    "Xie L"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/34990666/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
     }
    ]
   },
@@ -71513,34 +71263,6 @@
      "slug": "adhaki",
      "title": "Adhaki",
      "binomial": "cajanus cajan"
-    }
-   ]
-  },
-  {
-   "pmid": "31761555",
-   "doi": "10.1016/j.ecoenv.2019.109941",
-   "title": "Effects of maifanite on growth, physiological and phytochemical process of submerged macrophytes Vallisneria spiralis",
-   "journal": "Ecotoxicology and environmental safety",
-   "year": 2020,
-   "authors": [
-    "Han F",
-    "Zhang Y",
-    "Liu Z",
-    "Wang C",
-    "Luo J",
-    "Liu B",
-    "Qiu D",
-    "He F",
-    "Wu Z"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31761555/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
     }
    ]
   },
@@ -90011,27 +89733,6 @@
    ]
   },
   {
-   "pmid": "18210204",
-   "doi": "10.1007/s10661-007-0140-2",
-   "title": "Comparative assessment of Azolla pinnata and Vallisneria spiralis in Hg removal from G.B. Pant Sagar of Singrauli Industrial region, India",
-   "journal": "Environmental monitoring and assessment",
-   "year": 2009,
-   "authors": [
-    "Rai PK",
-    "Tripathi BD"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/18210204/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
-    }
-   ]
-  },
-  {
    "pmid": "19697336",
    "doi": "10.1002/cbdv.200800339",
    "title": "Cycloartane triterpenes from dikamali, the gum resin of Gardenia gummifera and Gardenia lucida",
@@ -91524,30 +91225,6 @@
      "slug": "brahma-rasayana",
      "title": "Brahma Rasayana",
      "binomial": ""
-    }
-   ]
-  },
-  {
-   "pmid": "16910120",
-   "doi": "10.1065/espr2006.06.314",
-   "title": "Isolation and identification of antialgal compounds from the leaves of Vallisneria spiralis L. by activity-guided fractionation",
-   "journal": "Environmental science and pollution research international",
-   "year": 2006,
-   "authors": [
-    "Xian Q",
-    "Chen H",
-    "Liu H",
-    "Zou H",
-    "Yin D"
-   ],
-   "tier": "D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/16910120/",
-   "subjects": [
-    {
-     "kind": "herb",
-     "slug": "jalavetasa",
-     "title": "Jalavetasa",
-     "binomial": "vallisneria spiralis"
     }
    ]
   },

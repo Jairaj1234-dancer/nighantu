@@ -322,7 +322,7 @@
     "render": "eff35e199f2c1c06"
   },
   "corrections": {
-    "hash": "ee770c98deef4e47",
+    "hash": "9b22dc1699e93c56",
     "published": "2026-10-10",
     "modified": "2026-12-16",
     "render": "867ac51aa835c69c"
@@ -3051,9 +3051,9 @@
     "render": "1712926522068230"
   },
   "glossary/compounds-q-t": {
-    "hash": "c9b1e47deda74d1a",
+    "hash": "db717093e493274c",
     "published": "2026-09-09",
-    "modified": "2026-12-13",
+    "modified": "2026-12-16",
     "render": "d623f97e1d0b4e2e"
   },
   "glossary/compounds-t-z": {
@@ -3189,7 +3189,7 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "27b516a53e9d170e",
+    "hash": "99e65f0eedf66c8e",
     "published": "2026-09-09",
     "modified": "2026-12-16"
   },
@@ -4435,9 +4435,9 @@
     "modified": "2026-12-13"
   },
   "herb/jalavetasa": {
-    "hash": "447c4b26adf2420d",
+    "hash": "a2a271010425fb27",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "3fd930a8966e5ac6"
   },
   "herb/jambu": {
@@ -6650,9 +6650,9 @@
     "modified": "2026-12-14"
   },
   "herb/vanapsa": {
-    "hash": "1b23d973fee822fd",
+    "hash": "3c2de0eda03e077b",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "9999ad7dd23b366b"
   },
   "herb/vanda": {
@@ -28861,9 +28861,9 @@
     "render": "f080e011401ddfbd"
   },
   "reference": {
-    "hash": "97522bb918ed50a5",
+    "hash": "b39885e168f86dca",
     "published": "2026-09-09",
-    "modified": "2026-11-30"
+    "modified": "2026-12-16"
   },
   "reference/adaptogenic": {
     "hash": "c49fb2e2a4b1bc70",
@@ -28950,9 +28950,9 @@
     "render": "b58a3e3dd92db64e"
   },
   "reference/catechin": {
-    "hash": "d5726bd57fe09c6f",
+    "hash": "bd311aa9051255be",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "14323244a8742675"
   },
   "reference/diabetes-metabolism": {
@@ -28968,9 +28968,9 @@
     "render": "a9de6d944c6d7abc"
   },
   "reference/diuretic": {
-    "hash": "b6455d79184c3f90",
+    "hash": "14c198b47d49184f",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "bbefee12ca0ea367"
   },
   "reference/ellagic-acid": {
@@ -29004,9 +29004,9 @@
     "render": "0b61e6c2627c9af7"
   },
   "reference/flavonoids": {
-    "hash": "1d4138127146cd50",
+    "hash": "161c72e22b49a2da",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "0c061be7a2bacc3f"
   },
   "reference/gallic-acid": {
@@ -29052,9 +29052,9 @@
     "render": "6820e3bdd920e2b4"
   },
   "reference/kidney-urinary": {
-    "hash": "c31cbff64c10120f",
+    "hash": "97408af12d8304f3",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "61686da03fd2d61f"
   },
   "reference/kidney-urinary-across-traditions": {
@@ -29142,9 +29142,9 @@
     "render": "e106f000f9c22cfb"
   },
   "reference/skin-beauty": {
-    "hash": "057826d8f5f4ae0a",
+    "hash": "578f106062684f3a",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-16",
     "render": "b6e584fee327f3f3"
   },
   "reference/stigmasterol": {

@@ -14597,26 +14597,6 @@
         "Plant",
         "MedicalEntity"
       ],
-      "@id": "https://nighantu.ageayurveda.com/herb/jalavetasa/#entity",
-      "name": "Jalavetasa",
-      "scientificName": "Vallisneria spiralis L.",
-      "url": "https://nighantu.ageayurveda.com/herb/jalavetasa/",
-      "family": "Hydrocharitaceae",
-      "order": "Alismatales",
-      "genus": "Vallisneria",
-      "sameAs": [
-        "https://www.wikidata.org/wiki/Q159160",
-        "https://www.gbif.org/species/2865526"
-      ],
-      "isContainedIn": {
-        "@id": "https://nighantu.ageayurveda.com/#catalog"
-      }
-    },
-    {
-      "@type": [
-        "Plant",
-        "MedicalEntity"
-      ],
       "@id": "https://nighantu.ageayurveda.com/herb/sarja/#entity",
       "name": "Sarja",
       "scientificName": "Vateria indica L.",

@@ -6,7 +6,7 @@ section: "_Hub"
 category: "Body-Systems"
 subcategory: "Skin--Beauty.md"
 group: ""
-answer: "Skin & Beauty is a reference entry in the Nighantu. Therapeutic reference: 57 related entries."
+answer: "Skin & Beauty is a reference entry in the Nighantu. Therapeutic reference: 56 related entries."
 botanical: ""
 family: ""
 sanskrit: ""
@@ -73,7 +73,6 @@ srcRel: "_Hub/Body-Systems/Skin--Beauty.md"
 - [Indrayava](/herb/indrayava/)
 - [Ingudi](/herb/ingudi/), *Balanites aegyptiaca (L.) Delile* (Antioxidant, Anticancer, Wound Healing)
 - [Jaitun Taila](/glossary/concepts-a-m/#jaitun-taila)
-- [Jalavetasa](/herb/jalavetasa/), *Vallisneria spiralis L. (aquatic medicinal plant grouped under Jalaj Aushadhi)* (Antioxidant, Diuretic, Analgesic)
 - [Jatamansi](/herb/jatamansi/) (Antioxidant, Medhya (Nootropic))
 - [Jati](/herb/jati/)
 - [Jatyadi Ghrita](/formulation/jatyadi-ghrita/) (Wound Healing, Antimicrobial, Anti-inflammatory)

@@ -6,7 +6,7 @@ section: "_Hub"
 category: "Compounds"
 subcategory: "Flavonoids.md"
 group: ""
-answer: "Flavonoids is a reference entry in the Nighantu. Found in 43 entries."
+answer: "Flavonoids is a reference entry in the Nighantu. Found in 42 entries."
 botanical: ""
 family: ""
 sanskrit: ""
@@ -19,7 +19,7 @@ productHints: []
 words: 367
 srcRel: "_Hub/Compounds/Flavonoids.md"
 ---
-*Found in 43 entries*
+*Found in 42 entries*
 
 ## Ayurveda
 
@@ -39,7 +39,6 @@ srcRel: "_Hub/Compounds/Flavonoids.md"
 - [Hamsapadi](/glossary/concepts-a-m/#hamsapadi)
 - [Hastikarna Palasha](/glossary/concepts-a-m/#hastikarna-palasha)
 - [Ingudi](/herb/ingudi/), *Balanites aegyptiaca (L.) Delile*
-- [Jalavetasa](/herb/jalavetasa/), *Vallisneria spiralis L. (aquatic medicinal plant grouped under Jalaj Aushadhi)*
 - [Jeeraka](/herb/jeeraka/), *Cuminum cyminum L.*
 - [Jivaka](/herb/jivaka/), *Malaxis acuminata D. Don*
 - [Kakajangha](/glossary/concepts-a-m/#kakajangha)

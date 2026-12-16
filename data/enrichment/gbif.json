@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-14",
- "count": 291,
+ "count": 290,
  "entries": {
   "Abelmoschus moschatus": {
    "status": "ok",
@@ -4693,23 +4693,6 @@
    "family": "Caprifoliaceae",
    "order": "Dipsacales",
    "genus": "Valeriana",
-   "acceptedName": "",
-   "acceptedKey": null,
-   "checkedAt": "2026-09-12"
-  },
-  "Vallisneria spiralis": {
-   "status": "ok",
-   "gbifKey": 2865526,
-   "scientificName": "Vallisneria spiralis L.",
-   "canonicalName": "Vallisneria spiralis",
-   "rank": "SPECIES",
-   "taxonomicStatus": "ACCEPTED",
-   "matchType": "EXACT",
-   "confidence": 99,
-   "kingdom": "Plantae",
-   "family": "Hydrocharitaceae",
-   "order": "Alismatales",
-   "genus": "Vallisneria",
    "acceptedName": "",
    "acceptedKey": null,
    "checkedAt": "2026-09-12"

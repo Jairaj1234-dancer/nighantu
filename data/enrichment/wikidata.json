@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-14",
- "count": 287,
+ "count": 286,
  "entries": {
   "Abelmoschus moschatus": {
    "status": "ok",
@@ -1883,13 +1883,6 @@
    "qid": "Q912252",
    "label": "Valeriana jatamansi",
    "description": "Indian valerian",
-   "checkedAt": "2026-09-12"
-  },
-  "Vallisneria spiralis": {
-   "status": "ok",
-   "qid": "Q159160",
-   "label": "Vallisneria spiralis",
-   "description": "species of plant",
    "checkedAt": "2026-09-12"
   },
   "Vateria indica": {

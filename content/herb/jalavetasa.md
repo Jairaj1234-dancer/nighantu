@@ -6,17 +6,17 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Single-Herbs"
 group: "General-Herbs"
-answer: "Jalavetasa (Vallisneria spiralis L. (aquatic medicinal plant grouped under Jalaj Aushadhi)) is a plant drug, from the Hydrocharitaceae family."
-botanical: "Vallisneria spiralis L. (aquatic medicinal plant grouped under Jalaj Aushadhi)"
-family: "Hydrocharitaceae"
+answer: "Jalavetasa is a name, not a separate plant drug on this site. The Ayurvedic Formulary of India, Part I, prints \"Nicula (jala vetasa)\" in entry 6:22 and gives nicula as Barringtonia acutangula (list of plant drugs, Sl. No. 630), which has its own page; the Raja Nighantu (Prabhadradi varga 102-103) uses jalavetasa as a name of vanira."
+botanical: ""
+family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Not listed in WHO monographs; very limited formal recognition in pharmacopeias; referenced under 'Jalaj Aushadhi' (water-born medicines) category in older Ayurvedic texts like Vrikshayurveda"
-aliases: ["Vallisneria spiralis L. (aquatic medicinal plant grouped under Jalaj Aushadhi)"]
-tags: ["ayurveda", "herb", "single-herb", "general-herbs", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+whoStatus: ""
+aliases: []
+tags: ["ayurveda", "herb", "single-herb", "general-herbs"]
+sources: ["Ayurvedic Formulary of India, Part I, entry 6:22 and list of plant drugs, Sl. No. 630", "Raja Nighantu, Prabhadradi varga 102-103 (Digital Corpus of Sanskrit numbering)"]
 productHints: []
-words: 419
+words: 220
 srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Jalavetasa/meta-analysis.md"
 ---
 ## Names and identification
@@ -24,59 +24,15 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Jalavetasa/meta-analysis.md"
 | Language | Name |
 |----------|------|
 | English | Jalavetasa |
-| Latin/Botanical | *Vallisneria spiralis L. (aquatic medicinal plant grouped under Jalaj Aushadhi)* |
 
-## Key Phytochemical Constituents
+Jalavetasa is listed here as a name, not as a plant drug of its own. The sources below use it in two ways, and this page gives it no botanical identity.
 
-- Mucilaginous [polysaccharides](/glossary/compounds-o-q/#polysaccharides)
-- [Flavonoids](/reference/flavonoids/) ([quercetin](/reference/quercetinquercetin/) and derivatives)
-- Trace minerals
-- Cellulose and hemicellulose
-- [Chlorophyll](/glossary/compounds-c-d/#chlorophyll) pigments
+## Where the name is used
 
-## How does it work?
+- **Ayurvedic Formulary of India, Part I, entry 6:22, [Dhanvantara Ghrita](/formulation/dhanvantara-ghrita/)** (page 89; the formulary gives its source as Astangahrdaya, Cikitsasthana, Adhyaya 12; 19-22): ingredient 33 is printed as "Nicula (jala vetasa)".
+- **Ayurvedic Formulary of India, Part I, list of drugs of vegetable origin appearing in the formulations, Sl. No. 630:** "nicula Barringtonia acutangula (Linn.) Gartn." That plant has its own page, [Nicula](/herb/nicula/). This site follows the formulary here: in its text, jala vetasa is the gloss on nicula.
+- **Raja Nighantu, [Prabhadradi varga](/text/raja-nighantu/prabhadradi/), verses 102-103** (Digital Corpus of Sanskrit numbering): *vānīro vṛttapuṣpaś ca śākhālo jalavetasaḥ / vyādhighātaḥ parivyādho nādeyo jalasambhavaḥ*. Here jalavetasa is one of the names of vanira.
 
-- Demulcent action through mucilaginous polysaccharide coating of inflamed mucosal surfaces in throat, gut, and urinary tract
-- Mild [diuretic](/reference/diuretic/) effect through flavonoid-mediated modulation of renal tubular function
-- Anti-inflammatory mechanism via [quercetin](/reference/quercetinquercetin/)-mediated inhibition of inflammatory mediators in local tissues
+## Earlier identity, removed
 
-## Which traditional uses are supported by research?
-
-*These summaries come from the source notes, which do not name the studies behind them.*
-
-- Cooling and demulcent (Sheeta Virya): traditionally described as cooling and demulcent. The plant contains mucilaginous polysaccharides.
-- Mild diuretic (Mutrala): traditionally used as a mild diuretic, according to reports from Kerala healers. Scientific research on this use is limited.
-- Skin soothing (Tvak Doshahara): traditionally applied on the skin to soothe it. The plant contains flavonoids.
-
-## What do recent studies show?
-
-
-
-*No study for this section could be traced to a published paper. An absence here means we could not identify the source, not that no work exists.*
-
-## Recent safety updates
-
-- Very limited pharmacological and toxicological data available; considered relatively safe based on traditional use as food and medicine in aquatic-rich regions
-- May accumulate heavy metals from contaminated water bodies; sourcing from clean water environments is essential for safety
-
-## What is it made of?
-
-### Key Active Markers
-
-- Polysaccharides
-- Flavonoids
-- Quercetin
-- Chlorophyll
-- Mucilaginous 
-- Trace minerals
-- Cellulose and hemicellulose
-- 
-
-## Dosage forms and preparation
-
-**Dosage Forms:** Churna (powder), Kashayam (decoction), Capsule
-
-**Standard Dosage:** 3-6g powder twice daily; 50-100ml decoction
-
-**Storage:** Cool, dry place below 25°C, protected from moisture.
-
+Until 16 December 2026 this page named Vallisneria spiralis L. as jalavetasa and listed constituents, a dose and studies for that plant. None of the sources above names Vallisneria spiralis and no source for that identity was found, so it was removed. The change is listed on [corrections](/corrections/).

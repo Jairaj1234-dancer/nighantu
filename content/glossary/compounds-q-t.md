@@ -495,11 +495,10 @@ answer: "Phytochemical compounds (Q-T) is a reference glossary of 73 entries dra
 
 ### Salicin {#salicin}
 
-*Found in 4 entries across the catalogue*
+*Found in 3 entries across the catalogue*
 
 #### Ayurveda
 
-- [Jalavetasa](/herb/jalavetasa/), *Vallisneria spiralis L. (aquatic medicinal plant grouped under Jalaj Aushadhi)*
 - [Vetasa](/herb/vetasa/)
 
 #### Often Found With

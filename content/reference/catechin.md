@@ -6,7 +6,7 @@ section: "_Hub"
 category: "Compounds"
 subcategory: "Catechin.md"
 group: ""
-answer: "Catechin is a reference entry in the Nighantu. Found in 33 entries."
+answer: "Catechin is a reference entry in the Nighantu. Found in 32 entries."
 botanical: ""
 family: ""
 sanskrit: ""
@@ -19,7 +19,7 @@ productHints: []
 words: 229
 srcRel: "_Hub/Compounds/Catechin.md"
 ---
-*Found in 33 entries*
+*Found in 32 entries*
 
 ## Ayurveda
 
@@ -36,7 +36,6 @@ srcRel: "_Hub/Compounds/Catechin.md"
 - [Drakshadi Kashayam](/formulation/drakshadi-kashayam/)
 - [Draksharishta](/formulation/draksharishta/)
 - [Irimedadi Taila](/formulation/irimedadi-taila/)
-- [Jalavetasa](/herb/jalavetasa/), *Vallisneria spiralis L. (aquatic medicinal plant grouped under Jalaj Aushadhi)*
 - [Kadali Pushpa](/herb/kadali-pushpa/), *Musa paradisiaca L. (inflorescence/flower)*
 - [Kadara](/herb/kadara/)
 - [Karela](/herb/karela/)

@@ -14,7 +14,7 @@ ayurvedicCategory: ""
 whoStatus: "Not in WHO monographs; recognized in Unani Pharmacopoeia (as Banafsha); listed in traditional Persian, European, and Indian medicine systems"
 aliases: ["Viola odorata L."]
 tags: ["ayurveda", "herb", "single-herb", "general-herbs", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India", "Ayurvedic Formulary of India, Part II, list of drugs of plant origin used in the formulations, Sl. No. 170", "World Flora Online, classification 2026-06"]
 productHints: []
 words: 651
 srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Vanapsa/meta-analysis.md"
@@ -25,6 +25,8 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Vanapsa/meta-analysis.md"
 |----------|------|
 | English | Vanapsa |
 | Latin/Botanical | *Viola odorata L.* |
+
+The Ayurvedic Formulary of India, Part II, in its list of drugs of plant origin used in the formulations (Sl. No. 170), prints Banafsa (gula) as "Viola pilosa Wall.", a name that World Flora Online (classification 2026-06) does not match, so this page keeps Viola odorata L., which World Flora Online lists as [wfo-0000423364](https://list.worldfloraonline.org/wfo-0000423364).
 
 ## Key Phytochemical Constituents
 

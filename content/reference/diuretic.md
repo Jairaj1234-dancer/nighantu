@@ -19,9 +19,9 @@ productHints: []
 words: 333
 srcRel: "_Hub/Pharmacology/Diuretic.md"
 ---
-*39 herbs and compounds with diuretic activity*
+*38 herbs and compounds with diuretic activity*
 
-## Ayurveda (39)
+## Ayurveda (38)
 - [Abhayarishta](/formulation/abhayarishta/)
 - [Agnimantha](/herb/agnimantha/), *Premna integrifolia*
 - [Ajwain](/herb/ajwain/), *Trachyspermum ammi*
@@ -45,7 +45,6 @@ srcRel: "_Hub/Pharmacology/Diuretic.md"
 - [Hapusa](/herb/hapusa/)
 - [Ikshu](/herb/ikshu/)
 - [Indukantham Ghritam](/formulation/indukantham-ghritam/)
-- [Jalavetasa](/herb/jalavetasa/), *Vallisneria spiralis L. (aquatic medicinal plant grouped under Jalaj Aushadhi)*
 - [Kadali](/herb/kadali/), *Musa paradisiaca L.*
 - [Kantakari](/herb/kantakari/), *Solanum xanthocarpum Schrad. & Wendl. (syn. S. surattense Burm. f., S. virginianum L.)*
 - [Kapittha](/herb/kapittha/), *Limonia acidissima Groff (syn. Feronia limonia (L.) Swingle)*
