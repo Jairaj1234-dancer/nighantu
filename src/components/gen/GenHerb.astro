@@ -16,7 +16,7 @@ import Crumbs from '../Crumbs.astro';
 import LinksOut from '../LinksOut.astro';
 import { pageDates } from '../../lib/dates';
 import { SITE_NAME, abs, rel } from '../../lib/site';
-import { rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, cautionText, afiPhrase, synNotShown, NO_DOSE_SHOWN, doseMore, kaiEntry, kbEntry, kaiPhrase, kbPhrase, numberingLabel, type GenRecord } from '../../lib/gen-herb';
+import { rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, cautionText, afiPhrase, synNotShown, NO_DOSE_SHOWN, doseMore, kaiEntry, kbEntry, kaiPhrase, kbPhrase, numberingLabel, piEntry, piPhrase, refOnly, type GenRecord } from '../../lib/gen-herb';
 
 interface Props { rec: GenRecord; familyHref?: string; sameFamily: { href: string; label: string }[] }
 const { rec, familyHref, sameFamily } = Astro.props;
@@ -40,6 +40,8 @@ const kbDesc = valueOf(rec, 'kbDescription');
 const kbParts = valueOf(rec, 'kbParts');
 const kbSa: string[] = valueOf(rec, 'kbSanskrit') ?? [];
 const kbVern: string[] = valueOf(rec, 'kbVernacular') ?? [];
+const pi = piEntry(rec);
+const ref = refOnly(rec);
 const synMore = synNotShown(rec);
 const hasProps = rows.some((r) => r.rasa || r.guna || r.virya || r.vipaka);
 const withKarma = rows.filter((r) => r.karma?.length);
@@ -47,7 +49,7 @@ const withForms = rows.filter((r) => r.formulations?.length);
 const withDose = rows.filter((r) => r.dose || r.doseNotShown || r.cautions?.length);
 const withCons = rows.filter((r) => r.constituents);
 const cell = (xs?: string[]) => (xs?.length ? xs.join(', ') : '');
-const description = `${d.title}${d.names?.sa && d.names.sa !== d.title ? ` (${d.names.sa})` : ''}, ${acc.name}${acc.family ? ` (${acc.family})` : ''}: ${mons.length ? `the Ayurvedic Pharmacopoeia of India monograph${mons.length > 1 ? 's' : ''} for the ${mons.map((r) => r.part).join(', ')}, with rasa, guna, virya and vipaka as printed` : kai ? 'its entry in the Kaiyadeva Nighantu and its description in Kirtikar and Basu' : 'its official identity'}${locs.length ? ', and the classical nighantu verses that name it' : ''}.`;
+const description = `${d.title}${d.names?.sa && d.names.sa !== d.title ? ` (${d.names.sa})` : ''}, ${acc.name}${acc.family ? ` (${acc.family})` : ''}: ${mons.length ? `the Ayurvedic Pharmacopoeia of India monograph${mons.length > 1 ? 's' : ''} for the ${mons.map((r) => r.part).join(', ')}, with rasa, guna, virya and vipaka as printed` : kai ? 'its entry in the Kaiyadeva Nighantu and its description in Kirtikar and Basu' : ref ? `its description in Kirtikar and Basu, Indian Medicinal Plants${pi ? ', and its Sanskrit name in Pharmacographia Indica' : ''}` : 'its official identity'}${locs.length ? ', and the classical nighantu verses that name it' : ''}.`;
 
 const jsonld = [
   {
@@ -104,7 +106,7 @@ const groups = [
   },
 ];
 ---
-<Base title={`${d.title} (${acc.name}): ${kai && !mons.length ? 'Kaiyadeva Nighantu entry and reference facts' : 'Pharmacopoeia properties and classical references'} · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} twins={`/herb/${d.slug}`}>
+<Base title={`${d.title} (${acc.name}): ${kai && !mons.length ? 'Kaiyadeva Nighantu entry and reference facts' : ref ? 'reference facts and classical references' : 'Pharmacopoeia properties and classical references'} · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} twins={`/herb/${d.slug}`}>
   <Crumbs trail={[{ label: 'Herbs', href: '/herb/' }, { label: d.title }]} />
   <div class="gen-herb" data-gen="herb">
   <h1>{d.title}</h1>
@@ -118,7 +120,7 @@ const groups = [
       {d.names?.sa && <tr><th scope="row">Sanskrit name</th><td>{d.names.sa}{alt.length > 0 && <span class="date-src">Also: {alt.join(', ')}</span>}</td></tr>}
       <tr><th scope="row">Accepted botanical name</th><td><i>{acc.withAuthor}</i><span class="date-src"><a href={wfo.url} rel="noopener">World Flora Online</a></span></td></tr>
       {acc.family && <tr><th scope="row">Family</th><td>{familyHref ? <a href={rel(familyHref)}>{acc.family}</a> : acc.family}</td></tr>}
-      {acc.printedAs && !kai && <tr><th scope="row">Name printed in the Pharmacopoeia</th><td><i>{acc.printedAs}</i>; World Flora Online accepts the name <i>{acc.name}</i></td></tr>}{kai && <tr><th scope="row">Identified in</th><td>{kaiPhrase(kai)}: the editor prints <i>{kai.printedName}</i></td></tr>}{kb && <tr><th scope="row">Reference description</th><td>{kbPhrase(kb)}, as <i>{kb.printedName}</i></td></tr>}
+      {acc.printedAs && !kai && !ref && <tr><th scope="row">Name printed in the Pharmacopoeia</th><td><i>{acc.printedAs}</i>; World Flora Online accepts the name <i>{acc.name}</i></td></tr>}{kai && <tr><th scope="row">Identified in</th><td>{kaiPhrase(kai)}: the editor prints <i>{kai.printedName}</i></td></tr>}{kb && <tr><th scope="row">Reference description</th><td>{kbPhrase(kb)}, as <i>{kb.printedName}</i></td></tr>}{pi && <tr><th scope="row">Also named in</th><td>{piPhrase(pi)}, under <i>{pi.printedName}</i>, as {pi.sanskrit.join(', ')}</td></tr>}
       {mons.length > 0 && <tr><th scope="row">Pharmacopoeia monographs</th><td>Ayurvedic Pharmacopoeia of India, Part I: {mons.map((r) => `${r.title} (${r.part}), Vol ${r.vol}`).join('; ')}</td></tr>}
       {syn.length > 0 && <tr><th scope="row">Sanskrit synonyms, as the Pharmacopoeia prints them</th><td>{syn.join(', ')}{synMore && <span class="muted"> ({synMore})</span>}</td></tr>}
       {afi.length > 0 && <tr><th scope="row">Ayurvedic Formulary of India</th><td>{afi.map((a) => afiPhrase(a.value)).join('; ')}</td></tr>}
@@ -241,6 +243,15 @@ const groups = [
         {kbVern.length > 0 && <><dt>Names in Indian languages, as printed</dt><dd>{kbVern.join('; ')}</dd></>}
       </dl>
     </>
+  )}{pi && (
+    <>
+      <h2 id="pharmacographia">In Pharmacographia Indica (1890 to 1893)</h2>
+      <p>Where Dymock, Warden and Hooper give the plant a Sanskrit name. Their account of uses is not reproduced here.</p>
+      <dl class="facts-list">
+        <dt>Entry</dt><dd>{piPhrase(pi)}, under <i>{pi.printedName}</i></dd>
+        <dt>Sanskrit names, as printed</dt><dd>{pi.sanskrit.join(', ')}</dd>
+      </dl>
+    </>
   )}{(locs.length > 0 || sat.length > 0) && (
     <>
       <h2 id="classical">Classical and official references</h2>
@@ -272,7 +283,15 @@ const groups = [
   <ul class="facts-list">
     {Object.values(d.sources).map((s: any) => <li>{s.label}{s.url && <>, <a href={s.url} rel="noopener">{s.url.replace(/^https?:\/\//, '').replace(/\/$/, '')}</a></>}</li>)}
   </ul>
-  {kai && !mons.length ? (
+  {ref ? (
+  <p>
+    The Kirtikar and Basu entry was read from the digitised text of the 1918 volumes{pi && ', and the Pharmacographia Indica entry from the digitised text of the 1890 to 1893 volumes'}. Which
+    species the Sanskrit name refers to rests on these references. Each classical reference gives the verses of the entry
+    under this name in the text cited; matching those verses to the species rests on the references, not on the verses.
+    Botanical names printed in 1890 to 1918 often differ from current usage; the accepted name shown is the one World
+    Flora Online gives.
+  </p>
+  ) : kai && !mons.length ? (
   <p>
     The Kaiyadeva Nighaṇṭu entry was read from page images of the 1928 edition, and the Kirtikar and Basu entry from the
     digitised text of the 1918 volumes. Each classical reference gives the verses of the entry under this name in the text cited. Botanical names
@@ -289,7 +308,7 @@ const groups = [
 
   <aside class="cite" id="cite">
     <strong>How to cite</strong>
-    Cite the source itself{rows.length ? `: Ayurvedic Pharmacopoeia of India, Part I, ${rows.map((r) => `Vol ${r.vol}, ${r.title} (${r.part})`).join('; ')}` : kai ? `: ${kaiPhrase(kai)}${kb ? `; ${kbPhrase(kb)}` : ''}` : ''}. For this page:
+    Cite the source itself{rows.length ? `: Ayurvedic Pharmacopoeia of India, Part I, ${rows.map((r) => `Vol ${r.vol}, ${r.title} (${r.part})`).join('; ')}` : kai ? `: ${kaiPhrase(kai)}${kb ? `; ${kbPhrase(kb)}` : ''}` : ref ? `: ${kbPhrase(kb!)}${pi ? `; ${piPhrase(pi)}` : ''}` : ''}. For this page:
     Age Ayurveda. &ldquo;{d.title}.&rdquo; <i>Age Ayurveda Nighantu</i>. <code>{abs(canonical)}</code>
   </aside>
   </div>

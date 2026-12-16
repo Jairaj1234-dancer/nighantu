@@ -2809,9 +2809,9 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "7f6c09631f15a65d",
+    "hash": "f7c44833b838ed85",
     "published": "2026-09-09",
-    "modified": "2026-12-14"
+    "modified": "2026-12-16"
   },
   "herb/abhraka-bhasma": {
     "hash": "53a10afbec501924",
@@ -2829,6 +2829,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "f50a8fb0799e1ebe"
+  },
+  "herb/adityabhakta": {
+    "hash": "300e0ff65158cd48",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
   },
   "herb/agaru": {
     "hash": "50da2269572c8207",
@@ -3487,6 +3492,11 @@
     "modified": "2026-11-12",
     "render": "724334431d6da450"
   },
+  "herb/cukra": {
+    "hash": "1ce089590bee47a4",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
   "herb/cumin": {
     "hash": "91bcbdee77ef48c2",
     "published": "2026-09-09",
@@ -3580,6 +3590,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "a26e351bbfa2920e"
+  },
+  "herb/dhanvana": {
+    "hash": "0e85ddcbf5f18e84",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
   },
   "herb/dhanyaka": {
     "hash": "e247dfd823c01a5b",
@@ -3760,6 +3775,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "349ab1482ca99fd4"
+  },
+  "herb/garjara": {
+    "hash": "dc1ea39941a36646",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
   },
   "herb/gavedhuka": {
     "hash": "3a8c5f42bb5b54ad",
@@ -4665,6 +4685,11 @@
     "modified": "2026-11-30",
     "render": "eb1645d01391e5b8"
   },
+  "herb/lamajjaka": {
+    "hash": "282c85c50de910aa",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
   "herb/lasuna": {
     "hash": "c8feda0918eb822c",
     "published": "2026-09-09",
@@ -5084,6 +5109,11 @@
     "modified": "2026-11-12",
     "render": "f3e4f27d58174e0d"
   },
+  "herb/navamallika": {
+    "hash": "704494b49b66b987",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
+  },
   "herb/navaratna-raja-mriganka-rasa": {
     "hash": "1b60496d68fad2b8",
     "published": "2026-09-09",
@@ -5436,6 +5466,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-12",
     "render": "b0976c4d1cf27949"
+  },
+  "herb/rajadana": {
+    "hash": "38752f3972f4511e",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
   },
   "herb/rajakarkati": {
     "hash": "74301444dea2b0ee",
@@ -6001,6 +6036,11 @@
     "published": "2026-09-09",
     "modified": "2026-12-12",
     "render": "17959db01e92fd67"
+  },
+  "herb/tamravalli": {
+    "hash": "5d606706bebd1668",
+    "published": "2026-12-16",
+    "modified": "2026-12-16"
   },
   "herb/tanduliyaka": {
     "hash": "761888c1f0a25ad8",

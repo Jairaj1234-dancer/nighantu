@@ -24379,5 +24379,1039 @@
   "status": "publish",
   "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
   "checkedOn": "2026-12-14"
+ },
+ {
+  "id": "h3-adityabhakta",
+  "slug": "adityabhakta",
+  "title": "Adityabhakta",
+  "names": {
+   "sa": "Ādityabhaktā",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "98",
+     "no": "86",
+     "printedName": "Cleome viscosa, Linn.",
+     "binomial": "Cleome viscosa",
+     "saPrinted": "Adityabhakta"
+    },
+    "src": "kb",
+    "loc": "Vol I, page 98, entry 86"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Barbara",
+     "Karnasphota",
+     "Tilparni",
+     "Adityabhakta"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 98, entry 86"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Found across the tropical and warmer parts of India, including Bombay, Thana and Gujarat, and in Ceylon; a common weed of cultivated ground in tropical regions worldwide.",
+    "src": "kb",
+    "loc": "Vol I, page 98, entry 86"
+   },
+   {
+    "field": "kbDescription",
+    "value": "An erect annual herb one to three feet tall, with few branches. The lemon-yellow flowers stand on stalks from the leaf axils, with petals about twice as long as the sepals and twelve to twenty-four stamens. The pod is long, upright and very sticky; the seeds are black and finely ridged.",
+    "src": "kb",
+    "loc": "Vol I, page 98, entry 86"
+   },
+   {
+    "field": "kbParts",
+    "value": "Seeds, leaves and roots",
+    "src": "kb",
+    "loc": "Vol I, page 98, entry 86"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Hulhul, Purhur (Hindi)",
+     "Boogra (Punjab)",
+     "Hoor-hooria (Bengali)",
+     "Kathoree (Sind)",
+     "Kanphuti, Pivala tilavana (Bombay)",
+     "Jangli-hulvul, Choorai-ajwani (Deccan)",
+     "Tinmani, Tilwan (Gujarati)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 98, entry 86"
+   },
+   {
+    "field": "piEntry",
+    "value": {
+     "vol": "I",
+     "page": "131",
+     "printedName": "Cleome viscosa, Linn.",
+     "binomial": "Cleome viscosa",
+     "sanskrit": [
+      "Adityabhakta",
+      "Arkakanta"
+     ],
+     "saPrinted": "Adityabhakta"
+    },
+    "src": "pi",
+    "loc": "Vol I, page 131"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Śatāhvādi varga (4)",
+     "verses": "178-179",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/satahvadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Śatāhvādi varga, counters 178-179"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Cleome viscosa",
+     "withAuthor": "Cleome viscosa L.",
+     "family": "Cleomaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000611671, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000611671-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000611671"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000611671-2026-06"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "pi": {
+    "label": "W. Dymock, C. J. H. Warden and D. Hooper, Pharmacographia Indica, London: Kegan Paul, Trench, Trübner, 1890 to 1893, Volumes I to III (public domain); digitised copy of the Wellcome Collection on the Internet Archive",
+    "url": "https://archive.org/details/b20413415_001"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 16 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text, Pharmacographia Indica 1890-93 text and held classical texts",
+  "checkedOn": "2026-12-16",
+  "sourceNotes": [
+   "Kirtikar and Basu also print Barbara, Karnasphota and Tilparni as Sanskrit names of this plant. Only the Rāja Nighaṇṭu entry under ādityabhaktā is cited here; entries under the other names are not matched to this plant."
+  ]
+ },
+ {
+  "id": "h3-dhanvana",
+  "slug": "dhanvana",
+  "title": "Dhanvana",
+  "names": {
+   "sa": "Dhanvana",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "212",
+     "no": "188",
+     "printedName": "Grewia tiliaefolia, Vahl.",
+     "binomial": "Grewia tiliaefolia",
+     "saPrinted": "Dhanvan"
+    },
+    "src": "kb",
+    "loc": "Vol I, page 212, entry 188"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Dharmana",
+     "Dhanurvriksha",
+     "Dhanvan"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 212, entry 188"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Hot, dry forests across western India, rising to 4,000 feet in the Himalaya; also the western peninsula, Burma and the low country of Ceylon.",
+    "src": "kb",
+    "loc": "Vol I, page 212, entry 188"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A large deciduous tree whose grey bark peels away. The leaves are ovate, sometimes three-lobed, with an uneven heart-shaped base and blunt teeth, and carry star-shaped hairs beneath. Small flowers stand in umbels in the leaf axils; the petals are yellow, turn purple and are much shorter than the sepals. The fruit is a black drupe about the size of a pea, shallowly two- to four-lobed.",
+    "src": "kb",
+    "loc": "Vol I, page 212, entry 188"
+   },
+   {
+    "field": "kbParts",
+    "value": "Bark and wood",
+    "src": "kb",
+    "loc": "Vol I, page 212, entry 188"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Pharsa dhamani (Hindi and Bengali)",
+     "Olat (Santal)",
+     "Khesla, kasul (Gond)",
+     "Thada, tharra (Tamil)",
+     "Thadsal, dadsal, batala, butale (Kannada)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 212, entry 188"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Prabhadrādi varga (9)",
+     "verses": "110",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/prabhadradi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Prabhadrādi varga, counters 110"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Grewia tiliifolia",
+     "withAuthor": "Grewia tiliifolia Vahl",
+     "family": "Malvaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000710353, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000710353-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000710353"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000710353-2026-06"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 16 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text, Pharmacographia Indica 1890-93 text and held classical texts",
+  "checkedOn": "2026-12-16"
+ },
+ {
+  "id": "h3-rajadana",
+  "slug": "rajadana",
+  "title": "Rajadana",
+  "names": {
+   "sa": "Rājādana",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "754",
+     "no": "725",
+     "printedName": "M. hexandra, Roxb.",
+     "binomial": "Mimusops hexandra",
+     "saPrinted": "Rajadani"
+    },
+    "src": "kb",
+    "loc": "Vol I, page 754, entry 725"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Rajadani"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 754, entry 725"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "The Deccan peninsula, reaching north to Gujarat, Banda and the Circars.",
+    "src": "kb",
+    "loc": "Vol I, page 754, entry 725"
+   },
+   {
+    "field": "kbDescription",
+    "value": "An evergreen tree, small or large and at times only a shrub, often growing in groups. The bark is grey and smooth, and short side shoots harden into conical, thorn-like knobs. The wood is red and very hard. The leaves are smooth, shining and leathery, crowded at the ends of the branchlets, oblong with a notched tip. The flowers are white or pale yellow; the berry holds one or two seeds and is yellow, edible and somewhat sticky when ripe.",
+    "src": "kb",
+    "loc": "Vol I, page 754, entry 725"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Khirni (Hindi)",
+     "Kherni (Bombay)",
+     "Palla (Tamil)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 754, entry 725"
+   },
+   {
+    "field": "piEntry",
+    "value": {
+     "vol": "II",
+     "page": "364",
+     "printedName": "Mimusops hexandra, Roxb.",
+     "binomial": "Mimusops hexandra",
+     "sanskrit": [
+      "Rajadani"
+     ],
+     "saPrinted": "Rajadani"
+    },
+    "src": "pi",
+    "loc": "Vol II, page 364"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Āmrādi varga (11)",
+     "verses": "70-71",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/amradi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Āmrādi varga, counters 70-71"
+   },
+   {
+    "field": "satGana",
+    "value": {
+     "code": "SAT-F.189",
+     "term": "bṛṁhaṇīya-mahākaṣāyaḥ",
+     "listedAs": "kṣīriṇī [Mimosops hexandra Roxb.]"
+    },
+    "src": "namaste-sat",
+    "loc": "SAT-F.189"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Manilkara hexandra",
+     "withAuthor": "Manilkara hexandra Dubard",
+     "family": "Sapotaceae",
+     "printedAs": "Mimusops hexandra"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000235885, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000235885-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000235885"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000235885-2026-06"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "pi": {
+    "label": "W. Dymock, C. J. H. Warden and D. Hooper, Pharmacographia Indica, London: Kegan Paul, Trench, Trübner, 1890 to 1893, Volumes I to III (public domain); digitised copy of the Wellcome Collection on the Internet Archive",
+    "url": "https://archive.org/details/b20413415_002"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "namaste-sat": {
+    "label": "NAMASTE portal, Ministry of Ayush: Standard Ayurveda Terminology (SAT), section F, read 13 December 2026",
+    "url": "https://namaste.ayush.gov.in/sat_Ayurveda"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 16 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text, Pharmacographia Indica 1890-93 text and held classical texts",
+  "checkedOn": "2026-12-16",
+  "sourceNotes": [
+   "NAMASTE lists Mimosops hexandra Roxb. under the name kṣīriṇī; the Rāja Nighaṇṭu verses cited give kṣīrī among the names of rājādana.",
+   "World Flora Online lists Mimusops hexandra Roxb. as a synonym of Manilkara hexandra."
+  ]
+ },
+ {
+  "id": "h3-navamallika",
+  "slug": "navamallika",
+  "title": "Navamallika",
+  "names": {
+   "sa": "Navamallikā",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "762",
+     "no": "734",
+     "printedName": "J. arborescens, Roxb.",
+     "binomial": "Jasminum arborescens",
+     "saPrinted": "Nava-mallika"
+    },
+    "src": "kb",
+    "loc": "Vol II, page 762, entry 734"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Madhavi",
+     "Nava-mallika",
+     "Saptala"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 762, entry 734"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "The tropical north-west Himalaya, the Terai of Oudh and Kumaon, and the Deccan peninsula from Rajmahal southward; also the hot lower hills.",
+    "src": "kb",
+    "loc": "Vol II, page 762, entry 734"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A large shrub or small tree, upright or climbing, with smooth grey branches. The leaves are opposite and simple, broadest near the base, and hairy when young. Fragrant white flowers, usually ten to twenty, stand in loose branched clusters at the ends of the shoots, with ten or twelve narrow pointed corolla lobes. The berries, one or two, are ovoid and black when ripe.",
+    "src": "kb",
+    "loc": "Vol II, page 762, entry 734"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Kisar ranjai, kund (Bombay)",
+     "Bara-kunda (Bengali)",
+     "Adivi-mulli (Telugu)",
+     "bara Kunda (Hindi)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 762, entry 734"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Karavīrādi varga (10)",
+     "verses": "90",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/karaviradi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Karavīrādi varga, counters 90"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Jasminum arborescens",
+     "withAuthor": "Jasminum arborescens Roxb.",
+     "family": "Oleaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000813644, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000813644-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000813644"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000813644-2026-06"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 16 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "madhavi",
+     "title": "Madhavi",
+     "note": "Kirtikar and Basu also print Madhavi among the Sanskrit names of this plant; the Madhavi page here is Hiptage benghalensis"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text, Pharmacographia Indica 1890-93 text and held classical texts",
+  "checkedOn": "2026-12-16",
+  "sourceNotes": [
+   "The Rāja Nighaṇṭu verse cited also gives saptalā among the names of navamallikā; Kirtikar and Basu print Saptala for this plant as well."
+  ]
+ },
+ {
+  "id": "h3-cukra",
+  "slug": "cukra",
+  "title": "Cukra",
+  "names": {
+   "sa": "Cukra",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1084",
+     "no": "1073",
+     "printedName": "R. vesicarius, Linn.",
+     "binomial": "Rumex vesicarius",
+     "saPrinted": "Chukra"
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1084, entry 1073"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Chukra",
+     "Shutavedhee"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1084, entry 1073"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Western Punjab, on the Salt Range and the hills beyond the Indus; grown elsewhere in India and found as an escape from cultivation.",
+    "src": "kb",
+    "loc": "Vol II, page 1084, entry 1073"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A pale green, smooth and rather fleshy annual, six to twelve inches high, branching in pairs from the root. The leaves are stalked and elliptic to oblong, with the stalk as long as the blade. The flowers stand in short leafless racemes; the fruit is white or pink and is held between large, thin, net-veined, rounded valves.",
+    "src": "kb",
+    "loc": "Vol II, page 1084, entry 1073"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Shakkan-kirai (Tamil)",
+     "Sukhasag (Assam)",
+     "Ambut chuka (Central Provinces)",
+     "Triwakka, khatbiri, khattitan, khatta mitha, saluni (Punjab)",
+     "Chuka (Sind)",
+     "Ambari, chukka (Deccan)",
+     "Chuka (Bombay)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1084, entry 1073"
+   },
+   {
+    "field": "piEntry",
+    "value": {
+     "vol": "III",
+     "page": "157",
+     "printedName": "Rumex vesicarius, Linn.",
+     "binomial": "Rumex vesicarius",
+     "sanskrit": [
+      "Chukra"
+     ],
+     "saPrinted": "Chukra"
+    },
+    "src": "pi",
+    "loc": "Vol III, page 157"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Mūlakādi varga (7)",
+     "verses": "124",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/mulakadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Mūlakādi varga, counters 124"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Rumex vesicarius",
+     "withAuthor": "Rumex vesicarius L.",
+     "family": "Polygonaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000403799, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000403799-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000403799"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000403799-2026-06"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "pi": {
+    "label": "W. Dymock, C. J. H. Warden and D. Hooper, Pharmacographia Indica, London: Kegan Paul, Trench, Trübner, 1890 to 1893, Volumes I to III (public domain); digitised copy of the Wellcome Collection on the Internet Archive",
+    "url": "https://archive.org/details/b20413415_003"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 16 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text, Pharmacographia Indica 1890-93 text and held classical texts",
+  "checkedOn": "2026-12-16",
+  "sourceNotes": [
+   "The Rāja Nighaṇṭu also uses the word cukra in its Kṣīrādi varga (counters 90 to 92), for a sour liquid listed after kāñjika; that entry is not cited here."
+  ]
+ },
+ {
+  "id": "h3-lamajjaka",
+  "slug": "lamajjaka",
+  "title": "Lamajjaka",
+  "names": {
+   "sa": "Lāmajjaka",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1371",
+     "no": "1338",
+     "printedName": "A. Iwarancusa, Jones",
+     "binomial": "Andropogon iwarancusa",
+     "saPrinted": "Lamajjaka"
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1371, entry 1338"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Lamajjaka"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1371, entry 1338"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Dry desert tracts and the lower Himalayan tract, reaching the plains of the United Provinces and Sind.",
+    "src": "kb",
+    "loc": "Vol II, page 1371, entry 1338"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A tufted perennial grass with upright stems, thick and woolly near the base. The leaves are smooth, bluish-green and stiff, with narrow rolled blades. The upright, narrowly oblong panicle is made of spaced clusters of spikes, each with blunt, boat-shaped yellowish sheaths at its base; the stalks of the awnless male spikelets are densely white-hairy.",
+    "src": "kb",
+    "loc": "Vol II, page 1371, entry 1338"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Lamjak, bir, khawi, khoi, panni, solara, san, ibharankusha, karan kusha, ganguli, bad, piriya (Hindi and Punjab)",
+     "Karankusa, ibharankusha (Bengali)",
+     "Pilo-valo (Gujarati)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1371, entry 1338"
+   },
+   {
+    "field": "afiPlantList",
+    "value": {
+     "part": "I",
+     "sl": "523",
+     "printedName": "lamajja",
+     "mainName": "lamajjaka"
+    },
+    "src": "afi-1",
+    "loc": "Part I, list of plant drugs, Sl. 523"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Candanādi varga (12)",
+     "verses": "141",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/candanadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Candanādi varga, counters 141"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Bhāvaprakāśa Nighaṇṭu",
+     "place": "Karpūrādi varga (3)",
+     "verses": "97-98",
+     "numbering": "e-Nighantu",
+     "href": "/bhavaprakasha/karpuradi-varga/"
+    },
+    "src": "bhpr",
+    "loc": "BhPr Nigh Karpūrādi varga, 97-98"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Cymbopogon iwarancusa",
+     "withAuthor": "Cymbopogon iwarancusa (Jones ex Roxb.) Schult.",
+     "family": "Poaceae",
+     "printedAs": "Andropogon iwarancusa"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000861025, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000861025-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000861025"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000861025-2026-06"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "afi-1": {
+    "label": "The Ayurvedic Formulary of India, Part I, second revised English edition (Government of India), list of drugs of plant origin used in the formulations, digitised by the Wellcome Collection",
+    "url": "https://archive.org/details/b32232184",
+    "ledger": "S044"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "bhpr": {
+    "label": "Bhāvaprakāśa Nighaṇṭu, entry list and verse numbers as on this site's Bhāvaprakāśa pages (e-Nighantu numbering)",
+    "url": "https://nighantu.ageayurveda.com/bhavaprakasha/"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 16 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text, Pharmacographia Indica 1890-93 text and held classical texts",
+  "checkedOn": "2026-12-16",
+  "sourceNotes": [
+   "The Formulary list prints the epithet as jwarancusa; World Flora Online spells it iwarancusa.",
+   "The Formulary list also carries the name lamajjaka at serial 524, where the scan text prints two botanical names (Cymbopogon jwarancusa and Vetiveria zizanioides); that serial is not cited. In the ingredient list of Tungadrumadi Taila (Part I, 8:19) the Formulary glosses Lamajja as usira."
+  ]
+ },
+ {
+  "id": "h3-tamravalli",
+  "slug": "tamravalli",
+  "title": "Tamravalli",
+  "names": {
+   "sa": "Tāmravallī",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1142",
+     "no": "1132",
+     "printedName": "P. urinaria, Linn.",
+     "binomial": "Phyllanthus urinaria",
+     "saPrinted": "Tamra-Valli"
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1142, entry 1132"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Tamra-Valli"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1142, entry 1132"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Throughout India, from the Punjab to Assam and Ceylon.",
+    "src": "kb",
+    "loc": "Vol II, page 1142, entry 1132"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A slender, smooth annual herb, low or tall, upright or lying along the ground, with spreading branches; in some soils it lives longer. The short leaf-bearing branchlets are flattened or narrowly winged and often tinged red. The many small leaves are oblong, almost stalkless, set close in two rows, and paler or silvery beneath. Very small yellowish flowers appear singly through the year; the fruit is tiny, nearly round, with a rough or bristly surface.",
+    "src": "kb",
+    "loc": "Vol II, page 1142, entry 1132"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Hazar munee (Bengali and Hindi)",
+     "Yerra userekee (Telugu)",
+     "Lal-bhuin-Anvalah (Hindi)",
+     "Badar-zhapni (Santal)",
+     "Shirappunelli (Tamil)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1142, entry 1132"
+   },
+   {
+    "field": "piEntry",
+    "value": {
+     "vol": "III",
+     "page": "266",
+     "printedName": "P. urinaria",
+     "binomial": "Phyllanthus urinaria",
+     "sanskrit": [
+      "Tamra-valli"
+     ],
+     "saPrinted": "Tamra-valli"
+    },
+    "src": "pi",
+    "loc": "Vol III, page 266"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Guḍūcyādi varga (3)",
+     "verses": "121",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/guducyadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Guḍūcyādi varga, counters 121"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Phyllanthus urinaria",
+     "withAuthor": "Phyllanthus urinaria L.",
+     "family": "Phyllanthaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000272302, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000272302-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000272302"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000272302-2026-06"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "pi": {
+    "label": "W. Dymock, C. J. H. Warden and D. Hooper, Pharmacographia Indica, London: Kegan Paul, Trench, Trübner, 1890 to 1893, Volumes I to III (public domain); digitised copy of the Wellcome Collection on the Internet Archive",
+    "url": "https://archive.org/details/b20413415_003"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 16 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "tamalaki",
+     "title": "Tamalaki",
+     "note": "a different plant: the Tamalaki page is Phyllanthus niruri or Phyllanthus amarus"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text, Pharmacographia Indica 1890-93 text and held classical texts",
+  "checkedOn": "2026-12-16",
+  "sourceNotes": [
+   "Pharmacographia Indica gives Tamra-valli for P. urinaria and Bhumy-amali for P. niruri in the same passage."
+  ]
+ },
+ {
+  "id": "h3-garjara",
+  "slug": "garjara",
+  "title": "Garjara",
+  "names": {
+   "sa": "Garjara",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "634",
+     "no": "585",
+     "printedName": "Daucus Carota, Linn.",
+     "binomial": "Daucus carota"
+    },
+    "src": "kb",
+    "loc": "Vol I, page 634, entry 585"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Kashmir and the western Himalaya; grown in other parts of India.",
+    "src": "kb",
+    "loc": "Vol I, page 634, entry 585"
+   },
+   {
+    "field": "kbDescription",
+    "value": "An annual or biennial bristly herb, one to four feet tall and often six feet in the Himalaya. The leaves are two or three times divided into narrow segments. White flowers, the outer ones often enlarged, stand in compound umbels whose outer rays draw together in fruit. The fruit is elliptic, with glistening white bristles on its ridges.",
+    "src": "kb",
+    "loc": "Vol I, page 634, entry 585"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Gajar (Hindi and Bengali)",
+     "Gajjara, Manjal-mullangi (Tamil)",
+     "Pita-kanda (Telugu)",
+     "Mor maj, Bul maj, Kach (Kashmir)",
+     "Zardak (Pushtu)",
+     "Petaigagar (Sind)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 634, entry 585"
+   },
+   {
+    "field": "piEntry",
+    "value": {
+     "vol": "II",
+     "page": "134",
+     "printedName": "Daucus carota, Linn.",
+     "binomial": "Daucus carota",
+     "sanskrit": [
+      "Garjara"
+     ],
+     "saPrinted": "Garjara"
+    },
+    "src": "pi",
+    "loc": "Vol II, page 134"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Mūlakādi varga (7)",
+     "verses": "24",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/mulakadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Mūlakādi varga, counters 24"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Daucus carota",
+     "withAuthor": "Daucus carota L.",
+     "family": "Apiaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000638442, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000638442-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000638442"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000638442-2026-06"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "pi": {
+    "label": "W. Dymock, C. J. H. Warden and D. Hooper, Pharmacographia Indica, London: Kegan Paul, Trench, Trübner, 1890 to 1893, Volumes I to III (public domain); digitised copy of the Wellcome Collection on the Internet Archive",
+    "url": "https://archive.org/details/b20413415_002"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 16 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text, Pharmacographia Indica 1890-93 text and held classical texts",
+  "checkedOn": "2026-12-16",
+  "sourceNotes": [
+   "The Sanskrit name in Kirtikar and Basu's entry is not clear in the scan text, so the Sanskrit name on this page rests on Pharmacographia Indica."
+  ]
  }
 ]

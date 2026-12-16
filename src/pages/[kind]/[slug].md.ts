@@ -9,7 +9,7 @@ import { formularySentence } from '../../lib/lead';
 import { related } from '../../lib/related';
 import { identityRows } from '../../lib/identity-rows';
 import { genFormulations, fact, afiLocator, genAnswer, FORM_LABEL } from '../../lib/gen-formulation';
-import { genHerbs, kaiEntry, kbEntry, kaiPhrase, kbPhrase, numberingLabel, rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, cautionText, afiPhrase, synNotShown, NO_DOSE_SHOWN, doseMore } from '../../lib/gen-herb';
+import { genHerbs, kaiEntry, kbEntry, kaiPhrase, kbPhrase, numberingLabel, piEntry, piPhrase, refOnly, rowsOf, valueOf, partRows, monographRows, propCell, herbAnswer, cautionText, afiPhrase, synNotShown, NO_DOSE_SHOWN, doseMore } from '../../lib/gen-herb';
 
 /**
  * Plain-Markdown twin of every monograph. Several crawlers and agents prefer a
@@ -57,13 +57,15 @@ function herbTwin(rec: any): string {
   const kai = kaiEntry(rec);
   const kb = kbEntry(rec);
   const kbSa: string[] = valueOf(rec, 'kbSanskrit') ?? [];
+  const pi = piEntry(rec);
   const key = [
     d.names?.sa ? `- **Sanskrit name:** ${d.names.sa}` : '',
     `- **Accepted botanical name:** ${acc.withAuthor} (World Flora Online, ${wfo.url})`,
     acc.family ? `- **Family:** ${acc.family}` : '',
     kai ? `- **Identified in:** ${kaiPhrase(kai)}: the editor prints ${kai.printedName}` : '',
     kb ? `- **Reference description:** ${kbPhrase(kb)}, as ${kb.printedName}` : '',
-    acc.printedAs && !kai ? `- **Name printed in the Pharmacopoeia:** ${acc.printedAs}; World Flora Online accepts the name ${acc.name}` : '',
+    pi ? `- **Also named in:** ${piPhrase(pi)}, under ${pi.printedName}, as ${pi.sanskrit.join(', ')}` : '',
+    acc.printedAs && !kai && !refOnly(rec) ? `- **Name printed in the Pharmacopoeia:** ${acc.printedAs}; World Flora Online accepts the name ${acc.name}` : '',
     monographRows(rows).length ? `- **Pharmacopoeia monographs:** Ayurvedic Pharmacopoeia of India, Part I: ${monographRows(rows).map((r) => `${r.title} (${r.part}), Vol ${r.vol}`).join('; ')}` : '',
     syn.length ? `- **Sanskrit synonyms, as printed:** ${syn.join(', ')}${synNotShown(rec) ? ` (${synNotShown(rec)})` : ''}` : '',
     afi.length ? `- **Ayurvedic Formulary of India:** ${afi.map((a: any) => afiPhrase(a.value)).join('; ')}` : '',
@@ -109,6 +111,9 @@ function herbTwin(rec: any): string {
       valueOf(rec, 'kbParts') ? `- **Parts used:** ${valueOf(rec, 'kbParts')}` : '',
       (valueOf(rec, 'kbVernacular') ?? []).length ? `- **Names in Indian languages, as printed:** ${valueOf(rec, 'kbVernacular').join('; ')}` : '',
     ].filter(Boolean), ''] : []),
+    ...(pi ? ['## In Pharmacographia Indica (1890 to 1893)', '', 'Where Dymock, Warden and Hooper give the plant a Sanskrit name. Their account of uses is not reproduced here.', '',
+      `- **Entry:** ${piPhrase(pi)}, under ${pi.printedName}`,
+      `- **Sanskrit names, as printed:** ${pi.sanskrit.join(', ')}`, ''] : []),
     ...((locs.length || sat.length) ? ['## Classical and official references', '',
       ...locs.map((l) => `- ${l.value.text}, ${l.value.place}, verse${/-/.test(l.value.verses) ? 's' : ''} ${l.value.verses} (${numberingLabel(l.value.numbering)})`),
       ...sat.map((x) => `- NAMASTE Standard Ayurveda Terminology ${x.value.code}, ${x.value.term}: listed as ${x.value.listedAs}`), ''] : []),

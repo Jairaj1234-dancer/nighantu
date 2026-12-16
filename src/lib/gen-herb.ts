@@ -11,6 +11,12 @@
  * used and the Sanskrit names it lists (fields kaiEntry and kb*). Such a page says which reference it
  * rests on.
  *
+ * A plant may also rest on the public-domain references alone (no Pharmacopoeia monograph and no
+ * Kaiyadeva entry): Kirtikar and Basu (1918), and where it names the plant in Sanskrit, Dymock, Warden
+ * and Hooper's Pharmacographia Indica (1890 to 1893) (field piEntry). Such a page names in its first
+ * sentence the reference that gives the Sanskrit name, and says that matching a classical entry to the
+ * species rests on those references.
+ *
  * Every printed fact is a row of `facts` naming its source and locator. Pharmacopoeia facts carry the
  * part the monograph covers (leaf, root ...), because the Pharmacopoeia describes each part in a
  * monograph of its own and can give the parts different properties.
@@ -135,9 +141,24 @@ const and = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1)
 export interface KaiEntry { entry: string; heading: string; printedName: string; page: string; english?: string[]; synVerses?: string; propVerses?: string }
 export const kaiEntry = (rec: GenRecord): KaiEntry | null => valueOf(rec, 'kaiEntry');
 
-/** Kirtikar and Basu entry of a plant: volume, page and entry number, with the name as printed. */
-export interface KbEntry { vol: string; page: string; no: string; printedName: string }
+/**
+ * Kirtikar and Basu entry of a plant: volume, page and entry number, with the name as printed. On a page
+ * resting on the references alone, `binomial` is the printed name with the genus written out, and
+ * `saPrinted` the Sanskrit name the entry prints that matches the page's name.
+ */
+export interface KbEntry { vol: string; page: string; no: string; printedName: string; binomial?: string; saPrinted?: string }
 export const kbEntry = (rec: GenRecord): KbEntry | null => valueOf(rec, 'kbEntry');
+
+/** Pharmacographia Indica entry that gives the plant a Sanskrit name: volume, page, the plant's name and the Sanskrit names as printed. */
+export interface PiEntry { vol: string; page: string; printedName: string; binomial: string; sanskrit: string[]; saPrinted: string }
+export const piEntry = (rec: GenRecord): PiEntry | null => valueOf(rec, 'piEntry');
+/** "Dymock, Warden and Hooper, Pharmacographia Indica (1890 to 1893), Vol I, page 131" */
+export const piPhrase = (p: PiEntry): string => `Dymock, Warden and Hooper, Pharmacographia Indica (1890 to 1893), Vol ${p.vol}, page ${p.page}`;
+
+/** A plant resting on the public-domain references alone: a Kirtikar and Basu entry, no Kaiyadeva entry, no Pharmacopoeia monograph. */
+export const refOnly = (rec: GenRecord): boolean => !!kbEntry(rec) && !kaiEntry(rec) && rowsOf(rec, 'apiMonograph').length === 0;
+
+const plain = (x: string) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]/g, '');
 
 /** "Kaiyadeva Nighantu, Osadhivarga, entry 13 (1928 edition, page 15)" */
 export const kaiPhrase = (k: KaiEntry): string => `Kaiyadeva Nighaṇṭu, Oṣadhivarga, entry ${k.entry} (edition of 1928, page ${k.page})`;
@@ -163,6 +184,27 @@ export function herbAnswer(rec: GenRecord): string {
   // 1928 editor in its first sentence, so the identity is never stated in the site's own voice.
   const attributed = !!kai && (d.links?.see?.length ?? 0) > 0;
   const printed = kai ? kai.printedName.replace(/\.$/, '') : '';
+  if (refOnly(rec) && kb) {
+    const pi = piEntry(rec);
+    const first = kb.saPrinted
+      ? { who: "Kirtikar and Basu's Indian Medicinal Plants (1918)", as: kb.saPrinted, bin: kb.binomial ?? acc.name }
+      : { who: 'Pharmacographia Indica (1890 to 1893)', as: pi!.saPrinted, bin: pi!.binomial };
+    const printedAs = plain(first.as) === plain(d.names?.sa ?? d.title) ? '' : `, printed there as ${first.as},`;
+    const where = first.bin === acc.name ? `, accepted in World Flora Online as ${acc.withAuthor}` : `, which World Flora Online now places under ${acc.withAuthor}`;
+    let r = `In ${first.who}, ${d.title}${sa}${printedAs} is a Sanskrit name of ${first.bin}${where}${acc.family ? `, of the family ${acc.family}` : ''}.`;
+    if (kb.saPrinted && pi) {
+      r += ` Pharmacographia Indica (1890 to 1893) gives ${plain(pi.saPrinted) === plain(first.as) ? 'the same name' : `the name ${pi.saPrinted}`} for ${pi.binomial === first.bin ? 'the same plant' : pi.binomial}.`;
+    }
+    if (!kb.saPrinted) r += ` Kirtikar and Basu's Indian Medicinal Plants (1918) describes the plant in Vol ${kb.vol}, page ${kb.page}.`;
+    const several = !!pi || !kb.saPrinted;
+    r += ` This page rests on ${several ? 'these references' : 'this reference'}.`;
+    const rl = rowsOf(rec, 'locator');
+    if (rl.length) {
+      const texts = [...new Set(rl.map((l) => l.value.text))];
+      r += ` The ${and(texts)} ${texts.length > 1 ? 'have' : 'has'} verses under this name; matching them to the species rests on the ${several ? 'references' : 'reference'} above.`;
+    }
+    return r;
+  }
   let s = attributed
     ? `${d.title}${sa} is identified by the 1928 editor of the Kaiyadeva Nighaṇṭu as ${printed === acc.name ? acc.withAuthor : `${printed}, which World Flora Online accepts as ${acc.withAuthor}`}${acc.family ? `, of the family ${acc.family}` : ''}.`
     : `${d.title}${sa} is the plant ${acc.withAuthor}${acc.family ? `, of the family ${acc.family}` : ''}.`;

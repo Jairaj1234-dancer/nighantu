@@ -33,7 +33,7 @@ export const LLMS_SECTIONS: LlmsSection[] = [
   {
     id: 'herbs',
     label: 'Herbs',
-    blurb: 'Single-herb monographs (identification, Ayurvedic pharmacology, phytochemistry, classical references and published research), and plant pages read from the Ayurvedic Pharmacopoeia of India monographs or from the Kaiyadeva Nighantu (1928 edition) with Kirtikar and Basu, Indian Medicinal Plants (1918).',
+    blurb: 'Single-herb monographs (identification, Ayurvedic pharmacology, phytochemistry, classical references and published research), and plant pages read from the Ayurvedic Pharmacopoeia of India monographs or from the Kaiyadeva Nighantu (1928 edition) with Kirtikar and Basu, Indian Medicinal Plants (1918), or from Kirtikar and Basu with Pharmacographia Indica (1890 to 1893) where it gives the Sanskrit name.',
     entries: async () => [
       ...(await getCollection('herb'))
         .map((e) => ({ title: e.data.title, path: `/herb/${e.data.slug}/`, note: e.data.botanical || e.data.ayurvedicCategory || '' })),
