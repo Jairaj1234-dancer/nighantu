@@ -24421,7 +24421,7 @@
    },
    {
     "field": "kbDescription",
-    "value": "An erect annual herb one to three feet tall, with few branches. The lemon-yellow flowers stand on stalks from the leaf axils, with petals about twice as long as the sepals and twelve to twenty-four stamens. The pod is long, upright and very sticky; the seeds are black and finely ridged.",
+    "value": "An erect annual herb one to three feet tall, with few branches. The lemon-yellow flowers stand on stalks from the leaf axils, with petals twice the length of the sepals and twelve to twenty-four stamens. The pod is long, upright and very sticky; the seeds are black and finely ridged.",
     "src": "kb",
     "loc": "Vol I, page 98, entry 86"
    },
@@ -24434,7 +24434,7 @@
    {
     "field": "kbVernacular",
     "value": [
-     "Hulhul, Purhur (Hindi)",
+     "Kanphuti, Hulhul, Purhur (Hindi)",
      "Boogra (Punjab)",
      "Hoor-hooria (Bengali)",
      "Kathoree (Sind)",
@@ -24466,12 +24466,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Śatāhvādi varga (4)",
-     "verses": "178-179",
+     "verses": "178-180",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/satahvadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Śatāhvādi varga, counters 178-179"
+    "loc": "RājNigh, Śatāhvādi varga, counters 178-180"
    },
    {
     "field": "acceptedName",
@@ -24586,12 +24586,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Prabhadrādi varga (9)",
-     "verses": "110",
+     "verses": "110-111",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/prabhadradi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Prabhadrādi varga, counters 110"
+    "loc": "RājNigh, Prabhadrādi varga, counters 110-111"
    },
    {
     "field": "acceptedName",
@@ -24704,12 +24704,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Āmrādi varga (11)",
-     "verses": "70-71",
+     "verses": "70-72",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/amradi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Āmrādi varga, counters 70-71"
+    "loc": "RājNigh, Āmrādi varga, counters 70-72"
    },
    {
     "field": "satGana",
@@ -24770,7 +24770,8 @@
   "checkedOn": "2026-12-16",
   "sourceNotes": [
    "NAMASTE lists Mimosops hexandra Roxb. under the name kṣīriṇī; the Rāja Nighaṇṭu verses cited give kṣīrī among the names of rājādana.",
-   "World Flora Online lists Mimusops hexandra Roxb. as a synonym of Manilkara hexandra."
+   "World Flora Online lists Mimusops hexandra Roxb. as a synonym of Manilkara hexandra.",
+   "The scan text of Kirtikar and Basu also prints Rajan after the Marathi names, with no clear language mark; it is not listed here."
   ]
  },
  {
@@ -24833,12 +24834,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Karavīrādi varga (10)",
-     "verses": "90",
+     "verses": "90-91",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/karaviradi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Karavīrādi varga, counters 90"
+    "loc": "RājNigh, Karavīrādi varga, counters 90-91"
    },
    {
     "field": "acceptedName",
@@ -24887,7 +24888,9 @@
   "builtFrom": "Kirtikar and Basu 1918 text, Pharmacographia Indica 1890-93 text and held classical texts",
   "checkedOn": "2026-12-16",
   "sourceNotes": [
-   "The Rāja Nighaṇṭu verse cited also gives saptalā among the names of navamallikā; Kirtikar and Basu print Saptala for this plant as well."
+   "The Rāja Nighaṇṭu verses cited also give saptalā among the names of navamallikā; Kirtikar and Basu print Saptala for this plant as well.",
+   "The scan text of Kirtikar and Basu also prints Chameli just before the Hindi names, with no language mark of its own; it is not listed here.",
+   "In the Rāja Nighaṇṭu the next counter (92) opens with saivātimuktakākhyā (the same is named atimuktakā) and leads into the atimukta entry; that counter is not cited here."
   ]
  },
  {
@@ -24967,12 +24970,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Mūlakādi varga (7)",
-     "verses": "124",
+     "verses": "124-125",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/mulakadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Mūlakādi varga, counters 124"
+    "loc": "RājNigh, Mūlakādi varga, counters 124-125"
    },
    {
     "field": "acceptedName",
@@ -25017,7 +25020,7 @@
   "builtFrom": "Kirtikar and Basu 1918 text, Pharmacographia Indica 1890-93 text and held classical texts",
   "checkedOn": "2026-12-16",
   "sourceNotes": [
-   "The Rāja Nighaṇṭu also uses the word cukra in its Kṣīrādi varga (counters 90 to 92), for a sour liquid listed after kāñjika; that entry is not cited here."
+   "The Rāja Nighaṇṭu also uses the word cukra in its Kṣīrādi varga (counters 92 to 93), for a sour liquid listed after kāñjika; that entry is not cited here."
   ]
  },
  {
@@ -25065,7 +25068,7 @@
    {
     "field": "kbVernacular",
     "value": [
-     "Lamjak, bir, khawi, khoi, panni, solara, san, ibharankusha, karan kusha, ganguli, bad, piriya (Hindi and Punjab)",
+     "Lamjak, bir, khawi, khoi, panni, solara, san, ibharankusha, karan kusha, ghat-zari Miriya ban, ganguli, bad, piriya (Hindi and Punjab)",
      "Karankusa, ibharankusha (Bengali)",
      "Pilo-valo (Gujarati)"
     ],
@@ -25088,12 +25091,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Candanādi varga (12)",
-     "verses": "141",
+     "verses": "141-142",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/candanadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Candanādi varga, counters 141"
+    "loc": "RājNigh, Candanādi varga, counters 141-142"
    },
    {
     "field": "locator",
@@ -25198,7 +25201,7 @@
    },
    {
     "field": "kbDescription",
-    "value": "A slender, smooth annual herb, low or tall, upright or lying along the ground, with spreading branches; in some soils it lives longer. The short leaf-bearing branchlets are flattened or narrowly winged and often tinged red. The many small leaves are oblong, almost stalkless, set close in two rows, and paler or silvery beneath. Very small yellowish flowers appear singly through the year; the fruit is tiny, nearly round, with a rough or bristly surface.",
+    "value": "A slender, smooth annual herb, low or tall, upright or lying along the ground, with spreading branches; in some soils it lives longer. The short leaf-bearing branchlets are flattened or shortly winged and often tinged red. The many small leaves are oblong, almost stalkless, set close in two rows, and paler or silvery beneath. Very small yellowish flowers appear singly through the year; the fruit is tiny, nearly round, with a rough or bristly surface.",
     "src": "kb",
     "loc": "Vol II, page 1142, entry 1132"
    },
@@ -25234,12 +25237,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Guḍūcyādi varga (3)",
-     "verses": "121",
+     "verses": "121-122",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/guducyadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Guḍūcyādi varga, counters 121"
+    "loc": "RājNigh, Guḍūcyādi varga, counters 121-122"
    },
    {
     "field": "acceptedName",
@@ -25284,7 +25287,7 @@
     {
      "slug": "tamalaki",
      "title": "Tamalaki",
-     "note": "a different plant: the Tamalaki page is Phyllanthus niruri or Phyllanthus amarus"
+     "note": "the Tamalaki page is Phyllanthus niruri or Phyllanthus amarus"
     }
    ]
   },
@@ -25361,12 +25364,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Mūlakādi varga (7)",
-     "verses": "24",
+     "verses": "24-25",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/mulakadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Mūlakādi varga, counters 24"
+    "loc": "RājNigh, Mūlakādi varga, counters 24-25"
    },
    {
     "field": "acceptedName",
