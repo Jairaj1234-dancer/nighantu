@@ -322,7 +322,7 @@
     "render": "eff35e199f2c1c06"
   },
   "corrections": {
-    "hash": "9b22dc1699e93c56",
+    "hash": "bf6b30a3a1e6474c",
     "published": "2026-10-10",
     "modified": "2026-12-16",
     "render": "867ac51aa835c69c"
@@ -3051,7 +3051,7 @@
     "render": "1712926522068230"
   },
   "glossary/compounds-q-t": {
-    "hash": "db717093e493274c",
+    "hash": "7ff675d9906a8969",
     "published": "2026-09-09",
     "modified": "2026-12-16",
     "render": "d623f97e1d0b4e2e"
@@ -3189,7 +3189,7 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "99e65f0eedf66c8e",
+    "hash": "fd682a365da2f9f5",
     "published": "2026-09-09",
     "modified": "2026-12-16"
   },
@@ -4435,7 +4435,7 @@
     "modified": "2026-12-13"
   },
   "herb/jalavetasa": {
-    "hash": "a2a271010425fb27",
+    "hash": "975e42d3f07776b6",
     "published": "2026-09-09",
     "modified": "2026-12-16",
     "render": "3fd930a8966e5ac6"

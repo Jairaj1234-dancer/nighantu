@@ -495,7 +495,7 @@ answer: "Phytochemical compounds (Q-T) is a reference glossary of 73 entries dra
 
 ### Salicin {#salicin}
 
-*Found in 3 entries across the catalogue*
+*Found in 1 entry across the catalogue*
 
 #### Ayurveda
 
