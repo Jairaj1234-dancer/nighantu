@@ -65,7 +65,7 @@ const jsonld = [
 <Base title={`${named}: date, structure and editions · ${SITE_NAME}`} description={description} canonical={canonical} jsonld={jsonld} wide>
   <Crumbs trail={[{ label: 'Classical texts', href: '/chronology/' }, { label: t.title }]} />
   <h1>{t.title}</h1>
-  {t.iast !== t.title && <p class="binomial" lang="sa-Latn">{t.iast}</p>}
+  {t.iast !== t.title && <Fragment><p class="binomial" lang="sa-Latn">{t.iast}</p>{' '}</Fragment>}
   <div class="text-hub">
     {rec.kind === 'nighantu' ? <NighantuHub t={t} canonical={canonical} /> : rec.kind === 'chapters' ? (CHAPTER_SOURCES[t.slug].structure === 'flat' ? <FlatChapterIndexHub t={t} canonical={canonical} /> : <ChapterIndexHub t={t} canonical={canonical} />) : <SamhitaHub t={t} canonical={canonical} built={TEXTS_BUILT} />}
   </div>
