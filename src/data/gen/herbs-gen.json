@@ -26953,6 +26953,17 @@
     "loc": "Part I, Vol VI, monograph Kesaraja (whole plant)"
    },
    {
+    "field": "guna",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Tiksna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kesaraja (whole plant)"
+   },
+   {
     "field": "virya",
     "value": {
      "part": "whole plant",
@@ -27075,7 +27086,7 @@
   "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
   "checkedOn": "2026-12-17",
   "sourceNotes": [
-   "The guna line of this monograph is only partly legible in the scan text (Tiksna can be read), so no guna is shown."
+   "The guna line of this monograph is only partly legible in the scan text: Tiksna can be read and is shown; any other guna terms on that line are not shown."
   ]
  },
  {
@@ -27201,7 +27212,7 @@
   "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
   "checkedOn": "2026-12-17",
   "sourceNotes": [
-   "The synonyms line of this monograph is broken across words in the scan text, so no Sanskrit synonyms are shown."
+   "The word division of the synonyms line of this monograph is uncertain in the scan text, so no Sanskrit synonyms are shown."
   ]
  },
  {
