@@ -83,8 +83,8 @@ function pageContent(html) {
     .replace(/\/_astro\/[^"'\s)]+/g, '/_astro/*')
     // The site search box and its script are on every page and say nothing about the page, so
     // adding or restyling them must not make the whole sitemap look revised.
-    .replace(/<script[^>]*\/search\/suggest\.js[^>]*><\/script>/g, '')
-    .replace(/<form class="site-search"[\s\S]*?<\/form>/g, '');
+    .replace(/\s*<script[^>]*\/search\/suggest\.js[^>]*><\/script>/g, '')
+    .replace(/\s*<form class="site-search"[\s\S]*?<\/form>/g, '');
 }
 
 const state = loadState();

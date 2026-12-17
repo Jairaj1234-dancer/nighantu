@@ -29,7 +29,7 @@
     .normalize('NFD').replace(/[̀-ͯ]/g, '')
     .replace(/sh/g, 's').replace(/ee/g, 'i').replace(/oo/g, 'u').replace(/w/g, 'v')
     .replace(/([bcdgjkpt])h/g, '$1')
-    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .replace(/[^\p{L}\p{N}\p{M}]+/gu, ' ')
     .replace(/(\p{L})\1+/gu, '$1')
     .trim();
 
@@ -93,6 +93,7 @@
   let kinds = [];
 
   function prepare(data) {
+    if (data.v !== 1) return null;
     kinds = data.kinds;
     return data.p.map(([title, path, kind, alts, ctx]) => {
       const names = [title, ...(alts || [])].map((raw, i) => {
@@ -125,7 +126,8 @@
   function search(raw, limit) {
     const q = fold(raw);
     const qJoined = q.replace(/ /g, '');
-    if (qJoined.length < 2) return [];
+    // The typed length decides (sh, ch and bh fold to one letter); the folded query needs only one.
+    if (raw.trim().length < 2 || !qJoined) return [];
     const qWords = q.split(' ').filter(Boolean);
     const pool = [...(sets.pages || []), ...(qJoined.length >= 3 && sets.clinics ? sets.clinics : [])];
     const scoreAll = (fn) => {
@@ -146,7 +148,7 @@
     };
     let found = scoreAll((n) => score(n, q, qWords, qJoined));
     // Typo tolerance fills in only when the spelling as typed finds too little.
-    if (found.length < MAX && qJoined.length >= 4) {
+    if (found.length < 3 && qJoined.length >= 4) {
       const k = qJoined.length >= 8 ? 2 : 1;
       const have = new Set(found.map((x) => x.e));
       found = found.concat(scoreAll((n) => fuzzy(n, qJoined, k)).filter((x) => !have.has(x.e)));
@@ -212,7 +214,9 @@
       list.textContent = '';
       active = -1;
       input.removeAttribute('aria-activedescendant');
-      if (!fold(q).replace(/ /g, '') || fold(q).replace(/ /g, '').length < 2) { close(); if (status) status.textContent = ''; return; }
+      if (q.trim().length < 2 || !fold(q)) { close(); if (status) status.textContent = ''; return; }
+      // If the index could not be loaded, offer only the full search, rather than "No suggestions".
+      if (!sets.pages) hits = [];
       hits.forEach((hit, i) => {
         const li = el('li', 'ss-opt');
         li.id = `${id}-o${i}`;
@@ -233,7 +237,7 @@
       more.id = `${id}-all`;
       more.setAttribute('role', 'option');
       more.setAttribute('aria-selected', 'false');
-      more.textContent = hits.length ? `All results for "${q.trim()}"` : `No suggestions. Search for "${q.trim()}"`;
+      more.textContent = hits.length || !sets.pages ? `All results for "${q.trim()}"` : `No suggestions. Search for "${q.trim()}"`;
       more.addEventListener('mousedown', (ev) => ev.preventDefault());
       more.addEventListener('click', () => form.requestSubmit ? form.requestSubmit() : form.submit());
       list.appendChild(more);
@@ -245,7 +249,7 @@
     const update = () => {
       clearTimeout(timer);
       timer = setTimeout(() => {
-        const n = fold(input.value).replace(/ /g, '').length;
+        const n = input.value.trim().length;
         const waits = [load('pages')];
         if (n >= 3) waits.push(load('clinics'));
         Promise.all(waits).then(() => { if (document.activeElement === input) render(); });
@@ -255,6 +259,8 @@
     input.addEventListener('focus', () => { load('pages'); if (input.value) update(); });
     input.addEventListener('input', update);
     input.addEventListener('keydown', (ev) => {
+      // Keys pressed while an input method is composing (Hindi transliteration) belong to it.
+      if (ev.isComposing || ev.keyCode === 229) return;
       const count = list.hidden ? 0 : list.children.length;
       if (ev.key === 'ArrowDown') {
         if (!count) { update(); return; }
@@ -281,7 +287,7 @@
     const box = document.querySelector('#search-page-form input[name="q"]');
     if (box && q) box.value = q;
     const say = document.getElementById('search-summary');
-    if (!fold(q).replace(/ /g, '')) { if (say) say.textContent = 'Type a name above: a herb, a formulation, a term, a text or a town.'; return; }
+    if (q.trim().length < 2 || !fold(q)) { if (say) say.textContent = 'Type a name above: a herb, a formulation, a term, a text or a town.'; return; }
     if (say) say.textContent = 'Searching...';
     Promise.all([load('pages'), load('clinics')]).then(() => {
       if (!sets.pages) { if (say) say.textContent = 'The search index could not be loaded. Try again, or use Browse A-Z.'; return; }

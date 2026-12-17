@@ -62,6 +62,22 @@ const fold = (s) => s.toLowerCase()
   .normalize('NFD').replace(/[̀-ͯ]/g, '')
   .replace(/[^\p{L}\p{N}]+/gu, '');
 
+/** Split "a / b" and "a, b" lists into names, but never inside parentheses. */
+function splitNames(s) {
+  const out = [];
+  let depth = 0;
+  let cur = '';
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if (c === '(') depth += 1;
+    else if (c === ')') depth = Math.max(0, depth - 1);
+    if (!depth && (c === ',' || (c === '/' && s[i - 1] === ' '))) { out.push(cur.trim()); cur = ''; continue; }
+    cur += c;
+  }
+  out.push(cur.trim());
+  return out.filter(Boolean);
+}
+
 function pagesIn(dir) {
   const out = [];
   (function walk(d) {
@@ -100,6 +116,8 @@ function entryFor(file, html) {
   const segs = rel ? rel.split('/') : [];
   if (SKIP.has(segs[0])) return null;
   // Later pages of a paged list (/research/d/2/) repeat the first page's name: the first page stands for them.
+  // Letter and form lists of Browse A-Z, and the archived verification attempts, are not destinations.
+  if ((segs[0] === 'browse' && segs.length > 1) || (segs[0] === 'verification' && segs.length > 1 && /attempt|rejected/i.test(html.slice(0, 3000)))) return null;
   if (segs[0] === 'research' && segs.length >= 3 && /^\d+$/.test(segs[segs.length - 1])) return null;
   const blocks = jsonld(html);
   const all = blocks.flatMap((b) => nodes(b));
@@ -134,7 +152,7 @@ function entryFor(file, html) {
   const own = (n) => [n['@id'], n.url].some((u) => typeof u === 'string' && u.replace(/^https?:\/\/[^/]+/, '').split('#')[0] === self);
   for (const n of all) {
     if (typeOf(n).some((t) => FOREIGN.has(t)) || !own(n)) continue;
-    for (const a of [].concat(n.alternateName ?? [])) alts.push(...clean(a).split(' / '));
+    for (const a of [].concat(n.alternateName ?? [])) alts.push(...splitNames(clean(a)));
   }
   // A chapter's own name ("Rasāyana Adhyāya") is its heading; the breadcrumb gives only its number.
   if (kind === 'Text' && h1) alts.push(clean(h1[1]));
@@ -148,8 +166,10 @@ function entryFor(file, html) {
   const seen = new Set([fold(name)]);
   const kept = [];
   for (const raw of alts) {
-    // Editorial notes in parentheses ("(related state)", "(syn. ...)") are not names.
-    const a = raw.replace(/\s*\([^)]*\)\s*$/, '').trim();
+    // Editorial notes in parentheses ("(related state)", "(syn. ...)") are not names: cut at the first "(".
+    const a = raw.replace(/\s*\(.*$/, '').trim();
+    // A description ("Compound: Piper longum + ...") is not a name either.
+    if (/[:+]/.test(a)) continue;
     const f = fold(a);
     if (!f || a.length < 2 || a.length > 60 || seen.has(f)) continue;
     seen.add(f);
