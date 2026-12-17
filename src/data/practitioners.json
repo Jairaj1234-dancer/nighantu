@@ -1,6 +1,6 @@
 {
   "note": "Ayurvedic practices admitted to the directory: each has a named practitioner, a practice name, a full address and a business phone published by the practice itself or an official list, with the source URL of each field. Built from measurement/practitioners/ by scripts/build-practitioners.mjs.",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-17",
   "practices": [
     {
       "practiceName": "Government Ayurveda Dispensary, Mampuram (Abdu Rahiman Nagar Grama Panchayat)",
@@ -72200,6 +72200,80 @@
       "reviewLinks": [],
       "checkedOn": "2026-10-27",
       "id": "ayunest-ayurvedic-and-panchkarma-centre"
+    },
+    {
+      "practiceName": "Arogyam Clinic",
+      "practitioners": [
+        {
+          "name": "Dr Aparna Wanare",
+          "qualification": "BAMS, MD",
+          "registration": {
+            "number": "I-97286-A",
+            "source": null
+          }
+        }
+      ],
+      "address": {
+        "line": "Arogyam Clinic",
+        "locality": "Rathi Nagar",
+        "city": "Kamargaon",
+        "pin": "444110",
+        "state": "Maharashtra"
+      },
+      "phone": [
+        "+91 99708 67242"
+      ],
+      "website": null,
+      "email": null,
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "Practitioner submission by email to Age Ayurveda, 15 Dec 2026",
+        "practitioners": "Practitioner submission by email to Age Ayurveda, 15 Dec 2026",
+        "address": "Practitioner submission by email to Age Ayurveda, 15 Dec 2026",
+        "phone": "Practitioner submission by email to Age Ayurveda, 15 Dec 2026"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-17",
+      "id": "arogyam-clinic-kamargaon"
+    },
+    {
+      "practiceName": "Vighnaharta Clinic",
+      "practitioners": [
+        {
+          "name": "Dr Vaibhav U. Thavkar",
+          "qualification": "BAMS",
+          "registration": {
+            "number": "I-121220-A",
+            "source": null
+          }
+        }
+      ],
+      "address": {
+        "line": "Vighnaharta Clinic, Near Mauli Medical",
+        "locality": "Mangrul",
+        "city": "Mangrul",
+        "pin": "445105",
+        "state": "Maharashtra"
+      },
+      "phone": [
+        "+91 85549 73598"
+      ],
+      "website": null,
+      "email": null,
+      "hours": null,
+      "services": [],
+      "sources": {
+        "practiceName": "Practitioner submission by email to Age Ayurveda, 15 Dec 2026",
+        "practitioners": "Practitioner submission by email to Age Ayurveda, 15 Dec 2026",
+        "address": "Practitioner submission by email to Age Ayurveda, 15 Dec 2026",
+        "phone": "Practitioner submission by email to Age Ayurveda, 15 Dec 2026"
+      },
+      "testimonials": [],
+      "reviewLinks": [],
+      "checkedOn": "2026-12-17",
+      "id": "vighnaharta-clinic-mangrul"
     }
   ]
 }

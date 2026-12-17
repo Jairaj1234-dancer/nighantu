@@ -19067,6 +19067,21 @@
     "modified": "2026-12-17",
     "render": "be385ab9d30b97ff"
   },
+  "practitioners/kamargaon": {
+    "hash": "c3c91ed672f89d9a",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
+  },
+  "practitioners/kamargaon/rathi-nagar": {
+    "hash": "c3c91ed672f89d9a",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
+  },
+  "practitioners/kamargaon/rathi-nagar/arogyam-clinic-kamargaon": {
+    "hash": "c3c91ed672f89d9a",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
+  },
   "practitioners/kangazha": {
     "hash": "45d6b9f971fff3f6",
     "published": "2026-12-07",
@@ -21306,6 +21321,21 @@
     "published": "2026-10-27",
     "modified": "2026-12-17",
     "render": "8b50269b3c501c07"
+  },
+  "practitioners/mangrul": {
+    "hash": "eb133c2c49daceb1",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
+  },
+  "practitioners/mangrul/mangrul": {
+    "hash": "eb133c2c49daceb1",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
+  },
+  "practitioners/mangrul/mangrul/vighnaharta-clinic-mangrul": {
+    "hash": "eb133c2c49daceb1",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
   },
   "practitioners/manipal": {
     "hash": "14a47a6ec1798fb8",
@@ -26842,9 +26872,9 @@
     "modified": "2026-12-13"
   },
   "practitioners/state/maharashtra": {
-    "hash": "f632f721f6d2e225",
+    "hash": "dbf8daa491f5ad88",
     "published": "2026-10-26",
-    "modified": "2026-12-13"
+    "modified": "2026-12-17"
   },
   "practitioners/state/odisha": {
     "hash": "f55c2af7fd053b19",
