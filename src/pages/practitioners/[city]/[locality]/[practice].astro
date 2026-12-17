@@ -11,7 +11,7 @@
  * practice's selection, and presenting them as independent reviews would misdescribe them.
  */
 import Page from '../../../../layouts/Page.astro';
-import { cities, practices, urlOf, telHref, cityOf, localityOf, stateOf, summaryOf, mdOf, longDate, slug, schemaTypeOf, addressOf, mapHrefOf, sourceHostsOf, titleOf, descriptionOf } from '../../../../lib/practitioners';
+import { cities, practices, urlOf, telHref, cityOf, localityOf, stateOf, summaryOf, mdOf, longDate, slug, schemaTypeOf, addressOf, mapHrefOf, sourceHostsOf, titleOf, descriptionOf, contactHeadingOf } from '../../../../lib/practitioners';
 import { openingSpecOf } from '../../../../lib/hours';
 import { abs, rel, PUBLISHER } from '../../../../lib/site';
 import { emailLinks } from '../../../../lib/email-links';
@@ -94,7 +94,7 @@ const FIELD = { practiceName: 'Practice name', practitioners: 'Practitioners', a
   <p class="answer">{summary}</p>
 
   <section class="contact" aria-labelledby="contact-h">
-    <h2 id="contact-h">Address, phone and timings</h2>
+    <h2 id="contact-h">{contactHeadingOf(p)}</h2>
     <dl class="facts">
       <dt>Address</dt>
       <dd>{addressOf(p)}<br /><a href={mapHref} rel="noopener nofollow">Search this address on Google Maps</a></dd>

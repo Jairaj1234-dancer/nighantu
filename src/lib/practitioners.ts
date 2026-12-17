@@ -184,17 +184,17 @@ export function sourceHostsOf(p: Practice): string[] {
 
 /** "address, phone, timings, doctors", naming only what the page holds. */
 function heldFields(p: Practice) {
-  return ['address', p.phone.length ? 'phone' : '', p.hours ? 'timings' : '', p.practitioners.length ? 'doctors' : ''].filter(Boolean).join(', ');
+  return ['address', p.phone.length && p.sources?.phone ? 'phone' : '', p.hours ? 'timings' : '', p.practitioners.length ? 'doctors' : ''].filter(Boolean).join(', ');
 }
 
 /** Name, then locality and city unless the name already carries them. */
 function nameWithPlace(p: Practice) {
-  const name = p.practiceName.toLowerCase();
+  const has = (w: string) => new RegExp(`(^|[^a-z0-9])${w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^a-z0-9])`).test(p.practiceName.toLowerCase());
   const city = p.address.city;
   const loc = p.address.locality;
   const parts = [p.practiceName];
-  if (loc && !name.includes(loc.toLowerCase()) && loc.toLowerCase() !== city.toLowerCase()) parts.push(loc);
-  if (city && !name.includes(city.toLowerCase())) parts.push(city);
+  if (loc && !has(loc) && loc.toLowerCase() !== city.toLowerCase()) parts.push(loc);
+  if (city && !has(city)) parts.push(city);
   return parts.join(', ');
 }
 
@@ -209,10 +209,16 @@ export function descriptionOf(p: Practice) {
   const docs = p.practitioners.map((d) => d.name);
   return [
     `${nameWithPlace(p)}.`,
-    p.phone.length ? `Phone ${p.phone.slice(0, 2).join(', ')}.` : '',
+    p.phone.length && p.sources?.phone ? `Phone ${p.phone.slice(0, 2).join(', ')}.` : '',
     p.hours ? (p.hours.length <= 70 ? `Timings, as published: ${p.hours}.` : 'Timings listed on the page.') : '',
     `Address: ${addressOf(p)}.`,
     docs.length ? `${docs.length === 1 ? 'Doctor' : 'Doctors'}: ${docs.slice(0, 3).join(', ')}${docs.length > 3 ? ` and ${docs.length - 3} more` : ''}.` : '',
     `Checked ${longDate(p.checkedOn)}.`,
-  ].filter(Boolean).join(' ').replace(/\.\./g, '.');
+  ].filter(Boolean).join(' ');
 }
+
+/** The contact block's heading, naming only what the listing holds. */
+export const contactHeadingOf = (p: Practice) => {
+  const f = ['Address', p.phone.length ? 'phone' : '', p.hours ? 'timings' : ''].filter(Boolean);
+  return f.length > 1 ? `${f.slice(0, -1).join(', ')} and ${f.at(-1)}` : f[0];
+};

@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { practices, urlOf, cityOf, localityOf, summaryOf, longDate, addressOf, mapHrefOf, sourceHostsOf } from '../../../../lib/practitioners';
+import { practices, urlOf, cityOf, localityOf, summaryOf, longDate, addressOf, mapHrefOf, sourceHostsOf, contactHeadingOf } from '../../../../lib/practitioners';
 import { abs, PUBLISHER } from '../../../../lib/site';
 
 /**
@@ -23,7 +23,7 @@ export const GET: APIRoute = ({ props }) => {
     '',
     `> ${summaryOf(p)}`,
     '',
-    '## Address, phone and timings',
+    `## ${contactHeadingOf(p)}`,
     '',
     `- **Address:** ${addressOf(p)} ([search this address on Google Maps](${mapHrefOf(p)}))`,
     ...(p.phone.length ? [`- **Phone:** ${p.phone.join(', ')}`] : []),
