@@ -25723,9 +25723,12 @@
       },
       {
        "name": "Brhat Gangadhara Curna"
+      },
+      {
+       "name": "Aralu Putapaka"
       }
      ],
-     "notLegible": 1
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol III, monograph Aralu (stem bark)"
@@ -25970,7 +25973,8 @@
   "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
   "checkedOn": "2026-12-17",
   "sourceNotes": [
-   "World Flora Online lists Adiantum lunulatum Burm.f., the name the Pharmacopoeia prints, as a synonym of the typical subspecies of Adiantum philippense L."
+   "World Flora Online lists Adiantum lunulatum Burm.f., the name the Pharmacopoeia prints, as a synonym of the typical subspecies of Adiantum philippense L.",
+   "The Pharmacopoeia places the plant in the family Polypodiaceae; World Flora Online places it in Pteridaceae."
   ]
  },
  {
@@ -26237,6 +26241,20 @@
       "Rasayana",
       "Jivaniya"
      ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kshiravidari (root)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "root",
+     "names": [
+      {
+       "name": "Siva Gutika"
+      }
+     ],
+     "notLegible": 0
     },
     "src": "api",
     "loc": "Part I, Vol V, monograph Kshiravidari (root)"
@@ -26762,7 +26780,10 @@
   },
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
-  "checkedOn": "2026-12-17"
+  "checkedOn": "2026-12-17",
+  "sourceNotes": [
+   "The monograph prints one further dose figure tied to a particular use; it is not shown here."
+  ]
  },
  {
   "id": "h4-kantakigulma",
@@ -27054,7 +27075,7 @@
   "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
   "checkedOn": "2026-12-17",
   "sourceNotes": [
-   "The guna line of this monograph is not legible in the scan text, so no guna is shown."
+   "The guna line of this monograph is only partly legible in the scan text (Tiksna can be read), so no guna is shown."
   ]
  },
  {
@@ -27072,7 +27093,7 @@
      "vol": "VI",
      "title": "Sphitakitari",
      "part": "rhizome",
-     "printedName": "Dryopteris filix-mas",
+     "printedName": "Dryopteris filix mas",
      "family": "Dryopteridaceae"
     },
     "src": "api",
@@ -27150,7 +27171,7 @@
      "name": "Dryopteris filix-mas",
      "withAuthor": "Dryopteris filix-mas (L.) Schott",
      "family": "Dryopteridaceae",
-     "printedAs": null
+     "printedAs": "Dryopteris filix mas"
     },
     "src": "wfo",
     "loc": "wfo-0001109081, classification 2026-06"
@@ -27178,7 +27199,10 @@
   "links": {},
   "status": "publish",
   "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
-  "checkedOn": "2026-12-17"
+  "checkedOn": "2026-12-17",
+  "sourceNotes": [
+   "The synonyms line of this monograph is broken across words in the scan text, so no Sanskrit synonyms are shown."
+  ]
  },
  {
   "id": "h4-mallika",
@@ -27384,7 +27408,7 @@
    },
    {
     "field": "kbDescription",
-    "value": "An erect herb up to about two feet, smooth or downy, with green or purplish stems. The ovate leaves are toothed or entire, thickly dotted with glands and sweet-smelling; the flowers are white to pinkish purple and the small nutlets are black.",
+    "value": "An erect herb, smooth or downy. The ovate leaves are toothed or entire, thickly dotted with glands and sweet-smelling; the flowers are white to pinkish purple and the small nutlets are black.",
     "src": "kb",
     "loc": "Vol II, page 1011, entry 969"
    },
