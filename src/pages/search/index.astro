@@ -1,0 +1,41 @@
+---
+/**
+ * Site search results. Kept out of search engines (a result list is not a page worth indexing)
+ * and out of the sitemap; crawl-audit exempts it by path for the same reason.
+ *
+ * The results are drawn in the browser by /search/suggest.js from the same index the header box
+ * uses. Without JavaScript the page still explains where everything can be found.
+ */
+import Base from '../../layouts/Base.astro';
+import { rel } from '../../lib/site';
+---
+<Base title="Search · Age Ayurveda Nighantu" description="Search the Age Ayurveda Nighantu by any name: Sanskrit, Hindi, English or botanical names of herbs, formulations, terms, classical texts and practices." canonical="/search/" noindex>
+  <h1>Search</h1>
+  <form id="search-page-form" class="search-page-form" role="search" action={rel('/search/')} method="get" data-site-search data-index={rel('/search/')}>
+    <label for="search-page-q" class="vh">Search by any name</label>
+    <div class="ss-box">
+      <input id="search-page-q" name="q" type="search" placeholder="A herb, formulation, term, text or town" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" maxlength="100" />
+      <ul id="search-page-list" class="ss-list" role="listbox" aria-label="Suggestions" hidden></ul>
+    </div>
+    <button type="submit">Search</button>
+    <p class="vh" aria-live="polite" data-search-status></p>
+  </form>
+  <p id="search-summary" role="status"></p>
+  <div id="search-results" data-index={rel('/search/')}></div>
+  <noscript>
+    <p>Search runs in your browser and needs JavaScript. Every page is also reachable from these lists:</p>
+  </noscript>
+  <h2>Ways in without searching</h2>
+  <p>
+    Search matches a page by its own name and by every other name the page shows: Sanskrit
+    synonyms, Hindi, English and other Indian-language names, botanical names, and spellings with
+    or without diacritics. These lists reach the same pages by browsing:
+  </p>
+  <ul>
+    <li><a href={rel('/browse/')}>Browse A-Z</a>, every herb, formulation and instrument by first letter</li>
+    <li><a href={rel('/herb/')}>Herbs</a> and <a href={rel('/formulation/')}>formulations</a></li>
+    <li><a href={rel('/lexicon/')}>Lexicon</a> and <a href={rel('/glossary/')}>glossary</a> of Ayurvedic terms</li>
+    <li><a href={rel('/chronology/')}>Classical texts</a>, by period</li>
+    <li><a href={rel('/practitioners/')}>Practitioner directory</a>, by state and town</li>
+  </ul>
+</Base>

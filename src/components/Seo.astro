@@ -74,6 +74,14 @@ const blocks = [
      * generic Wikidata item for the nighantu GENRE is Q3630449 and must never be used here.
      */
     sameAs: WIKIDATA_WORK,
+    // The site search, declared once, on the home page, where engines look for it.
+    ...(canonical === '/' ? {
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: { '@type': 'EntryPoint', urlTemplate: `${abs('/search/')}?q={search_term_string}` },
+        'query-input': 'required name=search_term_string',
+      },
+    } : {}),
   },
   ...(Array.isArray(jsonld) ? jsonld : jsonld ? [jsonld] : []),
 ];

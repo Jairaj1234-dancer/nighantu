@@ -79,7 +79,12 @@ function localFileFor(url) {
  * touched 757 pages would have submitted all 1,244. Asset names are build plumbing, not content.
  */
 function pageContent(html) {
-  return html.replace(/\/_astro\/[^"'\s)]+/g, '/_astro/*');
+  return html
+    .replace(/\/_astro\/[^"'\s)]+/g, '/_astro/*')
+    // The site search box and its script are on every page and say nothing about the page, so
+    // adding or restyling them must not make the whole sitemap look revised.
+    .replace(/<script[^>]*\/search\/suggest\.js[^>]*><\/script>/g, '')
+    .replace(/<form class="site-search"[\s\S]*?<\/form>/g, '');
 }
 
 const state = loadState();

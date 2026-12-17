@@ -50,6 +50,8 @@ export default defineConfig({
      * committed date ledger.
      */
     serialize: withLastmod(PAGE_DATES, BASE),
+    /** The site search result page is noindex, so it stays out of the sitemap too. */
+    filter: (page) => !/\/search\/$/.test(new URL(page).pathname),
     /**
      * One file per section (sitemap-herb-0.xml, sitemap-lexicon-0.xml ... and sitemap-pages-0.xml
      * for the rest), listed in sitemap-index.xml. See src/lib/sitemap.mjs.

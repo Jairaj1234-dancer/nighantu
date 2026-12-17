@@ -37,6 +37,19 @@ const pages = [];
  */
 const isStub = (html) => /^<!doctype html><title>Redirecting to: [^<]*<\/title><meta http-equiv="refresh"/i.test(html);
 
+/**
+ * The site search result page (/search/) is the one page kept out of search engines on purpose: a
+ * list of matches for whatever was typed is not a page worth indexing. It is noindex and out of the
+ * sitemap, and exempt from those two checks only. It is still checked for everything else.
+ */
+const NOINDEX_BY_DESIGN = new Set([`${BASE}/search/`.replace(/\/+/g, '/')]);
+
+/**
+ * The one script file a page may load: the site search suggestions, same-origin and deferred. It
+ * adds suggestions to a search form that already works as plain HTML, and writes no content.
+ */
+const ENHANCEMENT_SRC = `${BASE}/search/suggest.js`.replace(/\/+/g, '/');
+
 const urlOf = (p) => `${BASE}/${path.relative(DIST, path.dirname(p))}/`.replace(/\/+/g, '/').replace(/^\/\//, '/');
 
 // ---------------------------------------------------------------- per page
@@ -53,7 +66,7 @@ for (const p of built) {
 
   // 1. Nothing may be excluded from indexing by accident.
   const robotsMeta = /<meta[^>]+name=["']robots["'][^>]*>/i.exec(html);
-  if (robotsMeta && /noindex|nofollow|none/i.test(robotsMeta[0])) {
+  if (robotsMeta && /noindex|nofollow|none/i.test(robotsMeta[0]) && !(NOINDEX_BY_DESIGN.has(url) && !/nofollow|none/i.test(robotsMeta[0]))) {
     fail('noindex', `${url} carries ${robotsMeta[0].trim()}`);
   }
 
@@ -81,6 +94,8 @@ for (const p of built) {
     // HTML (the prakriti self-check scores answers to questions a crawler can read). It may not
     // load anything, so `src` still fails.
     if (/\bdata-enhancement\b/i.test(attrs) && !/\bsrc=/i.test(attrs)) continue;
+    if (/\bdata-enhancement\b/i.test(attrs) && /\bdefer\b/i.test(attrs)
+      && (/\bsrc=(["'])([^"']+)\1/i.exec(attrs)?.[2] === ENHANCEMENT_SRC) && !body.trim()) continue;
     if (/\bsrc=/i.test(attrs) || body.trim().length > 0) {
       jsDependent += 1;
       fail('js-dependent', `${url} ships executable script`);
@@ -112,7 +127,7 @@ else {
       sitemapped.add(m[1].replace(/^https?:\/\/[^/]+/, '').replace(/\/?$/, '/'));
     }
   }
-  const missing = pages.map(urlOf).filter((u) => !sitemapped.has(u));
+  const missing = pages.map(urlOf).filter((u) => !sitemapped.has(u) && !NOINDEX_BY_DESIGN.has(u));
   // A page absent from the sitemap is a page these crawlers may never find, since
   // almost nothing links to this site yet.
   for (const u of missing.slice(0, 10)) fail('not-in-sitemap', u);

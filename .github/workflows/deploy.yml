@@ -104,6 +104,12 @@ jobs:
       - name: Build
         run: npx astro build
 
+      # The site search index is read from the built pages, so it is written after the build and
+      # before the gates that read dist/. It fails on a missing kind, a known name gone missing, or
+      # a file over its size budget.
+      - name: Site search index
+        run: node scripts/search-index.mjs
+
       - name: Compliance audit (post-build, product modules)
         run: node scripts/audit.mjs
 
