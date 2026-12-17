@@ -17,6 +17,7 @@
  * records whose repairs are unsettled still held back. Component terms cross-link both ways.
  */
 import Page from '../../layouts/Page.astro';
+import FeaturedEntries from '../../components/FeaturedEntries.astro';
 import lexicon from '../../data/lexicon.json';
 import conceptsData from '../../data/concepts.json';
 import { abs, rel, datasetIdentity } from '../../lib/site';
@@ -131,6 +132,8 @@ const jsonld = [
       <tr><th scope="row">Terms with a recorded mistranslation</th><td>{n(withMistranslations.length)}</td></tr>
     </tbody>
   </table>
+
+  <FeaturedEntries groups={['lexicon']} />
 
   <h2>Which quotations are published, and which are not</h2>
   <p>

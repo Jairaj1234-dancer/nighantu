@@ -1,0 +1,201 @@
+{
+  "description": "Entries readers look up often, listed with descriptive link text on the home page and on the matching section front page. Each label restates only the name, the common English or Hindi name and the identity the linked page itself gives.",
+  "groups": {
+    "herb": {
+      "heading": "Herbs often looked up",
+      "items": [
+        {
+          "href": "/herb/lasuna/",
+          "label": "Lasuna (garlic, Allium sativum)"
+        },
+        {
+          "href": "/herb/kadali/",
+          "label": "Kadali (banana, Musa paradisiaca)"
+        },
+        {
+          "href": "/herb/bimbi/",
+          "label": "Bimbi (ivy gourd, Coccinia grandis)"
+        },
+        {
+          "href": "/herb/badara/",
+          "label": "Badara (ber or jujube, Ziziphus mauritiana)"
+        },
+        {
+          "href": "/herb/mulaka/",
+          "label": "Mulaka (radish, Raphanus sativus)"
+        },
+        {
+          "href": "/herb/nili/",
+          "label": "Nili (indigo plant, Indigofera tinctoria)"
+        },
+        {
+          "href": "/herb/bakuchi/",
+          "label": "Bakuchi (babchi, Psoralea corylifolia)"
+        },
+        {
+          "href": "/herb/jayapala/",
+          "label": "Jayapala (jamalgota, Croton tiglium)"
+        },
+        {
+          "href": "/herb/javitri/",
+          "label": "Javitri (mace, Myristica fragrans)"
+        },
+        {
+          "href": "/herb/kasheruka/",
+          "label": "Kasheruka (water chestnut, Scirpus kysoor)"
+        },
+        {
+          "href": "/herb/madhuka-pushpa/",
+          "label": "Madhuka pushpa (mahua flower, Madhuca longifolia)"
+        },
+        {
+          "href": "/herb/kalmegh/",
+          "label": "Kalmegh (hara chirayata, Andrographis paniculata)"
+        },
+        {
+          "href": "/herb/kadamba/",
+          "label": "Kadamba tree (Neolamarckia cadamba)"
+        },
+        {
+          "href": "/herb/tumburu/",
+          "label": "Tumburu (Nepali dhaniya, Zanthoxylum armatum)"
+        },
+        {
+          "href": "/herb/shallaki/",
+          "label": "Shallaki (salar, Boswellia serrata gum resin)"
+        },
+        {
+          "href": "/herb/kutaj/",
+          "label": "Kutaj (kurchi, Holarrhena pubescens bark)"
+        },
+        {
+          "href": "/herb/ksheera/",
+          "label": "Ksheera (milk) as an Ayurvedic substance"
+        }
+      ]
+    },
+    "formulation": {
+      "heading": "Formulations often looked up",
+      "items": [
+        {
+          "href": "/formulation/triphala-churna/",
+          "label": "Triphala Churna: ingredients and dose"
+        },
+        {
+          "href": "/formulation/trikatu-churna/",
+          "label": "Trikatu Churna: ingredients and dose"
+        },
+        {
+          "href": "/formulation/chandraprabha-vati/",
+          "label": "Chandraprabha Vati: its 37 ingredients"
+        },
+        {
+          "href": "/formulation/abhayarishta/",
+          "label": "Abhayarishta: ingredients and dose"
+        },
+        {
+          "href": "/formulation/rohitakarishta/",
+          "label": "Rohitakarishta: ingredients"
+        },
+        {
+          "href": "/formulation/phala-ghrita/",
+          "label": "Phala Ghrita: ingredients and dose"
+        },
+        {
+          "href": "/formulation/amrita-ghrita/",
+          "label": "Amrita Ghrita: ingredients"
+        },
+        {
+          "href": "/formulation/bilwadi-leha/",
+          "label": "Bilwadi Leha: ingredients"
+        },
+        {
+          "href": "/formulation/sahacharadi-thailam/",
+          "label": "Sahacharadi Thailam: ingredients and dose"
+        },
+        {
+          "href": "/formulation/dashamoola-katutraya-kashayam/",
+          "label": "Dashamoola Katutraya Kashayam: ingredients and dose"
+        },
+        {
+          "href": "/herb/saptamrit-lauh/",
+          "label": "Saptamrit Lauh: ingredients"
+        }
+      ]
+    },
+    "lexicon": {
+      "heading": "Terms often looked up",
+      "items": [
+        {
+          "href": "/lexicon/pathya/",
+          "label": "Pathya: wholesome diet and conduct"
+        },
+        {
+          "href": "/lexicon/apathya/",
+          "label": "Apathya: unwholesome diet and conduct"
+        },
+        {
+          "href": "/lexicon/panchendriya/",
+          "label": "Panchendriya: the five senses"
+        },
+        {
+          "href": "/lexicon/swasthya/",
+          "label": "Swasthya: health"
+        },
+        {
+          "href": "/lexicon/vikriti/",
+          "label": "Vikriti: the disorder"
+        },
+        {
+          "href": "/lexicon/lakshana/",
+          "label": "Lakshana: characteristic sign"
+        },
+        {
+          "href": "/lexicon/virya/",
+          "label": "Virya: potency"
+        },
+        {
+          "href": "/lexicon/kashaya/",
+          "label": "Kashaya rasa: the astringent taste"
+        },
+        {
+          "href": "/lexicon/ruksha/",
+          "label": "Ruksha: the dry quality"
+        },
+        {
+          "href": "/lexicon/khara/",
+          "label": "Khara: the rough quality"
+        },
+        {
+          "href": "/lexicon/vishada/",
+          "label": "Vishada: the clear, non-slimy quality"
+        },
+        {
+          "href": "/lexicon/shamana/",
+          "label": "Shamana: pacifying measures"
+        },
+        {
+          "href": "/lexicon/jala/",
+          "label": "Jala: the water element"
+        },
+        {
+          "href": "/lexicon/tantra-yukti/",
+          "label": "Tantrayukti: devices of a treatise"
+        }
+      ]
+    },
+    "guide": {
+      "heading": "Guides often looked up",
+      "items": [
+        {
+          "href": "/choosing/ayurvedic-weights-and-measures/",
+          "label": "Ayurvedic weights and measures: ratti, masha and tola in grams"
+        },
+        {
+          "href": "/concept/swasthya-definition/",
+          "label": "Swasthya: the Ayurvedic definition of health"
+        }
+      ]
+    }
+  }
+}

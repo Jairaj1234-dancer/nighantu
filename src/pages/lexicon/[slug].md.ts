@@ -37,7 +37,8 @@ export const GET: APIRoute = ({ props }) => {
 
   // Same opener as the HTML page: our own one-sentence meaning where WHO gives no quotable
   // description, with the classical passage it rests on (src/data/lexicon-meanings.json).
-  const own = !whoLead(r)?.description ? ((meanings as any).records?.[r.slug] ?? null) : null;
+  const meaningRec = (meanings as any).records?.[r.slug] ?? null;
+  const own = meaningRec && (!whoLead(r)?.description || meaningRec.lead === true) ? meaningRec : null;
   if (own) out.push(`${String(own.meaning).replace(/\.\s*$/, '')}${own.cite ? ` (${own.cite})` : ''}.`, '');
 
   if (distinct.length > 1) {

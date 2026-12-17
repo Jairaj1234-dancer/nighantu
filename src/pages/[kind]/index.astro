@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
+import FeaturedEntries from '../../components/FeaturedEntries.astro';
 import { SECTION_META, KINDS, initial } from '../../lib/collections';
 import { SITE_NAME, abs, rel } from '../../lib/site';
 import { TEXTS } from '../../lib/texts';
@@ -67,6 +68,7 @@ const jsonld = {
   <h1>{meta.label}</h1>
   <p class="lede">{meta.blurb}</p>
   <p><span class="pill">{count} entries</span></p>
+  {(kind === 'herb' || kind === 'formulation') && <FeaturedEntries groups={[kind]} />}
 
   {isHub ? (
     <>

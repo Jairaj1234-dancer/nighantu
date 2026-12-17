@@ -1,5 +1,6 @@
 ---
 import { SITE_NAME, PUBLISHER, STORE, abs, WIKIDATA_PUBLISHER, WIKIDATA_WORK } from '../lib/site';
+import metaOverrides from '../data/meta-overrides.json';
 
 interface Props {
   title: string;
@@ -7,7 +8,17 @@ interface Props {
   canonical: string;      // site-relative, e.g. /herb/ashwagandha/
   jsonld?: Record<string, unknown> | Record<string, unknown>[];
 }
-const { title, description, canonical, jsonld } = Astro.props;
+const { title: composedTitle, description: composedDescription, canonical, jsonld } = Astro.props;
+
+/**
+ * Hand-written title and description for a page, from src/data/meta-overrides.json, keyed by the
+ * page path. The template-composed pair is the default; an entry here replaces both, so a page
+ * whose name readers know in English or Hindi can lead with that name. Each entry is written only
+ * from facts the page itself states and sources.
+ */
+const metaOverride = (metaOverrides as any).records?.[canonical] ?? null;
+const title = metaOverride?.title ?? composedTitle;
+const description = metaOverride?.description ?? composedDescription;
 
 /**
  * Drop the site-name suffix from a title that is too long to survive a result page.

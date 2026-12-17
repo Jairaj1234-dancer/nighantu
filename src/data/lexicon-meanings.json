@@ -1794,6 +1794,41 @@
     "vatakantaka": {
       "meaning": "Vātakaṇṭaka, in Suśruta's account, is pain caused by vāta when the foot has been set down unevenly; it sits in the ankle. Vāgbhaṭa adds that it may also follow exertion and places it at the gulpha, the ankle.",
       "cite": "Sushruta Samhita, Nidanasthana 1"
+    },
+    "panchendriya": {
+      "meaning": "Panchendriya means the five senses: the faculties of sight, hearing, smell, taste and touch (cakshus, shrotra, ghrana, rasana and sparshana), which Charaka counts apart from the mind, manas.",
+      "cite": "Charaka Samhita, Sutrasthana 8",
+      "lead": true
+    },
+    "ruksha": {
+      "meaning": "Ruksha means dry: the quality that heads Charaka's list of the qualities of vata, and in Sushruta the opposite of unctuous (snigdha).",
+      "cite": "Charaka Samhita, Sutrasthana 1",
+      "lead": true
+    },
+    "shamana": {
+      "meaning": "Shamana means pacifying: medicine that brings the doshas back towards balance without expelling them or stirring them up, the counterpart of shodhana (purification).",
+      "cite": "Ashtanga Hridaya, Sutrasthana 14",
+      "lead": true
+    },
+    "vikriti": {
+      "meaning": "Vikriti means the disorder itself: Charaka equates it with vikara, morbid change, and examines it through cause, dosha, affected tissue, constitution, place, time, strength and signs.",
+      "cite": "Charaka Samhita, Vimanasthana 8",
+      "lead": true
+    },
+    "apathya": {
+      "meaning": "Apathya means unwholesome: diet and conduct that do not suit a person, the opposite of pathya, and in Charaka relative to quantity, time, method, place, body and dosha.",
+      "cite": "Charaka Samhita, Sutrasthana 25",
+      "lead": true
+    },
+    "jala": {
+      "meaning": "Jala means water, one of the five great elements (mahabhuta); Charaka describes the substances in which it predominates as liquid, unctuous, cold and soft.",
+      "cite": "Charaka Samhita, Sutrasthana 26",
+      "lead": true
+    },
+    "tantra-yukti": {
+      "meaning": "Tantrayukti means the devices for composing and reading a technical treatise: Sushruta names thirty-two and says they serve to refute an opponent and establish one's own position.",
+      "cite": "Sushruta Samhita, Uttaratantra LXV",
+      "lead": true
     }
   }
 }

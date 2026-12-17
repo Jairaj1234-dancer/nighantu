@@ -1,0 +1,23 @@
+---
+/**
+ * Entries readers look up often, with link text that says what each page is (the Sanskrit name,
+ * the common English or Hindi name and the identity the page gives). Data: src/data/featured-entries.json.
+ * With `groups`, only those groups are shown, so a section front page lists its own entries.
+ */
+import featured from '../data/featured-entries.json';
+import { rel } from '../lib/site';
+
+interface Props { groups?: string[]; level?: 'h2' | 'h3' }
+const { groups, level = 'h2' } = Astro.props;
+const all = (featured as any).groups as Record<string, { heading: string; items: { href: string; label: string }[] }>;
+const keys = (groups ?? Object.keys(all)).filter((k) => all[k]);
+const Heading = level;
+---
+{keys.map((k) => (
+  <section class="featured-entries">
+    <Heading>{all[k].heading}</Heading>
+    <ul class="featured-list" style="columns: 2 18rem; padding-left: 1.1rem;">
+      {all[k].items.map((it) => <li style="break-inside: avoid; margin: 0 0 .3rem;"><a href={rel(it.href)}>{it.label}</a></li>)}
+    </ul>
+  </section>
+))}

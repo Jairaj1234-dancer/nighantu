@@ -1,0 +1,185 @@
+{
+  "description": "Hand-written <title> and meta description for individual pages, keyed by the page path. An entry here wins over the title and description the page template composes. Write each only from facts the page itself states and sources; keep titles within 60 characters and descriptions within 155.",
+  "records": {
+    "/": {
+      "title": "Age Ayurveda Nighantu: Ayurvedic Herbs, Formulations, Terms",
+      "description": "A referenced nighantu, the classical Ayurvedic lexicon of medicinal substances: herbs, formulations and terms with classical and pharmacopoeia sources."
+    },
+    "/formulation/phala-ghrita/": {
+      "title": "Phala Ghrita: Ingredients and Dose (Ayurvedic Formulary)",
+      "description": "Phala Ghrita is a classical medicated ghee from the Ashtanga Hridaya. Its 21 ingredients, quantities and dose as the formulary prints them."
+    },
+    "/formulation/amrita-ghrita/": {
+      "title": "Amrita Ghrita: Ingredients (Ayurvedic Formulary of India)",
+      "description": "Amrita Ghrita is a classical medicated ghee made with Amrita (Guduchi), from the Chakradatta. Its ingredients and quantities as the formulary prints them."
+    },
+    "/concept/swasthya-definition/": {
+      "title": "Swasthya: The Ayurvedic Definition of Health",
+      "description": "Ayurveda defines health (swasthya) as balanced doshas, agni, tissues and wastes with a clear self, senses and mind (Sushruta Samhita, Sutrasthana 15)."
+    },
+    "/herb/saptamrit-lauh/": {
+      "title": "Saptamrit Lauh: Ingredients (Ayurvedic Formulary of India)",
+      "description": "Saptamrit Lauh is iron bhasma with yashtimadhu, haritaki, bibhitaka and amalaki, as the Ayurvedic Formulary of India (Part I, entry 21:11) lists it."
+    },
+    "/formulation/abhayarishta/": {
+      "title": "Abhayarishta: Ingredients and Dose (Ayurvedic Formulary)",
+      "description": "Abhayarishta is a classical fermented arishta from the Bhaisajyaratnavali. Its 16 ingredients, quantities and dose as the formulary prints them."
+    },
+    "/herb/kalmegh/": {
+      "title": "Kalmegh (Hara Chirayata): Andrographis paniculata",
+      "description": "Kalmegh is Andrographis paniculata, called hara chirayata in Hindi and bhunimba in Sanskrit. Its names, identity, dose forms and WHO monograph."
+    },
+    "/formulation/dashamoola-katutraya-kashayam/": {
+      "title": "Dashamoola Katutraya Kashayam: Ingredients and Dose",
+      "description": "A classical decoction of the ten dashamula roots with katutraya and vrsa, from the Sahasrayoga. All 14 ingredients and the formulary dose."
+    },
+    "/choosing/ayurvedic-weights-and-measures/": {
+      "title": "Ayurvedic Weights and Measures: Ratti, Masha, Tola in Grams",
+      "description": "1 ratti is 125 mg, 1 masha 1 g, 1 tola 12 g, 1 pala 48 g and 1 prastha 768 g in the Ayurvedic Formulary of India. The full chain of classical units."
+    },
+    "/herb/bimbi/": {
+      "title": "Bimbi (Ivy Gourd, Kundru): Coccinia grandis in Ayurveda",
+      "description": "Bimbi is ivy gourd (kundru in Hindi), Coccinia grandis. Its Ayurvedic Pharmacopoeia monographs, rasa, guna, virya and vipaka, names and dose."
+    },
+    "/herb/bakuchi/": {
+      "title": "Bakuchi (Babchi): Psoralea corylifolia in Ayurveda",
+      "description": "Bakuchi (babchi in Hindi) is the fruit of Psoralea corylifolia. Its Ayurvedic Pharmacopoeia rasa, guna, virya and vipaka, Sanskrit names and dose."
+    },
+    "/formulation/rohitakarishta/": {
+      "title": "Rohitakarishta: Ingredients (Ayurvedic Formulary of India)",
+      "description": "Rohitakarishta is a classical fermented arishta made with rohitaka, from the Bhaisajyaratnavali. Its 15 ingredients and quantities, as printed."
+    },
+    "/herb/kasheruka/": {
+      "title": "Kasheruka (Water Chestnut): Scirpus kysoor in Ayurveda",
+      "description": "Kasheruka is the rhizome of Scirpus kysoor, called water chestnut in the Ayurvedic Pharmacopoeia. Its rasa, guna, virya, vipaka and dose."
+    },
+    "/herb/ksheera/": {
+      "title": "Ksheera (Milk) in Ayurveda: Food and Medicine Vehicle",
+      "description": "Ksheera is milk, chiefly cow's milk (go-ksheera) here: its use as an anupana vehicle and in ksheera paka, its constituents, cautions and dose forms."
+    },
+    "/herb/madhuka-pushpa/": {
+      "title": "Madhuka Pushpa (Mahua Flower): Madhuca longifolia",
+      "description": "Madhuka pushpa is the flower of the mahua tree, Madhuca longifolia (Madhuca indica), per the Ayurvedic Pharmacopoeia. Its names, properties and dose."
+    },
+    "/formulation/bilwadi-leha/": {
+      "title": "Bilwadi Leha: Ingredients (Ayurvedic Formulary of India)",
+      "description": "Bilwadi Leha is a classical avaleha (herbal confection) made with bilva, from the Sahasrayoga. Its 12 ingredients and quantities, as printed."
+    },
+    "/herb/kadamba/": {
+      "title": "Kadamba Tree (Neolamarckia cadamba) in Ayurveda",
+      "description": "Kadamba is Neolamarckia cadamba (Anthocephalus cadamba), also called nipa and haripriya. Its Ayurvedic Pharmacopoeia stem bark monograph, names and dose."
+    },
+    "/lexicon/panchendriya/": {
+      "title": "Panchendriya: The Five Senses in Ayurveda, Meaning",
+      "description": "Panchendriya means the five senses: sight, hearing, smell, taste and touch. Charaka's account, the WHO sensory-faculty entry (ITA-3.10.4) and translations."
+    },
+    "/lexicon/kashaya/": {
+      "title": "Kashaya Rasa: Astringent Taste in Ayurveda, Meaning",
+      "description": "Kashaya is the astringent taste, the sixth of the six rasas, drying and binding and made mainly of air and earth (Charaka Samhita, Sutrasthana 26)."
+    },
+    "/lexicon/vishada/": {
+      "title": "Vishada Guna Meaning in Ayurveda: Clear, Non-Slimy",
+      "description": "Vishada means clear or non-slimy, one of the twenty physical qualities (gunas), paired with slimy (picchila) and a quality of vata in Charaka."
+    },
+    "/herb/kadali/": {
+      "title": "Kadali (Banana, Kela): Musa paradisiaca in Ayurveda",
+      "description": "Kadali is banana (kela in Hindi), Musa paradisiaca. Ayurvedic Pharmacopoeia monographs on its rhizome and flower: rasa, guna, virya, vipaka and names."
+    },
+    "/herb/javitri/": {
+      "title": "Javitri (Mace): Myristica fragrans in Ayurveda",
+      "description": "Javitri is mace, the spice from Myristica fragrans, the tree that also gives nutmeg; also called jati and jatipatri. Properties and dose forms."
+    },
+    "/herb/tumburu/": {
+      "title": "Tumburu (Nepali Dhaniya): Zanthoxylum armatum Fruit",
+      "description": "Tumburu is the fruit of Zanthoxylum armatum, Nepali dhaniya or tejbal in Hindi. Its Ayurvedic Pharmacopoeia rasa, guna, virya, vipaka and names."
+    },
+    "/formulation/sahacharadi-thailam/": {
+      "title": "Sahacharadi Thailam: Ingredients and Dose (Formulary)",
+      "description": "Sahacharadi Thailam is a classical medicated oil from the Ashtanga Hridaya. Its 33 ingredients, quantities and dose as the formulary prints them."
+    },
+    "/herb/mulaka/": {
+      "title": "Mulaka (Radish, Muli): Raphanus sativus in Ayurveda",
+      "description": "Mulaka is radish (muli in Hindi), Raphanus sativus. Ayurvedic Pharmacopoeia monographs on its whole plant, root and seed, with names and properties."
+    },
+    "/lexicon/khara/": {
+      "title": "Khara Guna Meaning in Ayurveda: Rough Quality",
+      "description": "Khara means rough, one of the twenty physical qualities (gunas), paired with smooth (shlakshna) and a quality of vata (Charaka Samhita, Sutrasthana 1)."
+    },
+    "/formulation/trikatu-churna/": {
+      "title": "Trikatu Churna: Ingredients and Dose (Ayurvedic Formulary)",
+      "description": "Trikatu Churna is pippali, marica and sunthi, one part each, from the Bhaisajyaratnavali. Ingredients and dose as the formulary prints them."
+    },
+    "/formulation/chandraprabha-vati/": {
+      "title": "Chandraprabha Vati: 37 Ingredients (Ayurvedic Formulary)",
+      "description": "Chandraprabha Vati is a classical tablet from the Sharngadhara Samhita. All 37 ingredients with quantities as the Ayurvedic Formulary of India prints them."
+    },
+    "/herb/nili/": {
+      "title": "Nili (Indigo Plant): Indigofera tinctoria in Ayurveda",
+      "description": "Nili is the indigo plant (nil in Hindi), Indigofera tinctoria. Ayurvedic Pharmacopoeia monographs on its leaf and whole plant: rasa, guna, virya, vipaka."
+    },
+    "/lexicon/ruksha/": {
+      "title": "Ruksha Guna Meaning in Ayurveda: Dryness",
+      "description": "Ruksha means dry, the first of Charaka's qualities of vata and in Sushruta the opposite of snigdha. WHO term ITA-1.9.4.2.9 and classical sources."
+    },
+    "/lexicon/shamana/": {
+      "title": "Shamana in Ayurveda: Meaning of Pacifying Measures",
+      "description": "Shamana means pacifying measures that bring the doshas back towards balance without expelling them, beside shodhana. WHO entry ITA-6.2.6.5 and sources."
+    },
+    "/lexicon/pathya/": {
+      "title": "Pathya Meaning in English: Wholesome Diet in Ayurveda",
+      "description": "Pathya means wholesome: diet and conduct that do not harm the body's channels, judged by quantity, time, method, place, body and dosha (Charaka Samhita)."
+    },
+    "/herb/lasuna/": {
+      "title": "Lasuna (Garlic, Lahsun): Allium sativum in Ayurveda",
+      "description": "Lasuna is garlic, the bulb of Allium sativum. Its Ayurvedic Pharmacopoeia rasa, guna, virya and vipaka, Sanskrit names such as rasona and WHO monograph."
+    },
+    "/herb/jayapala/": {
+      "title": "Jayapala (Jamalgota, Croton Seed): Croton tiglium",
+      "description": "Jayapala is the seed of Croton tiglium, jamalgota in Hindi and croton in English. Its Ayurvedic Pharmacopoeia rasa, guna, virya, vipaka and names."
+    },
+    "/herb/badara/": {
+      "title": "Badara (Ber, Jujube): Ziziphus mauritiana in Ayurveda",
+      "description": "Badara is the jujube or ber fruit of Ziziphus mauritiana (kola in Sanskrit). Its Ayurvedic Pharmacopoeia rasa, guna, virya, vipaka, names and dose."
+    },
+    "/lexicon/vikriti/": {
+      "title": "Vikriti Meaning in English: Disorder in Ayurveda",
+      "description": "Vikriti means the disorder itself, which Charaka examines through cause, dosha, tissue, constitution, place, time, strength and signs. WHO term ITA-4.8.18."
+    },
+    "/lexicon/lakshana/": {
+      "title": "Lakshana Meaning in Ayurveda: Characteristic Sign",
+      "description": "Lakshana means a characteristic sign: the classical word for the features by which a disease or state is recognised (Charaka Samhita, Nidanasthana 1)."
+    },
+    "/lexicon/virya/": {
+      "title": "Virya Meaning in English: Potency in Ayurveda",
+      "description": "Virya is the potency of a substance, the property through which it acts. Charaka gives an eightfold and a twofold (hot or cold) account (Sutrasthana 26)."
+    },
+    "/lexicon/apathya/": {
+      "title": "Apathya Meaning: Unwholesome Diet and Conduct in Ayurveda",
+      "description": "Apathya means unwholesome diet and conduct, the opposite of pathya, judged by quantity, time, place, body and dosha (Charaka). WHO term ITA-8.1.4."
+    },
+    "/formulation/triphala-churna/": {
+      "title": "Triphala Churna: Ingredients and Dose (Ayurvedic Formulary)",
+      "description": "Triphala Churna is haritaki, bibhitaka and amalaki, one part each, from the Bhavaprakasha. Ingredients and dose as the formulary prints them."
+    },
+    "/herb/shallaki/": {
+      "title": "Shallaki (Salar, Kunduru): Boswellia serrata Gum Resin",
+      "description": "Shallaki is the gum resin of Boswellia serrata, kunduru in Sanskrit and salar in Hindi. Its Pharmacopoeia rasa, guna, virya, vipaka and WHO monograph."
+    },
+    "/herb/kutaj/": {
+      "title": "Kutaj (Kurchi): Holarrhena pubescens Bark in Ayurveda",
+      "description": "Kutaj is the stem bark of Holarrhena pubescens (Holarrhena antidysenterica), kurchi in Hindi. Its Pharmacopoeia rasa, guna, virya, vipaka and names."
+    },
+    "/lexicon/jala/": {
+      "title": "Jala Mahabhuta: Water Element in Ayurveda, Meaning",
+      "description": "Jala means water, one of the five great elements (mahabhuta); in Charaka, watery substances are liquid, unctuous, cold and soft. WHO term ITA-1.9.3.1.6."
+    },
+    "/lexicon/swasthya/": {
+      "title": "Swasthya Meaning in English: Health in Ayurveda",
+      "description": "Swasthya means health. Protecting it in the healthy is the first of Ayurveda's two aims in Charaka, the second being relief of the ill (Sutrasthana 30)."
+    },
+    "/lexicon/tantra-yukti/": {
+      "title": "Tantrayukti: Devices of Ayurvedic Treatises, Meaning",
+      "description": "Tantrayukti means the devices for composing and reading a technical treatise; Sushruta names 32. WHO term ITA-1.6.1 and classical sources."
+    }
+  }
+}

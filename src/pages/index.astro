@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import FeaturedEntries from '../components/FeaturedEntries.astro';
 import { KINDS, SECTION_META } from '../lib/collections';
 import { SITE_NAME, PUBLISHER, STORE, TAGLINE, abs, rel, WIKIDATA_PUBLISHER, datasetIdentity } from '../lib/site';
 
@@ -113,6 +114,9 @@ const jsonld = [
       <p>{glossaryTotal} short definitions for compounds, plant families and pharmacology terms.</p>
     </li>
   </ul>
+
+  <h2>Often looked up</h2>
+  <FeaturedEntries level="h3" />
 
   <h2>Guides</h2>
   <ul class="grid">

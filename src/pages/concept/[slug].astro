@@ -131,13 +131,15 @@ if ((r.contested ?? []).length) {
 ---
 <Page title={title} description={description} canonical={canonical} updated={updated}
   trail={[{ label: 'Concepts', href: '/concept/' }, { label: r.title }]} jsonld={jsonld}>
+  {r.summaryFirst && r.summary && <p class="answer"><CsoText t={r.summary} from="src/data/concepts.json" id={r.slug} /></p>}
+
   {r.evidenceState && (
-    <p class="answer">
+    <p class={r.summaryFirst ? undefined : 'answer'}>
       <strong>How much weight this concept bears.</strong> <CsoText t={r.evidenceState} from="src/data/concepts.json" id={r.slug} />
     </p>
   )}
 
-  {r.summary && <p class="lede"><CsoText t={r.summary} from="src/data/concepts.json" id={r.slug} /></p>}
+  {!r.summaryFirst && r.summary && <p class="lede"><CsoText t={r.summary} from="src/data/concepts.json" id={r.slug} /></p>}
 
   {r.slug === 'tridosha-theory' && (
     <p>

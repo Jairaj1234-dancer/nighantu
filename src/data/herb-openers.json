@@ -1013,7 +1013,7 @@
    ]
   },
   "badara": {
-   "answer": "Badara (Kola in Sanskrit, jujube in English) is the fruit pulp of Ziziphus mauritiana, family Rhamnaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as sweet, sour and astringent (Madhura, Amla, Kashaya rasa), heavy and unctuous (Guru, Snigdha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Badarah.",
+   "answer": "Badara (Kola in Sanskrit, jujube in English, ber in Hindi) is the fruit pulp of Ziziphus mauritiana, family Rhamnaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. III). The Pharmacopoeia records it as sweet, sour and astringent (Madhura, Amla, Kashaya rasa), heavy and unctuous (Guru, Snigdha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Badarah.",
    "basis": "api-identity",
    "api": {
     "volume": "III",
@@ -1047,7 +1047,7 @@
    "english": "jujube"
   },
   "bakuchi": {
-   "answer": "Bakuchi is the fruit of Psoralea corylifolia, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and pungent (Tikta, Katu rasa), dry (Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Avalguja.",
+   "answer": "Bakuchi (babchi in Hindi) is the fruit of Psoralea corylifolia, family Fabaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and pungent (Tikta, Katu rasa), dry (Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Avalguja.",
    "basis": "api-identity",
    "api": {
     "volume": "I",
@@ -3403,7 +3403,7 @@
    ]
   },
   "jayapala": {
-   "answer": "Jayapala is the seed of Croton tiglium, family Euphorbiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as sweet (Madhura rasa), heavy and unctuous (Guru, Snigdha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Mukula and Jamalgota in Hindi.",
+   "answer": "Jayapala (jamalgota in Hindi, croton in English) is the seed of Croton tiglium, family Euphorbiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as sweet (Madhura rasa), heavy and unctuous (Guru, Snigdha guna), cold in potency (Shita virya) and sweet after digestion (Madhura vipaka). It is also called Mukula.",
    "basis": "api-identity",
    "api": {
     "volume": "II",
@@ -3424,15 +3424,15 @@
    },
    "who": [],
    "alsoCalled": [
-    "Mukula",
-    "Jamalgota in Hindi"
+    "Mukula"
    ],
    "apiCited": [
     {
      "volume": "II",
      "part": "seed"
     }
-   ]
+   ],
+   "english": "croton"
   },
   "jeeraka": {
    "answer": "Jeeraka (Svetajiraka in Sanskrit) is the fruit of Cuminum cyminum, family Apiaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as pungent (Katu rasa), light, dry and sharp (Laghu, Ruksha, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Jirakam.",
@@ -4602,7 +4602,7 @@
    ]
   },
   "kutaj": {
-   "answer": "Kutaj is the stem bark of Holarrhena pubescens (older name Holarrhena antidysenterica), family Apocynaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and astringent (Tikta, Kashaya rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Imdrayava.",
+   "answer": "Kutaj (kurchi in Hindi) is the stem bark of Holarrhena pubescens (older name Holarrhena antidysenterica), family Apocynaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. I). The Pharmacopoeia records it as bitter and astringent (Tikta, Kashaya rasa), light and dry (Laghu, Ruksha guna), cold in potency (Shita virya) and pungent after digestion (Katu vipaka). It is also called Imdrayava.",
    "basis": "api-identity",
    "api": {
     "volume": "I",
@@ -4922,7 +4922,7 @@
    ]
   },
   "madhuka-pushpa": {
-   "answer": "Madhuka Pushpa is the flower of Madhuca longifolia (older name Madhuca indica), family Sapotaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). It is also called Gudapuspam.",
+   "answer": "Madhuka Pushpa (the mahua flower, mahua in Hindi) is the flower of Madhuca longifolia (older name Madhuca indica), family Sapotaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). It is also called Gudapuspam.",
    "basis": "api-identity",
    "api": {
     "volume": "II",
@@ -5354,7 +5354,7 @@
    ]
   },
   "mulaka": {
-   "answer": "Mulaka is Raphanus sativus, family Brassicaceae; the Ayurvedic Pharmacopoeia of India has monographs on its whole plant (Part I, Vol. II), root (Vol. II) and seed (Vol. III). It is also called Mulakam.",
+   "answer": "Mulaka (radish in English, muli in Hindi) is Raphanus sativus, family Brassicaceae; the Ayurvedic Pharmacopoeia of India has monographs on its whole plant (Part I, Vol. II), root (Vol. II) and seed (Vol. III). It is also called Mulakam.",
    "basis": "api-identity",
    "api": {
     "volume": "II",
@@ -5379,7 +5379,8 @@
      "volume": "III",
      "part": "seed"
     }
-   ]
+   ],
+   "english": "radish"
   },
   "murva": {
    "answer": "Murva is the root of Marsdenia tenacissima, family Asclepiadaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. II). The Pharmacopoeia records it as sweet and bitter (Madhura, Tikta rasa), heavy and mobile (Guru, Sara guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). It is also called Madhurasa.",
@@ -5598,7 +5599,7 @@
    "alsoCalled": []
   },
   "nili": {
-   "answer": "Nili is Indigofera tinctoria, family Fabaceae; the Ayurvedic Pharmacopoeia of India has monographs on its leaf (Part I, Vol. II) and whole plant (Vol. III). The Pharmacopoeia records the leaf as bitter and pungent (Tikta, Katu rasa), mobile (Sara guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Kalkesi.",
+   "answer": "Nili (the indigo plant, nil in Hindi) is Indigofera tinctoria, family Fabaceae; the Ayurvedic Pharmacopoeia of India has monographs on its leaf (Part I, Vol. II) and whole plant (Vol. III). The Pharmacopoeia records the leaf as bitter and pungent (Tikta, Katu rasa), mobile (Sara guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Kalkesi.",
    "basis": "api-identity",
    "api": {
     "volume": "II",
@@ -7000,7 +7001,7 @@
    ]
   },
   "shallaki": {
-   "answer": "Shallaki (Kunduru in Sanskrit) is the gum resin (exudate) of Boswellia serrata, family Burseraceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as sweet, pungent and bitter (Madhura, Katu, Tikta rasa), heavy, sharp and unctuous (Guru, Tikshna, Snigdha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). WHO publishes a monograph on it (Gummi Boswellii, WHO monographs on selected medicinal plants, Vol. 4).",
+   "answer": "Shallaki (Kunduru in Sanskrit, salar in Hindi) is the gum resin (exudate) of Boswellia serrata, family Burseraceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as sweet, pungent and bitter (Madhura, Katu, Tikta rasa), heavy, sharp and unctuous (Guru, Tikshna, Snigdha guna), hot in potency (Ushna virya) and sweet after digestion (Madhura vipaka). WHO publishes a monograph on it (Gummi Boswellii, WHO monographs on selected medicinal plants, Vol. 4).",
    "basis": "api-identity",
    "api": {
     "volume": "IV",
@@ -7784,7 +7785,7 @@
    ]
   },
   "tumburu": {
-   "answer": "Tumburu is the fruit of Zanthoxylum armatum, family Rutaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), light, dry and sharp (Laghu, Ruksha, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Tejohva.",
+   "answer": "Tumburu (Nepali dhaniya or tejbal in Hindi) is the fruit of Zanthoxylum armatum, family Rutaceae (Ayurvedic Pharmacopoeia of India, Part I, Vol. IV). The Pharmacopoeia records it as pungent and bitter (Katu, Tikta rasa), light, dry and sharp (Laghu, Ruksha, Tikshna guna), hot in potency (Ushna virya) and pungent after digestion (Katu vipaka). It is also called Tejohva.",
    "basis": "api-identity",
    "api": {
     "volume": "IV",

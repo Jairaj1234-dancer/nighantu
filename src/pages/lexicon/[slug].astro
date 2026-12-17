@@ -89,7 +89,10 @@ const whoPlain = who
  * names the classical passage it rests on, which is one of the passages already listed and checked
  * on this page; scripts/check-lexicon-meanings.mjs refuses any entry whose citation is not.
  */
-const own = !who?.description ? ((meanings as any).records?.[r.slug] ?? null) : null;
+// A meaning marked `lead` opens the page even where the WHO entry has a description, which then
+// follows as the second paragraph, quoted and attributed as before.
+const meaningRec = (meanings as any).records?.[r.slug] ?? null;
+const own = meaningRec && (!who?.description || meaningRec.lead === true) ? meaningRec : null;
 const ownText = own
   ? `${String(own.meaning).replace(/\.\s*$/, '')}${own.cite ? ` (${own.cite})` : ''}.`
   : null;

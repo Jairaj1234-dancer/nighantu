@@ -9524,6 +9524,7 @@
     },
     {
       "slug": "swasthya-definition",
+      "summaryFirst": true,
       "title": "Swasthya: the Ayurvedic definition of health",
       "domain": "health-and-physiology",
       "domainGroup": "physiology",
