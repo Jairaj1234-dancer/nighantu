@@ -4029,12 +4029,12 @@
     "value": {
      "text": "Rāja Nighaṇṭu",
      "place": "Śatāhvādi varga (4)",
-     "verses": "176",
+     "verses": "176-177",
      "numbering": "DCS",
      "href": "/text/raja-nighantu/satahvadi/"
     },
     "src": "dcs",
-    "loc": "RājNigh, Śatāhvādi varga, counters 176"
+    "loc": "RājNigh, Śatāhvādi varga, counters 176-177"
    },
    {
     "field": "locator",
@@ -25577,11 +25577,11 @@
     "value": {
      "text": "Dhanvantari Nighaṇṭu",
      "place": "chapter 1",
-     "verses": "230-231",
+     "verses": "230-232, first line of 232",
      "numbering": "DCS"
     },
     "src": "dcs",
-    "loc": "DhanvNigh, 1, counters 230-231"
+    "loc": "DhanvNigh, 1, counters 230-232 (first line of 232)"
    },
    {
     "field": "acceptedName",
@@ -26305,11 +26305,11 @@
     "value": {
      "text": "Dhanvantari Nighaṇṭu",
      "place": "chapter 1",
-     "verses": "145-146",
+     "verses": "145-147, first line of 147",
      "numbering": "DCS"
     },
     "src": "dcs",
-    "loc": "DhanvNigh, 1, counters 145-146"
+    "loc": "DhanvNigh, 1, counters 145-147 (first line of 147)"
    },
    {
     "field": "acceptedName",

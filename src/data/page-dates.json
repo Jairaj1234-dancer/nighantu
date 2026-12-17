@@ -3189,7 +3189,7 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "95b3e122394ddbd0",
+    "hash": "97a71852ac245435",
     "published": "2026-09-09",
     "modified": "2026-12-17"
   },
@@ -3269,9 +3269,9 @@
     "render": "be69e736e5ecaee9"
   },
   "herb/ajagandha": {
-    "hash": "888a73f85d4348a5",
+    "hash": "d41fecfc4ff1610a",
     "published": "2026-12-13",
-    "modified": "2026-12-13"
+    "modified": "2026-12-17"
   },
   "herb/ajmoda": {
     "hash": "e919377e1c5902f8",
@@ -4993,7 +4993,7 @@
     "modified": "2026-12-13"
   },
   "herb/kshiravidari": {
-    "hash": "b319e1e8d7a1db42",
+    "hash": "eabc463e8fdd1709",
     "published": "2026-12-17",
     "modified": "2026-12-17"
   },
@@ -6311,7 +6311,7 @@
     "modified": "2026-12-13"
   },
   "herb/snuhi": {
-    "hash": "99848e015640913c",
+    "hash": "4d9272b6679f5675",
     "published": "2026-12-17",
     "modified": "2026-12-17"
   },
@@ -32119,9 +32119,9 @@
     "modified": "2026-12-13"
   },
   "text/raja-nighantu": {
-    "hash": "c7f24673c6874692",
+    "hash": "393889a14faeae45",
     "published": "2026-12-12",
-    "modified": "2026-12-12"
+    "modified": "2026-12-17"
   },
   "text/raja-nighantu/amradi": {
     "hash": "c4feef0e173c1cb1",
@@ -32134,9 +32134,9 @@
     "modified": "2026-12-12"
   },
   "text/raja-nighantu/candanadi": {
-    "hash": "2451d294cb23dc30",
+    "hash": "9c9572c4e30df100",
     "published": "2026-12-12",
-    "modified": "2026-12-12"
+    "modified": "2026-12-17"
   },
   "text/raja-nighantu/dharanyadi": {
     "hash": "ad5e1c3015f77600",
@@ -32154,14 +32154,14 @@
     "modified": "2026-12-12"
   },
   "text/raja-nighantu/karaviradi": {
-    "hash": "a4e2ac371c3e5404",
+    "hash": "022b5f06bb198c1a",
     "published": "2026-12-12",
-    "modified": "2026-12-12"
+    "modified": "2026-12-17"
   },
   "text/raja-nighantu/ksiradi": {
-    "hash": "eab47730968119a9",
+    "hash": "8d68c9563f4fc90e",
     "published": "2026-12-12",
-    "modified": "2026-12-12"
+    "modified": "2026-12-17"
   },
   "text/raja-nighantu/mamsadi": {
     "hash": "f300cf6e88ef5593",
@@ -32219,9 +32219,9 @@
     "modified": "2026-12-12"
   },
   "text/raja-nighantu/satahvadi": {
-    "hash": "a733a254028ccf58",
+    "hash": "c30d5da4b1bcda61",
     "published": "2026-12-12",
-    "modified": "2026-12-12"
+    "modified": "2026-12-17"
   },
   "text/raja-nighantu/sattvadi": {
     "hash": "ddaa735d95d4fe96",
