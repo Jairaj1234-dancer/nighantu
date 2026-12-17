@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { practices, urlOf, cityOf, localityOf, summaryOf, longDate, placeOf } from '../../../../lib/practitioners';
+import { practices, urlOf, cityOf, localityOf, summaryOf, longDate, addressOf, mapHrefOf, sourceHostsOf } from '../../../../lib/practitioners';
 import { abs, PUBLISHER } from '../../../../lib/site';
 
 /**
@@ -11,7 +11,7 @@ export function getStaticPaths() {
   return practices.map((p) => ({ params: { city: cityOf(p), locality: localityOf(p), practice: p.id }, props: { p } }));
 }
 
-const FIELD: Record<string, string> = { practiceName: 'Practice name', practitioners: 'Practitioners', address: 'Address', phone: 'Phone' };
+const FIELD: Record<string, string> = { practiceName: 'Practice name', practitioners: 'Practitioners', address: 'Address', phone: 'Phone', hours: 'Timings', services: 'Services' };
 
 export const GET: APIRoute = ({ props }) => {
   const { p } = props as { p: any };
@@ -23,19 +23,22 @@ export const GET: APIRoute = ({ props }) => {
     '',
     `> ${summaryOf(p)}`,
     '',
-    '## Listing',
+    '## Address, phone and timings',
     '',
-    ...p.practitioners.map((d: any) => `- **Practitioner:** ${d.name}${d.qualification ? `, ${d.qualification}` : ''}${d.registration ? `, registration ${d.registration.number}` : ''}`),
-    `- **Address:** ${p.address.line}, ${placeOf(p)} ${p.address.pin}`,
-    `- **Phone:** ${p.phone.join(', ')}`,
+    `- **Address:** ${addressOf(p)} ([search this address on Google Maps](${mapHrefOf(p)}))`,
+    ...(p.phone.length ? [`- **Phone:** ${p.phone.join(', ')}`] : []),
     ...(p.website ? [`- **Website:** ${p.website}`] : []),
     ...(p.email ? [`- **Email:** ${p.email}`] : []),
-    ...(p.hours ? [`- **Hours, as published:** ${p.hours}`] : []),
+    ...(p.hours ? [`- **Timings, as published:** ${p.hours} (please call to confirm before you visit)`] : []),
+    ...p.practitioners.map((d: any) => `- **Doctor:** ${d.name}${d.qualification ? `, ${d.qualification}` : ''}${d.registration ? `, registration ${d.registration.number}` : ''}`),
     ...(p.services?.length ? [`- **Services, as published:** ${p.services.join(', ')}`] : []),
+    '',
+    `Details last checked ${longDate(p.checkedOn)}${sourceHostsOf(p).length ? ` from ${sourceHostsOf(p).join(', ')}` : ''}.`,
     '',
     '## Where each detail comes from',
     '',
     ...Object.entries(p.sources).filter(([k]) => FIELD[k]).map(([k, u]) => `- ${FIELD[k]}: ${u}`),
+    ...(p.hours && !p.sources?.hours ? ['- Timings: read with the other details from the sources above, on the date checked'] : []),
     '',
     `Checked ${longDate(p.checkedOn)}. A listing is not an endorsement or a referral; ${PUBLISHER} has no arrangement with this practice.`,
     '',

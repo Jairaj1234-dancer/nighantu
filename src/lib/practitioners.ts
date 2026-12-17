@@ -134,3 +134,85 @@ export function states() {
   }
   return [...byState.values()].sort((a, b) => a.name.localeCompare(b.name));
 }
+
+/**
+ * THE CONTACT DETAILS A READER COMES FOR, stated once here so the page, its title, its description,
+ * its structured data and its Markdown twin all name the same fields. Each helper reads only what the
+ * record holds: a field the record does not have is left out, never filled in or estimated.
+ */
+
+/**
+ * The schema.org type, read from the practice's own name. "Hospital" in the name makes it a Hospital,
+ * "College" (or Mahavidyalaya, Vidyapeeth, University) a CollegeOrUniversity, and a teaching hospital
+ * that names both is both. A college the address merely stands near ("Near WIT College") is not one.
+ */
+export function schemaTypeOf(p: Practice): string | string[] {
+  const n = p.practiceName.replace(/\b(near|opp\.?|opposite|behind|beside)\b[^,)]*/gi, '');
+  const college = /\b(college|mahavidyalaya|vidyapeeth|vidyapith|university|vishwavidyalaya)\b/i.test(n);
+  const hospital = /\b(hospitals?|rugnalaya|arogyashala)\b/i.test(n);
+  if (college && hospital) return ['Hospital', 'CollegeOrUniversity'];
+  if (college) return 'CollegeOrUniversity';
+  if (hospital) return 'Hospital';
+  return 'MedicalClinic';
+}
+
+/** One line for the address as held, for the page and for a map search. */
+export function addressOf(p: Practice) {
+  const said = new Set(p.address.line.split(',').map((x) => x.trim().toLowerCase()));
+  const place = [p.address.locality, p.address.city, stateOf(p)].filter((x, i, a) => x && a.indexOf(x) === i && (i > 0 || !said.has(x.toLowerCase())));
+  return `${[p.address.line, ...place].join(', ')}${p.address.pin ? ` ${p.address.pin}` : ''}`;
+}
+
+/**
+ * A map search for the held name and address. It links out and copies nothing back: the place the map
+ * shows is the map's own reading of the address, which is why the link says what it searches for.
+ */
+export const mapHrefOf = (p: Practice) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${p.practiceName}, ${addressOf(p)}`)}`;
+
+const hostOf = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+
+/** The sites the four admitted fields were read from, most used first. */
+export function sourceHostsOf(p: Practice): string[] {
+  const n = new Map<string, number>();
+  for (const k of ['practiceName', 'practitioners', 'address', 'phone']) {
+    const h = p.sources?.[k] ? hostOf(p.sources[k]) : '';
+    if (h) n.set(h, (n.get(h) ?? 0) + 1);
+  }
+  return [...n].sort((a, b) => b[1] - a[1]).map(([h]) => h);
+}
+
+/** "address, phone, timings, doctors", naming only what the page holds. */
+function heldFields(p: Practice) {
+  return ['address', p.phone.length ? 'phone' : '', p.hours ? 'timings' : '', p.practitioners.length ? 'doctors' : ''].filter(Boolean).join(', ');
+}
+
+/** Name, then locality and city unless the name already carries them. */
+function nameWithPlace(p: Practice) {
+  const name = p.practiceName.toLowerCase();
+  const city = p.address.city;
+  const loc = p.address.locality;
+  const parts = [p.practiceName];
+  if (loc && !name.includes(loc.toLowerCase()) && loc.toLowerCase() !== city.toLowerCase()) parts.push(loc);
+  if (city && !name.includes(city.toLowerCase())) parts.push(city);
+  return parts.join(', ');
+}
+
+/** The listing's title, as a reader looking for this practice would phrase the search. */
+export const titleOf = (p: Practice) => `${nameWithPlace(p)}: ${heldFields(p)}`;
+
+/**
+ * The listing's description: phone first, then the hours when held and short enough to read whole,
+ * the address, and the named practitioners. Every value is the record's own.
+ */
+export function descriptionOf(p: Practice) {
+  const docs = p.practitioners.map((d) => d.name);
+  return [
+    `${nameWithPlace(p)}.`,
+    p.phone.length ? `Phone ${p.phone.slice(0, 2).join(', ')}.` : '',
+    p.hours ? (p.hours.length <= 70 ? `Timings, as published: ${p.hours}.` : 'Timings listed on the page.') : '',
+    `Address: ${addressOf(p)}.`,
+    docs.length ? `${docs.length === 1 ? 'Doctor' : 'Doctors'}: ${docs.slice(0, 3).join(', ')}${docs.length > 3 ? ` and ${docs.length - 3} more` : ''}.` : '',
+    `Checked ${longDate(p.checkedOn)}.`,
+  ].filter(Boolean).join(' ').replace(/\.\./g, '.');
+}

@@ -3,13 +3,16 @@
  * One practice location. The page states the four admitted fields first, each with the source it was
  * read from and the date, then what the practice itself publishes about its services and its patients.
  *
- * The structured data is MedicalClinic with a PostalAddress and the telephone, which is what an answer
- * engine needs to place a practice and to answer "an Ayurvedic doctor near me". Testimonials are shown
+ * The page opens with the contact details a reader comes for (address with a map search, phone, website,
+ * timings and doctors, each only when the record holds it) and says when and where they were read.
+ * The structured data is MedicalClinic, Hospital or CollegeOrUniversity (by the practice's own name)
+ * with a PostalAddress and the telephone, built from the same held fields. Testimonials are shown
  * as quotations from the practice's own site and are deliberately NOT marked up as Review: they are the
  * practice's selection, and presenting them as independent reviews would misdescribe them.
  */
 import Page from '../../../../layouts/Page.astro';
-import { cities, practices, urlOf, telHref, cityOf, localityOf, stateOf, summaryOf, mdOf, longDate, slug } from '../../../../lib/practitioners';
+import { cities, practices, urlOf, telHref, cityOf, localityOf, stateOf, summaryOf, mdOf, longDate, slug, schemaTypeOf, addressOf, mapHrefOf, sourceHostsOf, titleOf, descriptionOf } from '../../../../lib/practitioners';
+import { openingSpecOf } from '../../../../lib/hours';
 import { abs, rel, PUBLISHER } from '../../../../lib/site';
 import { emailLinks } from '../../../../lib/email-links';
 
@@ -20,34 +23,42 @@ const { p } = Astro.props as any;
 const city = cities().find((c) => c.slug === cityOf(p))!;
 const locality = city.localities.find((l) => l.slug === localityOf(p))!;
 const canonical = urlOf(p);
-const doctors = p.practitioners.map((d: any) => d.name);
-const where = `${p.address.locality}, ${p.address.city}`;
-const title = doctors.length
-  ? `${p.practiceName}, ${where}: Ayurvedic practitioner ${doctors[0]}${doctors.length > 1 ? ` and ${doctors.length - 1} more` : ''}`
-  : `${p.practiceName}, ${where}: Ayurvedic practice`;
+const title = titleOf(p);
 const summary = summaryOf(p);
-const description = summary;
+const description = descriptionOf(p);
 const others = locality.practices.filter((x: any) => x.id !== p.id).slice(0, 8);
+const mapHref = mapHrefOf(p);
+const hosts = sourceHostsOf(p);
+const opening = openingSpecOf(p.hours);
+/** A source is linked only when it is a URL; a dated note ("correction by email") is shown as written. */
+const isUrl = (u: string) => /^https?:\/\/\S+$/.test(u);
 
+/**
+ * Structured data from the same held fields the page shows, and nothing else: no rating, no review,
+ * no hours unless the published text states days and times plainly (lib/hours.ts), and a telephone
+ * only when the record carries the page it was read from. The type follows the practice's own name
+ * (schemaTypeOf): a hospital is a Hospital, a teaching college a CollegeOrUniversity.
+ */
 const clinic = {
   '@context': 'https://schema.org',
-  '@type': 'MedicalClinic',
+  '@type': schemaTypeOf(p),
   '@id': `${abs(canonical)}#practice`,
   name: p.practiceName,
   description: summary,
   url: p.website || abs(canonical),
-  telephone: p.phone[0],
+  ...(p.phone.length && p.sources?.phone ? { telephone: p.phone.length === 1 ? p.phone[0] : p.phone } : {}),
   ...(p.email ? { email: p.email } : {}),
   address: {
     '@type': 'PostalAddress',
     streetAddress: p.address.line,
-    addressLocality: p.address.locality,
+    addressLocality: p.address.locality === p.address.city ? p.address.city : `${p.address.locality}, ${p.address.city}`,
     ...(stateOf(p) ? { addressRegion: stateOf(p) } : {}),
-    postalCode: p.address.pin || undefined,
+    ...(p.address.pin ? { postalCode: p.address.pin } : {}),
     addressCountry: 'IN',
   },
+  hasMap: mapHref,
   ...(p.geo ? { geo: { '@type': 'GeoCoordinates', latitude: p.geo.lat, longitude: p.geo.lon } } : {}),
-  ...(p.hours ? { openingHours: p.hours } : {}),
+  ...(opening ? { openingHoursSpecification: opening } : {}),
   knowsAbout: ['Ayurveda', ...(p.services ?? [])],
   ...(p.practitioners.length ? { employee: p.practitioners.map((d: any) => ({
     '@type': 'Person',
@@ -56,6 +67,7 @@ const clinic = {
     ...(d.qualification ? { hasCredential: { '@type': 'EducationalOccupationalCredential', name: d.qualification } } : {}),
   })) } : {}),
   ...(p.website ? { sameAs: [p.website, ...(p.reviewLinks ?? []).map((r: any) => r.url)] } : {}),
+  mainEntityOfPage: abs(canonical),
 };
 /** A prefilled email for the practice to confirm, correct or remove this listing; the site ships no script. */
 const verify = emailLinks('contact@ageayurveda.com', `Practitioner directory: verify listing: ${p.practiceName}`, [
@@ -67,10 +79,11 @@ const verify = emailLinks('contact@ageayurveda.com', `Practitioner directory: ve
   'I run this practice or am authorised by it.',
 ].join('\n'));
 const verifyHref = verify.mailto;
-const FIELD = { practiceName: 'Practice name', practitioners: 'Practitioners', address: 'Address', phone: 'Phone' } as Record<string, string>;
+const FIELD = { practiceName: 'Practice name', practitioners: 'Practitioners', address: 'Address', phone: 'Phone', hours: 'Timings', services: 'Services' } as Record<string, string>;
 ---
 <Page
   title={title}
+  heading={p.practiceName}
   description={description}
   canonical={canonical}
   updated={p.checkedOn}
@@ -78,21 +91,26 @@ const FIELD = { practiceName: 'Practice name', practitioners: 'Practitioners', a
   jsonld={clinic}
   markdown={mdOf(canonical)}
 >
-  <h1>{p.practiceName}</h1>
   <p class="answer">{summary}</p>
 
-  <dl class="facts">
-    {p.practitioners.length > 0 && <><dt>Practitioners</dt>
-    <dd>{p.practitioners.map((d: any, i: number) => (
-      <span>{i > 0 && '; '}{d.name}{d.qualification && <>, {d.qualification}</>}{d.registration && <>, registration <a href={d.registration.source}>{d.registration.number}</a></>}</span>
-    ))}</dd></>}
-    <dt>Address</dt><dd>{p.address.line}, {where} {p.address.pin}</dd>
-    <dt>Phone</dt><dd>{p.phone.map((t: string, i: number) => <>{i > 0 && ', '}<a href={telHref(t)}>{t}</a></>)}</dd>
-    {p.website && <><dt>Website</dt><dd><a href={p.website} rel="noopener">{p.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a></dd></>}
-    {p.email && <><dt>Email</dt><dd>{p.email}</dd></>}
-    {p.hours && <><dt>Hours, as published</dt><dd>{p.hours}</dd></>}
-    {p.services?.length > 0 && <><dt>Services, as published</dt><dd>{p.services.join(', ')}</dd></>}
-  </dl>
+  <section class="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Address, phone and timings</h2>
+    <dl class="facts">
+      <dt>Address</dt>
+      <dd>{addressOf(p)}<br /><a href={mapHref} rel="noopener nofollow">Search this address on Google Maps</a></dd>
+      {p.phone.length > 0 && <><dt>{p.phone.length === 1 ? 'Phone' : 'Phone numbers'}</dt>
+      <dd>{p.phone.map((t: string, i: number) => <>{i > 0 && ', '}<a href={telHref(t)}>{t}</a></>)}</dd></>}
+      {p.website && <><dt>Website</dt><dd><a href={p.website} rel="noopener">{p.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a></dd></>}
+      {p.email && <><dt>Email</dt><dd><a href={`mailto:${p.email}`}>{p.email}</a></dd></>}
+      {p.hours && <><dt>Timings, as published</dt><dd>{p.hours}<br /><span class="note">As published at the source; please call to confirm before you visit.</span></dd></>}
+      {p.practitioners.length > 0 && <><dt>{p.practitioners.length === 1 ? 'Doctor' : 'Doctors'}</dt>
+      <dd>{p.practitioners.map((d: any, i: number) => (
+        <span>{i > 0 && '; '}{d.name}{d.qualification && <>, {d.qualification}</>}{d.registration && <>, registration <a href={d.registration.source}>{d.registration.number}</a></>}</span>
+      ))}</dd></>}
+      {p.services?.length > 0 && <><dt>Services, as published</dt><dd>{p.services.join(', ')}</dd></>}
+    </dl>
+    <p class="note">Details last checked {longDate(p.checkedOn)}{hosts.length > 0 && <> from {hosts.map((h: string, i: number) => <>{i > 0 && (i === hosts.length - 1 ? ' and ' : ', ')}{h}</>)}</>}. Sources for each detail are listed below.</p>
+  </section>
 
   {p.testimonials?.length > 0 && (
     <section>
@@ -114,7 +132,8 @@ const FIELD = { practiceName: 'Practice name', practitioners: 'Practitioners', a
   <section>
     <h2>Where each detail comes from</h2>
     <ul class="sources">
-      {Object.entries(p.sources).filter(([k]) => FIELD[k]).map(([k, u]) => <li>{FIELD[k]}: <a href={u as string} rel="noopener">{(u as string).replace(/^https?:\/\/(www\.)?/, '').slice(0, 70)}</a></li>)}
+      {Object.entries(p.sources).filter(([k]) => FIELD[k]).map(([k, u]) => <li>{FIELD[k]}: {isUrl(u as string) ? <a href={u as string} rel="noopener">{(u as string).replace(/^https?:\/\/(www\.)?/, '').slice(0, 70)}</a> : (u as string)}</li>)}
+      {p.hours && !p.sources?.hours && <li>Timings: read with the other details from the sources above, on the date checked</li>}
     </ul>
     <p class="note">Checked {longDate(p.checkedOn)}. A listing is not an endorsement or a referral; {PUBLISHER} has no arrangement with this practice.</p>
     <p><a class="practitioner-cta" href={verifyHref}>Is this your practice? Verify, correct or remove it</a> (if no email opens, use <a href={verify.gmail} target="_blank" rel="noopener">Gmail</a> or <a href={verify.outlook} target="_blank" rel="noopener">Outlook</a>) or use the <a href={rel('/practitioners/submit/')}>listing form</a>.</p>
