@@ -25416,5 +25416,2039 @@
   "sourceNotes": [
    "The Sanskrit name in Kirtikar and Basu's entry is not clear in the scan text, so the Sanskrit name on this page rests on Pharmacographia Indica."
   ]
+ },
+ {
+  "id": "h4-snuhi",
+  "slug": "snuhi",
+  "title": "Snuhi",
+  "names": {
+   "sa": "Snuhi",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "I",
+     "title": "Snuhi",
+     "part": "stem",
+     "printedName": "Euphorbia neriifolia",
+     "family": "Euphorbiaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Snuhi (stem)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "stem",
+     "terms": [
+      "Katu",
+      "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Snuhi (stem)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "stem",
+     "terms": [
+      "Guru",
+      "Tiksna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Snuhi (stem)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "stem",
+     "terms": [
+      "Usna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Snuhi (stem)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "stem",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Snuhi (stem)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "stem",
+     "terms": [
+      "Tiksnavirecana",
+      "Bhedana",
+      "Amakaphavatahara"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Snuhi (stem)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "stem",
+     "names": [
+      {
+       "name": "Citrakadi Taila"
+      },
+      {
+       "name": "Abhaya Lavana"
+      },
+      {
+       "name": "Avittoladi Bhasma"
+      },
+      {
+       "name": "Vajraksara"
+      }
+     ],
+     "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Snuhi (stem)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "stem",
+     "text": "125-250 mg of the drug in powder form"
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Snuhi (stem)"
+   },
+   {
+    "field": "caution",
+    "value": {
+     "part": "stem",
+     "where": "under the dose",
+     "lines": [
+      "Note- Sodhana of this drug is to be done before use as described in appendix."
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Snuhi (stem)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "stem",
+     "text": "Resin, gum and triterpenes"
+    },
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Snuhi (stem)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Sudha",
+     "Vajradruma",
+     "Snuk"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol I, monograph Snuhi (stem)"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Śālmalyādi varga (8)",
+     "verses": "49-51",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/salmalyadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Śālmalyādi varga, counters 49-51"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "chapter 1",
+     "verses": "230-231",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, 1, counters 230-231"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Euphorbia neriifolia",
+     "withAuthor": "Euphorbia neriifolia L.",
+     "family": "Euphorbiaceae",
+     "printedAs": null
+    },
+    "src": "wfo",
+    "loc": "wfo-0000963554, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000963554-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000963554"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000963554-2026-06"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "patrasnuhi",
+     "title": "Patrasnuhi",
+     "note": "a different species, Euphorbia nivulia"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-17"
+ },
+ {
+  "id": "h4-aralu",
+  "slug": "aralu",
+  "title": "Aralu",
+  "names": {
+   "sa": "Aralu",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "III",
+     "title": "Aralu",
+     "part": "stem bark",
+     "printedName": "Ailanthus excelsa",
+     "family": "Simarubaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Aralu (stem bark)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "stem bark",
+     "terms": [
+      "Tikta",
+      "Kasaya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Aralu (stem bark)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "stem bark",
+     "terms": [
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Aralu (stem bark)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "stem bark",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Aralu (stem bark)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "stem bark",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Aralu (stem bark)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "stem bark",
+     "terms": [
+      "Kaphapitta Samaka",
+      "Dipana",
+      "Pacana",
+      "Grahi",
+      "Vranasodhana",
+      "Sodhaka"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Aralu (stem bark)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "stem bark",
+     "names": [
+      {
+       "name": "Pusyanuga Curna"
+      },
+      {
+       "name": "Brhat Gangadhara Curna"
+      }
+     ],
+     "notLegible": 1
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Aralu (stem bark)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "stem bark",
+     "text": "1-3 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Aralu (stem bark)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Katvanga",
+     "Dirghavrnta"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Aralu (stem bark)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Ailanthus excelsus",
+     "withAuthor": "Ailanthus excelsus Roxb.",
+     "family": "Simaroubaceae",
+     "printedAs": "Ailanthus excelsa"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000524612, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000524612-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000524612"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000524612-2026-06"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-17"
+ },
+ {
+  "id": "h4-hamsapadi",
+  "slug": "hamsapadi",
+  "title": "Hamsapadi",
+  "names": {
+   "sa": "Haṃsapādī",
+   "alt": [
+    "Haṃsapādī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "III",
+     "title": "Hamsapadi",
+     "part": "whole plant",
+     "printedName": "Adiantum lunulatum",
+     "family": "Polypodiaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Hamsapadi (whole plant)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Kasaya",
+      "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Hamsapadi (whole plant)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Guru"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Hamsapadi (whole plant)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Hamsapadi (whole plant)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Hamsapadi (whole plant)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Raktavikarahrt",
+      "Visaghna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Hamsapadi (whole plant)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "whole plant",
+     "names": [
+      {
+       "name": "Madhuyastyadi Taila"
+      },
+      {
+       "name": "Manasa Mitra Vataka"
+      },
+      {
+       "name": "Mukta Pancamrta Rasa"
+      },
+      {
+       "name": "Svarnabhupati Rasa"
+      },
+      {
+       "name": "Kalakuta Rasa"
+      }
+     ],
+     "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Hamsapadi (whole plant)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "whole plant",
+     "text": "1-3 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Hamsapadi (whole plant)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Hamsapadi",
+     "Raktapadi",
+     "Kitamata",
+     "Tripadika"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Hamsapadi (whole plant)"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Madanapāla Nighaṇṭu",
+     "place": "Abhayādi varga (1)",
+     "verses": "257-258",
+     "numbering": "DCS",
+     "href": "/text/madanapala-nighantu/abhayadi/"
+    },
+    "src": "dcs",
+    "loc": "MPālNigh, Abhayādi varga, counters 257-258"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Adiantum philippense",
+     "withAuthor": "Adiantum philippense L.",
+     "family": "Pteridaceae",
+     "printedAs": "Adiantum lunulatum"
+    },
+    "src": "wfo",
+    "loc": "wfo-0001110777, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0001110777-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0001110777"
+    },
+    "src": "wfo",
+    "loc": "wfo-0001110777-2026-06"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "bijapatra",
+     "title": "Bijapatra",
+     "note": "a different fern, Adiantum capillus-veneris"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-17",
+  "sourceNotes": [
+   "World Flora Online lists Adiantum lunulatum Burm.f., the name the Pharmacopoeia prints, as a synonym of the typical subspecies of Adiantum philippense L."
+  ]
+ },
+ {
+  "id": "h4-sarsapa",
+  "slug": "sarsapa",
+  "title": "Sarsapa",
+  "names": {
+   "sa": "Sarṣapa",
+   "alt": [
+    "Sarṣapa"
+   ]
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "III",
+     "title": "Sarsapa",
+     "part": "seed",
+     "printedName": "Brassica campestris",
+     "family": "Brassicaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarsapa (seed)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "seed",
+     "terms": [
+      "Katu",
+      "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarsapa (seed)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "seed",
+     "terms": [
+      "Tiksna",
+      "Snigdha"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarsapa (seed)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "seed",
+     "terms": [
+      "Usna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarsapa (seed)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "seed",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarsapa (seed)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "seed",
+     "terms": [
+      "Kaphahara",
+      "Vatahara",
+      "Pittakara",
+      "Dipana",
+      "Vidaha",
+      "Hrdya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarsapa (seed)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "seed",
+     "names": [
+      {
+       "name": "Maha Yogaraja Guggulu"
+      },
+      {
+       "name": "Karpasasthyadi Taila"
+      },
+      {
+       "name": "Kunkumadi Taila"
+      },
+      {
+       "name": "Prabhanjana Vimardana Taila",
+       "href": "/formulation/prabhanjana-vimardana-taila/"
+      },
+      {
+       "name": "Vajraka Taila"
+      }
+     ],
+     "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarsapa (seed)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "seed",
+     "text": "0.5-1 g in paste form"
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarsapa (seed)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "seed",
+     "text": "Fixed Oil"
+    },
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarsapa (seed)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Katusneha",
+     "Siddhartha"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol III, monograph Sarsapa (seed)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Brassica rapa subsp. oleifera",
+     "withAuthor": "Brassica rapa subsp. oleifera (DC.) Metzg.",
+     "family": "Brassicaceae",
+     "printedAs": "Brassica campestris"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000743428, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000743428-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000743428"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000743428-2026-06"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-17",
+  "sourceNotes": [
+   "World Flora Online lists Brassica campestris L., the name the Pharmacopoeia prints, as a synonym of Brassica rapa subsp. oleifera (DC.) Metzg."
+  ]
+ },
+ {
+  "id": "h4-kshiravidari",
+  "slug": "kshiravidari",
+  "title": "Kshiravidari",
+  "names": {
+   "sa": "Kṣīravidārī",
+   "alt": [
+    "Kṣīravidārī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "V",
+     "title": "Kshiravidari",
+     "part": "root",
+     "printedName": "Ipomoea digitata",
+     "family": "Convolvulaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kshiravidari (root)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Madhura",
+      "Kasaya",
+      "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kshiravidari (root)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Snigdha",
+      "Guru"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kshiravidari (root)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kshiravidari (root)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Madhura"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kshiravidari (root)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Vatahara",
+      "Vrsya",
+      "Brmhana",
+      "Atimutrala",
+      "Balya",
+      "Svarya",
+      "Varnya",
+      "Stanyajanana",
+      "Rasayana",
+      "Jivaniya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kshiravidari (root)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "root",
+     "text": "5-10 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kshiravidari (root)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "root",
+     "text": "Glycosides, steroids, tannins and fixed oil"
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kshiravidari (root)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Iksugandha",
+     "Iksuvalli",
+     "Payasvini",
+     "Dirghakanda"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kshiravidari (root)"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Mūlakādi varga (7)",
+     "verses": "102-104",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/mulakadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Mūlakādi varga, counters 102-104"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Dhanvantari Nighaṇṭu",
+     "place": "chapter 1",
+     "verses": "145-146",
+     "numbering": "DCS"
+    },
+    "src": "dcs",
+    "loc": "DhanvNigh, 1, counters 145-146"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Ipomoea digitata",
+     "withAuthor": "Ipomoea digitata L.",
+     "family": "Convolvulaceae",
+     "printedAs": null
+    },
+    "src": "wfo",
+    "loc": "wfo-0001297371, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0001297371-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0001297371"
+    },
+    "src": "wfo",
+    "loc": "wfo-0001297371-2026-06"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "vidari",
+     "title": "Vidari",
+     "note": "a different plant, Pueraria tuberosa"
+    },
+    {
+     "slug": "vidarikand",
+     "title": "Vidarikand",
+     "note": "also Pueraria tuberosa"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-17"
+ },
+ {
+  "id": "h4-grismachatraka",
+  "slug": "grismachatraka",
+  "title": "Grismachatraka",
+  "names": {
+   "sa": "Grismachatraka",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Grismachatraka",
+     "part": "whole plant",
+     "printedName": "Mollugo cerviana",
+     "family": "Aizoaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Grismachatraka (whole plant)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Grismachatraka (whole plant)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Laghu",
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Grismachatraka (whole plant)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Grismachatraka (whole plant)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Grismachatraka (whole plant)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Dipana",
+      "Jvaraghna",
+      "Trsnahara",
+      "Virecana"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Grismachatraka (whole plant)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "whole plant",
+     "text": "Curna (powder): 3 to 6 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Grismachatraka (whole plant)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Usnasundara"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Grismachatraka (whole plant)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Mollugo cerviana",
+     "withAuthor": "Mollugo cerviana (L.) Ser.",
+     "family": "Molluginaceae",
+     "printedAs": null
+    },
+    "src": "wfo",
+    "loc": "wfo-0000450340, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000450340-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000450340"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000450340-2026-06"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-17",
+  "sourceNotes": [
+   "The Pharmacopoeia places Mollugo cerviana in the family Aizoaceae; World Flora Online places it in Molluginaceae."
+  ]
+ },
+ {
+  "id": "h4-guladaudi",
+  "slug": "guladaudi",
+  "title": "Guladaudi",
+  "names": {
+   "sa": "Chinnapatra",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Guladaudi",
+     "part": "leaf",
+     "printedName": "Chrysanthemum indicum",
+     "family": "Asteraceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Guladaudi (leaf)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Tikta",
+      "Kasaya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Guladaudi (leaf)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Laghu",
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Guladaudi (leaf)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Guladaudi (leaf)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Guladaudi (leaf)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Pittahara",
+      "Ropana",
+      "Sulaprasamana",
+      "Hrdya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Guladaudi (leaf)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "leaf",
+     "text": "Curna (powder): 3 to 6 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Guladaudi (leaf)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Chinnapatra"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Guladaudi (leaf)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Chrysanthemum indicum",
+     "withAuthor": "Chrysanthemum indicum L.",
+     "family": "Asteraceae",
+     "printedAs": null
+    },
+    "src": "wfo",
+    "loc": "wfo-0000041005, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000041005-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000041005"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000041005-2026-06"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-17",
+  "sourceNotes": [
+   "Guladaudi is the title of the Pharmacopoeia monograph; the Sanskrit synonym it prints is Chinnapatra."
+  ]
+ },
+ {
+  "id": "h4-haritamanjari",
+  "slug": "haritamanjari",
+  "title": "Haritamanjari",
+  "names": {
+   "sa": "Haritamanjari",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Haritamanjari",
+     "part": "whole plant",
+     "printedName": "Acalypha indica",
+     "family": "Euphorbiaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Haritamanjari (whole plant)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Tikta",
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Haritamanjari (whole plant)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Laghu",
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Haritamanjari (whole plant)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Usna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Haritamanjari (whole plant)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Haritamanjari (whole plant)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Kaphaghna",
+      "Vamaka",
+      "Sramsana",
+      "Krmighna",
+      "Mutrala",
+      "Tvakdosahara",
+      "Amadosahara"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Haritamanjari (whole plant)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "whole plant",
+     "text": "Curna (powder): 3 to 5 g; Svarasa (juice): 5 to 10 ml"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Haritamanjari (whole plant)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Muktavarca"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Haritamanjari (whole plant)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Acalypha indica",
+     "withAuthor": "Acalypha indica L.",
+     "family": "Euphorbiaceae",
+     "printedAs": null
+    },
+    "src": "wfo",
+    "loc": "wfo-0000953231, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000953231-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000953231"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000953231-2026-06"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "laghu-haritamanjari",
+     "title": "Laghu Haritamanjari",
+     "note": "a different species, Acalypha fruticosa"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-17"
+ },
+ {
+  "id": "h4-kantakigulma",
+  "slug": "kantakigulma",
+  "title": "Kantakigulma",
+  "names": {
+   "sa": "Kantakigulma",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Kantakigulma",
+     "part": "aerial part",
+     "printedName": "Lycium barbarum",
+     "family": "Solanaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kantakigulma (aerial part)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "aerial part",
+     "terms": [
+      "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kantakigulma (aerial part)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "aerial part",
+     "terms": [
+      "Laghu",
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kantakigulma (aerial part)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "aerial part",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kantakigulma (aerial part)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "aerial part",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kantakigulma (aerial part)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "aerial part",
+     "terms": [
+      "Caksusya",
+      "Dipaniya",
+      "Mutrala"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kantakigulma (aerial part)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "aerial part",
+     "text": "Curna (powder): 2 to 5 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kantakigulma (aerial part)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Sitakanda",
+     "Chatrakesara"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kantakigulma (aerial part)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Lycium barbarum",
+     "withAuthor": "Lycium barbarum L.",
+     "family": "Solanaceae",
+     "printedAs": null
+    },
+    "src": "wfo",
+    "loc": "wfo-0001022663, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0001022663-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0001022663"
+    },
+    "src": "wfo",
+    "loc": "wfo-0001022663-2026-06"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-17"
+ },
+ {
+  "id": "h4-kesaraja",
+  "slug": "kesaraja",
+  "title": "Kesaraja",
+  "names": {
+   "sa": "Kesaraja",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Kesaraja",
+     "part": "whole plant",
+     "printedName": "Wedelia chinensis",
+     "family": "Asteraceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kesaraja (whole plant)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Katu",
+      "Tikta",
+      "Kasaya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kesaraja (whole plant)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Usna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kesaraja (whole plant)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kesaraja (whole plant)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Vatahara",
+      "Kaphahara",
+      "Mutrala",
+      "Hrdya",
+      "Vrsya",
+      "Svedakara",
+      "Kesya",
+      "Balya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kesaraja (whole plant)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "whole plant",
+     "names": [
+      {
+       "name": "Grahanimihira Taila"
+      },
+      {
+       "name": "Asoka Ghrta"
+      },
+      {
+       "name": "Brhat Visamajvarantaka Lauha",
+       "href": "/formulation/brhat-visamajvarantaka-lauha/"
+      }
+     ],
+     "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kesaraja (whole plant)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "whole plant",
+     "text": "Curna (powder): 3 to 6 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kesaraja (whole plant)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Pitabhrngaraja",
+     "Avanti"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Kesaraja (whole plant)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Wedelia chinensis",
+     "withAuthor": "Wedelia chinensis Merr.",
+     "family": "Asteraceae",
+     "printedAs": null
+    },
+    "src": "wfo",
+    "loc": "wfo-0000136077, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000136077-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000136077"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000136077-2026-06"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "bhringraj",
+     "title": "Bhringraj",
+     "note": "a different plant, Eclipta prostrata"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-17",
+  "sourceNotes": [
+   "The guna line of this monograph is not legible in the scan text, so no guna is shown."
+  ]
+ },
+ {
+  "id": "h4-sphitakitari",
+  "slug": "sphitakitari",
+  "title": "Sphitakitari",
+  "names": {
+   "sa": "Sphitakitari",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Sphitakitari",
+     "part": "rhizome",
+     "printedName": "Dryopteris filix-mas",
+     "family": "Dryopteridaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sphitakitari (rhizome)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sphitakitari (rhizome)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Laghu",
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sphitakitari (rhizome)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Usna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sphitakitari (rhizome)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sphitakitari (rhizome)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Lekhana",
+      "Virecana"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sphitakitari (rhizome)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "rhizome",
+     "text": "Curna (powder): 1 to 3 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sphitakitari (rhizome)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Dryopteris filix-mas",
+     "withAuthor": "Dryopteris filix-mas (L.) Schott",
+     "family": "Dryopteridaceae",
+     "printedAs": null
+    },
+    "src": "wfo",
+    "loc": "wfo-0001109081, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0001109081-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0001109081"
+    },
+    "src": "wfo",
+    "loc": "wfo-0001109081-2026-06"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-17"
+ },
+ {
+  "id": "h4-mallika",
+  "slug": "mallika",
+  "title": "Mallika",
+  "names": {
+   "sa": "Mallikā",
+   "alt": [
+    "Mallikā",
+    "Muktabandhanā"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "322",
+     "heading": "मल्लिका (मुक्तबन्धना)",
+     "printedName": "Jasminum Sambac",
+     "page": "283",
+     "english": [
+      "The jasmine flower; a scandent shrub."
+     ],
+     "synVerses": "1054-1055",
+     "propVerses": "1056"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 322, page 283"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1054-1056",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1054-1056"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "761",
+     "no": "732",
+     "printedName": "Jasminum Sambac, Ait."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 761, entry 732"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Varshiki"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 761, entry 732"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Much cultivated throughout India.",
+    "src": "kb",
+    "loc": "Vol II, page 761, entry 732"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A scrambling shrub with downy young shoots. The thin leaves are simple, opposite or sometimes in threes, ovate and nearly smooth. The white flowers are very fragrant and stand in loose cymes of about three; the ripe carpels are black and nearly round.",
+    "src": "kb",
+    "loc": "Vol II, page 761, entry 732"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Bela (Hindi)",
+     "Mallippu (Tamil)",
+     "Mullige (Kannada)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 761, entry 732"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Karavīrādi varga (10)",
+     "verses": "80-81",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/karaviradi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Karavīrādi varga, counters 80-81"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Jasminum sambac",
+     "withAuthor": "Jasminum sambac (L.) Aiton",
+     "family": "Oleaceae",
+     "printedAs": null
+    },
+    "src": "wfo",
+    "loc": "wfo-0000813548, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000813548-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000813548"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000813548-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-17",
+  "sourceNotes": [
+   "Verse 1055 of the Kaiyadeva Nighaṇṭu closes with a second, wild kind (sphītā, vanodbhavā); verse 1056 gives the properties of mallikā.",
+   "Kirtikar and Basu give Varshiki as the Sanskrit name; the name Mallikā is the heading of the Kaiyadeva entry and of the Rāja Nighaṇṭu verses."
+  ]
+ },
+ {
+  "id": "h4-varvari",
+  "slug": "varvari",
+  "title": "Varvari",
+  "names": {
+   "sa": "Varvarī",
+   "alt": [
+    "Varvarī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kaiEntry",
+    "value": {
+     "entry": "358",
+     "heading": "वर्व्वरी",
+     "printedName": "Ocimum Basilicum",
+     "page": "308",
+     "english": [
+      "A strongly scented common plant whose leaves and flowers are aromatic."
+     ],
+     "synVerses": "1138"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, entry 358, page 308"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Kaiyadeva Nighaṇṭu",
+     "place": "Oṣadhivarga",
+     "verses": "1138",
+     "numbering": "kai-1928"
+    },
+    "src": "kai",
+    "loc": "Oṣadhivarga, verses 1138"
+   },
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1011",
+     "no": "969",
+     "printedName": "O. Basilicum, Linn."
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1011, entry 969"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Vishvatulasi"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1011, entry 969"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Tropical and hotter India, grown from the Punjab to Travancore; native in the Punjab on low hills.",
+    "src": "kb",
+    "loc": "Vol II, page 1011, entry 969"
+   },
+   {
+    "field": "kbDescription",
+    "value": "An erect herb up to about two feet, smooth or downy, with green or purplish stems. The ovate leaves are toothed or entire, thickly dotted with glands and sweet-smelling; the flowers are white to pinkish purple and the small nutlets are black.",
+    "src": "kb",
+    "loc": "Vol II, page 1011, entry 969"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Sabzah (Hindi and Deccan)",
+     "Rudra-jeda (Telugu)",
+     "Sabza (Gujarati)",
+     "Sabajhi (Sind)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1011, entry 969"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Ocimum basilicum",
+     "withAuthor": "Ocimum basilicum L.",
+     "family": "Lamiaceae",
+     "printedAs": null
+    },
+    "src": "wfo",
+    "loc": "wfo-0000253230, classification 2026-06"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000253230-2026-06",
+     "url": "https://list.worldfloraonline.org/wfo-0000253230"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000253230-2026-06"
+   }
+  ],
+  "sources": {
+   "kai": {
+    "label": "Kaiyadeva Nighaṇṭu, Part 1 (Oṣadhivarga), edited with a Hindi commentary by Surendra Mohan, Lahore: Mehar Chand Lachhaman Das, 1928; page images of the scan on the Internet Archive",
+    "url": "https://archive.org/details/qnkk_kaiya-dev-nighantu-part-1-by-kaiyadeva-edited-by-surendra-mohan-sanskrit-hindi-a"
+   },
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2026-06 (accepted name, author and family read on 17 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "adityabhakta",
+     "title": "Adityabhakta",
+     "note": "Kirtikar and Basu print Barbara as one of the Sanskrit names of Cleome viscosa, a different plant"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Kaiyadeva Nighantu 1928 page images, Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-17",
+  "sourceNotes": [
+   "The second half of verse 1138 names another, wild kind (vanavarvarikā), and verse 1139 gives the properties of that kind; it is not cited here.",
+   "Kirtikar and Basu give Vishvatulasi as the Sanskrit name; the name Varvarī is the heading of the Kaiyadeva entry."
+  ]
  }
 ]

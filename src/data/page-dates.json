@@ -3189,7 +3189,7 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "29cb1cd35f61be62",
+    "hash": "6877b8dda8057f1f",
     "published": "2026-09-09",
     "modified": "2026-12-17"
   },
@@ -3419,6 +3419,11 @@
     "published": "2026-09-09",
     "modified": "2026-12-12",
     "render": "4c11f76121eac5bc"
+  },
+  "herb/aralu": {
+    "hash": "e485029bd40ccae4",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
   },
   "herb/aranya-jeeraka": {
     "hash": "c9c7305e00b2f6d6",
@@ -4256,6 +4261,11 @@
     "modified": "2026-11-30",
     "render": "17c8ea364dcb9d31"
   },
+  "herb/grismachatraka": {
+    "hash": "1416174d251e392e",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
+  },
   "herb/gudmar": {
     "hash": "f04e6b53c324709a",
     "published": "2026-09-09",
@@ -4274,6 +4284,11 @@
     "modified": "2026-11-30",
     "render": "311c0aaabbf53c87"
   },
+  "herb/guladaudi": {
+    "hash": "c78fd203d2bf0b17",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
+  },
   "herb/gundrah": {
     "hash": "3369eb0ec3952956",
     "published": "2026-12-13",
@@ -4289,6 +4304,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "0ae61ba23193f43c"
+  },
+  "herb/hamsapadi": {
+    "hash": "fb87fd9cfae0ee7b",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
   },
   "herb/hapusa": {
     "hash": "023340d42241a6a8",
@@ -4313,6 +4333,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "addcdc7af0e469fb"
+  },
+  "herb/haritamanjari": {
+    "hash": "d9d3b562343fd3b3",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
   },
   "herb/hastishundi": {
     "hash": "9ef66caeeb0f2251",
@@ -4697,6 +4722,11 @@
     "modified": "2026-11-30",
     "render": "0f2eb6645604cdd2"
   },
+  "herb/kantakigulma": {
+    "hash": "605210f77adf9216",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
+  },
   "herb/kanthari": {
     "hash": "dc7d1c2cb5ed9117",
     "published": "2026-12-14",
@@ -4858,6 +4888,11 @@
     "modified": "2026-12-04",
     "render": "4a29e5073fad46f8"
   },
+  "herb/kesaraja": {
+    "hash": "261e80c43c319eeb",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
+  },
   "herb/ketaki": {
     "hash": "742d332dc2ff863f",
     "published": "2026-09-09",
@@ -4956,6 +4991,11 @@
     "hash": "fd824a7b3c024efa",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "herb/kshiravidari": {
+    "hash": "afd9b818636aa8f7",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
   },
   "herb/kukkutanda-twak-bhasma": {
     "hash": "dade016ce053cdbf",
@@ -5260,6 +5300,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "e4c75e20c77b43a8"
+  },
+  "herb/mallika": {
+    "hash": "01485f9f39d02668",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
   },
   "herb/mamsarohini": {
     "hash": "efc67207cd48430b",
@@ -6054,6 +6099,11 @@
     "modified": "2026-11-30",
     "render": "e0c95772e63efebd"
   },
+  "herb/sarsapa": {
+    "hash": "bc94018419cece32",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
+  },
   "herb/satahva": {
     "hash": "b1c5e6cd481fd833",
     "published": "2026-12-13",
@@ -6260,6 +6310,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "herb/snuhi": {
+    "hash": "99848e015640913c",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
+  },
   "herb/somavalli": {
     "hash": "bd689cbaf65213b4",
     "published": "2026-09-09",
@@ -6283,6 +6338,11 @@
     "published": "2026-09-09",
     "modified": "2026-12-12",
     "render": "f35a3f4e50d04e45"
+  },
+  "herb/sphitakitari": {
+    "hash": "62d6ee6dd1860233",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
   },
   "herb/sprikka": {
     "hash": "e03c0584a7cf7081",
@@ -6700,6 +6760,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "d32fb67665bbcd7e"
+  },
+  "herb/varvari": {
+    "hash": "991ed1270452884a",
+    "published": "2026-12-17",
+    "modified": "2026-12-17"
   },
   "herb/vasa": {
     "hash": "3cd4c65e8e889445",
