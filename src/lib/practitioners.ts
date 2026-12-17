@@ -214,7 +214,7 @@ export function descriptionOf(p: Practice) {
     `Address: ${addressOf(p)}.`,
     docs.length ? `${docs.length === 1 ? 'Doctor' : 'Doctors'}: ${docs.slice(0, 3).join(', ')}${docs.length > 3 ? ` and ${docs.length - 3} more` : ''}.` : '',
     `Checked ${longDate(p.checkedOn)}.`,
-  ].filter(Boolean).join(' ');
+  ].filter(Boolean).map((x) => x.replace(/\.\.$/, '.')).join(' ');
 }
 
 /** The contact block's heading, naming only what the listing holds. */
