@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Arishtas-Asavas-Fermented"
-answer: "Patrangasava is a classical Ayurvedic fermented arishta or asava. Listed in the Ayurvedic Formulary of India (AFI). Described in Bhaishajya Ratnavali in the chapter on stri roga (pradara)."
+answer: "Patrangasava is a classical Ayurvedic fermented arishta or asava. Described in Bhaishajya Ratnavali in the chapter on stri roga (pradara)."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Formulary of India (AFI). Described in Bhaishajya Ratnavali. Manufactured under Drug and Cosmetics Act, 1940."
+whoStatus: "Described in Bhaishajya Ratnavali. Manufactured under Drug and Cosmetics Act, 1940."
 aliases: []
 tags: ["ayurveda", "formulation", "arishta", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]

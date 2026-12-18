@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Tailas-Medicated-Oils"
-answer: "Himasagara Thailam is a classical Ayurvedic taila, a medicated oil. Listed in Ayurvedic Formulary of India (AFI). The name 'Himasagara' means 'cool as snow (Hima) and deep as the ocean (Sagara)', reflecting its cooling yet deeply penetrating action."
+answer: "Himasagara Thailam is a classical Ayurvedic taila, a medicated oil. Its primary reference is Bhaishajya Ratnavali (Vatavyadhi Chikitsa). The name 'Himasagara' means 'cool as snow (Hima) and deep as the ocean (Sagara)', reflecting its cooling yet deeply penetrating action."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in Ayurvedic Formulary of India (AFI). Primary reference in Bhaishajya Ratnavali (Vatavyadhi Chikitsa). Manufactured by licensed Ayurvedic pharmacies under GMP standards. Some manufacturers also reference Sahasrayogam."
+whoStatus: "Primary reference in Bhaishajya Ratnavali (Vatavyadhi Chikitsa). Manufactured by licensed Ayurvedic pharmacies under GMP standards. Some manufacturers also reference Sahasrayogam."
 aliases: ["Himasagara Thailam", "HimasagaraThailam"]
 tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]

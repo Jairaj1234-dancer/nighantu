@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Kashayams-Decoctions"
-answer: "Elakanadi Kashayam is a classical Ayurvedic kashaya, a water decoction. Listed in the Ayurvedic Formulary of India (AFI). Widely used in Kerala Ayurvedic tradition for chronic respiratory conditions."
+answer: "Elakanadi Kashayam is a classical Ayurvedic kashaya, a water decoction. Referenced in Sahasrayogam. Widely used in Kerala Ayurvedic tradition for chronic respiratory conditions."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Formulary of India (AFI). Referenced in Sahasrayogam. Manufactured under Drugs and Cosmetics Act, 1940 by licensed Ayurvedic pharmacies."
+whoStatus: "Referenced in Sahasrayogam. Manufactured under Drugs and Cosmetics Act, 1940 by licensed Ayurvedic pharmacies."
 aliases: ["Elakanadi Kashayam", "ElakanadiKashayam"]
 tags: ["ayurveda", "formulation", "kashayam", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]

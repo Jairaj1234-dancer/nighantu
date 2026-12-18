@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Kashayams-Decoctions"
-answer: "Sukumara Kashayam is a classical Ayurvedic kashaya, a water decoction. Listed in the Ayurvedic Formulary of India (AFI)."
+answer: "Sukumara Kashayam is a classical Ayurvedic kashaya, a water decoction. Referenced in Sahasrayogam, a classical Kerala formulary."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Formulary of India (AFI). Manufactured under Drugs and Cosmetics Act, 1940 guidelines. Referenced in Sahasrayogam, a classical Kerala pharmacopoeia."
+whoStatus: "Manufactured under Drugs and Cosmetics Act, 1940 guidelines. Referenced in Sahasrayogam, a classical Kerala pharmacopoeia."
 aliases: ["Sukumara Kashayam", "SukumaraKashayam"]
 tags: ["ayurveda", "formulation", "kashayam", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
