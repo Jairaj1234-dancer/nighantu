@@ -27761,7 +27761,7 @@
     "field": "constituents",
     "value": {
      "part": "leaf",
-     "text": "Flavonoids and phenolic glycosides, among them salicin, salicortin and fragilin"
+     "text": "Amentoflavone, apigenin, (+)-catechin, (+)-gallocatechin, isoquercetrin, rutin, narcissin, isorhamnetin-3-O-β-D-glucoside, salicin, fragilin, salicortin"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Sveta vetasa (leaf)"
@@ -28288,7 +28288,7 @@
   "checkedOn": "2026-12-18",
   "sourceNotes": [
    "The Rāja Nighaṇṭu entry cited is headed peū; vanārdrakā is one of the names the same verse gives.",
-   "World Flora Online lists Zingiber cassumunar Roxb., the name Kirtikar and Basu print, as a synonym of Zingiber purpureum Roscoe."
+   "Kirtikar and Basu print the name as Z. Casumunar, Roxb.; World Flora Online lists Zingiber cassumunar Roxb. as a synonym of Zingiber purpureum Roscoe."
   ]
  },
  {
@@ -28332,7 +28332,7 @@
    },
    {
     "field": "kbDescription",
-    "value": "A deciduous tree of moderate size with smooth grey bark and soft white wood. The young shoots and flower clusters, and sometimes the grown leaves, carry a cottony wool. The leaves are opposite, ovate with a heart-shaped base, entire and pointed, thin and bright green, with star-shaped hairs on the veins beneath. Male and female flowers grow on separate trees; the male flowers stand on slender stalks in spike-like racemes. The fruit is roughish with scattered star-shaped hairs, and the brown seed lies in a thick, almost woody wall.",
+    "value": "A deciduous tree of moderate size with smooth grey bark and soft white wood. The young shoots and flower clusters, and sometimes the grown leaves, carry a cottony wool, though at times the plant is nearly smooth. The leaves are opposite, ovate with a heart-shaped base, entire and pointed, thin and bright green, with star-shaped hairs on the veins beneath. Male and female flowers grow on separate trees; the male flowers stand on slender stalks in spike-like racemes. The fruit is roughish with scattered star-shaped hairs, and the brown seed lies in a thick, almost woody wall.",
     "src": "kb",
     "loc": "Vol II, page 1165, entry 1155"
    },
@@ -28340,7 +28340,7 @@
     "field": "piEntry",
     "value": {
      "vol": "III",
-     "page": "294",
+     "page": "295",
      "printedName": "Trewia nudiflora",
      "binomial": "Trewia nudiflora",
      "sanskrit": [
@@ -28350,7 +28350,7 @@
      "saPrinted": "Pindara"
     },
     "src": "pi",
-    "loc": "Vol III, page 294"
+    "loc": "Vol III, page 295"
    },
    {
     "field": "locator",
