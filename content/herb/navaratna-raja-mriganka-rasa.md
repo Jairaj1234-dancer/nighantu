@@ -11,10 +11,10 @@ botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Classical Rasashastra formulation from Rasendra Sara Sangraha; manufactured by select licensed Ayurvedic pharmacies under AYUSH guidelines; classified as a Rasa Aushadhi (mineral medicine) requiring Schedule E-1 prescription; regulatory scrutiny due to heavy metal content"
+whoStatus: "Classical Rasashastra formulation; the Ayurvedic Formulary of India, Part I, entry 20:21, names Yogaratnakara, Rajayakshma chikitsa as its source; manufactured by select licensed Ayurvedic pharmacies under AYUSH guidelines; classified as a Rasa Aushadhi (mineral medicine) requiring Schedule E-1 prescription; regulatory scrutiny due to heavy metal content"
 aliases: ["Navaratna Raja Mriganka Rasa", "NavaratnaRajaMrigankaRasa"]
 tags: ["ayurveda", "rasa-shastra", "rasayana", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part I, entry 20:21, Navaratnarajamrganka rasa"]
 productHints: []
 words: 468
 srcRel: "Ayurveda/Others/Rasa-Shastra-Alchemical-Preparations/Navaratna-Raja-Mriganka-Rasa/meta-analysis.md"
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Others/Rasa-Shastra-Alchemical-Preparations/Navaratna-Raja-Mri
 
 ## Where is it described in the classical texts?
 
-Rasendra Sara Sangraha by Gopalakrishna Bhatt (14th century CE); also referenced in Rasa Ratna Samuchaya and other Rasashastra texts
+The Ayurvedic Formulary of India, Part I, entry 20:21, names Yogaratnakara, Rajayakshma chikitsa (the chapter on rajayakshma) as the classical source of this formula, and prints its three verses.
 
 ## How does it work?
 
