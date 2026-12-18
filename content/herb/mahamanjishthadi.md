@@ -6,15 +6,15 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Single-Herbs"
 group: "General-Herbs"
-answer: "Mahamanjishthadi is a compound formulation of several ingredients, from the Polyherbal Kwath/Kashayam (decoction) - classical Ayurvedic compound formulation family."
+answer: "Mahamanjishthadi is a decoction formula of 45 plant drugs in equal parts, led by manjishtha root. The Ayurvedic Formulary of India, Part I, lists it as Brhanmanjisthadi kvatha curna (entry 4:24, p. 59) and names Sharngadhara Samhita, Madhyama khanda, chapter 2 as its classical source."
 botanical: ""
 family: "Polyherbal Kwath/Kashayam (decoction) - classical Ayurvedic compound formulation"
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Not listed in WHO monographs as a formulation; recognized in Ayurvedic Pharmacopoeia and Ayurvedic Formulary of India; individual ingredients like Manjistha have documented pharmacopoeia entries"
-aliases: ["Polyherbal formulation: Rubia cordifolia L. (Manjistha) as principal herb with multiple supporting herbs"]
+whoStatus: "Not listed in WHO monographs as a formulation; listed in the Ayurvedic Formulary of India, Part I, entry 4:24, as Brhanmanjisthadi kvatha curna; individual ingredients like Manjistha have documented pharmacopoeia entries"
+aliases: ["Brhanmanjisthadi kvatha curna", "Polyherbal formulation: Rubia cordifolia L. (Manjistha) as principal herb with multiple supporting herbs"]
 tags: ["ayurveda", "herb", "single-herb", "general-herbs", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part I, entry 4:24, Brhanmanjisthadi kvatha curna, p. 59 (read from the page image)"]
 productHints: []
 words: 636
 srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Mahamanjishthadi/meta-analysis.md"
@@ -25,13 +25,18 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Mahamanjishthadi/meta-analysi
 |----------|------|
 | English | Mahamanjishthadi |
 | Latin/Botanical | *Polyherbal formulation: Rubia cordifolia L. ([Manjistha](/herb/manjistha/)) as principal herb with multiple supporting herbs* |
+| Name in the AFI | Brhanmanjisthadi kvatha curna (Part I, entry 4:24) |
+
+## Where is it described in the classical texts?
+
+The Ayurvedic Formulary of India, Part I, entry 4:24 (p. 59), names Sharngadhara Samhita, Madhyama khanda, chapter 2 as the classical source of this formula.
 
 ## Key Phytochemical Constituents
 
 - [Purpurin](/glossary/compounds-o-q/#purpurin) and munjistin ([anthraquinones](/glossary/compounds-1-a/#anthraquinones) from [Manjistha](/herb/manjistha/) - primary actives)
 - [Alizarin](/glossary/compounds-1-a/#alizarin) (anthraquinone from [Manjistha](/herb/manjistha/))
 - Rubiadin and its [glycosides](/glossary/compounds-g-l/#glycosides) (from [Manjistha](/herb/manjistha/))
-- [Curcumin](/herb/curcumin/) (from [Haridra](/herb/haridra/), if included)
+- [Curcumin](/herb/curcumin/) (from [Haridra](/herb/haridra/))
 - Gallic acid and ellagic acid (from [Triphala](/herb/triphala/) components)
 - [Berberine](/glossary/compounds-a-c/#berberine) (from [Daruharidra](/herb/daruharidra/))
 - [Saponins](/reference/saponins/) (from [Sariva](/herb/sariva/) and other herbs)
@@ -65,6 +70,10 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Mahamanjishthadi/meta-analysi
 
 ## What is it made of?
 
+### Ingredients as listed in the AFI
+
+The Ayurvedic Formulary of India, Part I, entry 4:24 (p. 59), lists 45 plant drugs, one part each: [Manjistha](/herb/manjistha/) (root), musta (rhizome), [kutaja](/herb/kutaj/) (stem bark), [guduchi](/herb/guduchi/) (stem), kustha (root), nagara or shunthi (rhizome), [bharngi](/herb/bharangi/) (root), kshudra or [kantakari](/herb/kantakari/) (plant), [vacha](/herb/vacha/) (rhizome), [nimba](/herb/nimba/) (stem bark), [haridra](/herb/haridra/) (rhizome), [daruharidra](/herb/daruharidra/) (stem), [haritaki](/herb/haritaki/) (pericarp), [bibhitaka](/herb/bibhitaki/) (pericarp), [amalaki](/herb/amla/) (pericarp), [patola](/herb/patola/) (plant), [katuka](/herb/katuki/) (rhizome), [murva](/herb/murva/) (root), [vidanga](/herb/vidanga/) (fruit), [asana](/herb/asana/) (heartwood), [chitraka](/herb/chitrak/) (root), [shatavari](/herb/shatavari/) (tuberous root), trayamana (plant), krishna or [pippali](/herb/pippali/) (fruit), [indrayava](/herb/indrayava/) (seed), [vasaka](/herb/vasaka/) (root), [bhringaraja](/herb/bhringraj/) (plant), mahadaru or [devadaru](/herb/devadaru/) (heartwood), [patha](/herb/patha/) (root), [khadira](/herb/khadira/) (heartwood), [chandana](/herb/chandana/), white sandalwood (heartwood), [trivrit](/herb/trivrit/) (root), [varuna](/herb/varuna/) (stem bark), kairata or [kiratatikta](/herb/kiratatikta/) (plant), [bakuchi](/herb/bakuchi/) (seed), kritamalaka or aragvadha (fruit pulp), shakhotaka (stem bark), [mahanimba](/herb/mahanimba/) (stem bark), [karanja](/herb/karanja/) (stem bark), ativisha (root), jala or [hrivera](/herb/hrivera/) (root), [indravaruni](/herb/indravaruni/) (root), ananta or white sariva (root), [sariva](/herb/sariva/) or black sariva (root) and parpata (plant).
+
 ### Key Active Markers
 
 - Purpurin
@@ -85,4 +94,4 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Mahamanjishthadi/meta-analysi
 
 ### Synergistic Combinations
 
-- This is itself a synergistic polyherbal formula containing approximately 50+ herbs. Key synergistic pairs within: Manjishtha + [Sariva](/herb/sariva/) (blood purification), Triphala components (digestive and detoxification), Guduchi + [Nimba](/herb/nimba/) (immunomodulation and skin health), Khadira (skin diseases), Daruharidra (antimicrobial)
+- This is itself a polyherbal formula of 45 plant drugs in equal parts (AFI Part I, entry 4:24). Key synergistic pairs within: Manjishtha + [Sariva](/herb/sariva/) (blood purification), Triphala components (digestive and detoxification), Guduchi + [Nimba](/herb/nimba/) (immunomodulation and skin health), Khadira (skin diseases), Daruharidra (antimicrobial)
