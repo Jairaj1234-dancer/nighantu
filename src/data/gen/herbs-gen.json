@@ -27485,5 +27485,939 @@
    "The second half of verse 1138 names another, wild kind (vanavarvarikā), and verse 1139 gives the properties of that kind; it is not cited here.",
    "Kirtikar and Basu give Vishvatulasi as the Sanskrit name; the name Varvarī is the heading of the Kaiyadeva entry."
   ]
+ },
+ {
+  "id": "h5-kodrava",
+  "slug": "kodrava",
+  "title": "Kodrava",
+  "names": {
+   "sa": "Kodrava",
+   "alt": [
+    "Kodravaḥ"
+   ]
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "V",
+     "title": "Kodravah",
+     "part": "grain",
+     "printedName": "Paspalum scrobiculatum",
+     "family": "Poaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kodravah (grain)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "grain",
+     "terms": [
+      "Kasaya",
+      "Madhura"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kodravah (grain)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "grain",
+     "terms": [
+      "Ruksa",
+      "Laghu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kodravah (grain)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "grain",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kodravah (grain)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "grain",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kodravah (grain)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "grain",
+     "terms": [
+      "Pittahara",
+      "Kaphahara",
+      "Grahi",
+      "Lekhana",
+      "Visaghna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kodravah (grain)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "grain",
+     "text": "50-100 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kodravah (grain)"
+   },
+   {
+    "field": "caution",
+    "value": {
+     "part": "grain",
+     "where": "in its opening description",
+     "lines": [
+      "newly gathered grains with husks are poisonous; husks are removed prior to use or powdering."
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kodravah (grain)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "grain",
+     "text": "Hydrocarbons and sterols"
+    },
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kodravah (grain)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Koradusah",
+     "Koradusakah"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol V, monograph Kodravah (grain)"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Śālyādi varga (16)",
+     "verses": "128-129",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/salyadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Śālyādi varga, counters 128-129"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Paspalum scrobiculatum",
+     "withAuthor": "Paspalum scrobiculatum L.",
+     "family": "Poaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000888417, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000888417-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000888417"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000888417-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 18 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-18",
+  "sourceNotes": [
+   "Kodravah is the title of the Pharmacopoeia monograph. The Rāja Nighaṇṭu verse cited gives koradūṣa among the names of kodrava.",
+   "The names of the formulations this monograph lists are not clear in the scan text, so no formulations are shown."
+  ]
+ },
+ {
+  "id": "h5-sveta-vetasa",
+  "slug": "sveta-vetasa",
+  "title": "Sveta Vetasa",
+  "names": {
+   "sa": "Sveta Vetasa",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Sveta vetasa",
+     "part": "leaf",
+     "printedName": "Salix alba",
+     "family": "Salicaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sveta vetasa (leaf)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Tikta",
+      "Kasaya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sveta vetasa (leaf)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Laghu",
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sveta vetasa (leaf)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sveta vetasa (leaf)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sveta vetasa (leaf)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Grahi",
+      "Jvaraghna",
+      "Kaphahara",
+      "Mutrala",
+      "Raksoghna",
+      "Vedanasthapana",
+      "Vrana Sodhana"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sveta vetasa (leaf)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "leaf",
+     "text": "Curna (powder): 3 to 6 g; Kasaya (decoction): 50 to 100 ml"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sveta vetasa (leaf)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "leaf",
+     "text": "Flavonoids and phenolic glycosides, among them salicin, salicortin and fragilin"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sveta vetasa (leaf)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Sveta veda-muska"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Sveta vetasa (leaf)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Salix alba",
+     "withAuthor": "Salix alba L.",
+     "family": "Salicaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000929085, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000929085-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000929085"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000929085-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 18 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "vetasa",
+     "title": "Vetasa",
+     "note": "a separate page; it does not give a botanical name"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-18",
+  "sourceNotes": [
+   "Sveta vetasa is the title of the Pharmacopoeia monograph; the synonym it prints is Sveta veda-muska."
+  ]
+ },
+ {
+  "id": "h5-siva-nili",
+  "slug": "siva-nili",
+  "title": "Siva-nili",
+  "names": {
+   "sa": "Siva-nili",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Siva-nili",
+     "part": "root and stem",
+     "printedName": "Indigofera aspalathoides",
+     "family": "Fabaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Siva-nili (root and stem)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "root and stem",
+     "terms": [
+      "Tikta",
+      "Kasaya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Siva-nili (root and stem)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "root and stem",
+     "terms": [
+      "Laghu",
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Siva-nili (root and stem)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "root and stem",
+     "terms": [
+      "Usna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Siva-nili (root and stem)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "root and stem",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Siva-nili (root and stem)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "root and stem",
+     "terms": [
+      "Kapha-vatahara",
+      "Kesya",
+      "Kusthaghna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Siva-nili (root and stem)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "root and stem",
+     "text": "Curna (powder): 3 to 6 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Siva-nili (root and stem)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "root and stem",
+     "text": "Fixed oil"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Siva-nili (root and stem)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Indigofera aspalathoides",
+     "withAuthor": "Indigofera aspalathoides Vahl ex DC.",
+     "family": "Fabaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000205129, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000205129-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000205129"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000205129-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 18 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "nili",
+     "title": "Nili",
+     "note": "a different species, Indigofera tinctoria"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-18",
+  "sourceNotes": [
+   "The synonyms line of this monograph is not clear in the scan text, so no Sanskrit synonyms are shown."
+  ]
+ },
+ {
+  "id": "h5-bhavya",
+  "slug": "bhavya",
+  "title": "Bhavya",
+  "names": {
+   "sa": "Bhavya",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "38",
+     "no": "29",
+     "printedName": "Dillenia indica, Linn.",
+     "binomial": "Dillenia indica",
+     "saPrinted": "Bhavya"
+    },
+    "src": "kb",
+    "loc": "Vol I, page 38, entry 29"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Bhavya"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 38, entry 29"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Tropical forests of the western peninsula, Bihar and Ceylon, and the Himalaya from Nepal to Assam; commonly cultivated at Dehra and Saharanpur; also the eastern peninsula from Sylhet to Singapore, the Malay Peninsula and the islands.",
+    "src": "kb",
+    "loc": "Vol I, page 38, entry 29"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A handsome tree of moderate size with a rounded crown and cinnamon-brown bark. The leaves are very large, ten to twelve inches long, oblong and pointed, sharply toothed, smooth above and finely hairy on the veins beneath, with many strong side veins. The flowers are very large, six to seven inches across, with fleshy sepals, white petals and yellow stamens. As the fruit ripens the sepals grow thick and close round the carpels, forming a large, round, green fruit five to six inches across; the seeds are many, flattened and hairy at the edge.",
+    "src": "kb",
+    "loc": "Vol I, page 38, entry 29"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Chalta (Hindi)",
+     "Chalta, hargesa (Bengali)",
+     "Korkot (Santal)",
+     "Ramphal (Nepal)",
+     "Mota karmal, karmbel (Marathi)",
+     "Uva (Tamil)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 38, entry 29"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Āmrādi varga (11)",
+     "verses": "96-97",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/amradi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Āmrādi varga, counters 96-97"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Dillenia indica",
+     "withAuthor": "Dillenia indica L.",
+     "family": "Dilleniaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000647564, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000647564-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000647564"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000647564-2025-12"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 18 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-18"
+ },
+ {
+  "id": "h5-rudanti",
+  "slug": "rudanti",
+  "title": "Rudanti",
+  "names": {
+   "sa": "Rudantī",
+   "alt": [
+    "Rudantī"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "887",
+     "no": "851",
+     "printedName": "Cressa cretica, Linn.",
+     "binomial": "Cressa cretica",
+     "saPrinted": "Rudantika"
+    },
+    "src": "kb",
+    "loc": "Vol II, page 887, entry 851"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Rudantika",
+     "Amrita-Srava"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 887, entry 851"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Throughout India, from the Punjab and Calcutta to Ceylon.",
+    "src": "kb",
+    "loc": "Vol II, page 887, entry 851"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A small, upright, bushy annual with slender, much-branched stems six to eighteen inches long. The small leaves are crowded, stalkless and densely silky-hairy; the lower ones are heart-shaped and the upper ones smaller, ovate or lanceolate. The white or pink flowers are almost stalkless, with a densely silky calyx and a corolla divided to the middle into lobes that turn back. The capsule is ovoid, pointed and hairy at the tip.",
+    "src": "kb",
+    "loc": "Vol II, page 887, entry 851"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Gan (Sind)",
+     "Khardi (Bombay)",
+     "Chavel (Nasik)",
+     "Uppu sanaga (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 887, entry 851"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Parpaṭādi varga (5)",
+     "verses": "60-62",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/parpatadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Parpaṭādi varga, counters 60-62"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Cressa cretica",
+     "withAuthor": "Cressa cretica L.",
+     "family": "Convolvulaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0001296655, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0001296655-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0001296655"
+    },
+    "src": "wfo",
+    "loc": "wfo-0001296655-2025-12"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 18 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-18",
+  "sourceNotes": [
+   "Kirtikar and Basu also print Amrita-Srava for this plant, and the Rāja Nighaṇṭu verses cited give amṛtasravā among the names of rudantī. The Rāja Nighaṇṭu also has a separate entry headed amṛtasravā (Guḍūcyādi varga, counters 140 to 141) for a climbing plant; that entry is not cited here."
+  ]
+ },
+ {
+  "id": "h5-vanardraka",
+  "slug": "vanardraka",
+  "title": "Vanardraka",
+  "names": {
+   "sa": "Vanārdrakā",
+   "alt": [
+    "Vanārdrakā",
+    "Peū"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1259",
+     "no": "1246",
+     "printedName": "Z. Casumunar, Roxb.",
+     "binomial": "Zingiber cassumunar",
+     "saPrinted": "Van-ardraka"
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1259, entry 1246"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Van-ardraka"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1259, entry 1246"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "From the Himalaya to Ceylon and the Malay Peninsula; the Konkan, the Southern Maratha Country, the Western Ghats and Kanara; widely cultivated.",
+    "src": "kb",
+    "loc": "Vol II, page 1259, entry 1246"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A perennial with a rootstock that is bright yellow inside and a leafy stem four to six feet tall. The leaves are long, oblong and pointed, and downy beneath. The flowers stand in an oblong spike on a stalk three to twelve inches long, among broad ovate bracts that are bright red to greenish red. The lip is yellowish white and unspotted, its middle lobe deeply cut in two; the capsule is small and round.",
+    "src": "kb",
+    "loc": "Vol II, page 1259, entry 1246"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Ban-ada (Hindi and Bengali)",
+     "Nisa, Malabari halad (Marathi)",
+     "Karu allamu (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1259, entry 1246"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Mūlakādi varga (7)",
+     "verses": "48",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/mulakadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Mūlakādi varga, counters 48"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Zingiber purpureum",
+     "withAuthor": "Zingiber purpureum Roscoe",
+     "family": "Zingiberaceae",
+     "printedAs": "Zingiber cassumunar"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000617751, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000617751-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000617751"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000617751-2025-12"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 18 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-18",
+  "sourceNotes": [
+   "The Rāja Nighaṇṭu entry cited is headed peū; vanārdrakā is one of the names the same verse gives.",
+   "World Flora Online lists Zingiber cassumunar Roxb., the name Kirtikar and Basu print, as a synonym of Zingiber purpureum Roscoe."
+  ]
+ },
+ {
+  "id": "h5-pindara",
+  "slug": "pindara",
+  "title": "Pindara",
+  "names": {
+   "sa": "Piṇḍāra",
+   "alt": [
+    "Piṇḍāra"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "II",
+     "page": "1165",
+     "no": "1155",
+     "printedName": "Trewia nudiflora, Linn.",
+     "binomial": "Trewia nudiflora",
+     "saPrinted": "Pindara"
+    },
+    "src": "kb",
+    "loc": "Vol II, page 1165, entry 1155"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Pindara",
+     "Karahata"
+    ],
+    "src": "kb",
+    "loc": "Vol II, page 1165, entry 1155"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Common in the hotter parts of India.",
+    "src": "kb",
+    "loc": "Vol II, page 1165, entry 1155"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A deciduous tree of moderate size with smooth grey bark and soft white wood. The young shoots and flower clusters, and sometimes the grown leaves, carry a cottony wool. The leaves are opposite, ovate with a heart-shaped base, entire and pointed, thin and bright green, with star-shaped hairs on the veins beneath. Male and female flowers grow on separate trees; the male flowers stand on slender stalks in spike-like racemes. The fruit is roughish with scattered star-shaped hairs, and the brown seed lies in a thick, almost woody wall.",
+    "src": "kb",
+    "loc": "Vol II, page 1165, entry 1155"
+   },
+   {
+    "field": "piEntry",
+    "value": {
+     "vol": "III",
+     "page": "294",
+     "printedName": "Trewia nudiflora",
+     "binomial": "Trewia nudiflora",
+     "sanskrit": [
+      "Pindara",
+      "Karahata"
+     ],
+     "saPrinted": "Pindara"
+    },
+    "src": "pi",
+    "loc": "Vol III, page 294"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Madanapāla Nighaṇṭu",
+     "place": "Abhayādi varga (1)",
+     "verses": "295",
+     "numbering": "DCS",
+     "href": "/text/madanapala-nighantu/abhayadi/"
+    },
+    "src": "dcs",
+    "loc": "MPālNigh, Abhayādi varga, counters 295"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Mallotus nudiflorus",
+     "withAuthor": "Mallotus nudiflorus (L.) Kulju & Welzen",
+     "family": "Euphorbiaceae",
+     "printedAs": "Trewia nudiflora"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000809063, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000809063-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000809063"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000809063-2025-12"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp02kirt"
+   },
+   "pi": {
+    "label": "W. Dymock, C. J. H. Warden and D. Hooper, Pharmacographia Indica, London: Kegan Paul, Trench, Trübner, 1890 to 1893, Volumes I to III (public domain); digitised copy of the Wellcome Collection on the Internet Archive",
+    "url": "https://archive.org/details/b20413415_003"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 18 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "madanaphala",
+     "title": "Madanaphala",
+     "note": "a different plant; that page also lists the name Karahata"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text, Pharmacographia Indica 1890-93 text and held classical texts",
+  "checkedOn": "2026-12-18",
+  "sourceNotes": [
+   "Kirtikar and Basu and Pharmacographia Indica each print a third Sanskrit name that is not clear in the scan text; the Madanapāla Nighaṇṭu verse cited gives it as kuraṅgaka.",
+   "World Flora Online lists Trewia nudiflora L., the name both references print, as a synonym of Mallotus nudiflorus (L.) Kulju & Welzen."
+  ]
  }
 ]

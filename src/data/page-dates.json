@@ -585,9 +585,9 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "55ab1af39e78b60c",
+    "hash": "fb7aacf7dfe356c7",
     "published": "2026-09-09",
-    "modified": "2026-12-17"
+    "modified": "2026-12-18"
   },
   "formulation/abhayarishta": {
     "hash": "820d27541342904f",
@@ -1290,9 +1290,9 @@
     "render": "0748dae6ae1a8b69"
   },
   "formulation/elakanadi-kashayam": {
-    "hash": "afd4559bf80e573e",
+    "hash": "157a7ce6e31edbc9",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-18",
     "render": "e418760b77eaa15b"
   },
   "formulation/eranda-taila": {
@@ -1451,9 +1451,9 @@
     "modified": "2026-12-14"
   },
   "formulation/himasagara-thailam": {
-    "hash": "33890fa319d97249",
+    "hash": "2f2c2da7001cae2b",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-18",
     "render": "a13510c410130abb"
   },
   "formulation/hingusauvarcaladya-ghrita": {
@@ -2272,9 +2272,9 @@
     "modified": "2026-12-13"
   },
   "formulation/patrangasava": {
-    "hash": "0cd5ec78e8329bfa",
+    "hash": "d9b601536f6c163a",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-18",
     "render": "abee2e92465c9830"
   },
   "formulation/phala-ghrita": {
@@ -2657,9 +2657,9 @@
     "modified": "2026-12-13"
   },
   "formulation/sukumara-kashayam": {
-    "hash": "3e1bfa04c152026e",
+    "hash": "cbbf63f52cfd9003",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-18",
     "render": "cd4509471f2995ec"
   },
   "formulation/sukumaraka-taila": {
@@ -3189,9 +3189,9 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "97a71852ac245435",
+    "hash": "de80599ae340ce07",
     "published": "2026-09-09",
-    "modified": "2026-12-17"
+    "modified": "2026-12-18"
   },
   "herb/abhraka-bhasma": {
     "hash": "53a10afbec501924",
@@ -3609,6 +3609,11 @@
     "hash": "695fc5adcfd91527",
     "published": "2026-12-14",
     "modified": "2026-12-14"
+  },
+  "herb/bhavya": {
+    "hash": "80d2f604ce4f3f10",
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
   },
   "herb/bhringraj": {
     "hash": "591ad3dca5427c00",
@@ -4922,6 +4927,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "herb/kodrava": {
+    "hash": "ed7978146e42ec3d",
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
+  },
   "herb/kokilaksha": {
     "hash": "568a563514db0b48",
     "published": "2026-09-09",
@@ -5766,6 +5776,11 @@
     "modified": "2026-11-30",
     "render": "09d960e29a12147a"
   },
+  "herb/pindara": {
+    "hash": "ba8b196b3a8dca30",
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
+  },
   "herb/pindatagara": {
     "hash": "3f6d227a4c4f52e2",
     "published": "2026-12-13",
@@ -5989,6 +6004,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "c83a604ccb64c5ef"
+  },
+  "herb/rudanti": {
+    "hash": "f849cef5b70be9aa",
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
   },
   "herb/rudraksha": {
     "hash": "67875bf74afa69a4",
@@ -6305,6 +6325,11 @@
     "modified": "2026-11-30",
     "render": "943b926db98f7faf"
   },
+  "herb/siva-nili": {
+    "hash": "1117cd5f23aa7af5",
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
+  },
   "herb/slipadarikanda": {
     "hash": "160e6514ea0dd95b",
     "published": "2026-12-13",
@@ -6387,6 +6412,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "1d2c4dee305ad95c"
+  },
+  "herb/sveta-vetasa": {
+    "hash": "1c862ee5e0940179",
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
   },
   "herb/svetamarica": {
     "hash": "4a0459825d8cccd1",
@@ -6714,6 +6744,11 @@
     "published": "2026-09-09",
     "modified": "2026-12-16",
     "render": "9999ad7dd23b366b"
+  },
+  "herb/vanardraka": {
+    "hash": "ad9035e39d28918a",
+    "published": "2026-12-18",
+    "modified": "2026-12-18"
   },
   "herb/vanda": {
     "hash": "43bc1fcc47805fb8",
