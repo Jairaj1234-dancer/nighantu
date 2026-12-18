@@ -47,7 +47,7 @@ srcRel: "Ayurveda/Others/Salts-Minerals-Metals/Saindhava-Lavana/meta-analysis.md
 
 - Agni Deepana (digestive stimulant): traditionally used as a digestive stimulant. Rock salt has been reported to stimulate salivary and gastric enzyme production and bile secretion.
 - Netra Hita (beneficial for eyes): used in classical practice in eye wash preparations with Saindhava. These preparations have been described as having an [antimicrobial](/reference/antimicrobial/) basis.
-- Hridya (cardiotonic): traditionally described as a cardiotonic. Rock salt is described as having a balanced mineral profile and a lower sodium-per-weight ratio than refined salt.
+- Hridya (cardiotonic): traditionally described as a cardiotonic.
 
 ## What do recent studies show?
 
