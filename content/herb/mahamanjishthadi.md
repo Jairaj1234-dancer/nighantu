@@ -72,7 +72,7 @@ The Ayurvedic Formulary of India, Part I, entry 4:24 (p. 59), names Sharngadhara
 
 ### Ingredients as listed in the AFI
 
-The Ayurvedic Formulary of India, Part I, entry 4:24 (p. 59), lists 45 plant drugs, one part each, beginning with [Manjistha](/herb/manjistha/) root, musta rhizome, kutaja stem bark and [guduchi](/herb/guduchi/) stem; [haridra](/herb/haridra/), [daruharidra](/herb/daruharidra/), the three fruits of triphala, [vacha](/herb/vacha/), [pippali](/herb/pippali/), [khadira](/herb/khadira/) and [sariva](/herb/sariva/) are among them. The full list, with the part used for each drug, is on the [Brhanmanjisthadi kvatha churna](/formulation/brhanmanjisthadi-kvatha-churna/) page.
+The Ayurvedic Formulary of India, Part I, entry 4:24 (p. 59), lists 45 plant drugs, one part each, beginning with [Manjistha](/herb/manjistha/) root, musta rhizome, kutaja stem bark and [guduchi](/herb/guduchi/) stem; [haridra](/herb/haridra/), [daruharidra](/herb/daruharidra/), the pericarp of the three triphala fruits, [vacha](/herb/vacha/), [pippali](/herb/pippali/), [khadira](/herb/khadira/) and [sariva](/herb/sariva/) are among them. The full list, with the part used for each drug, is on the [Brhanmanjisthadi kvatha churna](/formulation/brhanmanjisthadi-kvatha-churna/) page.
 
 ### Key Active Markers
 
@@ -94,4 +94,4 @@ The Ayurvedic Formulary of India, Part I, entry 4:24 (p. 59), lists 45 plant dru
 
 ### Synergistic Combinations
 
-- This is itself a polyherbal formula of 45 plant drugs in equal parts (AFI Part I, entry 4:24). Key synergistic pairs within: Manjishtha + [Sariva](/herb/sariva/) (blood purification), Triphala components (digestive and detoxification), Guduchi + [Nimba](/herb/nimba/) (immunomodulation and skin health), Khadira (skin diseases), Daruharidra (antimicrobial)
+- This is itself a polyherbal formula of 45 plant drugs in equal parts (AFI Part I, entry 4:24). Ingredients named on this page include Manjishtha, [Sariva](/herb/sariva/), the triphala fruits, Guduchi, [Nimba](/herb/nimba/), Khadira and Daruharidra.
