@@ -12,7 +12,7 @@ family: "Polyherbal Kwath/Kashayam (decoction) - classical Ayurvedic compound fo
 sanskrit: ""
 ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs as a formulation; listed in the Ayurvedic Formulary of India, Part I, entry 4:24, as Brhanmanjisthadi kvatha curna; individual ingredients like Manjistha have documented pharmacopoeia entries"
-aliases: ["Brhanmanjisthadi kvatha curna", "Polyherbal formulation: Rubia cordifolia L. (Manjistha) as principal herb with multiple supporting herbs"]
+aliases: ["Polyherbal formulation: Rubia cordifolia L. (Manjistha) as principal herb with multiple supporting herbs"]
 tags: ["ayurveda", "herb", "single-herb", "general-herbs", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part I, entry 4:24, Brhanmanjisthadi kvatha curna, p. 59 (read from the page image)"]
 productHints: []
@@ -25,7 +25,7 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Mahamanjishthadi/meta-analysi
 |----------|------|
 | English | Mahamanjishthadi |
 | Latin/Botanical | *Polyherbal formulation: Rubia cordifolia L. ([Manjistha](/herb/manjistha/)) as principal herb with multiple supporting herbs* |
-| Name in the AFI | Brhanmanjisthadi kvatha curna (Part I, entry 4:24) |
+| Name in the AFI | [Brhanmanjisthadi kvatha churna](/formulation/brhanmanjisthadi-kvatha-churna/) (Part I, entry 4:24) |
 
 ## Where is it described in the classical texts?
 
@@ -72,7 +72,7 @@ The Ayurvedic Formulary of India, Part I, entry 4:24 (p. 59), names Sharngadhara
 
 ### Ingredients as listed in the AFI
 
-The Ayurvedic Formulary of India, Part I, entry 4:24 (p. 59), lists 45 plant drugs, one part each: [Manjistha](/herb/manjistha/) (root), musta (rhizome), [kutaja](/herb/kutaj/) (stem bark), [guduchi](/herb/guduchi/) (stem), kustha (root), nagara or shunthi (rhizome), [bharngi](/herb/bharangi/) (root), kshudra or [kantakari](/herb/kantakari/) (plant), [vacha](/herb/vacha/) (rhizome), [nimba](/herb/nimba/) (stem bark), [haridra](/herb/haridra/) (rhizome), [daruharidra](/herb/daruharidra/) (stem), [haritaki](/herb/haritaki/) (pericarp), [bibhitaka](/herb/bibhitaki/) (pericarp), [amalaki](/herb/amla/) (pericarp), [patola](/herb/patola/) (plant), [katuka](/herb/katuki/) (rhizome), [murva](/herb/murva/) (root), [vidanga](/herb/vidanga/) (fruit), [asana](/herb/asana/) (heartwood), [chitraka](/herb/chitrak/) (root), [shatavari](/herb/shatavari/) (tuberous root), trayamana (plant), krishna or [pippali](/herb/pippali/) (fruit), [indrayava](/herb/indrayava/) (seed), [vasaka](/herb/vasaka/) (root), [bhringaraja](/herb/bhringraj/) (plant), mahadaru or [devadaru](/herb/devadaru/) (heartwood), [patha](/herb/patha/) (root), [khadira](/herb/khadira/) (heartwood), [chandana](/herb/chandana/), white sandalwood (heartwood), [trivrit](/herb/trivrit/) (root), [varuna](/herb/varuna/) (stem bark), kairata or [kiratatikta](/herb/kiratatikta/) (plant), [bakuchi](/herb/bakuchi/) (seed), kritamalaka or aragvadha (fruit pulp), shakhotaka (stem bark), [mahanimba](/herb/mahanimba/) (stem bark), [karanja](/herb/karanja/) (stem bark), ativisha (root), jala or [hrivera](/herb/hrivera/) (root), [indravaruni](/herb/indravaruni/) (root), ananta or white sariva (root), [sariva](/herb/sariva/) or black sariva (root) and parpata (plant).
+The Ayurvedic Formulary of India, Part I, entry 4:24 (p. 59), lists 45 plant drugs, one part each, beginning with [Manjistha](/herb/manjistha/) root, musta rhizome, kutaja stem bark and [guduchi](/herb/guduchi/) stem; [haridra](/herb/haridra/), [daruharidra](/herb/daruharidra/), the three fruits of triphala, [vacha](/herb/vacha/), [pippali](/herb/pippali/), [khadira](/herb/khadira/) and [sariva](/herb/sariva/) are among them. The full list, with the part used for each drug, is on the [Brhanmanjisthadi kvatha churna](/formulation/brhanmanjisthadi-kvatha-churna/) page.
 
 ### Key Active Markers
 
