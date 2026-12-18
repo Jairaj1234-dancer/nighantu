@@ -13,7 +13,7 @@ sanskrit: ""
 ayurvedicCategory: ""
 whoStatus: "Described in Bhaishajya Ratnavali. Manufactured under Drug and Cosmetics Act, 1940."
 aliases: []
-tags: ["ayurveda", "formulation", "arishta", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
+tags: ["ayurveda", "formulation", "arishta", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
 productHints: []
 words: 434

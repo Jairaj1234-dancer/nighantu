@@ -13,7 +13,7 @@ sanskrit: ""
 ayurvedicCategory: ""
 whoStatus: "Referenced in Sahasrayogam. Manufactured under Drugs and Cosmetics Act, 1940 by licensed Ayurvedic pharmacies."
 aliases: ["Elakanadi Kashayam", "ElakanadiKashayam"]
-tags: ["ayurveda", "formulation", "kashayam", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
+tags: ["ayurveda", "formulation", "kashayam", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
 productHints: []
 words: 439

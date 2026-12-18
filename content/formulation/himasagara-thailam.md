@@ -13,7 +13,7 @@ sanskrit: ""
 ayurvedicCategory: ""
 whoStatus: "Primary reference in Bhaishajya Ratnavali (Vatavyadhi Chikitsa). Manufactured by licensed Ayurvedic pharmacies under GMP standards. Some manufacturers also reference Sahasrayogam."
 aliases: ["Himasagara Thailam", "HimasagaraThailam"]
-tags: ["ayurveda", "formulation", "taila", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
+tags: ["ayurveda", "formulation", "taila", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
 productHints: []
 words: 623
