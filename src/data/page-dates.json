@@ -3189,9 +3189,9 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "01bf10eb93e58961",
+    "hash": "e03dd2694a705dc7",
     "published": "2026-09-09",
-    "modified": "2026-12-18"
+    "modified": "2026-12-19"
   },
   "herb/abhraka-bhasma": {
     "hash": "53a10afbec501924",
@@ -5272,9 +5272,9 @@
     "render": "4f0e3aeddc955c6f"
   },
   "herb/mahamanjishthadi": {
-    "hash": "560f8157a642864d",
+    "hash": "639f40a653ef9ecb",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-19",
     "render": "a30f40745d909028"
   },
   "herb/mahameda": {
@@ -5550,9 +5550,9 @@
     "modified": "2026-12-16"
   },
   "herb/navaratna-raja-mriganka-rasa": {
-    "hash": "1b60496d68fad2b8",
+    "hash": "82c9275037caca29",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-19",
     "render": "b867b320aa578e77"
   },
   "herb/navayasa-loha": {
@@ -6033,9 +6033,9 @@
     "modified": "2026-12-13"
   },
   "herb/saindhava-lavana": {
-    "hash": "d31d38123769b7aa",
+    "hash": "5a5e355d5afe5a55",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-19",
     "render": "19488cac8169ed42"
   },
   "herb/saireyaka": {
@@ -32154,9 +32154,9 @@
     "modified": "2026-12-13"
   },
   "text/raja-nighantu": {
-    "hash": "79e5d88a537b173e",
+    "hash": "86a23eb321f47781",
     "published": "2026-12-12",
-    "modified": "2026-12-17"
+    "modified": "2026-12-19"
   },
   "text/raja-nighantu/amradi": {
     "hash": "c4feef0e173c1cb1",
@@ -32224,9 +32224,9 @@
     "modified": "2026-12-12"
   },
   "text/raja-nighantu/parpatadi": {
-    "hash": "dda4f7cef625fa6f",
+    "hash": "9db1505a953ccedc",
     "published": "2026-12-12",
-    "modified": "2026-12-12"
+    "modified": "2026-12-19"
   },
   "text/raja-nighantu/pippalyadi": {
     "hash": "df9446cf9557abc9",
