@@ -120,9 +120,9 @@
     "render": "e6d03580b4b69975"
   },
   "choosing/taila-and-ghrita-preparation": {
-    "hash": "0da36a4cf94235be",
+    "hash": "7077cb3d0e78b79f",
     "published": "2026-12-02",
-    "modified": "2026-12-02"
+    "modified": "2026-12-20"
   },
   "choosing/who-publishes-the-composition": {
     "hash": "e07dc77da8df8228",
@@ -585,9 +585,9 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "fb7aacf7dfe356c7",
+    "hash": "0e2ea643671a30ee",
     "published": "2026-09-09",
-    "modified": "2026-12-18"
+    "modified": "2026-12-20"
   },
   "formulation/abhayarishta": {
     "hash": "820d27541342904f",
@@ -1823,9 +1823,9 @@
     "modified": "2026-12-14"
   },
   "formulation/kutajarishta": {
-    "hash": "3f527216a3ce89e9",
+    "hash": "1dc7cdbcf7054cdf",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-20",
     "render": "390c1d6f3d826d7e"
   },
   "formulation/kutajavaleha": {
@@ -2551,9 +2551,9 @@
     "render": "490743c1eebe6fb4"
   },
   "formulation/sarivadyasava": {
-    "hash": "c52dc365cfb4aa12",
+    "hash": "dda80137407e1388",
     "published": "2026-09-09",
-    "modified": "2026-12-02",
+    "modified": "2026-12-20",
     "render": "de9d4e3405c80c3c"
   },
   "formulation/sarshapadi-pralepa": {
@@ -3189,9 +3189,9 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "d62bcfd05f059f2b",
+    "hash": "b412a83a3e88918b",
     "published": "2026-09-09",
-    "modified": "2026-12-19"
+    "modified": "2026-12-20"
   },
   "herb/abhraka-bhasma": {
     "hash": "53a10afbec501924",
@@ -3379,6 +3379,11 @@
     "modified": "2026-11-30",
     "render": "2f9551e358c3c103"
   },
+  "herb/amragandhi-guggulu": {
+    "hash": "7276b50118485fa6",
+    "published": "2026-12-20",
+    "modified": "2026-12-20"
+  },
   "herb/amrataka": {
     "hash": "6c39f6e5ae80fbcf",
     "published": "2026-12-13",
@@ -3435,6 +3440,11 @@
     "hash": "32bb7ecc97b51e02",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "herb/ararota": {
+    "hash": "e97a1e9460934add",
+    "published": "2026-12-20",
+    "modified": "2026-12-20"
   },
   "herb/arimeda": {
     "hash": "0d3a5ec6c585a027",
@@ -4061,6 +4071,11 @@
     "published": "2026-12-13",
     "modified": "2026-12-13"
   },
+  "herb/dvipantara-satavari": {
+    "hash": "32408c60ee281d3d",
+    "published": "2026-12-20",
+    "modified": "2026-12-20"
+  },
   "herb/ela": {
     "hash": "18237d544754682f",
     "published": "2026-09-09",
@@ -4253,6 +4268,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "b597f50db9a215ca"
+  },
+  "herb/granthimula": {
+    "hash": "0382ae5bb0525b6f",
+    "published": "2026-12-20",
+    "modified": "2026-12-20"
   },
   "herb/granthiparni": {
     "hash": "145161d982c5b7f5",
@@ -4881,6 +4901,11 @@
     "modified": "2026-11-30",
     "render": "a421c9fc31d52aaf"
   },
+  "herb/katugulma": {
+    "hash": "fcf52ee9ea0ad40b",
+    "published": "2026-12-20",
+    "modified": "2026-12-20"
+  },
   "herb/katuki": {
     "hash": "ef6e664997c124f6",
     "published": "2026-09-09",
@@ -5272,9 +5297,9 @@
     "render": "4f0e3aeddc955c6f"
   },
   "herb/mahamanjishthadi": {
-    "hash": "0c5d6eca56393a04",
+    "hash": "dc0f768218ba76dc",
     "published": "2026-09-09",
-    "modified": "2026-12-19",
+    "modified": "2026-12-20",
     "render": "a30f40745d909028"
   },
   "herb/mahameda": {
@@ -5379,6 +5404,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "15a130c9679b145c"
+  },
+  "herb/matsyapatrika": {
+    "hash": "a018b4aad67b74e7",
+    "published": "2026-12-20",
+    "modified": "2026-12-20"
   },
   "herb/matulunga": {
     "hash": "6433aebe54607443",
@@ -6722,6 +6752,11 @@
     "modified": "2026-11-30",
     "render": "5fa360e387077293"
   },
+  "herb/valuka-saka": {
+    "hash": "adfff18888529d6a",
+    "published": "2026-12-20",
+    "modified": "2026-12-20"
+  },
   "herb/vamsha": {
     "hash": "4f8c72dcb100d085",
     "published": "2026-09-09",
@@ -6853,6 +6888,11 @@
     "modified": "2026-11-30",
     "render": "993f72405c9fe3a7"
   },
+  "herb/vetra": {
+    "hash": "a86ee2f874d06609",
+    "published": "2026-12-20",
+    "modified": "2026-12-20"
+  },
   "herb/vida-lavana": {
     "hash": "a09a01c8c78d87a7",
     "published": "2026-09-09",
@@ -6892,6 +6932,11 @@
     "hash": "8b67a16e55f985c5",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "herb/visanika": {
+    "hash": "d4b642a117de77b0",
+    "published": "2026-12-20",
+    "modified": "2026-12-20"
   },
   "herb/vishamushti": {
     "hash": "96795ae394d1fb6c",
