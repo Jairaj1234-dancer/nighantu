@@ -13,7 +13,7 @@ sanskrit: ""
 ayurvedicCategory: ""
 whoStatus: "Pippali (Piper longum) monograph in Ayurvedic Pharmacopoeia of India (API); Pippali Rasayana referenced in Bhaishajya Ratnavali; Khanda preparation described in classical formularies"
 aliases: ["Pippali Khanda", "PippaliKhanda"]
-tags: ["ayurveda", "formulation", "leham", "rasayana", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
+tags: ["ayurveda", "formulation", "leham", "rasayana", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
 productHints: []
 words: 416
