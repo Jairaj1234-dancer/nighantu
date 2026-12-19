@@ -14,7 +14,7 @@ ayurvedicCategory: ""
 whoStatus: "Not listed in WHO monographs as a formulation; listed in the Ayurvedic Formulary of India, Part I, entry 4:24, as Brhanmanjisthadi kvatha curna; individual ingredients like Manjistha have documented pharmacopoeia entries"
 aliases: ["Polyherbal formulation: Rubia cordifolia L. (Manjistha) as principal herb with multiple supporting herbs"]
 tags: ["ayurveda", "herb", "single-herb", "general-herbs", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part I, entry 4:24, Brhanmanjisthadi kvatha curna, p. 59 (read from the page image)"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Formulary of India, Part I, entry 4:24, Brhanmanjisthadi kvatha curna, p. 59 (read from the page image)", "Sharngadhara Samhita, Madhyama khanda 2.137-142, Nirnaya Sagar Press, Bombay, 1920 (ed. Parashurama Shastri)"]
 productHints: []
 words: 636
 srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Mahamanjishthadi/meta-analysis.md"
@@ -30,6 +30,8 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Mahamanjishthadi/meta-analysi
 ## Where is it described in the classical texts?
 
 The Ayurvedic Formulary of India, Part I, entry 4:24 (p. 59), names Sharngadhara Samhita, Madhyama khanda, chapter 2 as the classical source of this formula.
+
+In the Sharngadhara Samhita, the ingredient list of this decoction is at Madhyama khanda 2.137-141, followed by the verse on its uses at 2.142, as the Nirnaya Sagar edition of 1920 (with the Dipika and Gudhartha-dipika commentaries) numbers them; the commentary names it brihanmanjishthadi.
 
 ## Key Phytochemical Constituents
 
