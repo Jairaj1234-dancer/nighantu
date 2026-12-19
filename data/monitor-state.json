@@ -1,13 +1,13 @@
 {
   "community": {
-    "checkedAt": "2026-12-18T07:14:28.074Z",
+    "checkedAt": "2026-12-19T06:58:05.337Z",
     "feeds": 4,
     "matched": 0,
     "scanned": 0
   },
   "competitors": {
     "ajengineer": {
-      "checkedAt": "2026-12-18T07:12:13.982Z",
+      "checkedAt": "2026-12-19T06:57:41.240Z",
       "hash": "c8f0221ba8baca99",
       "signals": [
         "12 liter",
@@ -18,7 +18,7 @@
       "url": "https://www.ajengineer.co.in/ayurvedic-therapy-machine.html"
     },
     "ananda": {
-      "checkedAt": "2026-12-18T07:12:18.960Z",
+      "checkedAt": "2026-12-19T06:57:44.488Z",
       "hash": "4e12cc6bfe5dcfa5",
       "signals": [
         "$120",
@@ -27,19 +27,23 @@
       "url": "https://www.anandashirodhara.com/product-page/ananda-automatic-shirodhara-equipment"
     },
     "cristalmind": {
-      "checkedAt": "2026-12-17T07:45:35.370Z",
-      "hash": "e3b0c44298fc1c14",
-      "signals": [],
+      "checkedAt": "2026-12-19T06:57:40.575Z",
+      "hash": "7b99df66ba52e31d",
+      "signals": [
+        "2-3 minutes",
+        "20 to 60 minutes",
+        "38.5 ° c"
+      ],
       "url": "https://www.cristalmind.com/"
     },
     "esteem": {
-      "checkedAt": "2026-12-18T07:12:14.792Z",
+      "checkedAt": "2026-12-19T06:57:42.244Z",
       "hash": "e3b0c44298fc1c14",
       "signals": [],
       "url": "https://www.esteemservices.in/fully-automatic-shirodhara-machine.htm"
     },
     "kawachi": {
-      "checkedAt": "2026-12-18T07:12:16.110Z",
+      "checkedAt": "2026-12-19T06:57:44.281Z",
       "hash": "d51abf5a796bd560",
       "signals": [
         "₹8,999"
@@ -48,13 +52,13 @@
     }
   },
   "competitorSummary": {
-    "checkedAt": "2026-12-18T07:12:18.960Z",
+    "checkedAt": "2026-12-19T06:57:44.488Z",
     "items": [
       {
         "id": "cristalmind",
         "name": "Cristalmind",
-        "signals": 0,
-        "status": 0
+        "signals": 3,
+        "status": 200
       },
       {
         "id": "ajengineer",
@@ -84,67 +88,67 @@
   },
   "disclosure": {
     "ageayurveda": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "neither"
     },
     "avn": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "neither"
     },
     "avp": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "neither"
     },
     "baidyanath": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "neither"
     },
     "charak": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "neither"
     },
     "dabur": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "list"
     },
     "himalaya": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "list"
     },
     "keralaayurveda": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "list"
     },
     "maharishi": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "neither"
     },
     "oushadhi": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "quantities"
     },
     "patanjali": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "neither"
     },
     "sandu": {
-      "checkedOn": "2026-12-16",
+      "checkedOn": "2026-12-19",
       "state": "neither"
     },
     "sdl": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "quantities"
     },
     "sitaram": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "neither"
     },
     "sna": {
-      "checkedOn": "2026-12-16",
+      "checkedOn": "2026-12-19",
       "state": "neither"
     },
     "zandu": {
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-19",
       "state": "list"
     }
   },
@@ -529,13 +533,13 @@
     }
   },
   "freshness": {
-    "checkedAt": "2026-12-18T07:14:27.728Z",
+    "checkedAt": "2026-12-19T06:58:05.093Z",
     "oldest": [],
     "overdue": 0,
     "total": 5907
   },
   "health": {
-    "checkedAt": "2026-12-18T07:12:06.737Z",
+    "checkedAt": "2026-12-19T06:57:32.794Z",
     "failing": 0,
     "failingUrls": [],
     "total": 15
@@ -549,12 +553,12 @@
       "note": "no webmaster tool and no submission route exists",
       "status": "unknown"
     },
-    "checkedAt": "2026-12-18T07:16:05.976Z",
+    "checkedAt": "2026-12-19T06:59:56.310Z",
     "commonCrawl": {
       "checked": [
+        "CC-MAIN-2026-51",
         "CC-MAIN-2026-47",
-        "CC-MAIN-2026-43",
-        "CC-MAIN-2026-39"
+        "CC-MAIN-2026-43"
       ],
       "status": "absent"
     },
@@ -13062,7 +13066,7 @@
   "products": {
     "broken": 0,
     "brokenHandles": [],
-    "checkedAt": "2026-12-18T07:12:11.563Z",
+    "checkedAt": "2026-12-19T06:57:38.755Z",
     "total": 21
   },
   "safetyRefresh": {
@@ -13308,23 +13312,18 @@
   },
   "seen": {
     "competitor:changed:cristalmind:7b99df66ba52e31d": {
-      "count": 4,
+      "count": 5,
       "firstSeen": "2026-10-31T07:31:46.435Z",
-      "lastSeen": "2026-12-16T12:56:00.695Z"
+      "lastSeen": "2026-12-19T06:59:56.310Z"
     },
     "competitor:changed:cristalmind:e3b0c44298fc1c14": {
       "count": 5,
       "firstSeen": "2026-10-30T07:45:44.968Z",
       "lastSeen": "2026-12-17T07:49:08.097Z"
-    },
-    "indexation:wayback:present": {
-      "count": 8,
-      "firstSeen": "2026-09-11T06:39:30.628Z",
-      "lastSeen": "2026-11-18T09:09:26.055Z"
     }
   },
   "threads": {
-    "checkedAt": "2026-12-18T07:15:41.366Z",
+    "checkedAt": "2026-12-19T06:59:18.360Z",
     "seenIds": [
       "t5_2skvk",
       "t5_jtmsek",
@@ -14132,7 +14131,7 @@
   },
   "threadStats": {
     "blocked": 12,
-    "checkedAt": "2026-12-18T07:15:41.366Z",
+    "checkedAt": "2026-12-19T06:59:18.360Z",
     "fresh": 0,
     "note": "Reddit blocks empty or generic user agents; lib/fetch.mjs sends a descriptive one.",
     "qualified": 0,
@@ -14140,6 +14139,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-18T07:16:05.976Z",
+  "updatedAt": "2026-12-19T06:59:56.310Z",
   "version": 1
 }
