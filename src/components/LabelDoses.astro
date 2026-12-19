@@ -1,0 +1,97 @@
+---
+/**
+ * Which companies state a dose for THIS preparation on their product pages, and how each figure
+ * sits against the Ayurvedic Formulary of India dose, said in one paragraph on the preparation's
+ * own page.
+ *
+ * NO NEW CLAIM IS MADE HERE. Every value is read from src/data/dose-comparison.json, the dataset
+ * that /choosing/label-dose-against-the-formulary/ renders in full and that is published whole at
+ * /dose-comparison.json with the URL and the company's own wording for every row. The relation
+ * words are that dataset's computed relations, nothing else.
+ *
+ * Rules carried over from Disclosure.astro:
+ *   - Organised by preparation, never brand against brand.
+ *   - Inside each relation the companies are in alphabetical order: no score, rank or winner.
+ *   - The limits sentence travels with the figures: a different label dose is a fact about two
+ *     published figures, not a finding that either is wrong.
+ *   - The same floor as the disclosure section: fewer than three compared pages is not shown.
+ *
+ * A company outside the disclosure survey has no display name in the data, so it is named by the
+ * host of the page that was read, which is what a reader can check.
+ */
+import doses from '../data/dose-comparison.json';
+import disclosure from '../data/brand-disclosure.json';
+import { rel } from '../lib/site';
+
+interface Props { kind: string; slug: string; title: string }
+const { kind, slug, title } = Astro.props;
+
+const doc = doses as any;
+const rec = kind === 'formulation'
+  ? (doc.preparations ?? []).find((p: any) => p.formulation === slug)
+  : null;
+const labels: any[] = rec?.comparedLabels ?? [];
+const MIN = (disclosure as any).minCompaniesForAPreparationRow ?? 3;
+const show = Boolean(rec) && Boolean(rec.afiDose) && labels.length >= MIN;
+
+const companies = new Map<string, any>(((disclosure as any).companies ?? []).map((c: any) => [c.id, c]));
+const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
+const nameOf = (l: any) => companies.get(l.brand)?.name ?? host(l.url);
+const oursOf = (l: any) => Boolean(companies.get(l.brand)?.ours);
+
+/* Dataset relation -> the words used here. Order follows the formulary range from the same figure
+   outward, which is an order of relations, not of companies. */
+const REL: [string, string][] = [
+  ['identical', 'state the same figure'],
+  ['within', 'state a range inside it'],
+  ['contains', 'state a wider range that includes it'],
+  ['overlapping', 'state a range that overlaps it'],
+  ['touching above', 'state a range that meets it only at its upper end'],
+  ['touching below', 'state a range that meets it only at its lower end'],
+  ['entirely above', 'state an amount entirely above it'],
+  ['entirely below', 'state an amount entirely below it'],
+];
+
+const joinNames = (xs: string[]) => xs.length <= 1
+  ? (xs[0] ?? '')
+  : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`;
+
+const groups = REL.map(([key, words]) => {
+  const rows = labels.filter((l) => l.relation === key);
+  const byName = new Map<string, { n: number; ours: boolean }>();
+  for (const l of rows) {
+    const k = nameOf(l);
+    const prev = byName.get(k) ?? { n: 0, ours: oursOf(l) };
+    byName.set(k, { n: prev.n + 1, ours: prev.ours });
+  }
+  const names = [...byName.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0], 'en'))
+    .map(([k, v]) => `${k}${v.ours ? " (this site's publisher)" : ''}${v.n > 1 ? ` (${v.n} pages)` : ''}`);
+  return { count: rows.length, words, names };
+}).filter((g) => g.count > 0);
+
+const pageWord = (n: number) => (n === 1 ? 'page' : 'pages');
+const parts = groups.map((g) => `${g.count} ${g.count === 1 ? g.words.replace(/^state /, 'states ') : g.words} (${joinNames(g.names)})`);
+const listed = parts.length > 1 ? `${parts.slice(0, -1).join('; ')}; and ${parts[parts.length - 1]}` : parts[0];
+const answer = show
+  ? `The Ayurvedic Formulary of India states ${rec.afiDose}${rec.afiDoseMeans === 'weight of drug used to prepare' ? ' as the weight of powder used to prepare one dose' : ''} (Part ${rec.afiPart}, entry ${rec.afiEntry}). `
+    + `Of the ${labels.length} product ${pageWord(labels.length)} read on 9 and 10 October 2026 that state an amount comparable with it: ${listed}.`
+  : '';
+---
+{show && (
+  <section class="disclosure" aria-labelledby="label-doses-heading">
+    <h2 id="label-doses-heading">Which companies state a dose for {title} on their product pages?</h2>
+
+    <p>{answer}</p>
+
+    <p class="disclosure-note">
+      This compares two published figures and nothing else. A manufacturer may differ from the
+      formulary for legitimate reasons, including preparation strength and indication, and a
+      difference is not a finding that either dose is wrong. Any question about what you should
+      take is for a registered practitioner who knows your case. Each company's own wording and the
+      page it was read from are on <a href={rel('/choosing/label-dose-against-the-formulary/')}>the
+      label dose comparison</a> and in <a href={rel('/dose-comparison.json')}>/dose-comparison.json</a>.
+      This site is published by Age Ayurveda, which sells Ayurvedic products.
+    </p>
+  </section>
+)}

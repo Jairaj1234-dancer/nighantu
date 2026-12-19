@@ -15,6 +15,7 @@ import { reviewPageNode } from '../lib/review';
 import Composition from '../components/Composition.astro';
 import QuickAnswers from '../components/QuickAnswers.astro';
 import Disclosure from '../components/Disclosure.astro';
+import LabelDoses from '../components/LabelDoses.astro';
 import CiteThis from '../components/CiteThis.astro';
 import Related from '../components/Related.astro';
 import duplicates from '../data/duplicates.json';
@@ -272,6 +273,8 @@ const breadcrumbs = {
     <div class="prose"><slot /></div>
 
     <Disclosure kind={d.kind} slug={d.slug} />
+
+    <LabelDoses kind={d.kind} slug={d.slug} title={d.title} />
 
     <Safety kind={d.kind} slug={d.slug} />
 
