@@ -28419,5 +28419,1407 @@
    "Kirtikar and Basu and Pharmacographia Indica each print a third Sanskrit name that is not clear in the scan text; the Madanapāla Nighaṇṭu verse cited gives it as kuraṅgaka.",
    "World Flora Online lists Trewia nudiflora L., the name both references print, as a synonym of Mallotus nudiflorus (L.) Kulju & Welzen."
   ]
+ },
+ {
+  "id": "h6-ararota",
+  "slug": "ararota",
+  "title": "Ararota",
+  "names": {
+   "sa": "Ararota",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Ararota",
+     "part": "rhizome",
+     "printedName": "Maranta arundinacea",
+     "family": "Marantaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Ararota (rhizome)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Madhura"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Ararota (rhizome)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Guru",
+      "Snigdha"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Ararota (rhizome)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Ararota (rhizome)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Madhura"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Ararota (rhizome)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Pittahara",
+      "Balya",
+      "Vrsya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Ararota (rhizome)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "rhizome",
+     "text": "Curna (powder): 5 to 10 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Ararota (rhizome)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "rhizome",
+     "text": "Starch (25-30%), dextrin and sugars"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Ararota (rhizome)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Sita tavaksira"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Ararota (rhizome)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Maranta arundinacea",
+     "withAuthor": "Maranta arundinacea L.",
+     "family": "Marantaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000466473, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000466473-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000466473"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000466473-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 20 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-20",
+  "sourceNotes": [
+   "Ararota is the title of the Pharmacopoeia monograph; the synonym it prints is Sita tavaksira.",
+   "The monograph lists no compound formulations for this drug; it says the drug is used as a single drug."
+  ]
+ },
+ {
+  "id": "h6-katugulma",
+  "slug": "katugulma",
+  "title": "Katugulma",
+  "names": {
+   "sa": "Katugulma",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Katugulma",
+     "part": "whole plant",
+     "printedName": "Toddalia asiatica",
+     "family": "Rutaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Katugulma (whole plant)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Katu",
+      "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Katugulma (whole plant)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Laghu",
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Katugulma (whole plant)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Usna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Katugulma (whole plant)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Katugulma (whole plant)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Pacana",
+      "Dipana",
+      "Sitaprasamana",
+      "Sothaghna",
+      "Svedana"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Katugulma (whole plant)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "whole plant",
+     "text": "Curna (powder): 0.5 to 2 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Katugulma (whole plant)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "whole plant",
+     "text": "Alkaloids toddaline, toddalinine, skimmianine and berberine; also citric acid, an oil, resin, pectin and starch"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Katugulma (whole plant)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Hemamula"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Katugulma (whole plant)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Zanthoxylum asiaticum",
+     "withAuthor": "Zanthoxylum asiaticum (L.) Appelhans, Groppo & J.Wen",
+     "family": "Rutaceae",
+     "printedAs": "Toddalia asiatica"
+    },
+    "src": "wfo",
+    "loc": "wfo-1000008156, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-1000008156-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-1000008156"
+    },
+    "src": "wfo",
+    "loc": "wfo-1000008156-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 20 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "tumburu",
+     "title": "Tumburu",
+     "note": "a different species of the same genus, Zanthoxylum armatum"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-20",
+  "sourceNotes": [
+   "The Pharmacopoeia prints the plant as Toddalia asiatica (L.) Lam.; World Flora Online lists that name as a synonym of Zanthoxylum asiaticum (L.) Appelhans, Groppo & J.Wen.",
+   "The monograph lists no compound formulations for this drug; it says the drug is used as a single drug."
+  ]
+ },
+ {
+  "id": "h6-matsyapatrika",
+  "slug": "matsyapatrika",
+  "title": "Matsyapatrika",
+  "names": {
+   "sa": "Matsyapatrika",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Matsyapatrika",
+     "part": "whole plant",
+     "printedName": "Merremia tridentata",
+     "family": "Convolvulaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Matsyapatrika (whole plant)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Tikta",
+      "Kasaya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Matsyapatrika (whole plant)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Guru",
+      "Sara"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Matsyapatrika (whole plant)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Usna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Matsyapatrika (whole plant)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Matsyapatrika (whole plant)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Vatahara",
+      "Arsoghna",
+      "Bhedana",
+      "Sandhaniya",
+      "Sara",
+      "Vrsya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Matsyapatrika (whole plant)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "whole plant",
+     "text": "Curna (powder): 3 to 6 g; Svarasa (juice): 5 to 10 ml"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Matsyapatrika (whole plant)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "whole plant",
+     "text": "Flavonoids such as diosmetin, luteolin and their 7-O-glucosides"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Matsyapatrika (whole plant)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Prasarini Keraliya"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Matsyapatrika (whole plant)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Xenostegia tridentata",
+     "withAuthor": "Xenostegia tridentata (L.) D.F.Austin & Staples",
+     "family": "Convolvulaceae",
+     "printedAs": "Merremia tridentata"
+    },
+    "src": "wfo",
+    "loc": "wfo-0001299065, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0001299065-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0001299065"
+    },
+    "src": "wfo",
+    "loc": "wfo-0001299065-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 20 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "prasarini",
+     "title": "Prasarini",
+     "note": "a different plant, Paederia foetida"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-20",
+  "sourceNotes": [
+   "The Pharmacopoeia prints the plant as Merremia tridentata (L.) Hall. f.; World Flora Online lists that name as a synonym of Xenostegia tridentata (L.) D.F.Austin & Staples.",
+   "The monograph prints its synonym as \"Prasarini Keraliya\". The Prasarini page on this site follows another plant, Paederia foetida.",
+   "The name of the formulation this monograph lists is not clear in the scan text, so no formulations are shown."
+  ]
+ },
+ {
+  "id": "h6-valuka-saka",
+  "slug": "valuka-saka",
+  "title": "Valuka-saka",
+  "names": {
+   "sa": "Valuka-saka",
+   "alt": [
+    "Valuka"
+   ]
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Valuka-saka",
+     "part": "leaf",
+     "printedName": "Gisekia pharnaceoides",
+     "family": "Aizoaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Valuka-saka (leaf)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Tikta",
+      "Kasaya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Valuka-saka (leaf)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Laghu",
+      "Ruksa"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Valuka-saka (leaf)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Valuka-saka (leaf)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Valuka-saka (leaf)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Anulomana",
+      "Krmighna",
+      "Kusthaghna",
+      "Durgandhanasana"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Valuka-saka (leaf)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "leaf",
+     "text": "Curna (powder): 3 to 6 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Valuka-saka (leaf)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "leaf",
+     "text": "Oxalic, tartaric, citric and succinic acids; also triacontane, myristone, tetracosanol and dotriacontane"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Valuka-saka (leaf)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Valuka"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Valuka-saka (leaf)"
+   },
+   {
+    "field": "formulations",
+    "value": {
+     "part": "leaf",
+     "names": [
+      {
+       "name": "Lavangadya Curna"
+      }
+     ],
+     "notLegible": 0
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Valuka-saka (leaf)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Gisekia pharnaceoides",
+     "withAuthor": "Gisekia pharnaceoides L.",
+     "family": "Gisekiaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000703444, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000703444-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000703444"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000703444-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 20 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-20",
+  "sourceNotes": [
+   "Valuka-saka is the title of the Pharmacopoeia monograph; the synonym it prints is Valuka.",
+   "The Pharmacopoeia places the plant in Aizoaceae; World Flora Online places it in Gisekiaceae."
+  ]
+ },
+ {
+  "id": "h6-vetra",
+  "slug": "vetra",
+  "title": "Vetra",
+  "names": {
+   "sa": "Vetra",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Vetra",
+     "part": "rhizome",
+     "printedName": "Calamus rotang",
+     "family": "Arecaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Vetra (rhizome)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Katu",
+      "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Vetra (rhizome)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Laghu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Vetra (rhizome)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Vetra (rhizome)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Vetra (rhizome)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Chedana",
+      "Dipana",
+      "Kaphahara",
+      "Mutrala",
+      "Pittahara",
+      "Visaghna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Vetra (rhizome)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "rhizome",
+     "text": "Kvatha (decoction): 50 to 100 ml; Curna (powder): 5 to 10 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Vetra (rhizome)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "rhizome",
+     "text": "Saponins, alkaloids and flavonoids"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Vetra (rhizome)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Vetraka",
+     "Romasara",
+     "Tejana"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Vetra (rhizome)"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Mūlakādi varga (7)",
+     "verses": "41",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/mulakadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Mūlakādi varga, counters 41"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Calamus rotang",
+     "withAuthor": "Calamus rotang L.",
+     "family": "Arecaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000759829, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000759829-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000759829"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000759829-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 20 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "kumarivetra",
+     "title": "Kumarivetra",
+     "note": "a different species of cane, Calamus thwaitesii"
+    },
+    {
+     "slug": "vetasa",
+     "title": "Vetasa",
+     "note": "a different plant with a similar name"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-20",
+  "sourceNotes": [
+   "The Rāja Nighaṇṭu verse cited is headed vetra and gives veta, yogidaṇḍa, sudaṇḍa and mṛduparvaka among its names; it does not name a species.",
+   "The monograph lists no compound formulations for this drug; it says the drug is used as a single drug."
+  ]
+ },
+ {
+  "id": "h6-visanika",
+  "slug": "visanika",
+  "title": "Visanika",
+  "names": {
+   "sa": "Visanika",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Visanika",
+     "part": "whole plant",
+     "printedName": "Pergularia daemia",
+     "family": "Asclepiadaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Visanika (whole plant)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Katu",
+      "Kasaya"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Visanika (whole plant)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Laghu",
+      "Ruksa",
+      "Visada"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Visanika (whole plant)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Anusna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Visanika (whole plant)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Visanika (whole plant)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "whole plant",
+     "terms": [
+      "Kapha nihsaraka",
+      "Dipana",
+      "Virecana",
+      "Kusthaghna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Visanika (whole plant)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "whole plant",
+     "text": "Curna (powder): 1 to 3 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Visanika (whole plant)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "whole plant",
+     "text": "Cardenolides such as calotropin, calactin, calotropagenin, uzarigenin and coroglaucigenin; the triterpenoids beta-amyrin and lupeol"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Visanika (whole plant)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Uttamarani",
+     "Yugmaphala"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Visanika (whole plant)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Pergularia daemia",
+     "withAuthor": "Pergularia daemia (Forssk.) Chiov.",
+     "family": "Apocynaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000392217, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000392217-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000392217"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000392217-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 20 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-20",
+  "sourceNotes": [
+   "Visanika is the title of the Pharmacopoeia monograph; the synonyms it prints are Uttamarani and Yugmaphala.",
+   "The Pharmacopoeia places the plant in Asclepiadaceae; World Flora Online places it in Apocynaceae.",
+   "The monograph lists no compound formulations for this drug; it says the drug is used as a single drug."
+  ]
+ },
+ {
+  "id": "h6-granthimula",
+  "slug": "granthimula",
+  "title": "Granthimula",
+  "names": {
+   "sa": "Granthimula",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Granthimula",
+     "part": "rhizome",
+     "printedName": "Alpinia calcarata",
+     "family": "Zingiberaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Granthimula (rhizome)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Katu",
+      "Tikta"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Granthimula (rhizome)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Laghu",
+      "Ruksa",
+      "Tiksna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Granthimula (rhizome)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Usna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Granthimula (rhizome)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Granthimula (rhizome)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "rhizome",
+     "terms": [
+      "Kaphaghna",
+      "Svarya",
+      "Sothahara",
+      "Sulaghna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Granthimula (rhizome)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "rhizome",
+     "text": "Curna (powder): 1 to 3 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Granthimula (rhizome)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "rhizome",
+     "text": "Volatile oil rich in methyl cinnamate, cineol and camphor"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Granthimula (rhizome)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Svetakulanjana"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Granthimula (rhizome)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Alpinia calcarata",
+     "withAuthor": "Alpinia calcarata (Andrews) Roscoe",
+     "family": "Zingiberaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000338386, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000338386-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000338386"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000338386-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 20 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "kulanjana",
+     "title": "Kulanjana",
+     "note": "a different species of the same genus, Alpinia galanga"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-20",
+  "sourceNotes": [
+   "Granthimula is the title of the Pharmacopoeia monograph; the synonym it prints is Svetakulanjana.",
+   "The monograph lists no compound formulations for this drug; it says the drug is used as a single drug."
+  ]
+ },
+ {
+  "id": "h6-dvipantara-satavari",
+  "slug": "dvipantara-satavari",
+  "title": "Dvipantara Satavari",
+  "names": {
+   "sa": "Dvipantara Satavari",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Dvipantara Satavari",
+     "part": "root",
+     "printedName": "Asparagus officinalis",
+     "family": "Liliaceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Dvipantara Satavari (root)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Madhura"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Dvipantara Satavari (root)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Snigdha",
+      "Guru"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Dvipantara Satavari (root)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Sita"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Dvipantara Satavari (root)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Madhura"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Dvipantara Satavari (root)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "root",
+     "terms": [
+      "Hrdya",
+      "Mutrala",
+      "Pittahara",
+      "Vrsya",
+      "Vajikarana"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Dvipantara Satavari (root)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "root",
+     "text": "Curna (powder): 3 to 6 g"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Dvipantara Satavari (root)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "root",
+     "text": "Saponin glycosides including asparasaponins I and II and the asparagosides A to I; beta-sitosterol, asparagusic acid and related acids"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Dvipantara Satavari (root)"
+   },
+   {
+    "field": "sanskritSynonyms",
+    "value": [
+     "Suciguccha"
+    ],
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Dvipantara Satavari (root)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Asparagus officinalis",
+     "withAuthor": "Asparagus officinalis L.",
+     "family": "Asparagaceae"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000634022, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000634022-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000634022"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000634022-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 20 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "shatavari",
+     "title": "Shatavari",
+     "note": "a different species, Asparagus racemosus"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-20",
+  "sourceNotes": [
+   "Dvipantara Satavari is the title of the Pharmacopoeia monograph; the synonym it prints is Suciguccha.",
+   "The Pharmacopoeia places the plant in Liliaceae; World Flora Online places it in Asparagaceae.",
+   "The monograph lists no compound formulations for this drug; it says the drug is used as a single drug."
+  ]
+ },
+ {
+  "id": "h6-amragandhi-guggulu",
+  "slug": "amragandhi-guggulu",
+  "title": "Amragandhi-guggulu",
+  "names": {
+   "sa": "Amragandhi-guggulu",
+   "alt": []
+  },
+  "facts": [
+   {
+    "field": "apiMonograph",
+    "value": {
+     "vol": "VI",
+     "title": "Amragandhi-guggulu",
+     "part": "leaf",
+     "printedName": "Balsamodendron caudata",
+     "family": "Burseraceae"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Amragandhi-guggulu (leaf)"
+   },
+   {
+    "field": "rasa",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Tikta",
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Amragandhi-guggulu (leaf)"
+   },
+   {
+    "field": "guna",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Laghu",
+      "Snigdha",
+      "Visada",
+      "Suksma",
+      "Sara",
+      "Sugandhi"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Amragandhi-guggulu (leaf)"
+   },
+   {
+    "field": "virya",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Usna"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Amragandhi-guggulu (leaf)"
+   },
+   {
+    "field": "vipaka",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Katu"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Amragandhi-guggulu (leaf)"
+   },
+   {
+    "field": "karma",
+    "value": {
+     "part": "leaf",
+     "terms": [
+      "Hrdya",
+      "Pratidusaka",
+      "Kapha-vatahara",
+      "Vranaropana",
+      "Vranasodhana"
+     ]
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Amragandhi-guggulu (leaf)"
+   },
+   {
+    "field": "dose",
+    "value": {
+     "part": "leaf",
+     "text": "Svarasa (juice): 5 to 10 ml"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Amragandhi-guggulu (leaf)"
+   },
+   {
+    "field": "constituents",
+    "value": {
+     "part": "leaf",
+     "text": "Guggulsterones"
+    },
+    "src": "api",
+    "loc": "Part I, Vol VI, monograph Amragandhi-guggulu (leaf)"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Commiphora caudata",
+     "withAuthor": "Commiphora caudata (Wight & Arn.) Engl.",
+     "family": "Burseraceae",
+     "printedAs": "Balsamodendron caudata"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000617216, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000617216-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000617216"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000617216-2025-12"
+   }
+  ],
+  "sources": {
+   "api": {
+    "label": "The Ayurvedic Pharmacopoeia of India, Part I, Volumes I to VI (Government of India, Ministry of Health and Family Welfare, Department of AYUSH)",
+    "url": "https://archive.org/details/AyurvedicPharmacopoeiaOfIndiaAllVolume"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 20 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {},
+  "status": "publish",
+  "builtFrom": "Pharmacopoeia scan text, read by hand, and held classical texts",
+  "checkedOn": "2026-12-20",
+  "sourceNotes": [
+   "The Pharmacopoeia prints the plant as Balsamodendron caudata, with the synonyms Commiphora caudata Engl. and Protium caudatum W. & A.; World Flora Online accepts Commiphora caudata (Wight & Arn.) Engl.",
+   "This monograph is on the leaf of Commiphora caudata. It is a different drug from guggulu, the resin of Commiphora wightii, which has its own page.",
+   "The monograph prints no Sanskrit synonyms and lists no compound formulations; it says the drug is used as a single drug."
+  ]
  }
 ]
