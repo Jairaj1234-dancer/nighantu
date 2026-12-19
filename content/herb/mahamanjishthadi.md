@@ -31,7 +31,7 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/General-Herbs/Mahamanjishthadi/meta-analysi
 
 The Ayurvedic Formulary of India, Part I, entry 4:24 (p. 59), names Sharngadhara Samhita, Madhyama khanda, chapter 2 as the classical source of this formula.
 
-In the Sharngadhara Samhita, the ingredient list of this decoction is at Madhyama khanda 2.137-141, followed by the verse on its uses at 2.142, as the Nirnaya Sagar edition of 1920 (with the Dipika and Gudhartha-dipika commentaries) numbers them; the commentary names it brihanmanjishthadi.
+In the Sharngadhara Samhita, the ingredient list of this decoction is at Madhyama khanda 2.137-141, followed by the verse on its uses at 2.142 and the half-verse after it, as the Nirnaya Sagar edition of 1920 (with the Dipika and Gudhartha-dipika commentaries) numbers them; the commentary names it brihanmanjishthadi.
 
 ## Key Phytochemical Constituents
 

@@ -9,7 +9,7 @@ answer: "A medicated taila or ghrita is made by boiling oil or ghee with a liqui
 grounding:
   - "The Ayurvedic Formulary of India, Part I, Group 8 (Taila) and Group 6 (Ghrta), introductions: Definition, General method of preparation, Characteristics, Preservation. The two introductions give the same method for sneha (ghrta or taila). The same method is repeated in Part II."
   - "Rule 161B of the Drugs and Cosmetics Rules, 1945, Ayurvedic medicines table, as substituted by G.S.R. 789(E) of 12 August 2016, for the shelf life."
-  - "Sharngadhara Samhita, Madhyama khanda 9.14-18 (Nirnaya Sagar Press, Bombay, 1904, ed. Panashikar, and 1920, ed. Parashurama Shastri), for the stages of paka and their uses."
+  - "Sharngadhara Samhita, Madhyama khanda 9.14-18 (Nirnaya Sagar Press, Bombay, 1920, ed. Parashurama Shastri), for the stages of paka and their uses."
   - "The formulary text is restated here in our own words."
 faq:
   - q: "How is a medicated oil (taila) prepared in Ayurveda?"
@@ -82,7 +82,7 @@ Heating past khara paka gives **dagdha paka**, and the AFI says the sneha is the
 taila, froth rising is a sign the right stage has been reached. Sugar, where a formula includes it, is
 added as a fine powder once the product has cooled.
 
-The Sharngadhara Samhita gives the same three stages in Madhyama khanda 9.14-16 and their uses in 9.17-18 (verse numbers as in the Nirnaya Sagar editions of 1904 and 1920). It assigns mridu paka to nasya and khara paka to abhyanga, as the AFI does, but gives madhyama paka for all uses, and it calls an underheated paste (ama paka) a preparation without potency.
+The Sharngadhara Samhita gives the same three stages in Madhyama khanda 9.14-16 and their uses in 9.17-18 (verse numbers as in the Nirnaya Sagar edition of 1920). It assigns mridu paka to nasya and khara paka to abhyanga, as the AFI does, but gives madhyama paka for all uses, and it calls an undercooked sneha (ama paka) without potency.
 
 ## How the finished taila or ghrita is judged and kept
 

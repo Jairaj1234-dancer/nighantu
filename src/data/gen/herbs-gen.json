@@ -29206,7 +29206,7 @@
     {
      "slug": "vetasa",
      "title": "Vetasa",
-     "note": "a different plant with a similar name"
+     "note": "a separate entry with a similar name; Vetra is cane"
     }
    ]
   },
@@ -29616,7 +29616,7 @@
     "field": "constituents",
     "value": {
      "part": "root",
-     "text": "Saponin glycosides including asparasaponins I and II and the asparagosides A to I; beta-sitosterol, asparagusic acid and related acids"
+     "text": "Saponin glycosides including asparasaponins I and II and the asparagosides A to I; beta-sitosterol, saccharopine, 2-aminoadipic acid, asparagusic acid and its dihydro and S-acetyl dihydro forms"
     },
     "src": "api",
     "loc": "Part I, Vol VI, monograph Dvipantara Satavari (root)"
@@ -29818,7 +29818,7 @@
   "checkedOn": "2026-12-20",
   "sourceNotes": [
    "The Pharmacopoeia prints the plant as Balsamodendron caudata, with the synonyms Commiphora caudata Engl. and Protium caudatum W. & A.; World Flora Online accepts Commiphora caudata (Wight & Arn.) Engl.",
-   "This monograph is on the leaf of Commiphora caudata. It is a different drug from guggulu, the resin of Commiphora wightii, which has its own page.",
+   "This monograph is on the leaf of Commiphora caudata. It is a different drug from guggulu, the resin of Commiphora wightii.",
    "The monograph prints no Sanskrit synonyms and lists no compound formulations; it says the drug is used as a single drug."
   ]
  }
