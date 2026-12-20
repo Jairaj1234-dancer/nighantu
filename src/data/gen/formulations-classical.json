@@ -12744,7 +12744,8 @@
             "n": 19,
             "group": "Paste",
             "name": "patra",
-            "quantity": "not stated"
+            "quantity": "not stated",
+            "note": "see the note"
           },
           {
             "n": 20,
@@ -12836,8 +12837,9 @@
     "links": {},
     "sourceNotes": [
       "The words pṛthak pañcapalaiḥ (five pala each) stand in the second line of verse 110, beside darbha, balā, candana and kiṃśuka. This page reads them as the measure of all ten decoction drugs, since the verse gives no other measure for the first six.",
-      "The e-text prints the compound jīvakarabhakeśara. This page lists keśara as its own row and keeps jīvakarabha as printed: it can be split as jīva and karabha, or read as jīvaka and ṛṣabha(ka) with one letter missing, and the text alone does not settle which.",
-      "madayantīlatā is kept as one row as printed: it may name the madayantī creeper, or madayantī and a separate drug called latā.",
+      "The verses list the drugs from lodhra to mañjiṣṭhā without saying how they are added. This page groups them as the paste, the usual way such a list is read in an oil recipe.",
+      "The e-text prints the compound jīvakarabhakeśara. This page lists keśara as its own row and keeps jīvakarabha as printed. It is most likely jīvaka and ṛṣabha(ka) with the letter ṣ missing, the pair the earlier recipes name together; a split into jīva and karabha is less likely. The text alone does not settle it.",
+      "madayantīlatā is kept as one row as printed: it may name the madayantī creeper, or madayantī and a separate drug called latā. The word patra that follows is listed as its own row; it can also be read as the leaf of the plant named before it.",
       "The recipe follows the closing line of Amṛtādya Taila after verse 109, and verse 114 after its own closing line starts Khuḍḍūkapadmaka Taila."
     ],
     "codes": [],
