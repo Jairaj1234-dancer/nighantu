@@ -585,7 +585,7 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "0e2ea643671a30ee",
+    "hash": "cb208d0d71e6e7a7",
     "published": "2026-09-09",
     "modified": "2026-12-20"
   },
@@ -1957,6 +1957,11 @@
     "published": "2026-12-14",
     "modified": "2026-12-14"
   },
+  "formulation/mahapadma-taila": {
+    "hash": "44bb42557ff18028",
+    "published": "2026-12-20",
+    "modified": "2026-12-20"
+  },
   "formulation/mahapaisacika-ghrita": {
     "hash": "3384d871e312687c",
     "published": "2026-12-14",
@@ -2003,6 +2008,11 @@
     "hash": "8349048b863760ca",
     "published": "2026-12-13",
     "modified": "2026-12-13"
+  },
+  "formulation/maricadya-churna": {
+    "hash": "06cbbb510b60139a",
+    "published": "2026-12-20",
+    "modified": "2026-12-20"
   },
   "formulation/marma-gutika": {
     "hash": "dc549a84728fe508",
