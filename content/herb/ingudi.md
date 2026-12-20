@@ -11,10 +11,10 @@ botanical: "Balanites aegyptiaca (L.) Delile"
 family: "Zygophyllaceae"
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Recognized in WHO/UNICEF vector control programs for molluscicidal properties against bilharzia snails. Listed in African and Indian traditional pharmacopeias. Listed in Ayurvedic texts as Ingudi. Used in AYUSH systems."
+whoStatus: "Recognized in WHO/UNICEF vector control programs for molluscicidal properties against bilharzia snails. Listed in Ayurvedic texts as Ingudi. Used in AYUSH systems."
 aliases: ["Balanites aegyptiaca (L.) Delile"]
-tags: ["ayurveda", "herb", "single-herb", "trees-large-plants", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
+tags: ["ayurveda", "herb", "single-herb", "trees-large-plants", "clinical-evidence", "safety-concern"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)"]
 productHints: []
 words: 504
 srcRel: "Ayurveda/Herbs/Single-Herbs/Trees-Large-Plants/Ingudi/meta-analysis.md"
