@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Churnas-Powders/Triphala-Churna/m
 
 ## Where is it described in the classical texts?
 
-Charaka Samhita (Chikitsa Sthana 1.3.42-46, triphala as a [Rasayana](/reference/rasayana/)); Sushruta Samhita; Ashtanga Hridayam; described as the foremost Rasayana (rejuvenative) combination in Ayurveda with over 1000 years of documented use
+Charaka Samhita (Chikitsa Sthana 1.3.41-47, triphala as a [Rasayana](/reference/rasayana/)); Sushruta Samhita; Ashtanga Hridayam; described as the foremost Rasayana (rejuvenative) combination in Ayurveda with over 1000 years of documented use
 
 ## How does it work?
 
