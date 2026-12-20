@@ -7250,6 +7250,172 @@
     "checkedOn": "2026-12-14"
   },
   {
+    "id": "caraka-ci-15-maricadya-churna",
+    "slug": "maricadya-churna",
+    "title": "Maricadya Churna",
+    "names": {
+      "sa": "maricādya cūrṇa",
+      "alt": []
+    },
+    "facts": [
+      {
+        "field": "classicalRecipe",
+        "value": {
+          "text": "Carakasaṃhitā",
+          "textSlug": "charaka-samhita",
+          "sthana": "Cikitsāsthāna",
+          "sthanaSlug": "cikitsasthana",
+          "chapter": 15,
+          "chapterName": "Grahaṇīcikitsita Adhyāya",
+          "from": "108",
+          "to": "110",
+          "saritFrom": "Ca.6.15.108",
+          "saritTo": "Ca.6.15.110"
+        },
+        "src": "sarit-caraka",
+        "loc": "Carakasaṃhitā, Cikitsāsthāna 15, verses 108-110 (SARIT ids Ca.6.15.108 to Ca.6.15.110)"
+      },
+      {
+        "field": "dosageForm",
+        "value": "churna",
+        "src": "sarit-caraka",
+        "loc": "Carakasaṃhitā, Cikitsāsthāna 15, verses 108-110 (SARIT ids Ca.6.15.108 to Ca.6.15.110)"
+      },
+      {
+        "field": "ingredients",
+        "value": [
+          {
+            "n": 1,
+            "group": "1 kuḍava each",
+            "name": "marica",
+            "quantity": "1 kuḍava",
+            "note": "black pepper"
+          },
+          {
+            "n": 2,
+            "group": "1 kuḍava each",
+            "name": "kuñcikā",
+            "quantity": "1 kuḍava"
+          },
+          {
+            "n": 3,
+            "group": "1 kuḍava each",
+            "name": "ambaṣṭhā",
+            "quantity": "1 kuḍava"
+          },
+          {
+            "n": 4,
+            "group": "1 kuḍava each",
+            "name": "vṛkṣāmla",
+            "quantity": "1 kuḍava"
+          },
+          {
+            "n": 5,
+            "group": "Weighed by the pala",
+            "name": "amlavetasa",
+            "quantity": "10 pala",
+            "note": "see the note"
+          },
+          {
+            "n": 6,
+            "group": "Weighed by the pala",
+            "name": "sauvarcala",
+            "quantity": "½ pala",
+            "note": "a salt; see the note"
+          },
+          {
+            "n": 7,
+            "group": "Weighed by the pala",
+            "name": "biḍa",
+            "quantity": "½ pala",
+            "note": "a salt"
+          },
+          {
+            "n": 8,
+            "group": "Weighed by the pala",
+            "name": "pākya",
+            "quantity": "½ pala",
+            "note": "a salt obtained by evaporation"
+          },
+          {
+            "n": 9,
+            "group": "Weighed by the pala",
+            "name": "yavakṣāra",
+            "quantity": "½ pala",
+            "herb": "yavakshara"
+          },
+          {
+            "n": 10,
+            "group": "Weighed by the pala",
+            "name": "saindhava",
+            "quantity": "½ pala",
+            "note": "rock salt",
+            "herb": "saindhava-lavana"
+          },
+          {
+            "n": 11,
+            "group": "Weighed by the pala",
+            "name": "śaṭī",
+            "quantity": "½ pala",
+            "herb": "shati"
+          },
+          {
+            "n": 12,
+            "group": "Weighed by the pala",
+            "name": "puṣkaramūla",
+            "quantity": "½ pala",
+            "herb": "pushkarmool"
+          },
+          {
+            "n": 13,
+            "group": "Weighed by the pala",
+            "name": "hiṅgu",
+            "quantity": "½ pala",
+            "herb": "hingu"
+          },
+          {
+            "n": 14,
+            "group": "Weighed by the pala",
+            "name": "hiṅguśivāṭikā",
+            "quantity": "½ pala"
+          }
+        ],
+        "src": "sarit-caraka",
+        "loc": "Carakasaṃhitā, Cikitsāsthāna 15, verses 108-110 (SARIT ids Ca.6.15.108 to Ca.6.15.110)"
+      },
+      {
+        "field": "preparation",
+        "value": [
+          "All the drugs are ground together into a fine powder."
+        ],
+        "src": "sarit-caraka",
+        "loc": "Carakasaṃhitā, Cikitsāsthāna 15, verses 108-110 (SARIT ids Ca.6.15.108 to Ca.6.15.110)"
+      },
+      {
+        "field": "indication",
+        "value": "The text gives it for grahaṇī in which vāta prevails, and for aruci.",
+        "src": "sarit-caraka",
+        "loc": "Carakasaṃhitā, Cikitsāsthāna 15, verses 108-110 (SARIT ids Ca.6.15.108 to Ca.6.15.110)"
+      }
+    ],
+    "sources": {
+      "sarit-caraka": {
+        "label": "Carakasaṃhitā, edited by Yādavaśarman Trivikramātmaja Ācārya, 3rd edition, Nirnaya Sagar Press, Bombay, 1941; TEI e-text by SARIT (CC BY-SA 3.0)",
+        "url": "http://sarit.indology.info/"
+      }
+    },
+    "links": {},
+    "sourceNotes": [
+      "The kuḍava is given once for the four drugs of verse 108 with the word pṛthak (each), so each of the four is one kuḍava.",
+      "The second half of verse 108 gives ten pala of amlavetasa (written amla ... vetasa) and then the word palārdhikam (half a pala). This page reads the half pala as the measure of each drug named in verse 109. The line can also be read as half a pala of vetasa; the text does not settle it.",
+      "Verse 107 before it closes a different powder, and verse 111 after the closing line starts another recipe."
+    ],
+    "codes": [],
+    "status": "publish",
+    "builtFrom": "SARIT TEI carakasamhita.xml, Ca.6.15.108 to Ca.6.15.110, read by hand",
+    "checkedOn": "2026-12-20"
+  },
+  {
     "id": "caraka-ci-15-mulasava",
     "slug": "mulasava",
     "title": "Mulasava",
@@ -12417,6 +12583,267 @@
     "status": "publish",
     "builtFrom": "SARIT TEI carakasamhita.xml, Ca.6.29.91 to Ca.6.29.95, read by hand",
     "checkedOn": "2026-12-14"
+  },
+  {
+    "id": "caraka-ci-29-mahapadma-taila",
+    "slug": "mahapadma-taila",
+    "title": "Mahapadma Taila",
+    "names": {
+      "sa": "mahāpadma taila",
+      "alt": []
+    },
+    "facts": [
+      {
+        "field": "classicalRecipe",
+        "value": {
+          "text": "Carakasaṃhitā",
+          "textSlug": "charaka-samhita",
+          "sthana": "Cikitsāsthāna",
+          "sthanaSlug": "cikitsasthana",
+          "chapter": 29,
+          "chapterName": "Vātaśoṇitacikitsita Adhyāya",
+          "from": "110",
+          "to": "113",
+          "saritFrom": "Ca.6.29.110",
+          "saritTo": "Ca.6.29.113"
+        },
+        "src": "sarit-caraka",
+        "loc": "Carakasaṃhitā, Cikitsāsthāna 29, verses 110-113 (SARIT ids Ca.6.29.110 to Ca.6.29.113)"
+      },
+      {
+        "field": "dosageForm",
+        "value": "taila",
+        "src": "sarit-caraka",
+        "loc": "Carakasaṃhitā, Cikitsāsthāna 29, verses 110-113 (SARIT ids Ca.6.29.110 to Ca.6.29.113)"
+      },
+      {
+        "field": "ingredients",
+        "value": [
+          {
+            "n": 1,
+            "group": "Decoction (5 pala each, boiled in water)",
+            "name": "padma",
+            "quantity": "5 pala",
+            "note": "lotus"
+          },
+          {
+            "n": 2,
+            "group": "Decoction (5 pala each, boiled in water)",
+            "name": "vetasa",
+            "quantity": "5 pala"
+          },
+          {
+            "n": 3,
+            "group": "Decoction (5 pala each, boiled in water)",
+            "name": "yaṣṭyāhva",
+            "quantity": "5 pala",
+            "herb": "yashtimadhu"
+          },
+          {
+            "n": 4,
+            "group": "Decoction (5 pala each, boiled in water)",
+            "name": "phenilā",
+            "quantity": "5 pala"
+          },
+          {
+            "n": 5,
+            "group": "Decoction (5 pala each, boiled in water)",
+            "name": "padmaka",
+            "quantity": "5 pala",
+            "herb": "padmaka"
+          },
+          {
+            "n": 6,
+            "group": "Decoction (5 pala each, boiled in water)",
+            "name": "utpala",
+            "quantity": "5 pala",
+            "herb": "utpala"
+          },
+          {
+            "n": 7,
+            "group": "Decoction (5 pala each, boiled in water)",
+            "name": "darbha",
+            "quantity": "5 pala",
+            "herb": "darbha"
+          },
+          {
+            "n": 8,
+            "group": "Decoction (5 pala each, boiled in water)",
+            "name": "balā",
+            "quantity": "5 pala",
+            "herb": "bala"
+          },
+          {
+            "n": 9,
+            "group": "Decoction (5 pala each, boiled in water)",
+            "name": "candana",
+            "quantity": "5 pala",
+            "herb": "chandana"
+          },
+          {
+            "n": 10,
+            "group": "Decoction (5 pala each, boiled in water)",
+            "name": "kiṃśuka",
+            "quantity": "5 pala"
+          },
+          {
+            "n": 11,
+            "group": "Oil and sour liquid",
+            "name": "taila",
+            "quantity": "1 prastha",
+            "note": "oil"
+          },
+          {
+            "n": 12,
+            "group": "Oil and sour liquid",
+            "name": "sauvīra",
+            "quantity": "equal to the oil",
+            "note": "a sour fermented liquid"
+          },
+          {
+            "n": 13,
+            "group": "Paste",
+            "name": "lodhra",
+            "quantity": "not stated",
+            "herb": "lodhra"
+          },
+          {
+            "n": 14,
+            "group": "Paste",
+            "name": "kālīyaka",
+            "quantity": "not stated"
+          },
+          {
+            "n": 15,
+            "group": "Paste",
+            "name": "uśīra",
+            "quantity": "not stated",
+            "herb": "ushira"
+          },
+          {
+            "n": 16,
+            "group": "Paste",
+            "name": "jīvakarabha",
+            "quantity": "not stated",
+            "note": "as printed; see the note"
+          },
+          {
+            "n": 17,
+            "group": "Paste",
+            "name": "keśara",
+            "quantity": "not stated"
+          },
+          {
+            "n": 18,
+            "group": "Paste",
+            "name": "madayantīlatā",
+            "quantity": "not stated",
+            "note": "as printed; see the note"
+          },
+          {
+            "n": 19,
+            "group": "Paste",
+            "name": "patra",
+            "quantity": "not stated"
+          },
+          {
+            "n": 20,
+            "group": "Paste",
+            "name": "padmakeśara",
+            "quantity": "not stated",
+            "note": "lotus filaments"
+          },
+          {
+            "n": 21,
+            "group": "Paste",
+            "name": "padmaka",
+            "quantity": "not stated",
+            "herb": "padmaka"
+          },
+          {
+            "n": 22,
+            "group": "Paste",
+            "name": "prapauṇḍarīka",
+            "quantity": "not stated"
+          },
+          {
+            "n": 23,
+            "group": "Paste",
+            "name": "kāśmarya",
+            "quantity": "not stated",
+            "herb": "gambhari"
+          },
+          {
+            "n": 24,
+            "group": "Paste",
+            "name": "māṃsī",
+            "quantity": "not stated"
+          },
+          {
+            "n": 25,
+            "group": "Paste",
+            "name": "medā",
+            "quantity": "not stated",
+            "herb": "meda"
+          },
+          {
+            "n": 26,
+            "group": "Paste",
+            "name": "priyaṅgu",
+            "quantity": "not stated",
+            "herb": "priyangu"
+          },
+          {
+            "n": 27,
+            "group": "Paste",
+            "name": "kuṅkuma",
+            "quantity": "½ pala",
+            "note": "saffron"
+          },
+          {
+            "n": 28,
+            "group": "Paste",
+            "name": "mañjiṣṭhā",
+            "quantity": "1 pala",
+            "herb": "manjishtha"
+          }
+        ],
+        "src": "sarit-caraka",
+        "loc": "Carakasaṃhitā, Cikitsāsthāna 29, verses 110-113 (SARIT ids Ca.6.29.110 to Ca.6.29.113)"
+      },
+      {
+        "field": "preparation",
+        "value": [
+          "The ten decoction drugs are boiled in water.",
+          "A prastha of oil is cooked in that decoction with an equal measure of sauvīra and the paste drugs."
+        ],
+        "src": "sarit-caraka",
+        "loc": "Carakasaṃhitā, Cikitsāsthāna 29, verses 110-113 (SARIT ids Ca.6.29.110 to Ca.6.29.113)"
+      },
+      {
+        "field": "indication",
+        "value": "The text gives it for vātāsṛk (vātarakta) and jvara.",
+        "src": "sarit-caraka",
+        "loc": "Carakasaṃhitā, Cikitsāsthāna 29, verses 110-113 (SARIT ids Ca.6.29.110 to Ca.6.29.113)"
+      }
+    ],
+    "sources": {
+      "sarit-caraka": {
+        "label": "Carakasaṃhitā, edited by Yādavaśarman Trivikramātmaja Ācārya, 3rd edition, Nirnaya Sagar Press, Bombay, 1941; TEI e-text by SARIT (CC BY-SA 3.0)",
+        "url": "http://sarit.indology.info/"
+      }
+    },
+    "links": {},
+    "sourceNotes": [
+      "The words pṛthak pañcapalaiḥ (five pala each) stand in the second line of verse 110, beside darbha, balā, candana and kiṃśuka. This page reads them as the measure of all ten decoction drugs, since the verse gives no other measure for the first six.",
+      "The e-text prints the compound jīvakarabhakeśara. This page lists keśara as its own row and keeps jīvakarabha as printed: it can be split as jīva and karabha, or read as jīvaka and ṛṣabha(ka) with one letter missing, and the text alone does not settle which.",
+      "madayantīlatā is kept as one row as printed: it may name the madayantī creeper, or madayantī and a separate drug called latā.",
+      "The recipe follows the closing line of Amṛtādya Taila after verse 109, and verse 114 after its own closing line starts Khuḍḍūkapadmaka Taila."
+    ],
+    "codes": [],
+    "status": "publish",
+    "builtFrom": "SARIT TEI carakasamhita.xml, Ca.6.29.110 to Ca.6.29.113, read by hand",
+    "checkedOn": "2026-12-20"
   },
   {
     "id": "caraka-ci-29-parusaka-ghrita",
