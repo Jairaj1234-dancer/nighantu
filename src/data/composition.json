@@ -9115,7 +9115,7 @@
           "gloss": null,
           "part": "Rt.",
           "quantity": "6 g.",
-          "ocrCorrected": "Line 20017 prints '37. Asvagandha (Rt. ८: । 6 £.'. PART read 'Rt.': 'Rt.' is legible, and the two marks standing between it and the quantity ('८:' and the danda '।') carry no letters — they are the degraded closing bracket and the two-column rule, which renders as '|' elsewhere on this same page (lines 20009, 20020-20023). This is deliberately distinguished from row 38, where an alphabetic token does stand in that position and the part is therefore left illegible. QUANTITY: '6 £.' read as '6 g.' (character-level), as at rows 29, 42 and 46.",
+          "ocrCorrected": "Line 20017 prints '37. Asvagandha (Rt. ८: । 6 £.'. PART read 'Rt.': 'Rt.' is legible, and the two marks standing between it and the quantity ('८:' and the danda '।') carry no letters; they are the degraded closing bracket and the two-column rule, which renders as '|' elsewhere on this same page (lines 20009, 20020-20023). This is deliberately distinguished from row 38, where an alphabetic token does stand in that position and the part is therefore left illegible. QUANTITY: '6 £.' read as '6 g.' (character-level), as at rows 29, 42 and 46.",
           "illegible": false,
           "structural": false
         },
@@ -10830,7 +10830,7 @@
           "gloss": null,
           "part": "Fr.",
           "quantity": "3 g",
-          "ocrCorrected": "printed as \"3३९\"; Devanagari glyph noise for \"g\" — every other row in the entry reads 3 g and the verse specifies equal weights (samadharanadhrtanam)",
+          "ocrCorrected": "printed as \"3३९\"; Devanagari glyph noise for \"g\"; every other row in the entry reads 3 g and the verse specifies equal weights (samadharanadhrtanam)",
           "illegible": false,
           "structural": false
         },
@@ -12673,7 +12673,7 @@
           "gloss": null,
           "part": "Pl.",
           "quantity": "12 g.",
-          "ocrCorrected": "printed \"(P1.)\"; OCR reads digit 1 for letter l — AFI part abbreviation is Pl. (whole plant), same as rows 13 and 16",
+          "ocrCorrected": "printed \"(P1.)\"; OCR reads digit 1 for letter l; AFI part abbreviation is Pl. (whole plant), same as rows 13 and 16",
           "illegible": false,
           "structural": false
         },
@@ -12693,7 +12693,7 @@
           "gloss": "priyangu",
           "part": "Fl.",
           "quantity": "12 g.",
-          "ocrCorrected": "printed \"(F1.)\"; OCR digit 1 for letter l — Fl. (flower), consistent with rows 24, 25",
+          "ocrCorrected": "printed \"(F1.)\"; OCR digit 1 for letter l; Fl. (flower), consistent with rows 24, 25",
           "illegible": false,
           "structural": false
         },
@@ -12733,7 +12733,7 @@
           "gloss": null,
           "part": "St.",
           "quantity": "12 g.",
-          "ocrCorrected": "printed \"Mafijistha (St.\" — OCR renders nj as fij and drops the closing parenthesis; verse 27 reads manjistha",
+          "ocrCorrected": "printed \"Mafijistha (St.\"; OCR renders nj as fij and drops the closing parenthesis; verse 27 reads manjistha",
           "illegible": false,
           "structural": false
         },
@@ -12793,7 +12793,7 @@
           "gloss": "jati",
           "part": "Fl.",
           "quantity": "12 g.",
-          "ocrCorrected": "printed \"(F1.)\"; OCR digit 1 for letter l — Fl. (flower)",
+          "ocrCorrected": "printed \"(F1.)\"; OCR digit 1 for letter l; Fl. (flower)",
           "illegible": false,
           "structural": false
         },
@@ -12803,7 +12803,7 @@
           "gloss": null,
           "part": "Fl.",
           "quantity": "12 g.",
-          "ocrCorrected": "printed \"(F1.)\"; OCR digit 1 for letter l — Fl. (flower)",
+          "ocrCorrected": "printed \"(F1.)\"; OCR digit 1 for letter l; Fl. (flower)",
           "illegible": false,
           "structural": false
         },
@@ -14473,7 +14473,7 @@
           "gloss": null,
           "part": "St. Bk.",
           "quantity": "12 g.",
-          "ocrCorrected": "Quantity only. Line 19273 prints \"3. Lodhra (St. Bk.) |\" — the quantity cell survives as a bare \"|\". Verse 4 (line 19265) \"पिष्टैरेतेरक्षमितेः प्रथक्\" fixes each solid at one aksa = 12 g.",
+          "ocrCorrected": "Quantity only. Line 19273 prints \"3. Lodhra (St. Bk.) |\"; the quantity cell survives as a bare \"|\". Verse 4 (line 19265) \"पिष्टैरेतेरक्षमितेः प्रथक्\" fixes each solid at one aksa = 12 g.",
           "illegible": false,
           "structural": false
         },
@@ -14533,7 +14533,7 @@
           "gloss": "yasti",
           "part": "Rt.",
           "quantity": "12 g.",
-          "ocrCorrected": "Quantity only. Line 19279 prints \"9. Madhu (yasti) (Rt.) 1.\" — name and gloss are legible and are transcribed exactly as printed, \"Madhu\" with the parenthetical gloss \"yasti\" and nothing more. The quantity cell survives as \"1.\"; verse 4 (line 19265) fixes each solid at one aksa = 12 g. (Verse 1, line 19258, names the drug madhuyastika, which corroborates the identification but is not imported into the name or gloss cell.)",
+          "ocrCorrected": "Quantity only. Line 19279 prints \"9. Madhu (yasti) (Rt.) 1.\"; name and gloss are legible and are transcribed exactly as printed, \"Madhu\" with the parenthetical gloss \"yasti\" and nothing more. The quantity cell survives as \"1.\"; verse 4 (line 19265) fixes each solid at one aksa = 12 g. (Verse 1, line 19258, names the drug madhuyastika, which corroborates the identification but is not imported into the name or gloss cell.)",
           "illegible": false,
           "structural": false
         },
@@ -14553,7 +14553,7 @@
           "gloss": null,
           "part": null,
           "quantity": "12 g.",
-          "ocrCorrected": "Quantity only. Line 19281 prints \"11. Padmaka (Hts १). + 12.2.\" The quantity cell survives as \"+ 12.2.\"; verse 4 (line 19265) fixes each solid at one aksa = 12 g. The part cell is OCR-destroyed (\"Hts १\", carrying a Devanagari digit) and nothing in this entry — neither verse 2, which names padmaka without a plant part, nor the numbering — determines it, so it is left null and the row is flagged illegible rather than published as a part abbreviation.",
+          "ocrCorrected": "Quantity only. Line 19281 prints \"11. Padmaka (Hts १). + 12.2.\" The quantity cell survives as \"+ 12.2.\"; verse 4 (line 19265) fixes each solid at one aksa = 12 g. The part cell is OCR-destroyed (\"Hts १\", carrying a Devanagari digit) and nothing in this entry (neither verse 2, which names padmaka without a plant part, nor the numbering) determines it, so it is left null and the row is flagged illegible rather than published as a part abbreviation.",
           "illegible": true,
           "structural": false
         },
@@ -18527,7 +18527,7 @@
           "gloss": null,
           "part": null,
           "quantity": "24 l.",
-          "ocrCorrected": "Line 20335 reads \"6. Water 24 1. daurbalya; anaha; vanksana ruja; guda Sula;\" (the trailing text is entry 8:29's right column). QUANTITY CORRECTED, \"24 1.\" read as \"24 l.\": the numeral 24 is clean and only the unit glyph is at issue. Forced, because this scan renders the litre abbreviation \"l.\" as the digit \"1\" in every Water row in the book — e.g. line 3373 \"Water for decoction 49.152 1.\", 3842 \"Water 24.576 1.\", 5104 \"Water 182.784 1.\", and in this entry's own neighbourhood line 20385 \"16. Water for decoction 24.576 1.\" followed by 20386 \"reduced to 6.144 1.\" — and because \"1\" is not a unit in the book's quantity column. Declared here because the prior transcription printed \"24 l.\" silently, which is the same undeclared-correction failure the verifier flagged elsewhere.",
+          "ocrCorrected": "Line 20335 reads \"6. Water 24 1. daurbalya; anaha; vanksana ruja; guda Sula;\" (the trailing text is entry 8:29's right column). QUANTITY CORRECTED, \"24 1.\" read as \"24 l.\": the numeral 24 is clean and only the unit glyph is at issue. Forced, because this scan renders the litre abbreviation \"l.\" as the digit \"1\" in every Water row in the book; e.g. line 3373 \"Water for decoction 49.152 1.\", 3842 \"Water 24.576 1.\", 5104 \"Water 182.784 1.\", and in this entry's own neighbourhood line 20385 \"16. Water for decoction 24.576 1.\" followed by 20386 \"reduced to 6.144 1.\"; and because \"1\" is not a unit in the book's quantity column. Declared here because the prior transcription printed \"24 l.\" silently, which is the same undeclared-correction failure the verifier flagged elsewhere.",
           "illegible": false,
           "structural": false
         }
@@ -21077,7 +21077,7 @@
           "gloss": "amalaki",
           "part": "P.",
           "quantity": "24 g.",
-          "ocrCorrected": "Line 5585 reads \". ig (amalaki) (P.) 24 g.\" for item 14; the entry's own verse gives पाठां धात्रीं कणां चव्यं — Patha (13), Dhatri (14), Kana (15), Cavya (16) — so the garbled name is Dhatri, and the printed gloss (amalaki) agrees.",
+          "ocrCorrected": "Line 5585 reads \". ig (amalaki) (P.) 24 g.\" for item 14; the entry's own verse gives पाठां धात्रीं कणां चव्यं (Patha (13), Dhatri (14), Kana (15), Cavya (16)), so the garbled name is Dhatri, and the printed gloss (amalaki) agrees.",
           "illegible": false,
           "structural": false
         },
@@ -21137,7 +21137,7 @@
           "gloss": null,
           "part": null,
           "quantity": "24.576 l.",
-          "ocrCorrected": "Line 5591 prints \"24.5761.\" — the trailing \"1.\" is the litre abbreviation \"l.\" run onto the figure, as elsewhere in AFI Part I asava/arista entries; value 24.576 l.",
+          "ocrCorrected": "Line 5591 prints \"24.5761.\"; the trailing \"1.\" is the litre abbreviation \"l.\" run onto the figure, as elsewhere in AFI Part I asava/arista entries; value 24.576 l.",
           "illegible": false,
           "structural": false
         },
@@ -22185,7 +22185,7 @@
           "gloss": null,
           "part": "P.",
           "quantity": "48 g.",
-          "ocrCorrected": "OCR reads \"48¢\"; corrected to 48 g. — rows 1, 2 and 4 of the same list read 48 g., and the entry's verse gives triphala as tripalam (1 pala = 48 g each)",
+          "ocrCorrected": "OCR reads \"48¢\"; corrected to 48 g.; rows 1, 2 and 4 of the same list read 48 g., and the entry's verse gives triphala as tripalam (1 pala = 48 g each)",
           "illegible": false,
           "structural": false
         },
@@ -22195,7 +22195,7 @@
           "gloss": "pippali (printed in the entry itself as \"Krsna(pippali)\")",
           "part": "P.",
           "quantity": "48 g.",
-          "ocrCorrected": "OCR reads \"482.\"; corrected to 48 g. — the entry's own verse reads krsna-curnam palonmitam (krsna powder measured at one pala = 48 g), matching rows 1-3",
+          "ocrCorrected": "OCR reads \"482.\"; corrected to 48 g.; the entry's own verse reads krsna-curnam palonmitam (krsna powder measured at one pala = 48 g), matching rows 1-3",
           "illegible": false,
           "structural": false
         },
