@@ -585,9 +585,9 @@
     "render": "87f1d701ceed041f"
   },
   "formulation": {
-    "hash": "cb208d0d71e6e7a7",
+    "hash": "6c5a69c51b017f0c",
     "published": "2026-09-09",
-    "modified": "2026-12-20"
+    "modified": "2026-12-21"
   },
   "formulation/abhayarishta": {
     "hash": "820d27541342904f",
@@ -1204,9 +1204,9 @@
     "render": "bd5a16168b0f4848"
   },
   "formulation/dhanwantaram-thailam": {
-    "hash": "cc3e68ac416b8e9d",
+    "hash": "0e5615d784c37cd6",
     "published": "2026-09-09",
-    "modified": "2026-12-16",
+    "modified": "2026-12-21",
     "render": "faa1d3ed9c235dcc"
   },
   "formulation/dhatryadi-ghrita": {
@@ -1484,9 +1484,9 @@
     "render": "1b30b576a66666ee"
   },
   "formulation/hingwashtak-churna": {
-    "hash": "c1347f1d5ac7def1",
+    "hash": "16e449f2c00f814a",
     "published": "2026-09-09",
-    "modified": "2026-11-26",
+    "modified": "2026-12-21",
     "render": "298d59aacf326bbe"
   },
   "formulation/hiranya-garbha-pottali-rasa": {
@@ -1592,9 +1592,9 @@
     "render": "716bce19b35cb945"
   },
   "formulation/kalyanaka-ghritam": {
-    "hash": "5fb47bd538a2a553",
+    "hash": "ec92e19a27595b3f",
     "published": "2026-09-09",
-    "modified": "2026-12-12",
+    "modified": "2026-12-21",
     "render": "fede5cf1ab079716"
   },
   "formulation/kalyanaka-guda": {
@@ -1796,9 +1796,9 @@
     "render": "2b9d182809bb5790"
   },
   "formulation/kumkumadi-tailam": {
-    "hash": "8e70e207553c875c",
+    "hash": "ba5e36f62d8bbc28",
     "published": "2026-09-09",
-    "modified": "2026-12-13",
+    "modified": "2026-12-21",
     "render": "cff8870f1b3d026e"
   },
   "formulation/kuntalakanti-tailam": {
@@ -2294,9 +2294,9 @@
     "render": "b0d4b4ce9d49b26f"
   },
   "formulation/pinda-thailam": {
-    "hash": "c3205f63465ba20b",
+    "hash": "cb88e8a4619d56ba",
     "published": "2026-09-09",
-    "modified": "2026-12-13",
+    "modified": "2026-12-21",
     "render": "ac8d2adee1512645"
   },
   "formulation/pindasava": {
@@ -2635,9 +2635,9 @@
     "modified": "2026-12-14"
   },
   "formulation/srikhandasava": {
-    "hash": "f60e862ddf407c5e",
+    "hash": "0f6374c61e0e601c",
     "published": "2026-09-09",
-    "modified": "2026-12-16",
+    "modified": "2026-12-21",
     "render": "ff81023466c5d5e2"
   },
   "formulation/srngarabhra-rasa": {
@@ -2776,15 +2776,15 @@
     "render": "3d65ef019aa7a1e5"
   },
   "formulation/triphala-churna": {
-    "hash": "d595d55c379f6355",
+    "hash": "daf878b67ba970c6",
     "published": "2026-09-09",
-    "modified": "2026-12-17",
+    "modified": "2026-12-21",
     "render": "e79ae5389bc6ae1d"
   },
   "formulation/triphala-guggulu": {
-    "hash": "984d6d8ed4759f28",
+    "hash": "794a9ab39f2c2efc",
     "published": "2026-09-09",
-    "modified": "2026-12-16",
+    "modified": "2026-12-21",
     "render": "9b767b2c7a33b915"
   },
   "formulation/triphala-kasaya-churna": {
@@ -3199,9 +3199,9 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "65c5ea2c49c29c1b",
+    "hash": "7601f76fadcd4876",
     "published": "2026-09-09",
-    "modified": "2026-12-20"
+    "modified": "2026-12-21"
   },
   "herb/abhraka-bhasma": {
     "hash": "53a10afbec501924",
@@ -4450,9 +4450,9 @@
     "render": "031d1ad5e8d59357"
   },
   "herb/ingudi": {
-    "hash": "d1db1888f5055ce8",
+    "hash": "d3c6bf96680185e9",
     "published": "2026-09-09",
-    "modified": "2026-11-30",
+    "modified": "2026-12-21",
     "render": "bef4b1a2e0c641b8"
   },
   "herb/isabgol": {
@@ -4807,9 +4807,9 @@
     "render": "e1dd233eecbd3fab"
   },
   "herb/karira": {
-    "hash": "88849819eb7b57d6",
+    "hash": "b4ee0075e2a6198c",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-21",
     "render": "52327d8801477992"
   },
   "herb/karkasa": {
@@ -5770,6 +5770,11 @@
     "published": "2026-09-09",
     "modified": "2026-11-30",
     "render": "937b359eee344270"
+  },
+  "herb/patalagarudi": {
+    "hash": "ff029eb840dfdf94",
+    "published": "2026-12-21",
+    "modified": "2026-12-21"
   },
   "herb/patha": {
     "hash": "df669a7df5e00a12",
