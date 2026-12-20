@@ -13,8 +13,8 @@ sanskrit: ""
 ayurvedicCategory: ""
 whoStatus: ""
 aliases: []
-tags: ["ayurveda", "herb", "single-herb", "trees-large-plants", "pharmacopoeia-listed", "safety-concern"]
-sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Ayurvedic Pharmacopoeia of India"]
+tags: ["ayurveda", "herb", "single-herb", "trees-large-plants", "safety-concern"]
+sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)"]
 productHints: []
 words: 250
 srcRel: "Ayurveda/Herbs/Single-Herbs/Trees-Large-Plants/Karira/meta-analysis.md"
