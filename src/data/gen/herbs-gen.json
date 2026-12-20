@@ -29821,5 +29821,137 @@
    "This monograph is on the leaf of Commiphora caudata. It is a different drug from guggulu, the resin of Commiphora wightii.",
    "The monograph prints no Sanskrit synonyms and lists no compound formulations; it says the drug is used as a single drug."
   ]
+ },
+ {
+  "id": "h7-patalagarudi",
+  "slug": "patalagarudi",
+  "title": "Patalagarudi",
+  "names": {
+   "sa": "Pātālagaruḍī",
+   "alt": [
+    "Pātālagaruḍī",
+    "Vatsādanī",
+    "Garudi"
+   ]
+  },
+  "facts": [
+   {
+    "field": "kbEntry",
+    "value": {
+     "vol": "I",
+     "page": "56",
+     "no": "43",
+     "printedName": "Cocculus villosus, DC.",
+     "binomial": "Cocculus villosus",
+     "saPrinted": "Patalgarudi"
+    },
+    "src": "kb",
+    "loc": "Vol I, page 56, entry 43"
+   },
+   {
+    "field": "kbSanskrit",
+    "value": [
+     "Vana-tiktika",
+     "Patalgarudi",
+     "Vatsadani"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 56, entry 43"
+   },
+   {
+    "field": "kbHabitat",
+    "value": "Throughout tropical and subtropical India, from the foot of the Himalaya to Malabar and Pegu; Ceylon.",
+    "src": "kb",
+    "loc": "Vol I, page 56, entry 43"
+   },
+   {
+    "field": "kbDescription",
+    "value": "A small, much-branched, straggling climber with long, slender, twining, hairy branches. The leaves are broadly ovate and very blunt with a small point, nearly smooth above, slightly hairy on the veins beneath, fringed at the edge and three- to five-veined at the base. The male flowers stand in small, loose clusters on very slender stalks shorter than the leaves; the female flowers grow two or three together in the leaf axils. The fruits are small, black-purple drupes with a bony, horseshoe-shaped stone ridged across its sides.",
+    "src": "kb",
+    "loc": "Vol I, page 56, entry 43"
+   },
+   {
+    "field": "kbParts",
+    "value": "The root and leaves.",
+    "src": "kb",
+    "loc": "Vol I, page 56, entry 43"
+   },
+   {
+    "field": "kbVernacular",
+    "value": [
+     "Jamti-ki-bel (Hindi)",
+     "Vasana-vela (Marathi)",
+     "Vevdi (Gujarati)",
+     "Kattukkodi (Tamil)",
+     "Dusari-tige (Telugu)"
+    ],
+    "src": "kb",
+    "loc": "Vol I, page 56, entry 43"
+   },
+   {
+    "field": "locator",
+    "value": {
+     "text": "Rāja Nighaṇṭu",
+     "place": "Guḍūcyādi varga (3)",
+     "verses": "101-103",
+     "numbering": "DCS",
+     "href": "/text/raja-nighantu/guducyadi/"
+    },
+    "src": "dcs",
+    "loc": "RājNigh, Guḍūcyādi varga, counters 101-103"
+   },
+   {
+    "field": "acceptedName",
+    "value": {
+     "name": "Cocculus hirsutus",
+     "withAuthor": "Cocculus hirsutus (L.) W.Theob.",
+     "family": "Menispermaceae",
+     "printedAs": "Cocculus villosus"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000613546, classification 2025-12"
+   },
+   {
+    "field": "wfoName",
+    "value": {
+     "id": "wfo-0000613546-2025-12",
+     "url": "https://list.worldfloraonline.org/wfo-0000613546"
+    },
+    "src": "wfo",
+    "loc": "wfo-0000613546-2025-12"
+   }
+  ],
+  "sources": {
+   "kb": {
+    "label": "K. R. Kirtikar and B. D. Basu, Indian Medicinal Plants, Allahabad: Panini Office, Bahadurganj, 1918, Parts I and II (text volumes; public domain); digitised text on the Internet Archive",
+    "url": "https://archive.org/details/indianmedicinalp01kirt"
+   },
+   "dcs": {
+    "label": "Digital Corpus of Sanskrit (Oliver Hellwig), CoNLL-U files, CC BY 4.0; verse numbers are DCS sentence counters and may differ from printed editions",
+    "url": "https://github.com/OliverHellwig/sanskrit"
+   },
+   "wfo": {
+    "label": "World Flora Online, WFO Plant List, classification 2025-12 (accepted name, author and family read on 21 December 2026)",
+    "url": "https://www.worldfloraonline.org/"
+   }
+  },
+  "links": {
+   "see": [
+    {
+     "slug": "guduchi",
+     "title": "Guduchi",
+     "note": "a different plant; the Bhavaprakasha also gives vatsadani as a name of guduchi"
+    }
+   ]
+  },
+  "status": "publish",
+  "builtFrom": "Kirtikar and Basu 1918 text and held classical texts",
+  "checkedOn": "2026-12-21",
+  "sourceNotes": [
+   "The Rāja Nighaṇṭu entry cited is headed vatsādanī; the same verses give pātālagaruḍī among its fourteen names.",
+   "Kirtikar and Basu write that in the Konkan the Vaids give this plant the Sanskrit name Vana-tiktika, and print Patalgarudi and Vatsadani as further Sanskrit names.",
+   "Vatsādanī is also a name of guḍūcī (Tinospora cordifolia) in the Bhāvaprakāśa Nighaṇṭu, Guḍūcyādi varga; this page is not about guḍūcī.",
+   "World Flora Online lists Cocculus villosus DC., the name Kirtikar and Basu print, as a synonym of Cocculus hirsutus (L.) W.Theob."
+  ]
  }
 ]
