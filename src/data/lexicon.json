@@ -8,11 +8,11 @@
     "recordPolicy": "A record publishes only if every quoted citation in it has been checked against its source and carries a verdict."
   },
   "summary": {
-    "records": 607,
-    "citations": 1785,
+    "records": 615,
+    "citations": 1802,
     "quotesPublished": 1135,
     "quotesWithheld": 38,
-    "citationsThatAreAddressOnly": 612,
+    "citationsThatAreAddressOnly": 629,
     "renderings": 1631,
     "renderingLongSpansWithheld": 57,
     "renderingsPageOnly": 895,
@@ -93,7 +93,7 @@
       "physiology-pathology (host resistance)": 1,
       "prognosis / disease classification (sādhyāsādhyatā)": 1,
       "roga (named disorder)": 275,
-      "term with official codes": 55
+      "term with official codes": 63
     },
     "byFamily": {
       "daily-life": 38,
@@ -102,7 +102,7 @@
       "foundations": 29,
       "clinic": 41,
       "dosha": 27,
-      "pharmacology": 37,
+      "pharmacology": 45,
       "mind": 6,
       "roga-skin": 60,
       "roga-eye": 49,
@@ -62748,6 +62748,367 @@
       "mw": {
         "page": "934",
         "col": "2"
+      }
+    },
+    {
+      "slug": "paratva",
+      "iast": "paratva",
+      "devanagari": "परत्व",
+      "alternates": [
+        "paratvam"
+      ],
+      "category": "term with official codes",
+      "family": "pharmacology",
+      "status": "verified",
+      "verifiedOn": "2026-12-21",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "31 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "29-30 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "586",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "aparatva",
+      "iast": "aparatva",
+      "devanagari": "अपरत्व",
+      "alternates": [
+        "aparatvam"
+      ],
+      "category": "term with official codes",
+      "family": "pharmacology",
+      "status": "verified",
+      "verifiedOn": "2026-12-21",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "31 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "29-30 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "50",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "yukti",
+      "iast": "yukti",
+      "devanagari": "युक्ति",
+      "alternates": [
+        "yuktiḥ"
+      ],
+      "category": "term with official codes",
+      "family": "pharmacology",
+      "status": "verified",
+      "verifiedOn": "2026-12-21",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "31 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "11",
+          "verse": "17, 23-26 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above (yukti as a means of examination).",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "29-30 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "853",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "samkhya",
+      "iast": "saṃkhyā",
+      "devanagari": "संख्या",
+      "alternates": [
+        "saṁkhyā",
+        "samkhya"
+      ],
+      "category": "term with official codes",
+      "family": "pharmacology",
+      "status": "verified",
+      "verifiedOn": "2026-12-21",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "32 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "29-30 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1128",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "vibhaga",
+      "iast": "vibhāga",
+      "devanagari": "विभाग",
+      "alternates": [
+        "vibhāgaḥ",
+        "vibhaga"
+      ],
+      "category": "term with official codes",
+      "family": "pharmacology",
+      "status": "verified",
+      "verifiedOn": "2026-12-21",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "33 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "29-30 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "977",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "prithaktva",
+      "iast": "pṛthaktva",
+      "devanagari": "पृथक्त्व",
+      "alternates": [
+        "pṛthaktvam",
+        "prthaktva"
+      ],
+      "category": "term with official codes",
+      "family": "pharmacology",
+      "status": "verified",
+      "verifiedOn": "2026-12-21",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "33 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "29-30 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "645",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "parimana",
+      "iast": "parimāṇa",
+      "devanagari": "परिमाण",
+      "alternates": [
+        "parimāṇaḥ",
+        "parimana"
+      ],
+      "category": "term with official codes",
+      "family": "pharmacology",
+      "status": "verified",
+      "verifiedOn": "2026-12-21",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "34 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "29-30 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "599",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "abhyasa",
+      "iast": "abhyāsa",
+      "devanagari": "अभ्यास",
+      "alternates": [
+        "abhyāsaḥ",
+        "abhyasa"
+      ],
+      "category": "term with official codes",
+      "family": "pharmacology",
+      "status": "verified",
+      "verifiedOn": "2026-12-21",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "34 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "26",
+          "verse": "29-30 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "76",
+        "col": "3"
       }
     }
   ]

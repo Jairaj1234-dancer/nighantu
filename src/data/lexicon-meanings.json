@@ -1829,6 +1829,38 @@
       "meaning": "Tantrayukti means the devices for composing and reading a technical treatise: Sushruta names thirty-two and says they serve to refute an opponent and establish one's own position.",
       "cite": "Sushruta Samhita, Uttaratantra LXV",
       "lead": true
+    },
+    "paratva": {
+      "meaning": "Paratva is relative superiority, the first of the ten parādi qualities in Caraka: the standing of one thing above another in respect of place, time, age, measure, digestive transformation (pāka), potency (vīrya), taste (rasa) and similar factors. Caraka names the ten as means to success in medical practice (cikitsā).",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "aparatva": {
+      "meaning": "Aparatva is relative inferiority, the counterpart of paratva among the ten parādi qualities in Caraka: the standing of one thing below another in respect of place, time, age, measure, digestive transformation (pāka), potency (vīrya), taste (rasa) and similar factors.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "yukti": {
+      "meaning": "Yukti, among the ten parādi qualities in Caraka, is the arrangement or application that fits the case. In Sutrasthana 11 Caraka also counts it as a means of examination: the understanding that sees a thing as arising from several causes joined together, as a crop from water, ploughing, seed and season.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "samkhya": {
+      "meaning": "Saṃkhyā is number, one of the ten parādi qualities in Caraka, who defines it in one word as counting (gaṇita). Caraka names the ten as means to success in medical practice (cikitsā).",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "vibhaga": {
+      "meaning": "Vibhāga is division, one of the ten parādi qualities in Caraka: separation into parts, disjunction of what was joined, and taking a thing part by part.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "prithaktva": {
+      "meaning": "Pṛthaktva is separateness, one of the ten parādi qualities in Caraka, who explains it three ways: the absence of combination, being of a different character, and being many rather than one.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "parimana": {
+      "meaning": "Parimāṇa is measure, one of the ten parādi qualities in Caraka, who defines it simply as māna, measurement. Caraka names the ten as means to success in medical practice (cikitsā).",
+      "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "abhyasa": {
+      "meaning": "Abhyāsa is practice, the last of the ten parādi qualities in Caraka: repeated engagement with a thing, habituation and continual action.",
+      "cite": "Charaka Samhita, Sutrasthana 26"
     }
   }
 }
