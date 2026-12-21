@@ -1,6 +1,6 @@
 {
   "note": "Dose figures replaced by the figure in the Ayurvedic Formulary of India or the Ayurvedic Pharmacopoeia of India because they carried no source. Kept so the change is reversible and auditable, and listed on /corrections/.",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-21",
   "replaced": [
     {
       "slug": "abhayarishta",
@@ -280,6 +280,22 @@
       "replacedWith": "1 to 3 g powder",
       "entry": "AFI Part I, entry 7:14",
       "on": "2026-11-02"
+    },
+    {
+      "kind": "herb",
+      "slug": "punarnava",
+      "supersededFigure": "3-6 g root powder daily; 20-40 mL decoction twice daily; 500 mg - 1 g standardized extract twice daily; 10-20 mL fresh juice daily",
+      "replacedWith": "20 to 30 g of the drug for decoction",
+      "entry": "API Part I, Vol. I, Punarnava (Rakta) (whole plant)",
+      "on": "2026-12-21"
+    },
+    {
+      "kind": "herb",
+      "slug": "guduchi",
+      "supersededFigure": "10-20ml fresh stem juice; 3-6g powder twice daily; 500mg-1g Satva with honey twice daily; 50-100ml decoction; 500mg Ghana Vati twice daily",
+      "replacedWith": "3 to 6 g in powder form; 20 to 30 g for decoction",
+      "entry": "API Part I, Vol. I, Guduci (stem)",
+      "on": "2026-12-21"
     }
   ]
 }

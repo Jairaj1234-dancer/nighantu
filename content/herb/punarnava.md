@@ -63,7 +63,7 @@ srcRel: "Ayurveda/Herbs/Single-Herbs/Kidney-Urinary/Punarnava/meta-analysis.md"
 
 **Dosage Forms:** Churna (root/whole herb powder), Kwatha (decoction), Capsule, Tablet, Mandoora combination (Punarnavadi Mandoora), Swarasa (fresh juice), [Guggulu](/formulation/guggulu/) combination, Asava
 
-**Standard Dosage:** 3-6 g root powder daily; 20-40 mL decoction twice daily; 500 mg - 1 g standardized extract twice daily; 10-20 mL fresh juice daily
+**Standard Dosage:** 20 to 30 g of the drug for decoction (Ayurvedic Pharmacopoeia of India, Part I, Vol. I, Punarnava (Rakta), whole plant)
 
 **Optimal Timing:** Morning on empty stomach for diuretic effect (ensure adequate water intake). With meals for hepatoprotective use. Kwatha: morning and evening between meals.
 

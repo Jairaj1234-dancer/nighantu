@@ -68,7 +68,7 @@ See Optimal Timing under Dosage forms and preparation for the traditional ways i
 
 ## Recommended Dosage
 
-Stem powder and Satva: see Standard Dosage under Dosage forms and preparation.
+Stem powder and decoction: see Standard Dosage under Dosage forms and preparation.
 
 ## Safety, contraindications and cautions
 
@@ -111,7 +111,7 @@ Stem powder and Satva: see Standard Dosage under Dosage forms and preparation.
 
 **Dosage Forms:** Swarasa (fresh stem juice), Churna (stem powder), Satva (aqueous [starch](/glossary/compounds-q-t/#starch) extract), Kashayam (decoction), Ghana Vati (solid extract tablet), Capsule, [Ghrita](/herb/ghrita/) (medicated ghee), Kwath Ghana
 
-**Standard Dosage:** 10-20ml fresh stem juice; 3-6g powder twice daily; 500mg-1g Satva with honey twice daily; 50-100ml decoction; 500mg Ghana Vati twice daily
+**Standard Dosage:** 3 to 6 g of the drug in powder form; 20 to 30 g of the drug for decoction (Ayurvedic Pharmacopoeia of India, Part I, Vol. I, Guduci, stem)
 
 **Optimal Timing:** Traditionally, fresh juice or Satva is taken on an empty stomach with honey for immune support, and Kashayam before meals in fever; Ghana Vati twice daily with meals
 

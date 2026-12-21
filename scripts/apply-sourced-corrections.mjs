@@ -40,11 +40,13 @@ for (const e of [...data.doses, ...data.text]) {
 
 const sup = JSON.parse(fs.readFileSync(SUPERSEDED, 'utf8'));
 sup.note = 'Dose figures replaced by the figure in the Ayurvedic Formulary of India or the Ayurvedic Pharmacopoeia of India because they carried no source. Kept so the change is reversible and auditable, and listed on /corrections/.';
-sup.updatedAt = data.on;
+// A dose entry may carry its own date (`on`); older entries use the file's date.
+sup.updatedAt = [data.on, ...data.doses.map((d) => d.on ?? data.on)].sort().at(-1);
 for (const d of data.doses) {
   const [kind, slug] = d.page.split('/');
-  const row = { kind, slug, supersededFigure: d.old, replacedWith: d.new, entry: d.source, on: data.on };
-  const i = sup.replaced.findIndex((x) => x.kind === kind && x.slug === slug && x.on === data.on && x.supersededFigure === d.old);
+  const on = d.on ?? data.on;
+  const row = { kind, slug, supersededFigure: d.old, replacedWith: d.new, entry: d.source, on };
+  const i = sup.replaced.findIndex((x) => x.kind === kind && x.slug === slug && x.on === on && x.supersededFigure === d.old);
   if (i >= 0) sup.replaced[i] = row; else sup.replaced.push(row);
 }
 
