@@ -10717,7 +10717,7 @@
   "practitioners": {
     "hash": "f5703f7eb53ebe82",
     "published": "2026-10-26",
-    "modified": "2026-12-17",
+    "modified": "2026-12-21",
     "render": "14935a81d1095875"
   },
   "practitioners/abdu-rahiman-nagar": {
@@ -11932,9 +11932,9 @@
     "render": "708ff9491c81e0c4"
   },
   "practitioners/belagavi": {
-    "hash": "5f2ab7f5c409b5eb",
+    "hash": "90e63a0b01177edf",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-21",
     "render": "a24b6b5c1f17dc1b"
   },
   "practitioners/belagavi/shahapur": {
@@ -11950,15 +11950,15 @@
     "render": "0ad9b242707bc1c4"
   },
   "practitioners/belagavi/tilakwadi": {
-    "hash": "cc42ab04842ffb0e",
+    "hash": "797380d47ce164ab",
     "published": "2026-10-28",
-    "modified": "2026-10-28",
+    "modified": "2026-12-21",
     "render": "f6fc0c02e1ba4f50"
   },
   "practitioners/belagavi/tilakwadi/ved-ayurveda-and-panchakarma-speciality-centre": {
-    "hash": "cc42ab04842ffb0e",
+    "hash": "797380d47ce164ab",
     "published": "2026-10-28",
-    "modified": "2026-12-17",
+    "modified": "2026-12-21",
     "render": "e4d4675ad9279c81"
   },
   "practitioners/belawadi": {
@@ -27057,9 +27057,9 @@
     "modified": "2026-10-27"
   },
   "practitioners/state/karnataka": {
-    "hash": "1f476b00a0b525cf",
+    "hash": "3e2665b968d6a8c3",
     "published": "2026-10-26",
-    "modified": "2026-12-13"
+    "modified": "2026-12-21"
   },
   "practitioners/state/kerala": {
     "hash": "d0584e2642cbf0dd",
