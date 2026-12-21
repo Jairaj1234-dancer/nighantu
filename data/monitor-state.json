@@ -13341,12 +13341,12 @@
   },
   "search": {
     "bing": {
-      "checkedAt": "2026-12-15T02:38:14.035Z",
-      "clicks": 1,
-      "dailyQuota": 100,
-      "impressions": 83,
-      "monthlyQuota": 1700,
-      "remaining": 100,
+      "checkedAt": "2026-12-21T16:09:43.213Z",
+      "clicks": 2,
+      "dailyQuota": 46,
+      "impressions": 89,
+      "monthlyQuota": 1046,
+      "remaining": 46,
       "siteUrl": "https://nighantu.ageayurveda.com/"
     }
   },
@@ -14179,6 +14179,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2026-12-21T10:42:10.456Z",
+  "updatedAt": "2026-12-21T16:09:43.213Z",
   "version": 1
 }
