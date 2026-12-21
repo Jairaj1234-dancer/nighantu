@@ -63,7 +63,8 @@
     {"page": "reference/diuretic", "find": "*39 herbs and compounds with diuretic activity*", "replace": "*38 herbs and compounds with diuretic activity*"},
     {"page": "reference/diuretic", "find": "## Ayurveda (39)", "replace": "## Ayurveda (38)"},
     {"page": "glossary/compounds-q-t", "find": "### Salicin {#salicin}\n\n*Found in 4 entries across the catalogue*", "replace": "### Salicin {#salicin}\n\n*Found in 1 entry across the catalogue*"},
-    {"page": "herb/guduchi", "find": "Stem powder and Satva: see Standard Dosage under Dosage forms and preparation.", "replace": "Stem powder and decoction: see Standard Dosage under Dosage forms and preparation."}
+    {"page": "herb/guduchi", "find": "Stem powder and Satva: see Standard Dosage under Dosage forms and preparation.", "replace": "Stem powder and decoction: see Standard Dosage under Dosage forms and preparation."},
+    {"page": "herb/matulunga-rasa", "find": "answer: \"Matulunga Rasa is a substance used in the Ayurvedic materia medica. Citric acid enhances mineral bioavailability by chelation. Flavonoid glycosides in juice matrix show 30-40% better absorption compared to isolated compounds due to food matrix effect.\"", "replace": "answer: \"Matulunga rasa is the juice of the fruit of Matulunga, Citrus medica (Ayurvedic Pharmacopoeia of India, Part I, Vol. III, Bijapura). The Ayurvedic Formulary of India, Part I, uses it as the liquid in which Citrakadi Curna is soaked (entry 7:11, where the committee asks for matulunga rasa only, not pomegranate juice) and in which the pills of Kankayana Gutika are ground (entry 12:5).\""}
   ],
   "composition": [
     { "slug": "avipattikar-churna", "field": "anupana", "old": "warm water", "new": "honey, water, milk" }
