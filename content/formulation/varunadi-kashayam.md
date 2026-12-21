@@ -6,12 +6,12 @@ section: "Ayurveda"
 category: "Herbs"
 subcategory: "Classical-Formulations"
 group: "Kashayams-Decoctions"
-answer: "Varunadi Kashayam is a classical Ayurvedic kashaya, a water decoction. Listed in the Ayurvedic Formulary of India (AFI). Also referenced in Sushruta Samhita and Bhaishajya Ratnavali for Mutrashmari (urolithiasis). The formulation contains 16 herbal ingredients in total."
+answer: "Varunadi Kashayam is a classical Ayurvedic kashaya, a water decoction. It follows the Varunadi gana, the group of drugs headed by Varuna, listed in the Sushruta Samhita, Sutrasthana 38.8, and the Ashtanga Hridaya, Sutrasthana 15.21."
 botanical: ""
 family: ""
 sanskrit: ""
 ayurvedicCategory: ""
-whoStatus: "Listed in the Ayurvedic Formulary of India (AFI). Referenced in Chakradutta and Bhaishajya Ratnavali. Varuna (Crataeva nurvala) bark monograph included in Ayurvedic Pharmacopoeia of India."
+whoStatus: "Follows the Varunadi gana of the Sushruta Samhita, Sutrasthana 38.8, and the Ashtanga Hridaya, Sutrasthana 15.21. Varuna (Crateva nurvala) stem bark has a monograph in the Ayurvedic Pharmacopoeia of India, Part I, Vol. I."
 aliases: ["Varunadi Kashayam", "VarunadiKashayam"]
 tags: ["ayurveda", "formulation", "kashayam", "pharmacopoeia-listed", "clinical-evidence", "safety-concern"]
 sources: ["Amidha Ayurveda Herb Database (700+ herbs, CC-BY-4.0)", "Web research (clinical trials, WHO monographs, safety databases)", "Ayurvedic Pharmacopoeia of India"]
@@ -27,7 +27,7 @@ srcRel: "Ayurveda/Herbs/Classical-Formulations/Kashayams-Decoctions/Varunadi-Kas
 
 ## Where is it described in the classical texts?
 
-Chakradutta. Also referenced in Sushruta Samhita and Bhaishajya Ratnavali for Mutrashmari (urolithiasis). The formulation contains 16 herbal ingredients in total.
+The Varunadi gana, the group of drugs headed by [Varuna](/herb/varuna/), is listed in the Sushruta Samhita, Sutrasthana 38.8, and in the Ashtanga Hridaya, Sutrasthana 15.21. This page follows that gana. The two texts do not give the same list, so no single drug count is stated here.
 
 ## How does it work?
 
@@ -59,7 +59,7 @@ Chakradutta. Also referenced in Sushruta Samhita and Bhaishajya Ratnavali for Mu
 
 ## What is it made of?
 
-The Ayurvedic Formulary of India recipe, every ingredient with its part and quantity, is in the composition table near the top of this page.
+The drugs of the Varunadi gana, as listed in the Sushruta Samhita, Sutrasthana 38.8, and the Ashtanga Hridaya, Sutrasthana 15.21.
 
 ## Dosage forms and preparation
 
