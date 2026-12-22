@@ -19,6 +19,7 @@ import { abs, rel, datasetIdentity } from '../lib/site';
 
 const data = crosswalk as any;
 const s = data.summary;
+const glossRows = (data.rows as any[]).filter((r) => r.printedGloss).length;
 const vocab = (data.vocabulary as any[]);
 
 const title = 'What the formulary\'s ingredient names mean';
@@ -118,7 +119,7 @@ const jsonld = [
 
   <h2>How a name was resolved, and why that is stated on every row</h2>
   <p>
-    The strongest evidence is the formulary's own: it prints a gloss against an ingredient on 722
+    The strongest evidence is the formulary's own: it prints a gloss against an ingredient on {glossRows.toLocaleString('en-GB')}
     rows, so where it says <i>Abhaya (haritaki)</i> that is the book telling you which drug it
     means. Those glosses are used per row and never chained, because a gloss is true of the row it
     is printed on: an early version of this work chained them and produced

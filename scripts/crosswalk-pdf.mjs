@@ -16,6 +16,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 import { execFileSync } from 'node:child_process';
 
 const KEEP_HTML = process.argv.includes('--html');
@@ -29,6 +30,7 @@ const WIKIDATA = 'https://www.wikidata.org/wiki/Q141494735';
 if (!fs.existsSync(SRC)) { console.error(`Need ${SRC}. Run scripts/afi-crosswalk.mjs first.`); process.exit(2); }
 const data = JSON.parse(fs.readFileSync(SRC, 'utf8'));
 const s = data.summary;
+const glossRows = (data.rows ?? []).filter((r) => r.printedGloss).length;
 const vocab = data.vocabulary ?? [];
 const resolved = vocab.filter((v) => v.status === 'resolved');
 const ambiguous = vocab.filter((v) => v.status === 'ambiguous');
@@ -50,7 +52,7 @@ const html = `<!doctype html>
 <meta charset="utf-8">
 <title>What the Ayurvedic Formulary of India's ingredient names mean</title>
 <meta name="author" content="Age Ayurveda">
-<meta name="description" content="The ${n(s.distinctNames)} Sanskrit ingredient names used across 101 Ayurvedic Formulary of India entries, each resolved to a botanical identity where one could be established. Abhaya and Pathya are both haritaki; Nagara is sunthi; Marica is black pepper.">
+<meta name="description" content="The ${n(s.distinctNames)} Sanskrit ingredient names used across ${n(s.entries)} Ayurvedic Formulary of India entries, each resolved to a botanical identity where one could be established. Abhaya and Pathya are both haritaki; Nagara is sunthi; Marica is black pepper.">
 <meta name="keywords" content="Ayurvedic Formulary of India, AFI, ingredient names, Sanskrit, botanical identity, materia medica, dravyaguna, haritaki, Marica, Nagara, churna, arishta, classical formulation, Ayurveda">
 <style>
   /*
@@ -82,7 +84,7 @@ const html = `<!doctype html>
 <h1>What the Ayurvedic Formulary of India's ingredient names mean</h1>
 
 <p class="lede">The formulary names its ingredients in Sanskrit and does not use one name per drug.
-Across the 101 entries transcribed here, <strong>${n(s.ingredientRows)} ingredient rows use
+Across the ${n(s.entries)} entries transcribed here, <strong>${n(s.ingredientRows)} ingredient rows use
 ${n(s.distinctNames)} distinct spellings</strong>. <i>Abhaya</i> and <i>Pathya</i> are both
 haritaki. <i>Nagara</i> is sunthi. <i>Marica</i> is black pepper. This resolves each name to a
 botanical identity where one could be established, and says plainly where one could not.</p>
@@ -100,7 +102,7 @@ botanical identity where one could be established, and says plainly where one co
 <h2>What is here</h2>
 <table>
 <tbody>
-<tr><td>Ingredient rows covered</td><td>${n(s.ingredientRows)}, across 101 formulary entries</td></tr>
+<tr><td>Ingredient rows covered</td><td>${n(s.ingredientRows)}, across ${n(s.entries)} formulary entries</td></tr>
 <tr><td>Distinct names</td><td>${n(s.distinctNames)}</td></tr>
 <tr><td>Resolved to a botanical identity</td><td>${n(s.namesResolved)} names, ${n(s.rowsResolved)} rows</td></tr>
 <tr><td>Of the plant rows</td><td>${n(s.plantRowsResolved)} of ${n(s.plantRows)}</td></tr>
@@ -111,7 +113,7 @@ botanical identity where one could be established, and says plainly where one co
 </table>
 
 <h2>How a name was resolved</h2>
-<p>The strongest evidence is the formulary's own: it prints a gloss against an ingredient on 722
+<p>The strongest evidence is the formulary's own: it prints a gloss against an ingredient on ${n(glossRows)}
 rows, so where it says <i>Abhaya (haritaki)</i> that is the book telling you which drug it means.
 Those glosses are used per row and never chained, because a gloss is true of the row it is printed
 on: an early version of this work chained them and produced <i>Madhuka = Madhu = Maksika</i>
@@ -179,6 +181,8 @@ if (!fs.existsSync(CHROME)) {
 try {
   execFileSync(CHROME, [
     '--headless', '--disable-gpu', '--no-sandbox',
+    // A throwaway profile, so the render never touches a browser profile that is in use.
+    `--user-data-dir=${fs.mkdtempSync(path.join(os.tmpdir(), 'crosswalk-pdf-'))}`,
     '--no-pdf-header-footer',
     `--print-to-pdf=${path.resolve(OUT)}`,
     `file://${path.resolve(TMP)}`,
@@ -203,7 +207,7 @@ if (!fs.existsSync(OUT)) { console.error('Chrome exited cleanly but wrote no fil
 const meta = {
   '/Title': "What the Ayurvedic Formulary of India's ingredient names mean",
   '/Author': 'Age Ayurveda',
-  '/Subject': `The ${n(s.distinctNames)} Sanskrit ingredient names used across 101 Ayurvedic `
+  '/Subject': `The ${n(s.distinctNames)} Sanskrit ingredient names used across ${n(s.entries)} Ayurvedic `
     + `Formulary of India entries, each resolved to a botanical identity where one could be `
     + `established. Abhaya and Pathya are both haritaki; Nagara is sunthi; Marica is black pepper. `
     + `Canonical version at ${SITE}/crosswalk/. DOI ${DOI}. CC BY 4.0.`,
