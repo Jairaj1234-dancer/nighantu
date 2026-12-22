@@ -328,9 +328,9 @@
     "render": "867ac51aa835c69c"
   },
   "crosswalk": {
-    "hash": "42d50955c19b3e70",
+    "hash": "ef22bf6ab4be9b54",
     "published": "2026-10-10",
-    "modified": "2026-12-16",
+    "modified": "2026-12-22",
     "render": "12166a16fc1af463"
   },
   "datasets": {
@@ -3199,9 +3199,9 @@
     "render": "f28da27e13b9fd8e"
   },
   "herb": {
-    "hash": "b4f55ba9acc5febd",
+    "hash": "a6d4bb3dfe09b910",
     "published": "2026-09-09",
-    "modified": "2026-12-21"
+    "modified": "2026-12-22"
   },
   "herb/abhraka-bhasma": {
     "hash": "53a10afbec501924",
@@ -3261,9 +3261,9 @@
     "render": "7a687e6df1ae1d26"
   },
   "herb/ahiphena": {
-    "hash": "f53fbfb349880a01",
+    "hash": "3f08723a4bee60f6",
     "published": "2026-09-09",
-    "modified": "2026-11-12",
+    "modified": "2026-12-22",
     "render": "a7d68b599ed7a68d"
   },
   "herb/aivana": {
