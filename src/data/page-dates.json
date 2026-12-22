@@ -10717,7 +10717,7 @@
   "practitioners": {
     "hash": "f5703f7eb53ebe82",
     "published": "2026-10-26",
-    "modified": "2026-12-21",
+    "modified": "2026-12-22",
     "render": "14935a81d1095875"
   },
   "practitioners/abdu-rahiman-nagar": {
@@ -21921,9 +21921,9 @@
     "render": "1247fa9c524e8742"
   },
   "practitioners/mohali": {
-    "hash": "1971aaddcbc6780a",
+    "hash": "bb8ba76cd9942703",
     "published": "2026-10-27",
-    "modified": "2026-12-08",
+    "modified": "2026-12-22",
     "render": "9563904b6cc28171"
   },
   "practitioners/mohali/phase-10": {
@@ -21974,15 +21974,15 @@
     "render": "7e0c9ca1264296ee"
   },
   "practitioners/mohali/sector-82": {
-    "hash": "ff1aab9f601273c3",
+    "hash": "348a9d7f056f6a3f",
     "published": "2026-10-27",
-    "modified": "2026-10-27",
+    "modified": "2026-12-22",
     "render": "2db817199ddd0cd2"
   },
   "practitioners/mohali/sector-82/planet-ayurveda-opd": {
-    "hash": "2ae1a3c4cfdda28a",
+    "hash": "0278c48762768d41",
     "published": "2026-10-27",
-    "modified": "2026-12-17",
+    "modified": "2026-12-22",
     "render": "c5b233430069750a"
   },
   "practitioners/mohali/sector-82/yukti-herbs-ayurveda-and-panchakarma-hospital": {
@@ -27082,9 +27082,9 @@
     "modified": "2026-12-13"
   },
   "practitioners/state/punjab": {
-    "hash": "e5a1b13a7ee68610",
+    "hash": "48566290138a9e2d",
     "published": "2026-10-27",
-    "modified": "2026-12-08"
+    "modified": "2026-12-22"
   },
   "practitioners/state/rajasthan": {
     "hash": "fc2f5941d9297a55",
