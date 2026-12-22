@@ -30,6 +30,8 @@ const read = (page) => {
 const count = (text, s) => text.split(s).length - 1;
 
 for (const e of [...data.doses, ...data.text]) {
+  // A later edit of the same passage (named in `supersededBy`) replaced this one; it is kept as a record only.
+  if (e.supersededBy) { already += 1; continue; }
   const text = read(e.page);
   const n = count(text, e.find);
   if (n === 1) { pages.set(e.page, text.replace(e.find, () => e.replace)); applied += 1; continue; }
