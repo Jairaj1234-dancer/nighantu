@@ -1861,6 +1861,50 @@
     "abhyasa": {
       "meaning": "Abhyāsa is practice, the last of the ten parādi qualities in Caraka: repeated engagement with a thing, habituation and continual action.",
       "cite": "Charaka Samhita, Sutrasthana 26"
+    },
+    "sthavara": {
+      "meaning": "Sthāvara means stationary, the opposite of jaṅgama (mobile); Suśruta says the world is of these two kinds. He divides medicinal substances (oṣadhi) into sthāvara and jaṅgama and names four sthāvara kinds: vanaspati, vṛkṣa, vīrudh and oṣadhi. Bark, leaves, flowers, fruits, roots, tubers, exudates and juices are among the parts taken from them.",
+      "cite": "Sushruta Samhita, Sutrasthana 1"
+    },
+    "jangama": {
+      "meaning": "Jaṅgama means mobile, the opposite of sthāvara (stationary). Suśruta names four kinds by manner of birth: jarāyuja, aṇḍaja, svedaja and udbhijja; skin, nails, body hair and blood are among what is taken from them. Caraka names jaṅgama first of three sources of substances, beside audbhida (plant) and pārthiva (earth).",
+      "cite": "Sushruta Samhita, Sutrasthana 1"
+    },
+    "vanaspati": {
+      "meaning": "Vanaspati is a plant that bears fruit without flowers, the first of the four kinds of plant that Suśruta lists among stationary (sthāvara) things. Caraka, in his own fourfold list of plants, likewise knows it by its fruits.",
+      "cite": "Sushruta Samhita, Sutrasthana 1"
+    },
+    "vanaspatya": {
+      "meaning": "Vānaspatya, in Caraka, is a plant known by both its flowers and its fruits, one of the four kinds of plant (audbhida) he names. Suśruta describes the same kind of plant under the name vṛkṣa.",
+      "cite": "Charaka Samhita, Sutrasthana 1"
+    },
+    "vriksha": {
+      "meaning": "Vṛkṣa means tree. In Suśruta's fourfold division of plants it is the kind that bears both flowers and fruits, the kind Caraka calls vānaspatya.",
+      "cite": "Sushruta Samhita, Sutrasthana 1"
+    },
+    "virudh": {
+      "meaning": "Vīrudh, in Suśruta, is a plant that either spreads by trailing shoots or grows as a clump of stems, one of the four kinds of plant he names. Caraka defines it by its trailing shoots alone.",
+      "cite": "Sushruta Samhita, Sutrasthana 1"
+    },
+    "oshadhi": {
+      "meaning": "Oṣadhi has two senses in Suśruta. Broadly it names every medicinal substance, whether from stationary (sthāvara) or mobile (jaṅgama) sources; narrowly it is the kind of plant whose life ends once its fruit ripens, one of four kinds of plant. Caraka uses the narrow sense in his own fourfold list.",
+      "cite": "Sushruta Samhita, Sutrasthana 1"
+    },
+    "jarayuja": {
+      "meaning": "Jarāyuja means born from the womb in its membranes (jarāyu), the first of Suśruta's four kinds of mobile (jaṅgama) beings. His examples are domestic animals, humans and beasts of prey.",
+      "cite": "Sushruta Samhita, Sutrasthana 1"
+    },
+    "andaja": {
+      "meaning": "Aṇḍaja means egg-born, the second of Suśruta's four kinds of mobile (jaṅgama) beings. His examples are birds, snakes and other creeping animals.",
+      "cite": "Sushruta Samhita, Sutrasthana 1"
+    },
+    "svedaja": {
+      "meaning": "Svedaja means sweat-born, the third of Suśruta's four kinds of mobile (jaṅgama) beings. His examples are worms, insects and ants.",
+      "cite": "Sushruta Samhita, Sutrasthana 1"
+    },
+    "udbhijja": {
+      "meaning": "Udbhijja, literally sprouting forth, is the fourth of Suśruta's four kinds of mobile (jaṅgama) beings. His examples are the indragopa and the frog.",
+      "cite": "Sushruta Samhita, Sutrasthana 1"
     }
   }
 }

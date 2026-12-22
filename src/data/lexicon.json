@@ -8,11 +8,11 @@
     "recordPolicy": "A record publishes only if every quoted citation in it has been checked against its source and carries a verdict."
   },
   "summary": {
-    "records": 615,
-    "citations": 1802,
+    "records": 626,
+    "citations": 1827,
     "quotesPublished": 1135,
     "quotesWithheld": 38,
-    "citationsThatAreAddressOnly": 629,
+    "citationsThatAreAddressOnly": 654,
     "renderings": 1631,
     "renderingLongSpansWithheld": 57,
     "renderingsPageOnly": 895,
@@ -93,13 +93,13 @@
       "physiology-pathology (host resistance)": 1,
       "prognosis / disease classification (sādhyāsādhyatā)": 1,
       "roga (named disorder)": 275,
-      "term with official codes": 63
+      "term with official codes": 74
     },
     "byFamily": {
       "daily-life": 38,
       "disease": 33,
       "body": 67,
-      "foundations": 29,
+      "foundations": 40,
       "clinic": 41,
       "dosha": 27,
       "pharmacology": 45,
@@ -63109,6 +63109,525 @@
       "mw": {
         "page": "76",
         "col": "3"
+      }
+    },
+    {
+      "slug": "sthavara",
+      "iast": "sthāvara",
+      "devanagari": "स्थावर",
+      "alternates": [
+        "sthāvaraḥ",
+        "sthavara"
+      ],
+      "category": "term with official codes",
+      "family": "foundations",
+      "status": "verified",
+      "verifiedOn": "2026-12-23",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "28-29 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "22 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "31 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1264",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "jangama",
+      "iast": "jaṅgama",
+      "devanagari": "जङ्गम",
+      "alternates": [
+        "jaṅgamaḥ",
+        "jangama"
+      ],
+      "category": "term with official codes",
+      "family": "foundations",
+      "status": "verified",
+      "verifiedOn": "2026-12-23",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "28, 30 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "31 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "22 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "68-69 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above (Caraka).",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "408",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "vanaspati",
+      "iast": "vanaspati",
+      "devanagari": "वनस्पति",
+      "alternates": [
+        "vanaspatiḥ"
+      ],
+      "category": "term with official codes",
+      "family": "foundations",
+      "status": "verified",
+      "verifiedOn": "2026-12-23",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "29 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "71-72 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above (Caraka).",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "918",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "vanaspatya",
+      "iast": "vānaspatya",
+      "devanagari": "वानस्पत्य",
+      "alternates": [
+        "vānaspatyaḥ",
+        "vanaspatya"
+      ],
+      "category": "term with official codes",
+      "family": "foundations",
+      "status": "verified",
+      "verifiedOn": "2026-12-23",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "71-72 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "29 (SARIT e-text numbering)",
+          "establishes": "A further passage, cited in the meaning above (the same kind under the name vṛkṣa).",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "940",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "vriksha",
+      "iast": "vṛkṣa",
+      "devanagari": "वृक्ष",
+      "alternates": [
+        "vṛkṣaḥ",
+        "vriksha"
+      ],
+      "category": "term with official codes",
+      "family": "foundations",
+      "status": "verified",
+      "verifiedOn": "2026-12-23",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "29 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "71-72 (SARIT e-text numbering)",
+          "establishes": "A further passage, cited in the meaning above (the same kind under the name vānaspatya).",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1008",
+        "col": "2"
+      }
+    },
+    {
+      "slug": "virudh",
+      "iast": "vīrudh",
+      "devanagari": "वीरुध्",
+      "alternates": [
+        "vīrudha",
+        "virudh"
+      ],
+      "category": "term with official codes",
+      "family": "foundations",
+      "status": "verified",
+      "verifiedOn": "2026-12-23",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "29 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "71-72 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above (Caraka).",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1007",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "oshadhi",
+      "iast": "oṣadhi",
+      "devanagari": "ओषधि",
+      "alternates": [
+        "oṣadhiḥ",
+        "oṣadhī",
+        "oshadhi"
+      ],
+      "category": "term with official codes",
+      "family": "foundations",
+      "status": "verified",
+      "verifiedOn": "2026-12-23",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "28-29 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Charaka Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "71-72 (SARIT e-text numbering)",
+          "establishes": "A further passage that uses the term, cited in the meaning above (Caraka).",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/sarit/SARIT-corpus/blob/master/carakasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "236",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "jarayuja",
+      "iast": "jarāyuja",
+      "devanagari": "जरायुज",
+      "alternates": [
+        "jarāyujaḥ",
+        "jarayuja"
+      ],
+      "category": "term with official codes",
+      "family": "foundations",
+      "status": "verified",
+      "verifiedOn": "2026-12-23",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "30 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "22 (SARIT e-text numbering)",
+          "establishes": "A further passage that names the term in a list.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "414",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "andaja",
+      "iast": "aṇḍaja",
+      "devanagari": "अण्डज",
+      "alternates": [
+        "aṇḍajaḥ",
+        "andaja"
+      ],
+      "category": "term with official codes",
+      "family": "foundations",
+      "status": "verified",
+      "verifiedOn": "2026-12-23",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "30 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "22 (SARIT e-text numbering)",
+          "establishes": "A further passage that names the term in a list.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "11",
+        "col": "3"
+      }
+    },
+    {
+      "slug": "svedaja",
+      "iast": "svedaja",
+      "devanagari": "स्वेदज",
+      "alternates": [
+        "svedajaḥ"
+      ],
+      "category": "term with official codes",
+      "family": "foundations",
+      "status": "verified",
+      "verifiedOn": "2026-12-23",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "30 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "22 (SARIT e-text numbering)",
+          "establishes": "A further passage that names the term in a list.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "1285",
+        "col": "1"
+      }
+    },
+    {
+      "slug": "udbhijja",
+      "iast": "udbhijja",
+      "devanagari": "उद्भिज्ज",
+      "alternates": [
+        "udbhijaḥ",
+        "udbhija"
+      ],
+      "category": "term with official codes",
+      "family": "foundations",
+      "status": "verified",
+      "verifiedOn": "2026-12-23",
+      "renderings": [],
+      "classical": [
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "30 (SARIT e-text numbering)",
+          "establishes": "The passage the meaning above is drawn from.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        },
+        {
+          "text": "Sushruta Samhita",
+          "sthana": "Sutrasthana",
+          "chapter": "1",
+          "verse": "22 (SARIT e-text numbering)",
+          "establishes": "A further passage that names the term in a list.",
+          "quote": null,
+          "translator": null,
+          "licenceBasis": null,
+          "sourceUrl": "https://github.com/wujastyk/SARIT-corpus/blob/main/susrutasamhita.xml",
+          "checked": "address only; read in the SARIT e-text, nothing quoted"
+        }
+      ],
+      "mw": {
+        "page": "190",
+        "col": "2"
       }
     }
   ]
