@@ -22603,65 +22603,6 @@
         }
       ]
     },
-    "varunadi-kashayam": {
-      "afiPart": "II",
-      "entryNumber": "4:22",
-      "entryHeading": "VARUNADI KVATHA CURNA",
-      "classicalSource": "Cakradatta, Asmaricikitsa; 29",
-      "sourceUrl": "https://archive.org/details/b32232172",
-      "rows": [
-        {
-          "n": 1,
-          "name": "Varuna tvaka",
-          "gloss": null,
-          "part": "St.bk.",
-          "quantity": "1 Part",
-          "ocrCorrected": null,
-          "illegible": false,
-          "structural": false
-        },
-        {
-          "n": 2,
-          "name": "Sila",
-          "gloss": "Pasanabheda",
-          "part": "Rt.",
-          "quantity": "1 Part",
-          "ocrCorrected": null,
-          "illegible": false,
-          "structural": false
-        },
-        {
-          "n": 3,
-          "name": "Sunthi",
-          "gloss": null,
-          "part": "Rz.",
-          "quantity": "1 Part",
-          "ocrCorrected": null,
-          "illegible": false,
-          "structural": false
-        },
-        {
-          "n": 4,
-          "name": "Goksura",
-          "gloss": null,
-          "part": "Fr.",
-          "quantity": "1 Part",
-          "ocrCorrected": null,
-          "illegible": false,
-          "structural": false
-        },
-        {
-          "n": 5,
-          "name": "Yavaksara (Praksepa dravya)",
-          "gloss": null,
-          "part": null,
-          "quantity": "Q.S.",
-          "ocrCorrected": "List numbers 1-5 were lost by OCR (the number column collapsed into the garbage line 5569 'SA ee ae SD Cn ee GO NDP ='). Order and numbering are fixed by the entry's own Note at line 5576: 'Ingredient N. 5 is to be mixed with the prepared decoction at the end', which identifies the Praksepa dravya Yavaksara as item 5 and therefore the four '1 Part' herbs (lines 5543-5546, quantities on lines 5563-5566) as items 1-4 in printed order.",
-          "illegible": false,
-          "structural": false
-        }
-      ]
-    },
     "vasa-avaleha": {
       "afiPart": "I",
       "entryNumber": "3:26",

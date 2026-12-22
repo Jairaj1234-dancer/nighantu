@@ -11,10 +11,10 @@ grounding:
   - "The formulary compositions this page compares against are the transcriptions published on this site, each checked row by row against the Ayurvedic Formulary of India and cited to part and entry number."
   - "The per-company figures are counts of what each company's own product pages carried when this crawler read them, published in full at /brand-disclosure.json, with the page URL recorded against every count so any company named here can check its own row. No figure published by any company is restated here."
   - "Every host's robots.txt was fetched and parsed before any product page, and a host that declined was not fetched. The permission result travels with each record."
-  - "Two populations are counted and kept apart, both read on 9 October 2026: every product on each permitted host, and the subset sold under one of the 101 formulary names transcribed here. Each table says which it is."
+  - "Two populations are counted and kept apart, both read on 9 October 2026: every product on each permitted host, and the subset sold under one of the 100 formulary names transcribed here. Each table says which it is."
 faq:
   - q: "Which Ayurvedic brands publish ingredient quantities on their product pages?"
-    a: "Very few. Of 474 product pages sold under a formulary name, 53 give a quantity against an ingredient, and 50 of those are from three companies: Shree Dhootapapeshwar (28), Patanjali Ayurved (14) and Oushadhi (8). Most companies name the ingredients without quantities, or publish no list at all. This measures disclosure, not product quality."
+    a: "Very few. Of 467 product pages sold under a formulary name, 53 give a quantity against an ingredient, and 50 of those are from three companies: Shree Dhootapapeshwar (28), Patanjali Ayurved (14) and Oushadhi (8). Most companies name the ingredients without quantities, or publish no list at all. This measures disclosure, not product quality."
   - q: "Do Ayurvedic companies have to publish the ingredients of a classical preparation?"
     a: "The label is regulated, and that is a different surface from the website. Nothing requires a manufacturer to publish the composition on its product page, and 4,155 of the 6,086 pages read did not. It is clearly possible to do: one company named ingredients on 89% of its range and gave a quantity against each on 76%."
   - q: "Which Ayurvedic brand lists the most ingredient information online?"
@@ -24,7 +24,7 @@ faq:
   - q: "Which Ayurvedic companies cite the Ayurvedic Formulary of India on their product pages?"
     a: "Almost none. Of 6,086 product pages from 16 companies read on 9 October 2026, 3 name the Ayurvedic Formulary of India: 2 from Shree Dhootapapeshwar and 1 from Maharishi Ayurveda. 311 pages cite any authority at all, classical text or pharmacopoeia included, and 239 of those are from two companies, SNA Oushadhasala (135) and Sitaram Ayurveda (104). The count for every company is in /brand-disclosure.json."
   - q: "Which Ayurvedic companies follow the Ayurvedic Formulary of India?"
-    a: "A product page seldom lets you check. Following the formulary can only be checked where a page gives the ingredients with the quantity of each. Of the 474 pages sold under a formulary name and read on 9 October 2026, 53 did: 28 from Shree Dhootapapeshwar, 14 from Patanjali Ayurved, 8 from Oushadhi and 1 each from Maharishi Ayurveda, SNA Oushadhasala and Zandu. Only 3 of all 6,086 pages read name the formulary at all. Naming it is not proof of following it, and not naming it is not evidence of departing from it."
+    a: "A product page seldom lets you check. Following the formulary can only be checked where a page gives the ingredients with the quantity of each. Of the 467 pages sold under a formulary name and read on 9 October 2026, 53 did: 28 from Shree Dhootapapeshwar, 14 from Patanjali Ayurved, 8 from Oushadhi and 1 each from Maharishi Ayurveda, SNA Oushadhasala and Zandu. Only 3 of all 6,086 pages read name the formulary at all. Naming it is not proof of following it, and not naming it is not evidence of departing from it."
   - q: "If a company publishes no ingredient list, is the product worse?"
     a: "No, and this page is careful not to imply it. Disclosure and quality are separate. A company that publishes nothing may make an excellent preparation and a company that publishes everything may not. What disclosure changes is whether you, or a pharmacist, or an answer engine, can check a product against the formulary entry it claims."
   - q: "Do the old classical Ayurvedic pharmacies document their products better than the consumer brands?"
@@ -66,8 +66,8 @@ half between requests to any one host and any stated `Crawl-delay` honoured.
 **Two populations, counted separately, because they answer different questions. Both were read on
 9 October 2026.** The first is every product on each permitted host, classical and proprietary
 alike: **6,086 pages read of 6,088 attempted**, across 16 of the 20 companies surveyed. That is
-the figure that is a fact about a company. The second is the subset sold under one of the 101
-formulary names transcribed on this site, **474 pages across 14 companies**. That is the figure
+the figure that is a fact about a company. The second is the subset sold under one of the 100
+formulary names transcribed on this site, **467 pages across 14 companies**. That is the figure
 that bears on whether a product can be checked against the entry it claims, which is what this
 page is about. For most companies the two agree closely. For two of them they do not, and the
 tables below show both rather than picking one.
@@ -124,7 +124,7 @@ This is the figure that is a fact about the company.
 
 ### Only the products sold under a formulary name
 
-The same companies, counting only products whose name is one of the 101 formulary entries
+The same companies, counting only products whose name is one of the 100 formulary entries
 transcribed on this site. This is the figure that bears on whether a product can be checked
 against the entry it claims, and for two companies it is markedly higher than the first table.
 
@@ -133,13 +133,13 @@ against the entry it claims, and for two companies it is markedly higher than th
 | Company | Product pages read | Ingredients and quantities | Ingredient list only | Neither | Could not be read |
 | --- | --- | --- | --- | --- | --- |
 | Patanjali Ayurved | 52 | 14 | 33 | 5 | 0 |
-| SNA Oushadhasala | 32 | 1 | 0 | 31 | 0 |
+| SNA Oushadhasala | 31 | 1 | 0 | 30 | 0 |
 | Himalaya Wellness | none: sells nothing under a formulary name | | | | |
-| The Arya Vaidya Pharmacy, Coimbatore | 61 | 0 | 0 | 61 | 0 |
-| Sitaram Ayurveda | 65 | 0 | 32 | 33 | 0 |
-| AVN Ayurveda | 47 | 0 | 0 | 47 | 0 |
+| The Arya Vaidya Pharmacy, Coimbatore | 60 | 0 | 0 | 60 | 0 |
+| Sitaram Ayurveda | 63 | 0 | 30 | 33 | 0 |
+| AVN Ayurveda | 45 | 0 | 0 | 45 | 0 |
 | Shree Dhootapapeshwar | 32 | 28 | 0 | 4 | 0 |
-| Maharishi Ayurveda | 52 | 1 | 0 | 51 | 0 |
+| Maharishi Ayurveda | 51 | 1 | 0 | 50 | 0 |
 | Kerala Ayurveda | 35 | 0 | 30 | 5 | 0 |
 | Baidyanath | 57 | 0 | 4 | 53 | 0 |
 | Zandu | 3 | 1 | 2 | 0 | 0 |
@@ -162,7 +162,7 @@ contributed no measured page. Each reason is itself a finding.
 ### What each company published, by preparation
 
 Only the preparations sold under a formulary name by three or more of the companies read,
-which is 63 of them. The second column is the formulary entry itself, as transcribed
+which is 62 of them. The second column is the formulary entry itself, as transcribed
 and published on this site, which is the thing any of these products can be checked against.
 
 <div class="tablewrap wide-table">
@@ -203,7 +203,6 @@ and published on this site, which is the thing any of these products can be chec
 | [Rasnasaptakam Kashayam](/formulation/rasnasaptakam-kashayam/) | **Part II, 4:20**. RASNASAPTAKA KVATHA CURNA. 7 ingredients, a quantity for 0 | none | Sitaram Ayurveda | AVN Ayurveda; Maharishi Ayurveda; SNA Oushadhasala; The Arya Vaidya Pharmacy, Coimbatore |
 | [Sahacharadi Thailam](/formulation/sahacharadi-thailam/) | **Part I, 8:59**. SAHACARADI TAILA. 33 ingredients, a quantity for 31 | Patanjali Ayurved | Kerala Ayurveda; Sitaram Ayurveda | AVN Ayurveda; The Arya Vaidya Pharmacy, Coimbatore |
 | [Sitopaladi Churna](/formulation/sitopaladi-churna/) | **Part I, 7:34**. SITOPALADI CURNA. 5 ingredients, a quantity for every one | Shree Dhootapapeshwar | Patanjali Ayurved | Baidyanath; Dabur; Maharishi Ayurveda |
-| [Varunadi Kashayam](/formulation/varunadi-kashayam/) | **Part II, 4:22**. VARUNADI KVATHA CURNA. 5 ingredients, a quantity for every one | none | Sitaram Ayurveda | AVN Ayurveda; Maharishi Ayurveda; SNA Oushadhasala; The Arya Vaidya Pharmacy, Coimbatore |
 | [Yogaraja Guggulu](/formulation/yogaraja-guggulu/) | **Part I, 5:7**. YOGARAJA GUGGULU. 29 ingredients, a quantity for 27 | none | Kerala Ayurveda; Patanjali Ayurved | Baidyanath; Maharishi Ayurveda; Shree Dhootapapeshwar |
 | [Avipattikar Churna](/formulation/avipattikar-churna/) | **Part I, 7:2**. AVIPATTIKARA CURNA. 14 ingredients, a quantity for every one | Shree Dhootapapeshwar | Patanjali Ayurved | Baidyanath; Maharishi Ayurveda |
 | [Brahma Rasayana](/formulation/brahma-rasayana/) | **Part I, 3:20**. BRAHMA RASAYANA. 46 ingredients, a quantity for every one | none | none | AVN Ayurveda; Sitaram Ayurveda; SNA Oushadhasala; The Arya Vaidya Pharmacy, Coimbatore |
@@ -279,8 +278,8 @@ Zandu on all three of its formulary-name pages and 77% of its 134. Read only the
 you would conclude these companies document their products well. Read only the first and you would
 conclude the opposite. Both are true of different things, which is why both are here.
 
-**Quantities are three companies, not an industry practice.** Of the 474 pages sold under a
-formulary name, covering 63 preparations that three or more of these companies all sell, 53 give a
+**Quantities are three companies, not an industry practice.** Of the 467 pages sold under a
+formulary name, covering 62 preparations that three or more of these companies all sell, 53 give a
 quantity against an ingredient, and 50 of those 53 are Shree Dhootapapeshwar, Patanjali Ayurved
 and Oushadhi. Eleven of the fourteen companies selling under a formulary name give a quantity on
 one page or none. Widening the survey from seven companies to sixteen did not dilute that
@@ -407,6 +406,8 @@ wrong page of your site, write to us and we will correct it, including where the
 you over us. Every count has the page URL it came from recorded against it, so it can be checked
 one page at a time: the whole measurement is published at
 [/brand-disclosure.json](/brand-disclosure.json). Details are on our [corrections page](../../corrections/).
+
+**Corrected 22 December 2026.** Varunadi Kashayam is no longer matched to the formulary entry Varunadi Kvatha Curna (Part II, 4:22), a five-ingredient recipe. The [Varunadi Kashayam page](../../formulation/varunadi-kashayam/) now follows the Varunadi gana of the Sushruta Samhita, Sutrasthana 38.8, and the Ashtanga Hridaya, Sutrasthana 15.21. Its 7 product pages (2 each from AVN Ayurveda and Sitaram Ayurveda, 1 each from The Arya Vaidya Pharmacy, Coimbatore, Maharishi Ayurveda and SNA Oushadhasala) have left the formulary-name population, which is now 467 pages across 62 preparations rather than 474 across 63. None of the 7 gave a quantity, so pages giving a quantity stay at 53. The whole-range survey is unchanged.
 
 **Corrected 22 October 2026.** The name match that finds each company's pages had counted 29 pages that are not the preparation they were filed under: 11 blog articles on Sandu Pharmaceuticals' site, 15 other product forms sold under a classical name (oils, a syrup, rasayanas, creams, a serum, balms, a mezhupakam, a gulika, a juice and cookies), and 3 different formulas sharing a head name, such as Dashamula Katutrayadi filed under Dashamula. They are now excluded, each listed with its reason in [/disclosure-exclusions.json](/disclosure-exclusions.json). The formulary-name population is 474 pages, not 503, and pages giving a quantity are 53, not 54. No preparation lost its row and no company's state changed for any preparation, but three entries were removed where the only page found was one of these: Sandu for Chandraprabha Vati, Baidyanath for Haridra Khanda and SNA Oushadhasala for Kottamchukkadi Thailam. Sandu's measured pages fall from 30 to 19. The 11 blog articles also left the whole-range survey, which is now 6,086 pages read of 6,088 attempted rather than 6,097 of 6,099; the other excluded pages are real products and stay in it.
 

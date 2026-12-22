@@ -5,7 +5,7 @@ slug: "label-dose-against-the-formulary"
 kind: "choosing"
 order: 4
 description: "The Ayurvedic Formulary of India states a dose for the classical preparations it defines. 22 manufacturers state their own on their product pages. Compared on 129 product pages across 27 preparations, read on 10 October 2026."
-answer: "The Ayurvedic Formulary of India states a dose for 56 of the 110 entries transcribed here. On the 129 pages where a manufacturer's figure can be compared to it, 29 match exactly and 53 overlap. Patanjali Ayurved holds 11 of its 17 comparable pages at the formulary figure; Sitaram Ayurveda sits above it on 8 of 11. This compares published figures and judges no dose."
+answer: "The Ayurvedic Formulary of India states a dose for 56 of the 109 entries transcribed here. On the 129 pages where a manufacturer's figure can be compared to it, 29 match exactly and 53 overlap. Patanjali Ayurved holds 11 of its 17 comparable pages at the formulary figure; Sitaram Ayurveda sits above it on 8 of 11. This compares published figures and judges no dose."
 ownMeasurement: true
 grounding:
   - "The formulary doses are from the transcriptions published on this site, each cited to Ayurvedic Formulary of India part and entry number, as printed."
@@ -17,7 +17,7 @@ faq:
   - q: "How do Ayurvedic company doses compare with the Ayurvedic Formulary of India?"
     a: "On the 129 product pages where a manufacturer's dose can be compared with the formulary's, 29 state exactly the formulary figure and 53 overlap it; the rest sit above, below, inside or around it. Patanjali Ayurved holds 11 of its 17 comparable pages at the formulary figure. A difference is a fact about two published figures, not a finding that either dose is wrong."
   - q: "Does the Ayurvedic Formulary of India specify a dose?"
-    a: "Yes, for most of its entries. It states a dose for 56 of the 110 entries transcribed on this site, usually as a range: 12 to 24 ml for an arishta, 1 to 2 g for Hingvastaka Churna, 250 to 500 mg for Arogyavardhini Vati. Part II prefaces its doses with the note that they are intended for general guidance, so the figure is a published standard rather than a limit."
+    a: "Yes, for most of its entries. It states a dose for 56 of the 109 entries transcribed on this site, usually as a range: 12 to 24 ml for an arishta, 1 to 2 g for Hingvastaka Churna, 250 to 500 mg for Arogyavardhini Vati. Part II prefaces its doses with the note that they are intended for general guidance, so the figure is a published standard rather than a limit."
   - q: "Do Ayurvedic manufacturers follow the formulary dose?"
     a: "Some state it exactly and some state a house dose instead. Of 129 product pages where the formulary figure and the label figure can be compared, 29 are identical to the formulary, 53 overlap it, 15 are entirely above it and 11 entirely below; the other 21 contain it, sit within it or meet it at a single value. The pattern is per company rather than per preparation: Patanjali Ayurved states the formulary figure on 11 of its 17 comparable pages, while Sitaram Ayurveda states 25 to 30 ml for every one of its six arishtas regardless of the formulary figure for each."
   - q: "Why can a label dose often not be compared to the formulary at all?"

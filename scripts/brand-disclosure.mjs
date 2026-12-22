@@ -434,7 +434,7 @@ for (const c of inRangeOrder) {
 lines.push('', '</div>', '');
 
 lines.push('### Only the products sold under a formulary name', '');
-lines.push('The same companies, counting only products whose name is one of the 101 formulary entries',
+lines.push('The same companies, counting only products whose name is one of the 100 formulary entries',
   'transcribed on this site. This is the figure that bears on whether a product can be checked',
   'against the entry it claims, and for two companies it is markedly higher than the first table.', '');
 lines.push('<div class="tablewrap wide-table">', '');

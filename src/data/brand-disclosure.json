@@ -29,12 +29,12 @@
       "ours": false,
       "access": "allowed by its robots.txt and read",
       "pagesInCatalogue": 597,
-      "pagesMeasured": 65,
+      "pagesMeasured": 63,
       "pagesWithQuantities": 0,
-      "pagesWithListOnly": 32,
+      "pagesWithListOnly": 30,
       "pagesWithNeither": 33,
       "pagesUnreadable": 0,
-      "preparationsSold": 53,
+      "preparationsSold": 52,
       "range": {
         "pagesRead": 383,
         "pagesAttempted": 383,
@@ -54,12 +54,12 @@
       "ours": false,
       "access": "allowed by its robots.txt and read",
       "pagesInCatalogue": 580,
-      "pagesMeasured": 61,
+      "pagesMeasured": 60,
       "pagesWithQuantities": 0,
       "pagesWithListOnly": 0,
-      "pagesWithNeither": 61,
+      "pagesWithNeither": 60,
       "pagesUnreadable": 0,
-      "preparationsSold": 48,
+      "preparationsSold": 47,
       "range": {
         "pagesRead": 413,
         "pagesAttempted": 413,
@@ -104,12 +104,12 @@
       "ours": false,
       "access": "allowed by its robots.txt and read",
       "pagesInCatalogue": 898,
-      "pagesMeasured": 52,
+      "pagesMeasured": 51,
       "pagesWithQuantities": 1,
       "pagesWithListOnly": 0,
-      "pagesWithNeither": 51,
+      "pagesWithNeither": 50,
       "pagesUnreadable": 0,
-      "preparationsSold": 47,
+      "preparationsSold": 46,
       "range": {
         "pagesRead": 251,
         "pagesAttempted": 251,
@@ -154,12 +154,12 @@
       "ours": false,
       "access": "allowed by its robots.txt and read",
       "pagesInCatalogue": 474,
-      "pagesMeasured": 47,
+      "pagesMeasured": 45,
       "pagesWithQuantities": 0,
       "pagesWithListOnly": 0,
-      "pagesWithNeither": 47,
+      "pagesWithNeither": 45,
       "pagesUnreadable": 0,
-      "preparationsSold": 39,
+      "preparationsSold": 38,
       "range": {
         "pagesRead": 289,
         "pagesAttempted": 290,
@@ -204,12 +204,12 @@
       "ours": false,
       "access": "allowed by its robots.txt and read",
       "pagesInCatalogue": 1589,
-      "pagesMeasured": 32,
+      "pagesMeasured": 31,
       "pagesWithQuantities": 1,
       "pagesWithListOnly": 0,
-      "pagesWithNeither": 31,
+      "pagesWithNeither": 30,
       "pagesUnreadable": 0,
-      "preparationsSold": 29,
+      "preparationsSold": 28,
       "range": {
         "pagesRead": 473,
         "pagesAttempted": 1558,
@@ -3117,65 +3117,6 @@
           "pagesInThatState": 1,
           "urls": [
             "https://www.sdlindia.com/products/sitopaladi-choorna"
-          ],
-          "readOn": "2026-10-08"
-        }
-      }
-    },
-    {
-      "slug": "varunadi-kashayam",
-      "name": "Varunadi Kashayam",
-      "formularyHeading": "VARUNADI KVATHA CURNA",
-      "page": "/formulation/varunadi-kashayam/",
-      "afiPart": "II",
-      "entryNumber": "4:22",
-      "ingredientCount": 5,
-      "ingredientsWithAQuantity": 5,
-      "companies": {
-        "avn": {
-          "state": "neither",
-          "pages": 2,
-          "pagesInThatState": 2,
-          "urls": [
-            "https://www.avnayurveda.com/product/varanadi-kashayam-tablet/",
-            "https://www.avnayurveda.com/product/varanadi-kashayam/"
-          ],
-          "readOn": "2026-10-08"
-        },
-        "avp": {
-          "state": "neither",
-          "pages": 1,
-          "pagesInThatState": 1,
-          "urls": [
-            "https://avpayurveda.com/products/varanadi-kashayam-200ml"
-          ],
-          "readOn": "2026-10-08"
-        },
-        "maharishi": {
-          "state": "neither",
-          "pages": 1,
-          "pagesInThatState": 1,
-          "urls": [
-            "https://maharishiayurvedaindia.com/products/varunadi-kashaya"
-          ],
-          "readOn": "2026-10-08"
-        },
-        "sitaram": {
-          "state": "list",
-          "pages": 2,
-          "pagesInThatState": 2,
-          "urls": [
-            "https://sitaramayurveda.com/products/varanadi-kashaya",
-            "https://sitaramayurveda.com/products/varanadi-kashaya-tablet"
-          ],
-          "readOn": "2026-10-08"
-        },
-        "sna": {
-          "state": "neither",
-          "pages": 1,
-          "pagesInThatState": 1,
-          "urls": [
-            "https://www.snaoushadhasala.com/product/varanaadi-kashayam-tablet"
           ],
           "readOn": "2026-10-08"
         }

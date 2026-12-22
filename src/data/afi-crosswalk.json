@@ -1,6 +1,6 @@
 {
   "name": "Ayurvedic Formulary of India ingredient crosswalk",
-  "description": "Every ingredient row of the 110 formulary entries transcribed on this site, resolved to a botanical identity where this project holds a monograph for it. Resolution is per row, because the synonym glosses the formulary prints are true of the row they appear on and not of the name everywhere. Every link states its basis, a name used for more than one drug is flagged ambiguous rather than collapsed, and a name nothing here establishes is published as unresolved rather than guessed.",
+  "description": "Every ingredient row of the 109 formulary entries transcribed on this site, resolved to a botanical identity where this project holds a monograph for it. Resolution is per row, because the synonym glosses the formulary prints are true of the row they appear on and not of the name everywhere. Every link states its basis, a name used for more than one drug is flagged ambiguous rather than collapsed, and a name nothing here establishes is published as unresolved rather than guessed.",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "basisVocabulary": {
     "printed-gloss, then monograph name": "the formulary prints a synonym on this row, and that synonym matches a monograph published here",
@@ -11,22 +11,22 @@
     "checked-against-the-formulary": "the name-based match pointed at a different plant; the row was checked against the botanical identity the formulary or the pharmacopoeia gives and linked to the page for that drug"
   },
   "summary": {
-    "entries": 110,
-    "ingredientRows": 2230,
+    "entries": 109,
+    "ingredientRows": 2225,
     "rowsCorrectedByHand": 129,
-    "rowsResolved": 1747,
-    "rowsResolvedViaAPrintedGloss": 600,
-    "rowsResolvedOnAnApproximateName": 636,
-    "plantRows": 2001,
-    "plantRowsResolved": 1689,
-    "distinctNames": 704,
-    "namesResolved": 475,
+    "rowsResolved": 1743,
+    "rowsResolvedViaAPrintedGloss": 599,
+    "rowsResolvedOnAnApproximateName": 632,
+    "plantRows": 1996,
+    "plantRowsResolved": 1685,
+    "distinctNames": 701,
+    "namesResolved": 473,
     "namesAmbiguous": 19,
-    "namesUnresolved": 210,
+    "namesUnresolved": 209,
     "byClass": {
       "plant": {
-        "rows": 2001,
-        "resolved": 1689
+        "rows": 1996,
+        "resolved": 1685
       },
       "vehicle": {
         "rows": 61,
@@ -121,13 +121,13 @@
     },
     {
       "name": "Sunthi",
-      "formularyRows": 32,
+      "formularyRows": 31,
       "substanceClass": "plant",
       "resolvesTo": [
         {
           "monograph": "/herb/ginger/",
           "binomial": "Zingiber officinale",
-          "rows": 32
+          "rows": 31
         }
       ],
       "ambiguous": false,
@@ -412,20 +412,6 @@
       "status": "ambiguous"
     },
     {
-      "name": "Goksura",
-      "formularyRows": 16,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/gokshura/",
-          "binomial": "Tribulus terrestris",
-          "rows": 16
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
       "name": "Kantakari",
       "formularyRows": 16,
       "substanceClass": "plant",
@@ -457,6 +443,20 @@
       ],
       "ambiguous": true,
       "status": "ambiguous"
+    },
+    {
+      "name": "Goksura",
+      "formularyRows": 15,
+      "substanceClass": "plant",
+      "resolvesTo": [
+        {
+          "monograph": "/herb/gokshura/",
+          "binomial": "Tribulus terrestris",
+          "rows": 15
+        }
+      ],
+      "ambiguous": false,
+      "status": "resolved"
     },
     {
       "name": "Musta",
@@ -7439,20 +7439,6 @@
       "status": "resolved"
     },
     {
-      "name": "Sila",
-      "formularyRows": 1,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/pashanabheda/",
-          "binomial": "Bergenia ciliata",
-          "rows": 1
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
       "name": "Silabheda",
       "formularyRows": 1,
       "substanceClass": "plant",
@@ -8255,20 +8241,6 @@
       "status": "resolved"
     },
     {
-      "name": "Varuna tvaka",
-      "formularyRows": 1,
-      "substanceClass": "plant",
-      "resolvesTo": [
-        {
-          "monograph": "/herb/varuna/",
-          "binomial": "Crateva nurvala",
-          "rows": 1
-        }
-      ],
-      "ambiguous": false,
-      "status": "resolved"
-    },
-    {
       "name": "Vasa",
       "formularyRows": 1,
       "substanceClass": "plant",
@@ -8709,14 +8681,6 @@
       ],
       "ambiguous": false,
       "status": "resolved"
-    },
-    {
-      "name": "Yavaksara (Praksepa dravya)",
-      "formularyRows": 1,
-      "substanceClass": "plant",
-      "resolvesTo": [],
-      "ambiguous": false,
-      "status": "unresolved"
     },
     {
       "name": "Yavasa",
@@ -39187,76 +39151,6 @@
       "family": "Fabaceae",
       "basis": "monograph-name",
       "exactName": true
-    },
-    {
-      "formulation": "varunadi-kashayam",
-      "printedIn": "Part II, 4:22",
-      "n": 1,
-      "name": "Varuna tvaka",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/varuna/",
-      "matchedOn": "Varuna tvaka",
-      "binomial": "Crateva nurvala",
-      "family": "Capparaceae",
-      "basis": "monograph-name-approximate",
-      "exactName": false
-    },
-    {
-      "formulation": "varunadi-kashayam",
-      "printedIn": "Part II, 4:22",
-      "n": 2,
-      "name": "Sila",
-      "printedGloss": "Pasanabheda",
-      "substanceClass": "plant",
-      "monograph": "/herb/pashanabheda/",
-      "matchedOn": "Pasanabheda",
-      "binomial": "Bergenia ciliata",
-      "family": "Saxifragaceae",
-      "basis": "printed-gloss, then monograph-name-approximate",
-      "exactName": false
-    },
-    {
-      "formulation": "varunadi-kashayam",
-      "printedIn": "Part II, 4:22",
-      "n": 3,
-      "name": "Sunthi",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/ginger/",
-      "matchedOn": "Sunthi",
-      "binomial": "Zingiber officinale",
-      "family": "Zingiberaceae",
-      "basis": "monograph-name-approximate",
-      "exactName": false
-    },
-    {
-      "formulation": "varunadi-kashayam",
-      "printedIn": "Part II, 4:22",
-      "n": 4,
-      "name": "Goksura",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": "/herb/gokshura/",
-      "matchedOn": "Goksura",
-      "binomial": "Tribulus terrestris",
-      "family": "Zygophyllaceae",
-      "basis": "monograph-name-approximate",
-      "exactName": false
-    },
-    {
-      "formulation": "varunadi-kashayam",
-      "printedIn": "Part II, 4:22",
-      "n": 5,
-      "name": "Yavaksara (Praksepa dravya)",
-      "printedGloss": null,
-      "substanceClass": "plant",
-      "monograph": null,
-      "matchedOn": null,
-      "binomial": null,
-      "family": null,
-      "basis": "unresolved",
-      "exactName": null
     },
     {
       "formulation": "vasa-avaleha",
