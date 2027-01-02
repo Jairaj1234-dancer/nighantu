@@ -1,6 +1,6 @@
 {
   "community": {
-    "checkedAt": "2027-01-01T08:54:40.726Z",
+    "checkedAt": "2027-01-02T08:30:03.951Z",
     "feeds": 4,
     "matched": 0,
     "scanned": 0
@@ -18,7 +18,7 @@
       "url": "https://www.ajengineer.co.in/ayurvedic-therapy-machine.html"
     },
     "ananda": {
-      "checkedAt": "2027-01-01T08:54:20.826Z",
+      "checkedAt": "2027-01-02T08:29:41.375Z",
       "hash": "4e12cc6bfe5dcfa5",
       "signals": [
         "$120",
@@ -27,7 +27,7 @@
       "url": "https://www.anandashirodhara.com/product-page/ananda-automatic-shirodhara-equipment"
     },
     "cristalmind": {
-      "checkedAt": "2027-01-01T08:54:18.608Z",
+      "checkedAt": "2027-01-02T08:29:37.755Z",
       "hash": "7b99df66ba52e31d",
       "signals": [
         "2-3 minutes",
@@ -37,13 +37,13 @@
       "url": "https://www.cristalmind.com/"
     },
     "esteem": {
-      "checkedAt": "2027-01-01T08:54:19.799Z",
+      "checkedAt": "2027-01-02T08:29:39.340Z",
       "hash": "e3b0c44298fc1c14",
       "signals": [],
       "url": "https://www.esteemservices.in/fully-automatic-shirodhara-machine.htm"
     },
     "kawachi": {
-      "checkedAt": "2027-01-01T08:54:20.661Z",
+      "checkedAt": "2027-01-02T08:29:41.163Z",
       "hash": "d51abf5a796bd560",
       "signals": [
         "₹8,999"
@@ -52,7 +52,7 @@
     }
   },
   "competitorSummary": {
-    "checkedAt": "2027-01-01T08:54:20.826Z",
+    "checkedAt": "2027-01-02T08:29:41.375Z",
     "items": [
       {
         "id": "cristalmind",
@@ -88,67 +88,67 @@
   },
   "disclosure": {
     "ageayurveda": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "neither"
     },
     "avn": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "neither"
     },
     "avp": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "unreadable"
     },
     "baidyanath": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "neither"
     },
     "charak": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "neither"
     },
     "dabur": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "list"
     },
     "himalaya": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "list"
     },
     "keralaayurveda": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "list"
     },
     "maharishi": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "neither"
     },
     "oushadhi": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "quantities"
     },
     "patanjali": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "neither"
     },
     "sandu": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "neither"
     },
     "sdl": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "quantities"
     },
     "sitaram": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "neither"
     },
     "sna": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "neither"
     },
     "zandu": {
-      "checkedOn": "2027-01-01",
+      "checkedOn": "2027-01-02",
       "state": "list"
     }
   },
@@ -533,13 +533,13 @@
     }
   },
   "freshness": {
-    "checkedAt": "2027-01-01T08:54:40.371Z",
+    "checkedAt": "2027-01-02T08:30:03.528Z",
     "oldest": [],
     "overdue": 0,
     "total": 5938
   },
   "health": {
-    "checkedAt": "2027-01-01T08:54:11.702Z",
+    "checkedAt": "2027-01-02T08:29:30.926Z",
     "failing": 0,
     "failingUrls": [],
     "total": 15
@@ -553,7 +553,7 @@
       "note": "no webmaster tool and no submission route exists",
       "status": "unknown"
     },
-    "checkedAt": "2027-01-01T08:56:17.573Z",
+    "checkedAt": "2027-01-02T08:33:26.735Z",
     "commonCrawl": {
       "checked": [
         "CC-MAIN-2026-51",
@@ -13128,7 +13128,7 @@
   "products": {
     "broken": 0,
     "brokenHandles": [],
-    "checkedAt": "2027-01-01T08:54:16.598Z",
+    "checkedAt": "2027-01-02T08:29:35.702Z",
     "total": 21
   },
   "safetyRefresh": {
@@ -13384,9 +13384,9 @@
       "lastSeen": "2026-12-17T07:49:08.097Z"
     },
     "disclosure:changed:avp:unreadable": {
-      "count": 5,
+      "count": 6,
       "firstSeen": "2026-12-28T08:55:25.880Z",
-      "lastSeen": "2027-01-01T08:56:17.573Z"
+      "lastSeen": "2027-01-02T08:33:26.736Z"
     },
     "disclosure:changed:sdl:neither": {
       "count": 1,
@@ -13400,7 +13400,7 @@
     }
   },
   "threads": {
-    "checkedAt": "2027-01-01T08:55:54.129Z",
+    "checkedAt": "2027-01-02T08:31:17.123Z",
     "seenIds": [
       "t5_2skvk",
       "t5_jtmsek",
@@ -14208,7 +14208,7 @@
   },
   "threadStats": {
     "blocked": 12,
-    "checkedAt": "2027-01-01T08:55:54.129Z",
+    "checkedAt": "2027-01-02T08:31:17.123Z",
     "fresh": 0,
     "note": "Reddit blocks empty or generic user agents; lib/fetch.mjs sends a descriptive one.",
     "qualified": 0,
@@ -14216,6 +14216,6 @@
     "seen": 0,
     "surfaced": 0
   },
-  "updatedAt": "2027-01-01T08:56:17.573Z",
+  "updatedAt": "2027-01-02T08:33:26.736Z",
   "version": 1
 }
